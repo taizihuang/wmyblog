@@ -24,3 +24,16 @@ headers = {
 url_list = [f"https://blog.udn.com/v1/blog/guestbook/gblist_ajax.jsp?uid=MengyuanWang&pno={idx}" for idx in range(86, 126)]
 
 Downloader(url_list, headers=headers, tSleep=1, nCache=5, outFilename="../data/guestbook.pkl").run(njob=1)
+
+from bs4 import BeautifulSoup
+
+df_list = []
+for idx in df.index:
+    doc = BeautifulSoup(df.loc[idx, "response"])
+    df_list += guestbook2comment(doc)
+
+df1 = pd.concat(df_list)
+df1 = df1.sort_values("comment_date").reset_index(drop=True)
+df1 = df1.loc[df1["reply"] != ""]
+df1 = df1.drop_duplicates("comment_date").reset_index(drop=True)
+df1.to_pickle("../data/guest.pkl")
