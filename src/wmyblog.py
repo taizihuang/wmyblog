@@ -303,9 +303,10 @@ class Wmyblog:
             f.write(html)
 
 if __name__ == "__main__":
-    data_dir = "./data"
-    html_dir = "./html"
+    data_dir = "../data"
+    html_dir = "../html"
     template_dir = "./templates"
-    search_dir = "./search"
+    search_dir = "../search"
     wmyblog = Wmyblog(data_dir, html_dir, template_dir, search_dir) 
     wmyblog.gen_guancha_page()
+    wmyblog.gen_article_pages()
