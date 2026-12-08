@@ -62,7 +62,7 @@ def get_comment_list(data_dir="../data", date_after="20260901"):
 
     id_list = []
     # 最近有新评论的六篇文章
-    url = f'https://classic-blog.udn.com/blog/inc_2011/psn_article_ajax.jsp?uid=MengyuanWang&f_FUN_CODE=new_rep'
+    url = f'https://blog.udn.com/blog/inc_2011/psn_article_ajax.jsp?uid=MengyuanWang&f_FUN_CODE=new_rep'
     response = requests.get(url, headers=headers, proxies=proxies)
     if response.status_code != 200:
         raise ApiRequestError(response.status_code, "最新评论的列表")
@@ -147,6 +147,8 @@ def download_page(data_dir="../data", page_dir="../page", html_dir="../html"):
 
     for html in glob.glob(f"{page_dir}/*.html"):
         art_id = html.split("/")[-1].split(".")[0]
+        if art_id not in df_article["id"].to_list():
+            raise RuntimeError(f"wrong art_id {art_id}")
         with open(html, "r") as f:
             content = f.read()
         doc = BeautifulSoup(content, features="lxml")
@@ -177,5 +179,5 @@ if __name__ == "__main__":
     data_dir = "../data"
     page_dir = "../page"
     html_dir = "../html"
-    # download_comment(data_dir)
+    download_comment(data_dir)
     download_page(data_dir, page_dir, html_dir)
