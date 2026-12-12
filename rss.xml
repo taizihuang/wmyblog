@@ -6,8 +6,18 @@
 <generator>Github</generator>
 <webMaster>Taizi Huang</webMaster>
 <language>zh-cn</language>
-<lastBuildDate>2026-12-12T00:01:01+0800</lastBuildDate>
+<lastBuildDate>2026-12-12T10:44:09+0800</lastBuildDate>
 <ttl>5</ttl>
+<item>
+
+
+<title><![CDATA[【戰略】【國際】簡評當前的G7對華態勢 | 后注7]]></title>
+<description><![CDATA[后注7 <br><br>----<br><br><p>【後註七，2026/12/12】我在今年9月的《龍行天下》節目中提到，因爲中東戰事和el nino的雙重打擊，歐洲在這個冬天會因天然氣短缺而再次面臨去工業化的壓力（參見<a href="260918%5b%E9%BE%99%E8%A1%8C%E5%A4%A9%E4%B8%8B%5d.html#260918%5b%E9%BE%99%E8%A1%8C%E5%A4%A9%E4%B8%8B%5d_%E6%AC%A7%E6%B4%B2%E5%A4%A9%E7%84%B6%E6%B0%94%E7%9A%84%E5%BA%93%E5%AD%98%E5%88%B0%E5%86%AC%E5%A4%A9%E6%9C%89%E7%9F%AD%E7%BC%BA%E7%9A%84%E9%A3%8E%E9%99%A9">《欧洲天然气的库存到冬天有短缺的风险》</a>）；剛剛注意到（參見<a href="https://discoveryalert.com/news/italy-steel-energy-costs-furnace-shutdowns-november-2026/">《Italian Steelmakers Halt Output as Energy Costs Make Furnaces Uneconomic》</a>）歐盟僅次於德國的第二大鋼鐵產國-意大利-自11月初開始，就全面停產，至少要到明年1月才考慮復工（但電價走勢很不樂觀），而究其原因，正是天然氣短缺導致電價飆升，德國依賴聯邦財政來做大幅補貼，意大利無力跟進，結果其鋼鐵產業成爲第一個應驗預言的犧牲品。</p>]]></description>
+<author><![CDATA[王孟源部落格]]></author>
+<pubDate>2026-12-13T00:00:00+0800</pubDate>
+<guid isPermaLink="false">179164306_note7</guid>
+<link>https://wmyblog.site/html/179164306.html#179164306_note7</link>
+</item>
 <item>
 
 
@@ -22,7 +32,7 @@
 
 
 <title><![CDATA[【科技】量子通信和計算是中國學術管理的頭號誤區 | 后注27]]></title>
-<description><![CDATA[后注27 <br><br>----<br><br><p>【後註二十七，2026/12/03】最近一周，《UDN》網站很不穩定；我連登入都時可時不可，發文則更加困難，這則【後註】因而在原始狀態停留了幾天，現在把它補齊。</p><br><br><p>本月有一連串關於密碼的新聞，全都語焉不詳、而且互相矛盾，但我覺得最可能的真相，是有美國AI企業對破解RSA做出突破，秘密通知聯邦政府，於是NSA要求加速推廣後量子密碼（參見<a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">《NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems》</a>）。畢竟AI剛剛連Riemann Hypothesis都能做出證明，RSA密碼所依賴的質因數分解問題、其難度不足以相提並論；而且與數學界追尋深度理解不同，破密是純粹的實用議題，只要能解得出來，完全的黑箱也無關緊要。</p><br><br><p>除了Bitcoin隨著上述新聞而崩盤之外，這裏最有趣的觀察，在於後量子密碼原本是爲了抵抗量子計算而開發，而量子計算破解RSA恰是其唯一有些許可能的潛在用途，結果量子計算花了40多年、後量子密碼都普及了，還摸不到的兌現承諾的邊，反而是AI先做到了；這完全符合博客多年來對量子計算和AI的評價，亦即前者是純詐騙項目，而後者才是當代最重要的新科技之一。</p>]]></description>
+<description><![CDATA[后注27 <br><br>----<br><br><p>【後註二十七，2026/12/03】最近一周，《UDN》網站很不穩定；我連登入都時可時不可，發文則更加困難，這則【後註】因而在原始狀態停留了幾天，現在把它補齊。</p><br><br><p>本月有一連串關於密碼的新聞，全都語焉不詳、而且互相矛盾，但我覺得最可能的真相，是有美國AI企業對破解RSA做出突破，秘密通知聯邦政府，於是NSA要求加速推廣後量子密碼（參見<a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">《NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems》</a>）。畢竟AI剛剛連Riemann Hypothesis都能做出證明，RSA密碼所依賴的質因數分解問題、其難度不足以相提並論；而且與數學界追尋深度理解不同，破密是純粹的實用議題，只要能解得出來，完全的黑箱也無關緊要。</p><br><br><p>除了Bitcoin隨著上述新聞而崩盤之外，這裏最有趣的觀察，在於後量子密碼原本是爲了抵抗量子計算而開發，而量子計算破解RSA恰是其唯一有些許可能的潛在用途，結果量子計算花了40多年、後量子密碼都普及了，還摸不到兌現承諾的邊，反而是AI先做到了；這完全符合博客多年來對量子計算和AI的評價，亦即前者是純詐騙項目，而後者才是當代最重要的新科技之一。</p>]]></description>
 <author><![CDATA[王孟源部落格]]></author>
 <pubDate>2026-12-04T00:00:00+0800</pubDate>
 <guid isPermaLink="false">171633910_note27</guid>
@@ -52,22 +62,22 @@ pedagogicM]]></title>
 <item>
 
 
-<title><![CDATA[【外交】【傳媒】現代英美的假新聞體系 | 后注3]]></title>
-<description><![CDATA[后注3 <br><br>----<br><br><p>【後註三，2026/11/26】昨天Trump政府解密了所謂的“USAID files”，總共248個檔案、1.1GB，包含了許多文件和電郵記錄（參見<a href="https://www.newsweek.com/usaid-files-show-biden-admin-involvement-with-social-media-companies-12766632">《Ex-USAID Chief Hits Out at ‘Reckless Release’ of Files》</a>；請注意，《Newsweek》是唯一正規報導此事的建制派主流媒體，這篇文章原本標題是客觀敘述句：<a href="https://www.newsweek.com/usaid-files-show-biden-admin-involvement-with-social-media-companies-12766632">《USAID files show Biden admin involvement with social media companies》</a>，一天後改爲主觀否定的現狀）。這些文件雖然不全，但已遠遠足夠證明美國的輿論操弄和管制極其離譜，Trump政府尤其强調美國自己内部的社交媒體平臺也被嚴格禁言，甚至有頻道被直接抹殺，但從中方民衆的觀點，更重要是那幾十項動輒數千萬美元的對外收買撥款，參見<a href="https://www.facebook.com/otherhabits/posts/wall-street-apes-i-went-through-all-248-files-in-the-new-usaid-files-that-were-j/10247754308289902/">《USAID Files-Wall Street Apes》</a>。</p>]]></description>
-<author><![CDATA[王孟源部落格]]></author>
-<pubDate>2026-11-27T00:00:00+0800</pubDate>
-<guid isPermaLink="false">131371444_note3</guid>
-<link>https://wmyblog.site/html/131371444.html#131371444_note3</link>
-</item>
-<item>
-
-
 <title><![CDATA[【戰略】【國際】對俄烏戰爭的新觀察 | 后注71]]></title>
 <description><![CDATA[后注71 <br><br>----<br><br><p>【後註七十一，2026/11/26】博客在2014年CIA操弄的烏克蘭武裝政變之後，就明確解釋這是北約主動對俄國發起的代理人戰爭；2022年戰爭升級，這個簡單的事實更加明顯，但仍然有許多無良、無知、無恥的媒體和公知繼續咬定“俄國是邪惡侵略者”的説辭。其實2022年4月初攪黃和談的Boris Johnson，自己就曾經多次公開承認，“這是代理人戰爭，所以我們必須無限支援代理人”（參見2024年<a href="https://www.youtube.com/watch?v=m4XJ_IA_MOk">《Boris Johnson: Proxy War in Ukraine must end - The only Solution is Victory-America must be decisive》</a>和2026年<a href="https://www.telegraph.co.uk/politics/2026/11/25/boris-johnson-putin-ukraine-russia-nato-kyiv/">《Boris Johnson: Western ‘half-heartedness’ on Ukraine is emboldening Putin》</a>），昨天美方的談判代表Kushner也加入了承認北約罪行的行列（參見<a href="https://tvpworld.com/96698383/kushners-remarks-on-putin-come-amid-mounting-criticism">《Trump peace envoy calls Ukraine war a proxy conflict and praises Putin’s restraint》</a>），讀者可以在公共論壇用來批駁前述的無良言論。</p>]]></description>
 <author><![CDATA[王孟源部落格]]></author>
 <pubDate>2026-11-27T00:00:00+0800</pubDate>
 <guid isPermaLink="false">177266891_note71</guid>
 <link>https://wmyblog.site/html/177266891.html#177266891_note71</link>
+</item>
+<item>
+
+
+<title><![CDATA[【外交】【傳媒】現代英美的假新聞體系 | 后注3]]></title>
+<description><![CDATA[后注3 <br><br>----<br><br><p>【後註三，2026/11/26】昨天Trump政府解密了所謂的“USAID files”，總共248個檔案、1.1GB，包含了許多文件和電郵記錄（參見<a href="https://www.newsweek.com/usaid-files-show-biden-admin-involvement-with-social-media-companies-12766632">《Ex-USAID Chief Hits Out at ‘Reckless Release’ of Files》</a>；請注意，《Newsweek》是唯一正規報導此事的建制派主流媒體，這篇文章原本標題是客觀敘述句：<a href="https://www.newsweek.com/usaid-files-show-biden-admin-involvement-with-social-media-companies-12766632">《USAID files show Biden admin involvement with social media companies》</a>，一天後改爲主觀否定的現狀）。這些文件雖然不全，但已遠遠足夠證明美國的輿論操弄和管制極其離譜，Trump政府尤其强調美國自己内部的社交媒體平臺也被嚴格禁言，甚至有頻道被直接抹殺，但從中方民衆的觀點，更重要是那幾十項動輒數千萬美元的對外收買撥款，參見<a href="https://www.facebook.com/otherhabits/posts/wall-street-apes-i-went-through-all-248-files-in-the-new-usaid-files-that-were-j/10247754308289902/">《USAID Files-Wall Street Apes》</a>。</p>]]></description>
+<author><![CDATA[王孟源部落格]]></author>
+<pubDate>2026-11-27T00:00:00+0800</pubDate>
+<guid isPermaLink="false">131371444_note3</guid>
+<link>https://wmyblog.site/html/131371444.html#131371444_note3</link>
 </item>
 <item>
 
@@ -634,15 +644,5 @@ Fanboy]]></title>
 <pubDate>2026-09-21T23:28:00+0800</pubDate>
 <guid isPermaLink="false">5f75751317914292974520c866505c82</guid>
 <link>https://wmyblog.site/html/108908754.html#5f75751317914292974520c866505c82</link>
-</item>
-<item>
-
-
-<title><![CDATA[【空軍】即將出現的新裝備（一） | 后注2]]></title>
-<description><![CDATA[后注2 <br><br>----<br><br><p>【後註二，2026/09/21】回顧這篇11年前寫的科技分析文章，其邏輯主軸至今仍舊高度有效（亦即預測有大用而且能做得出來的，證實的確如此；預測沒有用或做不出來的，例如核聚變發電，經過多番炒作、幾千億投資，依然是Vaporware；唯一未預見到的，是無人機的全面興起，對其反制成爲激光武器的重要應用方向），我自己復讀起來都有點驚訝。三天前有人在第十四屆中國國際國防電子展上發現“殲擊機激光武器跟瞄系統”的看板（參見下圖），又一次印證多年前的分析。解放軍的慣例是最先進的現役裝備，不會這般公開參展，所以這最可能是競標失敗、轉而尋求其他應用的項目；不過不論其功率是100kW、200kW或甚至300kW（對比美軍和俄軍的現役機載激光反導系統，總功率小於1kW，基本只有騷擾迷惑紅外綫成像的功能），都算是長足的進步，對紅外導引頭可以輕鬆燒毀其感光陣列，對雷達制導導彈則視其持續輸出能力和目標性質有若干攔截概率。此外，J-36作爲現代首款三發超重型殲擊機，具有獨特的大功率供電能力、以便配備激光武器（以及更多、更大的雷達和電子干擾）很可能是原始設計要求的重中之重；這有些類似十幾年前055重新定義下一世代大型水面艦艇，其設計思路的核心也是供電能力倍增（參見同樣在2015年發表的<a href="108908704.html">《055级的设计概念》</a>，是當年公共論壇上首篇明確指出這一點的文章）。</p><br><br><p><img src="./img/f_29800517_1.jpg"/></p>]]></description>
-<author><![CDATA[王孟源部落格]]></author>
-<pubDate>2026-09-22T00:00:00+0800</pubDate>
-<guid isPermaLink="false">108908787_note2</guid>
-<link>https://wmyblog.site/html/108908787.html#108908787_note2</link>
 </item>
 </channel></rss>
