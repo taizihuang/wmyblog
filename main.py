@@ -14,7 +14,7 @@ download_comment(data_dir)
 download_page(data_dir, page_dir, html_dir)
 
 wmyblog = Wmyblog(data_dir, html_dir, template_dir, search_dir) 
-wmyblog.download_tag()
+#wmyblog.download_tag()
 wmyblog.gen_article_pages()
 wmyblog.gen_index_page()
 wmyblog.gen_guancha_page()

@@ -2,7 +2,7 @@
 input,
 textarea,
 select {
-    *font-size: 100%
+    font-size: 100%;
 }
 
 legend {
@@ -381,4 +381,8 @@ label {
         padding: 0 16px;
         font-size: 14px;
     }
+}
+
+.article-result-item {
+    padding: 0px;
 }
