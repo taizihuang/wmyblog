@@ -41,12 +41,7 @@
             <input type="checkbox" id="仅回复" onclick="switchCat(this.id)">
         </div>
         <div class="search" id="search">
-            <br>
-            <span>起始日期：</span>
-                <input style="width:100px" type="date" id="startDate" value="2014-07-21" min="2014-07-21" onchange="updateDate();">
-            <br>
-            <span>结束日期：</span>
-                <input style="width:100px" type="date" id="endDate" value="2027-01-01" min="2014-07-21" onchange="updateDate();">
+
             <div class="input">
                 <input type="text" onkeydown="enter_search(event)" id="search-input">
                 <button type="button" onclick="search()">搜索</button>
@@ -55,6 +50,12 @@
                 <option value="cdn" selected>国内源</option>
                 <option value="source">github源</option>
 </select>
+            </div>
+            <div class="date-range">
+                <span>日期范围：</span>
+                <input type="date" id="startDate" value="2014-07-21" min="2014-07-21" onchange="updateDate();">
+                <span>至</span>
+                <input type="date" id="endDate" value="2027-01-01" min="2014-07-21" onchange="updateDate();">
             </div>
 
             <div id="search-result">
@@ -73,7 +74,7 @@
                     <p>2. 可搜索项目：文章（正文和后注）和访谈的标题、正文；评论、回复和读者昵称；</p>
                     <p>3. 支持正则表达式搜索，比如利用关键词 <b>[^a-z]AI[^a-z]</b> 来搜索所有有关AI的条目；</p>
                     <p>4. 引入<a href="https://github.com/nk2028/opencc-js">OpenCC-js库</a>，支持繁体/简体自由搜索；</p>
-                    <p>5. 离线搜索，需要在本地托管<a href="https://github.com/taizihuang/wmyblog/archive/refs/heads/main.zip">网页</a>，然后点击“离线搜索”按钮。</p>
+                    <p>5. 离线搜索，需要在本地托管<a href="https://github.com/taizihuang/wmyblog/archive/refs/heads/main.zip">网页</a>，然后选择“Github源”选项。</p>
                     <p>6. 可以选择“国内源”或者“Github源”（点击即可切换）。国内源在国内加载速度更快，但是因为托管在免费cdn，搜索数据会滞后一段时间；国外访问推荐Github源，连接更稳定，加载的是最新的搜索数据。</p>
                 </div>
                 <div class="ANNOTATION_LI" id="annotation_li"></div>
