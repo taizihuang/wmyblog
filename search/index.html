@@ -10,13 +10,13 @@
     <script src="../html/supabase.js"></script>
     <script  src="../html/tag.js"></script>
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'G-1F5ZFPC2V2');
-    </script>
+    </script> -->
     <link rel="stylesheet" href="../html/fSelect.css">
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport>
     <meta charset=utf-8>
@@ -40,17 +40,21 @@
             <label for="仅回复" id="仅回复-label"></label>
             <input type="checkbox" id="仅回复" onclick="switchCat(this.id)">
         </div>
-        <div clas="search" id="search">
+        <div class="search" id="search">
             <br>
             <span>起始日期：</span>
                 <input style="width:100px" type="date" id="startDate" value="2014-07-21" min="2014-07-21" onchange="updateDate();">
-                <br>
+            <br>
             <span>结束日期：</span>
                 <input style="width:100px" type="date" id="endDate" value="2027-01-01" min="2014-07-21" onchange="updateDate();">
             <div class="input">
                 <input type="text" onkeydown="enter_search(event)" id="search-input">
                 <button type="button" onclick="search()">搜索</button>
-                <label onclick="searchURL()" id="offline-label" style="background-color: rgb(61, 151, 186);">国内源</label>
+                <!-- <label onclick="searchURL()" id="offline-label" style="background-color: rgb(61, 151, 186);">国内源</label> -->
+                <select id="source" onchange="searchURL()">
+                <option value="cdn" selected>国内源</option>
+                <option value="source">github源</option>
+</select>
             </div>
 
             <div id="search-result">
@@ -62,9 +66,9 @@
                 <div class="POST_LI" id="post_li">
                     <p>使用须知：</p>
                     <p>1. 标签颜色：
-                        <label id="未选中-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: rgb(169, 182, 231);">未选中</label>
-                        <label id="选中-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: rgb(61, 151, 186);">选中</label>
-                        <label id="排除-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: rgb(61, 0, 0);">排除</label>
+                        <label id="未选中-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: #E7ECEF; color: #2C3E4C">未选中</label>
+                        <label id="选中-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: rgb(58,153,227);">选中</label>
+                        <label id="排除-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: #a73b4a;">排除</label>
                     </p>
                     <p>2. 可搜索项目：文章（正文和后注）和访谈的标题、正文；评论、回复和读者昵称；</p>
                     <p>3. 支持正则表达式搜索，比如利用关键词 <b>[^a-z]AI[^a-z]</b> 来搜索所有有关AI的条目；</p>

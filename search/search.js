@@ -10,28 +10,26 @@ var cat_dict = {
 };
 
 var tag_cat_dict = {
-    "region1": ["中国", "中国香港", "中国台湾", "美国", "俄罗斯", "欧洲"],
-    "region2": ["法国", "英国", "德国", "日本", "乌克兰", "其他地区"],
-    "stem1": ["基础科研", "应用技术", "工业"],
-    "stem2": ["能源", "气候", "生物", "医学", "其他理工"],
-    "focus": ["学术管理", "量子技术", "核聚变", "高能物理", "AI技术"],
-    "social1": ["金融", "经济", "政治", "外交", "宣传"],
-    "social2": ["历史", "教育", "宗教", "其他社科"],
-    "social3": ["哲学", "艺术", "文化", "人生态度"],
+    "region1": ["中国", "中国台湾", "中国香港", "美国", "俄罗斯", "乌克兰", "欧洲", "法国", "英国", "德国", "日本", "其他地区"],
+    "stem1": ["分析方法", "逻辑", "学术管理", "基础科研", "量子技术", "核聚变", "高能物理", "应用技术","AI技术", "工业", "能源", "气候", "生物", "医学", "其他理工"],
+    "social2": ["政治", "战略", "管理", "宣传", "经济", "金融", "外交", "历史", "教育", "宗教", "哲学", "艺术", "文化"],
+    "social1": ["其他社科"],
     "military": ["军事战略", "军事装备", "军事战术", "其他军事"],
-    "special1": ["战略", "管理", "逻辑", "其他", "empty"],
-    "special2": ["问答1000", "分析方法", "prognosis", "prescription"],
+    "special1": ["问答1000", "人生态度", "prognosis", "prescription", "博客建设", "其他", "empty"],
 }
 var tag_dict = {};
 var count_dict = {};
 var start_date = $("#startDate").val();
 var end_date = $("#endDate").val();
-var is_online = true;
+var is_online;
 var cdn_url = "https://cdn.jsdmirror.com/gh/taizihuang/wmyblog@main/search"; 
 var search_dir = cdn_url; 
-var color_off = 'rgb(169, 182, 231)';
-var color_in = 'rgb(61, 151, 186)';
-var color_out = 'rgb(61,0,0)';
+var color_bg_off = '#E7ECEF';
+var color_txt_off = '#2C3E4C';
+var color_bg_in = 'rgb(58,153,227)';
+var color_txt_in = '#FAF8F5';
+var color_bg_out = '#a72b4a';
+var color_txt_out = '#FAF8F5';
 
 
 function updateDate() {
@@ -63,10 +61,12 @@ function formatLabel() {
         cat_label[0].style["text-align"] = "center";
         switch (cat_dict[key]) {
             case 0:
-                cat_label[0].style.backgroundColor = color_off;
+                cat_label[0].style.backgroundColor = color_bg_off;
+                cat_label[0].style.color = color_txt_off;
                 break;
             case 1:
-                cat_label[0].style.backgroundColor = color_in;
+                cat_label[0].style.backgroundColor = color_bg_in;
+                cat_label[0].style.color = color_txt_in;
                 break;
         }
     }
@@ -78,13 +78,16 @@ function formatLabel() {
         tag_label[0].style["text-align"] = "center";
         switch (tag_dict[key]) {
             case -1:
-                tag_label[0].style.backgroundColor = color_out;
+                tag_label[0].style.backgroundColor = color_bg_out;
+                tag_label[0].style.color = color_txt_out;
                 break;
             case 0:
-                tag_label[0].style.backgroundColor = color_off;
+                tag_label[0].style.backgroundColor = color_bg_off;
+                tag_label[0].style.color = color_txt_off;
                 break;
             case 1:
-                tag_label[0].style.backgroundColor = color_in;
+                tag_label[0].style.backgroundColor = color_bg_in;
+                tag_label[0].style.color = color_txt_in;
                 break;
         }
     }
@@ -173,16 +176,14 @@ function tagCount(el) {
 }
 
 function searchURL() {
-    if (is_online) {
-        is_online = false;
-        search_dir = ".";
-        $('label#offline-label')[0].style.backgroundColor = color_in; 
-        $('label#offline-label').text("Github源"); 
-    } else {
+    const sourceSelect = document.getElementById("source");
+    var currentSource = sourceSelect.value; // 获取到的值为 "国内源" 或 "github源"
+    if (currentSource == "cdn") {
         is_online = true;
         search_dir = cdn_url; 
-        $('label#offline-label')[0].style.backgroundColor = color_in;
-        $('label#offline-label').text("国内源"); 
+    } else {
+        is_online = false;
+        search_dir = ".";
     }
 }
 
@@ -590,16 +591,15 @@ window.onload = function() {
     }
     if (urlParams.searchParams.has("online")) {
         var online = urlParams.searchParams.get("online");
+        const select = document.getElementById("source");
         if (online == 0) {
+            is_online = false;
+            search_dir = ".";
+            select.selectedIndex = 1;
+        } else {
             is_online = true;
             search_dir = cdn_url; 
-            $('label#offline-label')[0].style.backgroundColor = color_in;
-            $('label#offline-label').text("国内源"); 
-        } else {
-            is_online = false
-            search_dir = ".";
-            $('label#offline-label')[0].style.backgroundColor = color_in; 
-            $('label#offline-label').text("Github源"); 
+            select.selectedIndex = 0;
         }
     }
 
