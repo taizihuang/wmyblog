@@ -10,11 +10,11 @@ var cat_dict = {
 };
 
 var tag_cat_dict = {
-    "region1": ["中国", "中国台湾", "中国香港", "美国", "俄罗斯", "乌克兰", "欧洲", "法国", "英国", "德国", "日本", "其他地区"],
-    "stem1": ["分析方法", "逻辑", "学术管理", "基础科研", "量子技术", "核聚变", "高能物理", "应用技术","AI技术", "工业", "能源", "气候", "生物", "医学", "其他理工"],
-    "social2": ["政治", "战略", "管理", "宣传", "经济", "金融", "外交", "历史", "教育", "宗教", "哲学", "艺术", "文化", "其他社科"],
+    "region": ["中国", "中国台湾", "中国香港", "美国", "俄罗斯", "乌克兰", "欧洲", "法国", "英国", "德国", "日本", "其他地区"],
+    "stem": ["分析方法", "逻辑", "学术管理", "基础科研", "量子技术", "核聚变", "高能物理", "应用技术","AI技术", "工业", "能源", "气候", "生物", "医学", "其他理工"],
+    "social": ["政治", "战略", "管理", "宣传", "经济", "金融", "外交", "历史", "教育", "宗教", "哲学", "艺术", "文化", "其他社科"],
     "military": ["军事战略", "军事装备", "军事战术", "其他军事"],
-    "special1": ["问答1000", "人生态度", "prognosis", "prescription", "博客建设", "其他", "empty"],
+    "special": ["问答1000", "人生态度", "prognosis", "prescription", "博客建设", "其他", "empty"],
 }
 var tag_dict = {};
 var count_dict = {};
@@ -328,8 +328,8 @@ function formatKeyword(item, i, keywords, type) {
     }
 
     content_str += "<ul class='article-result-item'><div class='LI'><div class='USER'>"
-    content_str += `<a href='../html/${id}.html#${md5}' target='_blank' class='search-result-title'>`
-    content_str += `${type} ${i+1}. ${title}</a>`;
+    content_str += `${type} ${i+1}. <a href='../html/${id}.html#${md5}' target='_blank' class='search-result-title'>`
+    content_str += `${title}</a>`;
     content_str += `<div class='TIME'>${date}</div></div>`;
     content_str += `<span class='tag'><input type='search' value=${tag} data-md5=${md5} onkeydown='enter(event,$(this))'></span></div>`;
     content_str += `<p class="search-result">${match_content}...</p></ul>`;

@@ -179,11 +179,6 @@ h5 {
     margin-bottom: -16px;
 }
 
-.REPLY_LI .TIME {
-    float: right;
-    font-size: 12px;
-}
-
 .REPLY_LI .REPLY:after {
     content: '';
     position: absolute;
@@ -211,7 +206,7 @@ h5 {
     border: 1px dashed #eee;
     font-size: 14px;
     color: #fff;
-    margin-bottom: 32px;
+    margin-bottom: 10px;
     margin-top: -1px;
 }
 
@@ -385,4 +380,39 @@ label {
 
 .article-result-item {
     padding: 0px;
+}
+
+.USER {
+font-weight: bold;
+}
+
+.TIME {
+float:right;
+font-weight: normal;
+font-size: 12px;
+}
+
+.TAG input {
+ width: 80%;
+}
+
+.search-result {
+margin-top: 0px;
+}
+
+
+.category,
+.region,
+.stem,
+.social,
+.military,
+.special {
+margin: 0px;
+text-align: center;
+}
+
+h1 {
+font-weight: bold;
+text-align: center;
+margin-top: 5px;
 }
