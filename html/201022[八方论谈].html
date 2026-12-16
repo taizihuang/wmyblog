@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('十月惊奇')">十月惊奇</a></div><div><a onclick="scrollPage('美国大法官')">美国大法官</a></div><div><a onclick="scrollPage('医疗私有化和政治改革')">医疗私有化和政治改革</a></div><div><a onclick="scrollPage('十月惊奇总结')">十月惊奇总结</a></div><div><a onclick="scrollPage('新冠肺炎')">新冠肺炎</a></div><div><a onclick="scrollPage('美国内政和财政')">美国内政和财政</a></div><div><a onclick="scrollPage('美国外交和宣传战')">美国外交和宣传战</a></div><div><a onclick="scrollPage('白左教')">白左教</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1A4E7jla4d7rIu8obu4mt0B7ChQZIRGJD4BtZMvcN9YI/edit">《大选前谈大选》</a></h1>
-<p class="DATETIME">2020-10-22</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1A4E7jla4d7rIu8obu4mt0B7ChQZIRGJD4BtZMvcN9YI/edit">《大选前谈大选》</a></h1>
+<p class="PAGE_META">2020-10-22</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_开头">
         <span class="tag with-pills" data-md5="201022[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="201022[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -253,7 +254,7 @@
 <br/>然后我爸爸 2 个月前过世了。我因为目前这个新冠疫情的关系，国际旅行不太方便，我就没有回去参加丧礼，目前就是在家里继续当寓公，过去 5 年离婚后的责任就是父兼母职，哈哈哈。因为我儿子上了大一了，同样也是新冠的关系，所以没办法到校园去上课，他是上网课。上网课的话，其他的课他当然是自己能够应付，但是化学 101，普通化学里面有量子力学的东西，他有需要我帮他辅导一下，所以我每天跟他辅导个一两个小时那样。<br/>
 <br/>另外就是继续做阅读跟思考。我最近主要思考的问题是... 我一直说人类 21 世纪最大的三个问题是：贫富不均、全球暖化跟霸权交替。你如果看我的博客的话你会知道，在这一次新冠疫情一出来，在 2 月或 3 月我就已经说霸权交替没有问题了，因为欧洲不会再跟着美国的屁股后跟前跟后的，像个哈巴狗一样。如果中国能够获得更大的发言权，美国即使像 Trump 这样继续地阻挠解决全球暖化的议题的话，也不会有决定性的影响。光是中国跟欧洲加起来，就足够地推动全球来做出一些适当的反应。最后的一个问题就是贫富不均。过去 6 年来，每次谈到这个问题，我都说这个问题非常的大，没办法，没办法解决。但是我最近这几个月又重新思考了一遍，觉得还是有可能解决的，只不过是在未来两代人之内不可能；要到 21 世纪的后半。如果我们这次今天讨论有时间的话，我可以谈谈这个问题。不过它就有点离题了，因为我们今天主要谈的是美国的大选，以及大选后结果会带来 2021 年跟 2022 年的影响。<br/>
 <br/>最后一个原因让我没有一直特别关注我的博客，是因为说真的，没有什么真正的新闻，几乎每件事我都讨论过了，就是过去两三年都讨论过了。然后你如果回去看两三年前我写的东西，完全都还是正确的，就是当时的预测... 过去这几个月基本上只不过是印证我当年的讨论，所以就没有必要去重复，因为我一向不喜欢重复自己或重复别人的论调。<br/>
-<br/><h2><h2 id="十月惊奇" onclick="scrollPage('toc')">十月惊奇</h2></h2>
+<br/><h2><h2 id="十月惊奇" onclick="scrollPage('toc')"><a class="ANCHOR" href="#十月惊奇" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>十月惊奇</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_十月惊奇">
         <span class="tag with-pills" data-md5="201022[八方论谈]_十月惊奇" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="201022[八方论谈]_十月惊奇" onkeydown="enter(event,$(this))"></span>
@@ -285,7 +286,7 @@
 <br/><a onclick="seek(1696)">王孟源 28:16</a> <br/>OK，我之所以会等到 Hunter Biden 的这个十月惊奇出来以后才肯谈这个问题。因为虽然Trump连任的机会一直不大，但是一直到两三个月前，民主党拿下参议院的机会还是少于  50%，一直到两个月前，他的这个机会才达到一半。随着从 9 月到 10 月放的民调又掉了 2%，民主党拿下参议院的机会，现在就是根据这些权威机构已经提升到 3/4 了，我个人认为是更高了大概 80% 多。这代表什么意思？就是 Biden 执政的头两年会是全面执政，就是民主党会控制总统、参院跟众院，三个地方全部控制，所以基本上他们可以为所欲为到什么地步？目前炒得很厉害的就是 Trump 一连任命了三个最高法院的大法官，这下一来就会把他们原本偏红跟偏蓝的比率从 5:4 调整到 6:3。一旦有了 6:3 的（比例），他们就不必担心之中出一个叛徒，这样一来他们就有可能去推翻 Roe vs Wade，但是更立即的，一定会想办法推翻的是 Obamacare。<br/>
 <br/>美国这个事情很奇怪，就是表面上看来大家都讲理，实际上说到底都是政治斗争，而他们还认为这样，这代表着文明，就是一切都是虚伪的。像这样子的国家，你怎么能够当到世界超强呢？两件事情，一个是他真的运气很好，欧洲一连打了几次大战把自己打垮，那另外一个就是 20 世纪初，尤其是小罗斯福的改革，真的是曾经建立过一个廉洁高效的行政体制，所以就是这两件事让他成为世界霸主，成为前所未有的成功国家。但是从70年代开始他就开始腐化。<br/>
 <br/>其实这个跟我刚才提过的有关那个贫富不均的讨论也有关系，不过我扯得太远了。我们现在还在谈这个大选的事情，我们还是先把这件事情讲清楚。目前一个很重要的议题就是即使 Trump 落选了之后，美国大法院的法官还是 6:3，然后接下去他们有能力推翻 Obamacare，就是不管你，即使你在立法继续推进或者在确认 Obamacare，最后的最终还是取决于大法院，说这是不是危险？偏偏美国的体制就是这个所谓的宪法的解释拥有最终的决定权。你想看总统签署两院通过的法案，你这个大法官会议高兴否决就否决，那这算是什么民主？<br/>
-<br/><h2><h2 id="美国大法官" onclick="scrollPage('toc')">美国大法官</h2></h2>
+<br/><h2><h2 id="美国大法官" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大法官" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大法官</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_美国大法官">
         <span class="tag with-pills" data-md5="201022[八方论谈]_美国大法官" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="201022[八方论谈]_美国大法官" onkeydown="enter(event,$(this))"></span>
@@ -321,7 +322,7 @@
 <br/><a onclick="seek(2442)">王孟源 40:42</a> <br/>对，有漏洞，反正你就挑出那些矛盾来。但是只有有钱人才雇得起律师，花上几百个小时。<br/>
 <br/><a onclick="seek(2451)">史东 40:51</a> <br/>几千这个才是重点，这个才是重点，小老百姓根本就是即使知道也没办法做得到。<br/>
 <br/><a onclick="seek(2458)">王孟源 40:58</a> <br/>对，所以这种所谓的海洋法系根本就是为了有钱人而设计的，就是为了有权有势的寡头和设计的。中国至少没有搞成这个样子，台湾有点这个趋势，哈哈哈。<br/>
-<br/><h2><h2 id="医疗私有化和政治改革" onclick="scrollPage('toc')">医疗私有化和政治改革</h2></h2>
+<br/><h2><h2 id="医疗私有化和政治改革" onclick="scrollPage('toc')"><a class="ANCHOR" href="#医疗私有化和政治改革" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>医疗私有化和政治改革</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_医疗私有化和政治改革">
         <span class="tag with-pills" data-md5="201022[八方论谈]_医疗私有化和政治改革" data-tag="美国/政治/医疗/管理/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%8C%BB%E7%96%97">医疗</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="美国/政治/医疗/管理/逻辑" data-md5="201022[八方论谈]_医疗私有化和政治改革" onkeydown="enter(event,$(this))"></span>
@@ -346,7 +347,7 @@
 <br/><a onclick="seek(3049)">王孟源 50:49</a> <br/>所以我觉得中国行政一个很大的问题就是过去这 20 年被美国的思想腐化的很严重，从内部腐化。我刚刚提过中国的国际态势其实是很乐观的，就是霸权交替。因为欧洲在 Trump 之下学乖了，他知道不能够再继续当美国的看门狗，所以这就留给中国崛起的空间，所以中国真正的问题在于内部的组织。中国内部组织还有很多不合理的地方，这些不合理的地方你如果不趁早解决，就越来越难解决。很多事情你在经济开发程度还没有很高的时候，解决的代价都是还可以接受的。<br/>
 <br/><a onclick="seek(3111)">史东 51:51</a> <br/>对，我想任何改革也是这样子。其实套你的思路来讲，一旦你尾大不掉，然后成了一个庞大的既得利益集团，那就很难弄了。<br/>
 <br/><a onclick="seek(3121)">王孟源 52:01</a> <br/>连你原本想要照顾的那些民众一旦都成为中产阶级以后，他也成为一个利益集团，反而会分成一个一个的山头来照顾自己的利益。比如说你在美国要盖一个高铁怎么这么困难？因为你没办法征地嘛，对不对？你为什么 70 年前要盖高速公路那么容易？因为当时美国刚刚从二战跟大萧条复苏起来，他们还有那个条件做这些改革，还可以简单地就征地。政府说我要征地就征地，民众不会当钉子户。中国到现在连钉子户的解决方案都还没有统一立法，真的是很奇怪的。经济的发展程度比人家落后 100 年，但是人家 1950 年代就已经简单解决的事情，你现在还没有解决。<br/>
-<br/><h2><h2 id="十月惊奇总结" onclick="scrollPage('toc')">十月惊奇总结</h2></h2>
+<br/><h2><h2 id="十月惊奇总结" onclick="scrollPage('toc')"><a class="ANCHOR" href="#十月惊奇总结" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>十月惊奇总结</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_十月惊奇总结">
         <span class="tag with-pills" data-md5="201022[八方论谈]_十月惊奇总结" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="201022[八方论谈]_十月惊奇总结" onkeydown="enter(event,$(this))"></span>
@@ -360,7 +361,7 @@
 <br/><a onclick="seek(3332)">王孟源 55:32</a> <br/>今天对我来说真正确定的，真正消除的不确定性是参院。就是因为这个十月惊奇太弱了，所以我认为参议院也会变成民主党。所以我们这个礼拜发生的新的大事，世界上新的大事是我们可以确定未来这两年民主党会全面执政。<br/>
 <br/><a onclick="seek(3360)">史东 56:00</a> <br/>如果是这样子的话，你刚刚谈了一点对美国的意义，我们可不可以把时间分出来谈一点对于中国的意义，还有甚至对于台湾的意义。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="新冠肺炎" onclick="scrollPage('toc')">新冠肺炎</h2></h2>
+<br/><h2><h2 id="新冠肺炎" onclick="scrollPage('toc')"><a class="ANCHOR" href="#新冠肺炎" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>新冠肺炎</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_新冠肺炎">
         <span class="tag with-pills" data-md5="201022[八方论谈]_新冠肺炎" data-tag="医学"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学" data-md5="201022[八方论谈]_新冠肺炎" onkeydown="enter(event,$(this))"></span>
@@ -379,7 +380,7 @@
 <br/><a onclick="seek(3795)">王孟源 01:03:15</a> <br/>所以对 Covid 来说，我之所以先谈它，是因为这是最简单的话题，到 2021 年基本上就变成一个次要的一节。<br/>
 <br/><a onclick="seek(3808)">史东 01:03:28</a> <br/>那你觉得对不起，我再插一句话，哈哈哈。你觉得 Covid 对我们的生活的情况，我们的生活习惯会不会有一个永久性的改变？还是说 Covid 过了的时候，我们生活的习惯又回到了Covid 之前的这种状况？<br/>
 <br/><a onclick="seek(3824)">王孟源 01:03:44</a> <br/>我觉得最大的改变是逼迫大家上网。原本没有，对不对？原本你必须要去办公室的，现在可以习惯在家办公。然后你一旦练习了，强制所有的人口都练习了半年、一年以后，大家就会习以为常了，所以等于是加速了这个上网的经济，我们这个网路的科技。<br/>
-<br/><h2><h2 id="美国内政和财政" onclick="scrollPage('toc')">美国内政和财政</h2></h2>
+<br/><h2><h2 id="美国内政和财政" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国内政和财政" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国内政和财政</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_美国内政和财政">
         <span class="tag with-pills" data-md5="201022[八方论谈]_美国内政和财政" data-tag="美国/政治/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/政治/经济" data-md5="201022[八方论谈]_美国内政和财政" onkeydown="enter(event,$(this))"></span>
@@ -427,7 +428,7 @@
 <br/><a onclick="seek(5340)">王孟源 01:29:00</a> <br/>不只是常见，这是他们的，他们必要的生财之道。所以你说你指望这些人会坐视中国崛起，然后断他们的财路，让他们没办法再继续……<br/>
 <br/><a onclick="seek(5356)">史东 01:29:16</a> <br/>这也是你说在真正说到点子上的一件事情。<br/>
 <br/><a onclick="seek(5361)">王孟源 01:29:21</a> <br/>Hunter Biden 我们讲了半天，这是他们的常态。不只是常态，连他们的大法律、最高法院大法官出来明文地说这是我们民主的常态，你还认为他们不会为了维持他们的民主常态而跟你拼了，生死搏斗，那你真的是太天真了。<br/>
-<br/><h2><h2 id="美国外交和宣传战" onclick="scrollPage('toc')">美国外交和宣传战</h2></h2>
+<br/><h2><h2 id="美国外交和宣传战" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国外交和宣传战" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国外交和宣传战</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_美国外交和宣传战">
         <span class="tag with-pills" data-md5="201022[八方论谈]_美国外交和宣传战" data-tag="美国/外交/宣传/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/外交/宣传/战略" data-md5="201022[八方论谈]_美国外交和宣传战" onkeydown="enter(event,$(this))"></span>
@@ -446,7 +447,7 @@
 <br/><a onclick="seek(5686)">王孟源 01:34:46</a> <br/>然后掺杂着很严厉很绝对的言论，但是跟那个证据没有什么逻辑关系。哈哈，这样子交替的用，那给你的印象就是真实而且又严厉。<br/>
 <br/><a onclick="seek(5700)">史东 01:35:00</a> <br/>OK？所以说你是觉得这个维吾尔，这个议题。<br/>
 <br/><a onclick="seek(5705)">王孟源 01:35:05</a> <br/>我一直怀疑 Economist 的那个，那一套政治编辑团队是美国外宣体系的一个欧洲跟就是 European Council for Foreign Relations 的一个附属组织，所以我个人很怀疑这个是他们未雨绸缪，因为搞宣传这种东西，重要的是你要事先做，提早做，反复地做， 三人成虎对不对？而且越是提早地讲越有说服力。你如果是事后需临时需要，而且临时抱佛脚，一般都是来不及的。这种洗脑的事情必须要时间的。我认为这是民主党的建制派已经准备要为拜登的对中政策埋下伏笔。你可以预期 Biden 的最终的斗争不会是直接来自美国国务卿或者是像 Trump 的团队，现在这样搞的都是他们自己人出来指手画脚大声骂，而是要欧洲的白左团队这些间接的部署团队来抹黑中国，而他们最重要的抹黑手段——就是因为现在香港已经平息了——他们已经决定就是要用新疆来做着手点，做主攻方向。所以如果我是中国的话，我会未雨绸缪。我很简单的，比如说你那些新疆的那些在职教育，被召集去在职教育的为主，你可以给他发个津贴什么的，因为集中营是不会跟你发津贴。<br/>
-<br/><h2><h2 id="白左教" onclick="scrollPage('toc')">白左教</h2></h2>
+<br/><h2><h2 id="白左教" onclick="scrollPage('toc')"><a class="ANCHOR" href="#白左教" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>白左教</h2></h2>
         <div class="LI">
         <div class="USER" id="201022[八方论谈]_白左教">
         <span class="tag with-pills" data-md5="201022[八方论谈]_白左教" data-tag="美国/政治/宗教/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%AE%97%E6%95%99">宗教</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="美国/政治/宗教/外交" data-md5="201022[八方论谈]_白左教" onkeydown="enter(event,$(this))"></span>
@@ -470,10 +471,10 @@
 <br/>美元一旦崩盘以后，现在美国所面临的问题根本就是小巫见大巫了。美元崩盘之后它什么东西都负担不起了，如果去除了这个威胁，以后这个解决就方便的多，容易得多。对我来说这些事情都是有它的逻辑体系，有它的优先后次序，可以一步一步来做。但是呢，你看，像是两年半前我开始讲说中美贸易战，你如果不先把美国打痛的话，绝对会步步升级，没有什么能够退让妥协的。结果头一年一样，我事后才知道原来中国的学术界、智库界只有翟东升一个人有这个认识，然后他被当成疯子一样的笑，那难怪那个时候的政策就是只想着要减低战略风险，避免全面升级。这个想法是对的，但是风险不是在于对等反击会引发风险，而是在于你不对等反击，反而会鼓励 Trump 去升级；你如果反击把他打痛了，反而不会升级，反而没有风险，而且是保持战略灵活度。就是你的战略选择，你随时都可以说我现在妥协，你一开始不妥协跟他对等反击，你随时都可以说我换成我妥协。你一旦选择了妥协，就没有再对等反击的余地。人家会说，诶， 6 个月前已经这样，你现在等 6 个月才叫才要反击，这算哪门子事对不对？那一定会保证会升级，因为人家不会把你当做对等反击，而是会当做是进一步升级。所以你从他们这个大战略的观点是对的，但是执行起来因为对敌方或对手的认识完全错误，所以这个选择执行的策略的时候也就完全错误。我这是对。<br/>
 <br/><a onclick="seek(6681)">史东 01:51:21</a> <br/>就是知其不知彼。<br/>
 <br/><a onclick="seek(6685)">王孟源 01:51:25</a> <br/>对，知己不知敌。真的是，就是那句话，知己不知敌。对，你不要说我骂得很高兴。其实论语里面说：邦有道，危言危行；邦无道，危行言孙，这个意思是什么？就是我在美国我知道他邦无道，所以我说的一切话都不用英文发表的，必须要言孙。我愿意这样子公开地骂中国的这个政策不够优化，不是最优化的结果选择，这是因为我认为他们还是有道的国家，所以可以危言，而不是言孙。所以算是抬举他们的，我希望他们了解我不是在侮辱他们。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -601,5 +602,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

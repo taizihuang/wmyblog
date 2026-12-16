@@ -75,7 +75,165 @@ h1, h2, h3, h4, h5 {
     text-decoration:none;
 }
 .SITE_NAV a:hover{
-    color:#f40;
+    color:#3a99e3;
+}
+.SITE_NAV a[aria-current="page"]{
+    color:#000;
+    font-weight:600;
+}
+.SITE_NAV a[aria-current="page"]:hover{
+    color:#3a99e3;
+}
+.PAGE_HEADER{
+    margin:28px 0 20px;
+}
+.PAGE_HEADER_TOP{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+}
+.PAGE_TITLE{
+    width:auto;
+    margin:0;
+    color:#000;
+    font-size:32px;
+    line-height:1.4;
+    letter-spacing:1px;
+    font-weight:200;
+    word-break:break-word;
+}
+.PAGE_TITLE a{
+    color:inherit;
+}
+.PAGE_TITLE a:hover{
+    color:#3a99e3;
+}
+.PAGE_HEADER .PAGE_META{
+    margin:4px 0 0;
+    color:#999;
+    font-size:14px;
+    line-height:1.6;
+}
+.PAGE_HEADER .PAGE_NOTE{
+    margin:16px 0 0;
+    color:#555;
+    font-size:14px;
+    line-height:1.8;
+}
+.PAGE_HEADER .PAGE_NOTE a{
+    color:rgb(58,153,227);
+}
+.PAGE_HEADER .PAGE_NOTE a:hover{
+    color:#3a99e3;
+}
+.RSS_BTN{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex:0 0 28px;
+    width:28px;
+    height:28px;
+    border-radius:8px;
+    background:#f2853d;
+    color:#fff;
+    box-shadow:0 1px 2px rgba(0,0,0,.12);
+    transition:background-color .2s ease, transform .2s ease;
+}
+.RSS_BTN svg{
+    width:14px;
+    height:14px;
+    fill:currentColor;
+}
+.RSS_BTN:hover{
+    background:#3a99e3;
+    color:#fff;
+    transform:translateY(-1px);
+}
+.ARCHIVE_LIST{
+    margin:16px 0 0;
+    padding:0;
+    list-style:none;
+}
+.ARCHIVE_LIST > li{
+    display:flow-root;
+    margin:0;
+    padding:12px 0;
+    border-bottom:1px solid #eee;
+    list-style:none;
+}
+.ARCHIVE_LIST > li:first-child{
+    border-top:1px solid #eee;
+}
+.ARCHIVE_LIST .title{
+    color:#000;
+    line-height:1.8;
+}
+.ARCHIVE_LIST .title:hover{
+    color:#3a99e3;
+}
+.ARCHIVE_LIST .TIME{
+    float:right;
+    width:96px;
+    box-sizing:border-box;
+    margin:0 0 4px 12px;
+    padding:2px 8px;
+    border:1px solid transparent;
+    border-radius:8px;
+    background:transparent;
+    color:#999;
+    font-size:12px;
+    line-height:1.5;
+    text-align:center;
+}
+.LATEST_PAGE .REPLY_LI{
+    border-top:0;
+    margin-top:0;
+    padding-top:0;
+}
+.ANCHOR{
+    display:inline-block;
+    margin-right:4px;
+    color:#9cc9ec;
+    font-size:14px;
+    font-weight:400;
+    line-height:1;
+    text-decoration:none;
+    transition:color .15s ease;
+}
+.ANCHOR:hover{
+    color:#3a99e3;
+}
+h2 .ANCHOR{
+    font-size:.65em;
+    vertical-align:.1em;
+}
+.LI .USER[id],
+.REPLY_LI .NAME[id],
+#article_show_content h2[id]{
+    scroll-margin-top:72px;
+}
+.ANCHOR_TOAST{
+    position:fixed;
+    top:64px;
+    left:50%;
+    z-index:300;
+    padding:7px 14px;
+    border-radius:999px;
+    background:#2c6e9e;
+    color:#fff;
+    font-size:13px;
+    line-height:1.4;
+    white-space:nowrap;
+    box-shadow:0 4px 16px rgba(0,0,0,.18);
+    pointer-events:none;
+    opacity:0;
+    transform:translate(-50%,-6px);
+    transition:opacity .18s ease, transform .18s ease;
+}
+.ANCHOR_TOAST.show{
+    opacity:1;
+    transform:translate(-50%,0);
 }
 .BACK_TOP{
     position:fixed;
@@ -92,8 +250,8 @@ h1, h2, h3, h4, h5 {
     box-shadow:0 2px 8px rgba(0,0,0,.08);
 }
 .BACK_TOP:hover{
-    color:#f40;
-    border-color:#f40;
+    color:#3a99e3;
+    border-color:#3a99e3;
 }
 .ARTICLE_NAV{
     position:fixed;
@@ -119,8 +277,8 @@ h1, h2, h3, h4, h5 {
     box-shadow:0 2px 8px rgba(0,0,0,.08);
 }
 .ARTICLE_NAV_BTN:hover{
-    color:#f40;
-    border-color:#f40;
+    color:#3a99e3;
+    border-color:#3a99e3;
 }
 #annotations,
 #comments{
@@ -149,6 +307,15 @@ h1, h2, h3, h4, h5 {
 .REPLY_LI .USER .NAME{
     font-weight:bold;
 }
+.REPLY_LI .USER .NAME a{
+    color:inherit;
+}
+.REPLY_LI .USER .NAME a:hover{
+    color:#3a99e3;
+}
+.LATEST_PAGE .REPLY_LI .USER .NAME{
+    font-weight:400;
+}
 .REPLY_LI .REPLY{
     margin-top:48px;
     padding:22px;
@@ -169,6 +336,7 @@ label {
 }
 .REPLY_LI .TIME{
     float:right;
+    color:#999;
     font-size:12px;
 }
 .REPLY_LI .REPLY:after{
@@ -210,13 +378,13 @@ line-height: 1.4 !important;
     text-decoration:none;
 }
 .BACK a:hover{
-    color:#f40;
+    color:#3a99e3;
 }
 a {
     text-decoration: none;
 }
 a:hover{
-    color:#f40;
+    color:#3a99e3;
 }
 strike {
 color:#919191;
@@ -279,7 +447,7 @@ h2 {
     margin-right: 150px; */
 }
 .TRANSCRIPT_PAGE .LI > .USER{
-    text-align:center;
+    text-align:left;
 }
 .tag.with-pills{
     display:inline-flex;

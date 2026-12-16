@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('博客的目标和潜在风险')">博客的目标和潜在风险</a></div><div><a onclick="scrollPage('中国的学术管理')">中国的学术管理</a></div><div><a onclick="scrollPage('国会动乱和大选交接')">国会动乱和大选交接</a></div><div><a onclick="scrollPage('中国外交战略')">中国外交战略</a></div><div><a onclick="scrollPage('新冠疫苗')">新冠疫苗</a></div><div><a onclick="scrollPage('新冠的经济影响')">新冠的经济影响</a></div><div><a onclick="scrollPage('英国脱欧的经济损失')">英国脱欧的经济损失</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1_3fB4pcQ7VZ8sAKN2J6mTRmDHr9W7kfdfAJrz_wmj7s/edit">《观后感 美国权力交接和后川普时代》</a></h1>
-<p class="DATETIME">2021-01-25</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1_3fB4pcQ7VZ8sAKN2J6mTRmDHr9W7kfdfAJrz_wmj7s/edit">《观后感 美国权力交接和后川普时代》</a></h1>
+<p class="PAGE_META">2021-01-25</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_开头">
         <span class="tag with-pills" data-md5="210125[八方论谈]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="210125[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -249,7 +250,7 @@
 <br/><a onclick="seek(82)">王孟源 01:22</a> <br/>哈哈哈，上个月跟观网做视频节目的时候，我想是因为回声的问题，跟麦克风没有什么关系，不过读者还是普遍要求我升级麦克风，所以我还是买了。<br/>
 <br/><a onclick="seek(97)">史东 01:37</a> <br/>这种事情多多益善，这个器材的事情永远不会错。我想大家这个可能也从你的这个这个文章上，网上的文章上看到了有关于您的近况的一点点描述，但是描述得很短，能不能再问我们谈一谈您最近的情况怎么样？<br/>
 <br/><a onclick="seek(118)">王孟源 01:58</a> <br/>好的。第一个是我一个月前去耶鲁的骨科看了我的手，后来换了不同的 Bracer，这个 Bracer 比较有效，所以... 而且做家事很方便，可以一天 24 小时都戴着，所以生活品质一下子好了很多。好了以后我就开始准备要重新写文章。<br/>
-<br/><h2><h2 id="博客的目标和潜在风险" onclick="scrollPage('toc')">博客的目标和潜在风险</h2></h2>
+<br/><h2><h2 id="博客的目标和潜在风险" onclick="scrollPage('toc')"><a class="ANCHOR" href="#博客的目标和潜在风险" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>博客的目标和潜在风险</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_博客的目标和潜在风险">
         <span class="tag with-pills" data-md5="210125[八方论谈]_博客的目标和潜在风险" data-tag="博客建设/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8D%9A%E5%AE%A2%E5%BB%BA%E8%AE%BE">博客建设</a></span><input type="search" class="tag-edit-input" value="博客建设/" data-md5="210125[八方论谈]_博客的目标和潜在风险" onkeydown="enter(event,$(this))"></span>
@@ -287,7 +288,7 @@
 <br/><a onclick="seek(1258)">史东 20:58</a> <br/>对，这个情况已经是众所周知的一件事情了，我曾经我不知道在节目里面有没有提过，我曾经，提出一个问题问人家，我说如果水门事件发生在今天，你觉得美国媒体会报道这件事情吗？<br/>
 <br/><a onclick="seek(1279)">王孟源 21:19</a> <br/>这是美国政治水准的整体降低。<br/>
 <br/><a onclick="seek(1284)">史东 21:24</a> <br/>对，这是一个然后具体的，这是一个很具体的一个现象。<br/>
-<br/><h2><h2 id="中国的学术管理" onclick="scrollPage('toc')">中国的学术管理</h2></h2>
+<br/><h2><h2 id="中国的学术管理" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国的学术管理" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国的学术管理</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_中国的学术管理">
         <span class="tag with-pills" data-md5="210125[八方论谈]_中国的学术管理" data-tag="中国/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="中国/学术管理" data-md5="210125[八方论谈]_中国的学术管理" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/><a onclick="seek(2179)">王孟源 36:19</a> <br/>美国还没有到这个地步。我跟你讲美国的学术界还没有得到。<br/>
 <br/><a onclick="seek(2183)">史东 36:23</a> <br/>美国的学术界跟美国美，我说美国的产业界跟美国的，这个。<br/>
 <br/><a onclick="seek(2189)">王孟源 36:29</a> <br/>美国的政治界跟媒体界或许是已到这个地步，但美国学术界他们也都没有这地步，美国学术界如果遇到这样的情形，他们顶多就是闭口不谈，假装没听到，但是他不敢这样子来公开地做一个整个行业的讨论。然后这个整个行业居然还说，诶，我们都没看到，直接这个，这一只鹿就是一只马。所以这个是真的很可怕，我上个月还没有想到会是这么可怕。所以我还在谈说怎么处理啊，夸大骗经费的事情，你如果连作假都不处理的话，那个夸大根本不算一回事，对不对？<br/>
-<br/><h2><h2 id="国会动乱和大选交接" onclick="scrollPage('toc')">国会动乱和大选交接</h2></h2>
+<br/><h2><h2 id="国会动乱和大选交接" onclick="scrollPage('toc')"><a class="ANCHOR" href="#国会动乱和大选交接" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>国会动乱和大选交接</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_国会动乱和大选交接">
         <span class="tag with-pills" data-md5="210125[八方论谈]_国会动乱和大选交接" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="210125[八方论谈]_国会动乱和大选交接" onkeydown="enter(event,$(this))"></span>
@@ -340,7 +341,7 @@
 <br/><a onclick="seek(2832)">王孟源 47:12</a> <br/>以他的个性而言，就是他个性其实是成事不足败事有余了，所以。哈哈哈，你说要我给一两个建议，就是希望他能够……<br/>
 <br/><a onclick="seek(2846)">史东 47:26</a> <br/>上上策是 Kingmaker。<br/>
 <br/><a onclick="seek(2848)">王孟源 47:28</a> <br/>对，但是你可以看出 Trump 他个人本身，又从另一个观点证明，这个美国的这个资本主义体制跟直选系统体制是非常的恶劣的。一个这么蠢这么坏的人，又蠢又坏的人能够做到大富豪，然后从大富豪又变成总统，像这样的你容许这样的事情的一个体制，你还好意思说自己是全世界的模范？哈哈哈，是不要脸。<br/>
-<br/><h2><h2 id="中国外交战略" onclick="scrollPage('toc')">中国外交战略</h2></h2>
+<br/><h2><h2 id="中国外交战略" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国外交战略" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国外交战略</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_中国外交战略">
         <span class="tag with-pills" data-md5="210125[八方论谈]_中国外交战略" data-tag="中国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/外交/战略" data-md5="210125[八方论谈]_中国外交战略" onkeydown="enter(event,$(this))"></span>
@@ -368,7 +369,7 @@
 <br/><a onclick="seek(3925)">王孟源 01:05:25</a> <br/>我认为中国已经尽了人事了，但是还是有点反复的，可能因为 Merkel  要退休了，你接下来连 Macron 明年选举，也是……<br/>
 <br/><a onclick="seek(3937)">史东 01:05:37</a> <br/>看样子他的胜算不大，不会很大<br/>
 <br/><a onclick="seek(3939)">王孟源 01:05:39</a> <br/>他现在民调的数字非常的糟糕，所以... 当然还有一年我们不能够确定对不对，但是如果连 Macron 也下台的话，那 Biden就有机会见缝插针。我们再看这个欧盟，至少目前主导欧盟的那些官员都是明白事理的，就是已经跟  Merkel 一样学过同样的教训。但是最终欧盟还是由德法两国来主导，最重要的还是德国总理跟法国总统两个人对不对？刚好都是今明两年要换人，所以是有一点危险，但是这超过中国本身的影响力，这没有什么，你只能够尽人事，尽了人事听天命。<br/>
-<br/><h2><h2 id="新冠疫苗" onclick="scrollPage('toc')">新冠疫苗</h2></h2>
+<br/><h2><h2 id="新冠疫苗" onclick="scrollPage('toc')"><a class="ANCHOR" href="#新冠疫苗" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>新冠疫苗</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_新冠疫苗">
         <span class="tag with-pills" data-md5="210125[八方论谈]_新冠疫苗" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="210125[八方论谈]_新冠疫苗" onkeydown="enter(event,$(this))"></span>
@@ -400,7 +401,7 @@
 <br/><a onclick="seek(4564)">王孟源 01:16:04</a> <br/>如果你说事情我根本就没有再想。那你说真的，你说，好，我们现在也有疫苗，你可以参与，但是他那些医生跟护士都还没有打全，你说我愿意去打吗？我个人是不愿意的，因为我觉得他们才应该先优先来打，对不对？真是好，我就是老好人嘛，我想这种事情总是先以实现社会公益。<br/>
 <br/><a onclick="seek(4594)">史东 01:16:34</a> <br/>结论，我现在想想问题就是说对于这个 2021 年的展望，你觉得有哪些是最值得我们注意的？<br/>
 <br/><a onclick="seek(4604)">王孟源 01:16:44</a> <br/>我觉得新冠疫情已经 peak，就是大约 3 个礼拜前是最高点了，因为疫苗已经出来了，所以它这个最高点其实是因为年底有一大堆假期、圣诞节跟过年，所以很多人，尤其在欧美，他们根本不在乎这些规律，他们还是冒险，之后自然就会传播。到了1月初、1月中是最高点，然后现在因为死亡率要比感染力要晚 3-4  个礼拜，所以我们现在还在看着死亡率现在正在进入最高点，但是从这之后会慢慢地消退下去。因为疫苗这些事情，生产、供应、运输这些问题都会慢慢地解决，所以新冠疫情本身会是一个慢慢消退的问题。<br/>
-<br/><h2><h2 id="新冠的经济影响" onclick="scrollPage('toc')">新冠的经济影响</h2></h2>
+<br/><h2><h2 id="新冠的经济影响" onclick="scrollPage('toc')"><a class="ANCHOR" href="#新冠的经济影响" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>新冠的经济影响</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_新冠的经济影响">
         <span class="tag with-pills" data-md5="210125[八方论谈]_新冠的经济影响" data-tag="医学/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="医学/经济" data-md5="210125[八方论谈]_新冠的经济影响" onkeydown="enter(event,$(this))"></span>
@@ -429,7 +430,7 @@
 <br/><a onclick="seek(5260)">王孟源 01:27:40</a> <br/>最重要是打假。我真的希望这个，我在未来这 5 年，我认为中国最大内政最大的问题就是他在学术界的腐败。我上个月还不明白问题有烂到什么地步，所以我还在谈那些夸大骗经费的事情，像大对撞机，或者是可控核聚变发电，现在看来你连作假都可以这样子一手遮天的话，那这你都不需要谈这些事情了。<br/>
 <br/><a onclick="seek(5289)">史东 01:28:09</a> <br/>谢谢，王老师。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="英国脱欧的经济损失" onclick="scrollPage('toc')">英国脱欧的经济损失</h2></h2>
+<br/><h2><h2 id="英国脱欧的经济损失" onclick="scrollPage('toc')"><a class="ANCHOR" href="#英国脱欧的经济损失" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>英国脱欧的经济损失</h2></h2>
         <div class="LI">
         <div class="USER" id="210125[八方论谈]_英国脱欧的经济损失">
         <span class="tag with-pills" data-md5="210125[八方论谈]_英国脱欧的经济损失" data-tag="英国/政治/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="英国/政治/经济" data-md5="210125[八方论谈]_英国脱欧的经济损失" onkeydown="enter(event,$(this))"></span>
@@ -498,10 +499,10 @@
 <br/><a onclick="seek(7385)">王孟源 02:03:05</a> <br/>需要良心跟勇气，这是真正的勇气，能够跟能够跟自己周边的群体作对，说反话，然后坚持事实、坚持公益的，这个叫非常大的勇气。<br/>
 <br/><a onclick="seek(7403)">史东 02:03:23</a> <br/>择善固执，对不对？这是一个非常难得的一种人格上的特性，这是我觉得任何一个公民都应该跟，都应该赏识，都应该呵护的一种特性。我觉得还是我们彼此这个互相勉励，要做得正，要做得真。<br/>
 <br/><a onclick="seek(7428)">王孟源 02:03:48</a> <br/>很不幸的，资本媒体不容许你这样子。所以像你这样子一个独立的媒体，我们虽然是永远都是少数，我们触角没办法传播到每一个家庭，但是我们做自己的本分，我们尽力，尽我们的努力，希望其他有志之士能够加入我们，然后为国家跟人类的前途来奋斗。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -629,5 +630,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

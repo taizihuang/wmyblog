@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('期货')">期货</a></div><div><a onclick="scrollPage('美元霸权')">美元霸权</a></div><div><a onclick="scrollPage('货币的四个功能')">货币的四个功能</a></div><div><a onclick="scrollPage('人民币国际化')">人民币国际化</a></div><div><a onclick="scrollPage('中国开通原油期货的意义')">中国开通原油期货的意义</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/19He10g4o3_dugJErORx2Q3CQmJWFPy3Dwsl2-KI3SP4/edit">《从人民币结算石油谈起》</a></h1>
-<p class="DATETIME">2017-09-27</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/19He10g4o3_dugJErORx2Q3CQmJWFPy3Dwsl2-KI3SP4/edit">《从人民币结算石油谈起》</a></h1>
+<p class="PAGE_META">2017-09-27</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 彝圪學殅<br/>
-<br/><h2><h2 id="期货" onclick="scrollPage('toc')">期货</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 彝圪學殅<br/>
+<br/><h2><h2 id="期货" onclick="scrollPage('toc')"><a class="ANCHOR" href="#期货" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>期货</h2></h2>
         <div class="LI">
         <div class="USER" id="170927[八方论谈]_期货">
         <span class="tag with-pills" data-md5="170927[八方论谈]_期货" data-tag="金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="金融" data-md5="170927[八方论谈]_期货" onkeydown="enter(event,$(this))"></span>
@@ -259,7 +260,7 @@
 <br/>据我了解是您刚刚也提到了，石油也有现货的买卖，但是很多是期货的买卖，对不对？期货我现在重复一下你刚刚讲讲的这个事情，看我听的是不是正确。期货大部分是以三个月为期，对不对？你可以卖长，可以卖短，你可以预估这个石油会涨价或者是会跌价。然后你不用立即付钱，但是三个月到期之后你要付钱。所以说我回想到那个时候石油暴涨的时候，很多航空公司他们赚了很多钱。因为他们就是事先在石油还没有涨以前...<br/>
 <br/><a onclick="seek(497)">王孟源 08:17</a>
 <br/>三个月是不够的，要比那个更长，但基本上道理就是这样子。Future 是一种标准化的，所以它就直接在市场上——像股票市场——那样子的交易。但是如果你做对应的特定时间的合约，叫做 Forward 。它的那个好处就是很有弹性——这个时间多少，或者它的规则都可以改变。所以航空公司他们做 Hedge 对冲——因为他们是很大的使用者——他们要对冲掉他们的风险的话呢，他其实是去投资银行 Investment bank，或者到对冲基金去跟他们签 Forward。Forward 可以是一年、两年、三年。然后如果他们的头脑不是太灵光的话，说不定还会被骗签 Option。这个 Option 又是有很多 Option，也有 Strike 在公开市场上面交易，（航空公司）他们这个 Option 是很复杂的特别的Option。<br/>
-<br/><h2><h2 id="美元霸权" onclick="scrollPage('toc')">美元霸权</h2></h2>
+<br/><h2><h2 id="美元霸权" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美元霸权" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美元霸权</h2></h2>
         <div class="LI">
         <div class="USER" id="170927[八方论谈]_美元霸权">
         <span class="tag with-pills" data-md5="170927[八方论谈]_美元霸权" data-tag="美国/金融/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/金融/战略" data-md5="170927[八方论谈]_美元霸权" onkeydown="enter(event,$(this))"></span>
@@ -309,7 +310,7 @@
 <br/>就是说沙特同意美国以石油作为这个交易的期货的基本货币。然后美国对沙特阿拉伯提供保护，是这个意思吗？<br/>
 <br/><a onclick="seek(2002)">王孟源 33:22</a>
 <br/>对。结果，没想到他们一旦开始搞，不到六年就出了个大娄子，很大很大的篓子：伊朗的政变的事情。1979 年，因为以前伊朗的国王是美国的卒子。CIA 历史上第一次在国外搞政变就是在伊朗，就是 1953 年把当时的民选出来的首相给搞掉了，让国王亲自执政 所以在那之后，那个国王当然是乖的不得了。不只是亲美，这个是我们说的 Poodle 贵宾狗，特别的乖。所以我们过去这 43 年，美元虽然没有任何(责任)，他把 Bretton Woods 协议里面所有的责任都丢到了垃圾桶，他的权利却是还在的。他这个权利还在，而其他国家愿意接受，就是靠的石油美元。<br/>
-<br/><h2><h2 id="货币的四个功能" onclick="scrollPage('toc')">货币的四个功能</h2></h2>
+<br/><h2><h2 id="货币的四个功能" onclick="scrollPage('toc')"><a class="ANCHOR" href="#货币的四个功能" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>货币的四个功能</h2></h2>
         <div class="LI">
         <div class="USER" id="170927[八方论谈]_货币的四个功能">
         <span class="tag with-pills" data-md5="170927[八方论谈]_货币的四个功能" data-tag="金融/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="金融/" data-md5="170927[八方论谈]_货币的四个功能" onkeydown="enter(event,$(this))"></span>
@@ -337,7 +338,7 @@
 <br/>就是说你先第一步货币是用来取代以货易货，就是促进实体交易。第二个是保值的手段。第三个这时候就有机制了，(金融)机制帮助这个货币流通。但是这个货币流通之后，又帮助(货币)本身扩大影响，所以是就是在时间上跟地域上能够充分的发挥它的影响力。<br/>
 <br/>然后到最后，这也是到 1973 年才出现的：国际性定价权。我们现在中国或者是印度要去跟沙特买石油，不关美国什么事嘛，但是他必须用美元。也就是说出现了很奇怪的事情：两个第三方在做大笔的交易的时候，却必须用你的货币，这是到 1973 年以后（才出现的），就是所谓的定价权，最高级的货币的形式。你看世界上有几个主要的国际货币：美元当然是第一；欧元是第二位；人民币我想现在已经算到前五，实际上就是第三位啦，因为很多这些指标是稍微滞后，稍微晚一点。美元是从 1973 年开始开创了... 就是他这个神功练到了第四层<br/>
 <br/>我们用武侠小说的话。这个欧元现在到什么？欧元现在已经变成外汇。就是你跟欧洲做生意，你自然就用欧元定价。所以第一步是可以做到的。保值的话，国与国之间的所谓的保值就是外汇，对不对？你任何一个主要的经济体现在绝对都会有 30% 左右的外汇是放在欧元里面。欧元已经在第二层的的货币这个层次里面做到了和美元旗鼓相当。你再看第三层，这个就有点有意思了，因为这个机构方面有两种，一种是国际性的官方机构，另外一种是非官方性的，也就是银行，主要就是欧洲区的大银行。我们先讲官方的，官方的一个是 IMF，一个是世界银行。世界银行由美国人当行长，IMF 由欧洲人当行长，看来好像是平等的，但是他两个都在华盛顿 DC，而且只有美国有否决权。<br/>
-<br/><h2><h2 id="人民币国际化" onclick="scrollPage('toc')">人民币国际化</h2></h2>
+<br/><h2><h2 id="人民币国际化" onclick="scrollPage('toc')"><a class="ANCHOR" href="#人民币国际化" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>人民币国际化</h2></h2>
         <div class="LI">
         <div class="USER" id="170927[八方论谈]_人民币国际化">
         <span class="tag with-pills" data-md5="170927[八方论谈]_人民币国际化" data-tag="中国/金融/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/金融/战略" data-md5="170927[八方论谈]_人民币国际化" onkeydown="enter(event,$(this))"></span>
@@ -382,7 +383,7 @@
 <br/>所以我这又是一个我们应该可以谈，但是今天没有时间谈的，就是信用评比这个事情根本上也是一个破产的...<br/>
 <br/><a onclick="seek(3885)">王孟源 01:04:45</a>
 <br/>那是骗局，只要弄个 AAA 的标志。美国人都知道这是买来的，德国人他们就相信，但是因为他们的这个民族性。你这个上面贴的 AAA 的标志，这个一定就是 AAA 的，那我们就可以买。到时候爆炸的时候都是他们被炸成稀巴烂了。<br/>
-<br/><h2><h2 id="中国开通原油期货的意义" onclick="scrollPage('toc')">中国开通原油期货的意义</h2></h2>
+<br/><h2><h2 id="中国开通原油期货的意义" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国开通原油期货的意义" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国开通原油期货的意义</h2></h2>
         <div class="LI">
         <div class="USER" id="170927[八方论谈]_中国开通原油期货的意义">
         <span class="tag with-pills" data-md5="170927[八方论谈]_中国开通原油期货的意义" data-tag="中国/金融/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/金融/战略" data-md5="170927[八方论谈]_中国开通原油期货的意义" onkeydown="enter(event,$(this))"></span>
@@ -402,10 +403,10 @@
 <br/>我非常同意你的看法，所谓万事俱备，只欠东风，是不是这个意思？这个东风我们不确定，东风不知道什么时候来，但是来的时候你万事一定要先具备才行。你说的就是这意思，对不对?（王孟源：对）王先生，非常谢谢。今天我们谈的题目很大，谢谢，谢谢你，王先生。<br/>
 <br/><a onclick="seek(4471)">王孟源 01:14:31</a>
 <br/>谢谢你给我的一个机会（上你的节目）<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -533,5 +534,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

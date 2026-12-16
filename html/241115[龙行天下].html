@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国大选民调造假')">美国大选民调造假</a></div><div><a onclick="scrollPage('Trump 内阁')">Trump 内阁</a></div><div><a onclick="scrollPage('BB机爆炸回顾')">BB机爆炸回顾</a></div><div><a onclick="scrollPage('提问：Panel Analysis、德国选举')">提问：Panel Analysis、德国选举</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/15tBYm5SgW4LolMip_h6e2w6duEQlZWmyCRaAqQLCZLU/edit">《川普勝選，世界大變！》</a></h1>
-<p class="DATETIME">2024-11-15</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/15tBYm5SgW4LolMip_h6e2w6duEQlZWmyCRaAqQLCZLU/edit">《川普勝選，世界大變！》</a></h1>
+<p class="PAGE_META">2024-11-15</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="241115[龙行天下]_开头">
         <span class="tag with-pills" data-md5="241115[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="241115[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -251,7 +252,7 @@
 <br/><a onclick="seek(208)">唐湘龙 03:28</a> <br/>运动签赌。<br/>
 <br/><a onclick="seek(209)">王孟源 03:29</a> <br/>运动签赌，对，是很流行的。<br/> <br/><a onclick="seek(212)">唐湘龙 03:32</a> <br/>没有错，没有错，他们在网络上他们就可以做啊。<br/>
 <br/><a onclick="seek(215)">王孟源 03:35</a> <br/>对，我也不想让他不合群，对不对？因为总是要跟同学同事交流。但是我个人的原则是风险是一个负的价值，所以赌博是一种无缘无故去寻求风险的一种行为，所以本身就不智，这是我从… 那我求真分析都是要降低风险，降低风险就是创造正的价值，所以这跟我的人生原则是相反的。所以我不太... 我个人不赌博，先跟大家讲清楚。<br/>
-<br/><h2><h2 id="美国大选民调造假" onclick="scrollPage('toc')">美国大选民调造假</h2></h2>
+<br/><h2><h2 id="美国大选民调造假" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大选民调造假" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大选民调造假</h2></h2>
         <div class="LI">
         <div class="USER" id="241115[龙行天下]_美国大选民调造假">
         <span class="tag with-pills" data-md5="241115[龙行天下]_美国大选民调造假" data-tag="美国/政治/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="美国/政治/宣传" data-md5="241115[龙行天下]_美国大选民调造假" onkeydown="enter(event,$(this))"></span>
@@ -282,7 +283,7 @@
 <br/><a onclick="seek(2090)">唐湘龙 34:50</a> <br/>自己都需要钱了，还有钱捐人家。<br/>
 <br/><a onclick="seek(2098)">王孟源 34:58</a> <br/>所以，这些事情你在纽约时报会不会看不到？你在纽约时报看到的是什么联邦救灾署的那些消息，全部都是污蔑。但是事实上是 6 天之后就被打脸了，所以我觉得这次的大选算是一个照妖镜，大家如果用心的去看的话，看到主流媒体前倨后恭，他们公开说一套，私下做一套，然后所谓的民调也是这样的积极地造假，嗯，然后私底下利益交换等等的手段我真的不懂，这样的体制怎么会有人觉得是值得吹捧的？这个你如果不知道还是也罢了。你知道他的事实真相是这样的，你怎么会认为这是一个好的体制？真的是很奇怪，不论如何，这个大选已经结束了，四年之后会不会还是这么丑恶的一次大选呢？我刚刚讲到他们 2012 年的时， 2016 年的时候还不没有怎么造假，在 2020 年跟 24 年的时候变本加厉地造假，在 2028 年的时候会不会这样子吗？<br/>
 <br/>我想很可能要看 Vance 他的未来四年的表现。如果 Vance 继续继承 Trump 的衣钵，依旧是反建制派的民粹走向，那么这些手段还会继续变本加厉，因为建制派绝对不会希望这个这样的失去权势的这个态势无限的延续下去。但是如果 Vance 被收买了，然后变成一个假的民粹派，实际上是建制派的隐藏成员的话，那么他们就可以回归到以前的常态。<br/>
-<br/><h2><h2 id="Trump 内阁" onclick="scrollPage('toc')">Trump 内阁</h2></h2>
+<br/><h2><h2 id="Trump 内阁" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump 内阁" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump 内阁</h2></h2>
         <div class="LI">
         <div class="USER" id="241115[龙行天下]_Trump内阁">
         <span class="tag with-pills" data-md5="241115[龙行天下]_Trump内阁" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="241115[龙行天下]_Trump内阁" onkeydown="enter(event,$(this))"></span>
@@ -339,7 +340,7 @@
 <br/><a onclick="seek(3809)">王孟源 01:03:29</a> <br/>最重的一个月，对，你说。<br/>
 <br/><a onclick="seek(3811)">唐湘龙 01:03:31</a> <br/>参战以来伤亡最重就这个月了，就10 月。<br/>
 <br/><a onclick="seek(3814)">王孟源 01:03:34</a> <br/>这个就好像，1949 年徐蚌会仗打完了，然后他站出来说共军已经苟延残喘，我们马上要活捉毛泽东了。他睁着眼睛说瞎话，哈哈哈。我后来想一想了，一想他问这个消息公布后的一天，接着华盛顿邮报又出来说Trump 跟普丁通了电话，而且威胁普丁说要由驻欧的美军参战，叫他不要打的太紧，这一系列的这个都是互为铺垫。Trump 他自己知不知道有没有给打电话？他当然知道没有打电话，第二天普丁就出来否认，然后 Trump 的竞选团队没有直接否认，他只是发表了一张表格，表格上面列着 Trump 在当选之后一个礼拜跟外国领导人所通的电话的记录，里面绝对没有普丁。所以这么明显的撒谎，而且撒谎的目标对象就是 Trump 本人，你这个能直接影响 Trump吗？不能。你猜为什么要撒谎？你其实就是要转移话题，把这个话题带出来以后才能够动用舆论压力去影响它，影响他要什么呢？你能指望让 Trump 不从乌克兰撤资吗？不可能，但是我觉得是那个时候他们看 Rubio 的任命。从大选之后一直拖了一个礼拜，呼声很高，但是一直就没有敲定，所以他们觉得必须要给你施加压力。就是你要 Trump 受到一些他在乎的人，跟他讲说，你还是不能够忽略这些我们在国外的利益，你要做出一些妥协，这些间接的压力来增加，来加速 Rubio 被任命的时间跟确立，而且也成功，这是我对整个事件的解读。<br/>
-<br/><h2><h2 id="BB机爆炸回顾" onclick="scrollPage('toc')">BB机爆炸回顾</h2></h2>
+<br/><h2><h2 id="BB机爆炸回顾" onclick="scrollPage('toc')"><a class="ANCHOR" href="#BB机爆炸回顾" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>BB机爆炸回顾</h2></h2>
         <div class="LI">
         <div class="USER" id="241115[龙行天下]_BB机爆炸回顾">
         <span class="tag with-pills" data-md5="241115[龙行天下]_BB机爆炸回顾" data-tag="其他地区/以色列/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E4%BB%A5%E8%89%B2%E5%88%97">以色列</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="其他地区/以色列/其他军事" data-md5="241115[龙行天下]_BB机爆炸回顾" onkeydown="enter(event,$(this))"></span>
@@ -371,7 +372,7 @@
 <br/><a onclick="seek(4884)">唐湘龙 01:21:24</a> <br/>多，但不在波音。<br/>
 <br/><a onclick="seek(4886)">王孟源 01:21:26</a> <br/>但不在波音，波音不是其中这个。<br/>
 <br/><a onclick="seek(4888)">唐湘龙 01:21:28</a> <br/>好，当然这种网路当中的狂热愚昧所呈现出来的这种的民粹，或者我们平常用的所谓的网络义和团的这种的气质，其实在我是在我们使用网络的时候要非常小心的，因为它很容易形成集体的偏见了，然后用带风向的方式也误导了判断，毕竟对大部分人其实也没有能力去针对所有的这种的讯息的细节去做查证，所以不知不觉当中容易先入为主，以讹传讹。所以其实这是我在跟王孟源，我们在对话的过程当中，孟源以他现在现在的情况，他之所以还愿意做一些公开的谈论，这个是王孟源坚持的重点。<br/>
-<br/><h2><h2 id="提问：Panel Analysis、德国选举" onclick="scrollPage('toc')">提问：Panel Analysis、德国选举</h2></h2>
+<br/><h2><h2 id="提问：Panel Analysis、德国选举" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：Panel Analysis、德国选举" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：Panel Analysis、德国选举</h2></h2>
         <div class="LI">
         <div class="USER" id="241115[龙行天下]_提问：PanelAnalysis、德国选举">
         <span class="tag with-pills" data-md5="241115[龙行天下]_提问：PanelAnalysis、德国选举" data-tag="分析方法/美国/政治/德国"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95">分析方法</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%BE%B7%E5%9B%BD">德国</a></span><input type="search" class="tag-edit-input" value="分析方法/美国/政治/德国" data-md5="241115[龙行天下]_提问：PanelAnalysis、德国选举" onkeydown="enter(event,$(this))"></span>
@@ -392,10 +393,10 @@
 <br/><a onclick="seek(5134)">王孟源 01:25:34</a> <br/>对，结果他还是太晚了，因为 von der Leyen 在今年6月就已经当选了。<br/>
 <br/><a onclick="seek(5140)">唐湘龙 01:25:40</a> <br/>哈哈哈，那基本上就没救了，因为我觉得德国是接下去最麻烦的国家了。它的变数是最多的。<br/>
 <br/>… 最重要是感谢王孟源，就孟源每个月刚有朋友再度提到说可不可以让王孟源的次数再增加一些，不可以，就是我很，我大概很有把握王孟源这种的准备一个月让他讲一个小时，其实已经是 over loading 了。anyway，下个月的同一个时间再麻烦王孟源。谢谢孟源，也感谢了所有的观众朋友们来，周末快乐，下回见。拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -523,5 +524,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

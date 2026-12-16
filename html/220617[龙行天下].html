@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div><div><a onclick="scrollPage('席亚洲')">席亚洲</a></div><div><a onclick="scrollPage('俄军战术')">俄军战术</a></div><div><a onclick="scrollPage('期中选举后民主党的派系斗争')">期中选举后民主党的派系斗争</a></div><div><a onclick="scrollPage('中俄合作')">中俄合作</a></div><div><a onclick="scrollPage('美国通胀')">美国通胀</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1hNSH3Yg7bALSxqk3O-Y-vo9gAKpq_erDMb88re87tXU/edit">《「德法义」若调停败，「五大城」将难逃战火！》</a></h1>
-<p class="DATETIME">2022-06-17</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1hNSH3Yg7bALSxqk3O-Y-vo9gAKpq_erDMb88re87tXU/edit">《「德法义」若调停败，「五大城」将难逃战火！》</a></h1>
+<p class="PAGE_META">2022-06-17</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_开头">
         <span class="tag with-pills" data-md5="220617[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220617[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -245,7 +246,7 @@
 <br/><a onclick="seek(45)">唐湘龙 00:45</a> <br/>欢迎收看龙行天下，我是唐湘龙，我在台湾，我在台北，今天民国 111 年， 2022 年的 6 月 17 号。6 月 17 日，星期五的时间。我在很多的地方都预告好了的，星期五的龙行天下，我访问王孟源博士。从两个月前我主动地约了王孟源，因为我看他节目看很久，他所有的有关于不管是国际的政治财经各个领域里面的谈论的时候，就我个人来讲，我自己在工作上面来讲 30 年的时间，可是我会认为许多的谈论的观点很有启发。<br/>
 <br/>第二个，对于这些资料的准备跟跟自己的查证，我知道那是硬功夫，所以我主动地邀了王孟源博士，请他能够在龙行天下里面我愿意一块的割让区属于王孟源，所以每个月通常我会安排王孟源在第三个星期五的时间，在龙行天下的单元里面跟大家见面。接下去是一个小时的时间，是王孟源的时间，我设定了几个最新的议题，听听看王孟源的看法。我会尽量就不讲话了，接下去都是王孟源时间。来，在我们线上的，人在美国的王孟源王博士，欢迎。<br/>
 <br/><a onclick="seek(136)">王孟源 02:16</a> <br/>很高兴再上你的节目跟大家聊天。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="220617[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220617[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -271,7 +272,7 @@
 <br/><a onclick="seek(882)">唐湘龙 14:42</a> <br/>没错，他步战炮的那样的一种系统的就开始运作了。<br/>
 <br/><a onclick="seek(886)">王孟源 14:46</a> <br/>不是，他的那个步兵跟战车只是做所谓的 reconnaissance in force，就是强力侦搜。就是你看起来好像是攻击，可是它从来不攻击。它其实只是一个侦查，就是你用攻击的形式来做侦查。如果碰到激烈的抵抗，损失了一两辆装甲车以后就撤回去，然后再用炮兵轰上几天，然后再试一次，你这样反复的试，然后整个 1000 多公里的前线，每一个地方你都这样子，每隔几天试 1 次，一旦有对方自己垮掉了，你就前进，这个 reconnaissance 就变成真正的 attack。所以并不是传统的这种西方或者德国式的。因为美国的这个准则是什么？美国现在的准则是所谓的，空地一体化，这个是 80 年代创造。空地一体化其实就是二战的时候，德军的那个blitzkrieg 闪电战，就是你步战炮协同，然后再加上空军，他的重点是突破重点，然后包围分割。但是俄军并不是搞这个，俄军并不急着去包围他，它的重点在于杀伤，就是缓慢的杀伤。<br/>
 <br/>你如果看看他现在这个，根据乌克兰最近这个礼拜所承认的事情，他们自己承认，他们在前线上每天发射 5000 发炮弹，俄军是有好几个人有不同的说法，20 倍、40 倍、100 倍都有。我认为我们取最低的好了，20 倍。俄军每天发射 10 万发炮弹，第二阶段打到现在 80 天，80 天，一天 10 万发，800 万发炮弹，哪一个人敢跟我说这个 800 万发炮弹的后勤能力不够的话，我觉得他这个应该回去重新念军校的一年级。就是能够在不到三个月之内把 800 万发炮弹运到前线，然后把它真正打掉了，这个是很了不起的后勤。然后有人批评俄军的制导弹药不够。其实俄军的制导弹药很多，只不过是跟美军的不一样。美军的制导弹药是轰炸机扔下来的，轰炸机或工具机扔下来的重磅炸弹、自导式炸弹，俄军用的是巡航导弹。他一共发了发射了几枚？有人做了统计。我刚刚看到几天前有人做了统计，从开战到现在一共发射了 1500 枚。 300 公里射程以上的巡航导弹用了 1500 枚。这个 1500 枚是什么意思？你想想看，美国从 80 年代到现在开始有巡航导弹。美国人打了好几场超大型的战争，在阿富汗打了 20 年，伊拉克打了十几年，他全部用了多少巡航导弹？ 2000 多枚，就是任何一场战争都只用了几百枚。俄国人在 4 个月里面用了比美军在阿富汗打了 20 年还要多一倍的巡航导弹。你跟我说这不叫做后勤保补给能力之强？这是很恐怖的。所以从三月的时候，英国跟美国的媒体就在讲俄军已经弹尽援绝了，这个他的军机绝对补给不上，然后四月初又讲一次，四月底又讲一次、五月初再讲一次、五月底又讲一次、六月初又讲一次，现在不讲了。因为那他的这个军工的供给链真的是没有底的。<br/>
-<br/><h2><h2 id="席亚洲" onclick="scrollPage('toc')">席亚洲</h2></h2>
+<br/><h2><h2 id="席亚洲" onclick="scrollPage('toc')"><a class="ANCHOR" href="#席亚洲" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>席亚洲</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_席亚洲">
         <span class="tag with-pills" data-md5="220617[龙行天下]_席亚洲" data-tag="中国/宣传/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/宣传/逻辑" data-md5="220617[龙行天下]_席亚洲" onkeydown="enter(event,$(this))"></span>
@@ -289,7 +290,7 @@
 <br/><a onclick="seek(1391)">唐湘龙 23:11</a> <br/>健康码就变红码。<br/>
 <br/><a onclick="seek(1392)">王孟源 23:12</a> <br/>对，这个就是公器私用。席亚洲在观察者网也是公器私用。这个不是说你不同意我就不行，你不同意我的话可以跟我讲理，你不讲理的话要撒泼。网络上喷子很多，我也不在乎，但是你当一个观察者网的编辑，公器私用，利用你的职位来删任何有关王孟源的言论。那个是有关德国经济的一个评论，而且还不是我留的，是读者留的。这个真的是。你从一连有两个这个事件，小到观察者网，大到河南省政府，就可以看到这个组织的风气有多么恶劣，对不对？你现在河南这件事情去追究下去的时候，他们还在打太极拳，就说这个是什么卫健委，卫健委怎么会有这个功夫去管理这些为了银行账户而维权的人，这很显然的是有人、有这个操控这些银行的这些土豪，找了省级的官员去施压、要求搞出来的，对不对？就像观察者网管留言的那个工作人员，他没事去删这种谈德国经济的留言干什么？这是因为席亚洲看到了我的名字，怒从心头起 、恶向胆边生，所以去要求他去删嘛，对不对？你想想看，这里的问题不在于这个土豪想要报复这些人，或者是席亚洲想要报复我，而在于这些中间的省级官员跟卫健委员，他们认为这是可以做的事情。观察者网那个管留言栏的人，他认为这是可以做的事情，他认为总编辑不会把他怎么样。河南的省级官员认为习近平不会把他怎么样，他可以为所欲为。你想想看，习近平已经当了十年的主席，他们的官场的风气还是这个样子，河南的省级官员还认为说可以这样搞，不会有后果，你说这个是不是很可怕？<br/>
 <br/><a onclick="seek(1549)">唐湘龙 25:49</a> <br/>对，当然这个健康码就是说全面红码的这个事情，其实它是有隐约在发酵的，就是说那个背后的那个逻辑。刚刚王孟源提到了这个，其实我在注意这件事情，因为把你红码了之后，你就动弹不得，那这个动弹不得之后，就使得你的抗争受到一个跟抗争无关的你的健康因素的影响，因为防疫防得非常紧，但是你会觉得你莫名其妙，我怎么会红码？但你会发现跟你一起抗争的人一挂人都红码。<br/>
-<br/><h2><h2 id="俄军战术" onclick="scrollPage('toc')">俄军战术</h2></h2>
+<br/><h2><h2 id="俄军战术" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄军战术" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄军战术</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_俄军战术">
         <span class="tag with-pills" data-md5="220617[龙行天下]_俄军战术" data-tag="俄罗斯/乌克兰/军事战术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E6%9C%AF">军事战术</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战术" data-md5="220617[龙行天下]_俄军战术" onkeydown="enter(event,$(this))"></span>
@@ -326,7 +327,7 @@
 <br/><a onclick="seek(2412)">王孟源 40:12</a> <br/>战前是 10%，就是它现在的利率比战前...<br/>
 <br/><a onclick="seek(2416)">唐湘龙 40:16</a> <br/>还要低。当全世界都在升息的时候，只有它在降息。<br/>
 <br/><a onclick="seek(2423)">王孟源 40:23</a> <br/>哈哈哈，它不止降息，而且它对这个美元升值了 30%，你说这是这牛不牛？而且你去看她的谈话，其实她是说，很明显的她是在说，我事先也没有想到会赢得这么爽，哈哈哈。我事先还很担心会是一场很艰苦的金融战，没想到对方会这么虚弱。其实是我... 你如果去看我的博客，你就知道过去 3 年我一直在讲，美国的金融跟经济非常的虚弱，他们经不起这种折腾。<br/>
-<br/><h2><h2 id="期中选举后民主党的派系斗争" onclick="scrollPage('toc')">期中选举后民主党的派系斗争</h2></h2>
+<br/><h2><h2 id="期中选举后民主党的派系斗争" onclick="scrollPage('toc')"><a class="ANCHOR" href="#期中选举后民主党的派系斗争" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>期中选举后民主党的派系斗争</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_期中选举后民主党的派系斗争">
         <span class="tag with-pills" data-md5="220617[龙行天下]_期中选举后民主党的派系斗争" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="220617[龙行天下]_期中选举后民主党的派系斗争" onkeydown="enter(event,$(this))"></span>
@@ -342,7 +343,7 @@
 <br/><a onclick="seek(2691)">王孟源 44:51</a> <br/>有杂音。就是现在的问题就在于，美国这个总统制是让你要半途换马非常的困难。然后第二个阻碍是那个Harris 本身人缘也很糟糕。<br/>
 <br/><a onclick="seek(2706)">唐湘龙 45:06</a> <br/>没错。<br/>
 <br/><a onclick="seek(2707)">王孟源 45:07</a> <br/>名声也很糟糕，所以这样一来反而保住了拜登的地位。我们再看看，不过这个内部的反对声浪是相当强大，你等到期中选举如我们现在预期的一样，他们大败的话会有很热闹的那个xxxx。<br/>
-<br/><h2><h2 id="中俄合作" onclick="scrollPage('toc')">中俄合作</h2></h2>
+<br/><h2><h2 id="中俄合作" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中俄合作" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中俄合作</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_中俄合作">
         <span class="tag with-pills" data-md5="220617[龙行天下]_中俄合作" data-tag="中国/俄罗斯/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="中国/俄罗斯/外交" data-md5="220617[龙行天下]_中俄合作" onkeydown="enter(event,$(this))"></span>
@@ -355,7 +356,7 @@
 <br/>本周中国有一个智库发表了一篇文章，但是很不幸的，我没有看到他们中文的原版，我看到的是美国媒体评论的文章，所以他们已经翻成英文了。所以我可能用的那个词汇不一样，就是他们翻成英文，我再从英文翻成中文。他讲到一个三环战略，这个所谓的第一环就是东南亚跟中亚，这是第一环；第二环是其他的第三世界；然后第三环是西方。你这样的一来就是... 这我觉得很好玩。因为这你如果去看我三月初所写的那篇博文，就是刚刚开战的时候，我很快的赶快写博文以便尽快的做建议。你如果看最后的那 4 个段落，我的建议就是这样，就是中方去拉拢东盟跟中亚跟中东形成一个新的，当然还有俄国了。就是中国跟俄国合作起来，模仿当初欧洲共同体一样建立一个欧亚共同体。我相信现在习近平跟普京一定是有在谈这件事情，就是怎么样进一步做这些合作。比如说我那篇文章里面建议了很多执行的细节，比如说建立一个替代 IMF 的机构、建立一个统一的货币、建立一个类似欧洲共同体一样的欧亚共同体，还有所谓的欧洲能源共同体、建立一个能源共同体，欧亚能源共同体，建立欧亚的交通线。<br/>
 <br/>这其实已经是一带一路时代就已经尝试过，不过当时俄国并不愿意合作，所以你现在可以合作。像这些事情我相信都是习近平跟普京可以谈，因为你不但习近平有意愿，普京也有意愿，他们这一次仗一打起来就已经跟欧美彻底脱钩了，对不对？你连麦当劳跟可口可乐都已经撤走了。对，所以那你还折什么？俄方做得多么决绝，他已经立法要剥夺所有这些西方国家公司的智慧财产权。这个是已经通过了，三月中就已经通过了。然后三天前他们的 Duma 就是他们的国会，又提出了一个法案要改变他们的教育体制，就是高等教育体制，要从西方式的再改回苏联时代的。这个意思就是说我们的学生不用去留学了，所以就不需要跟他们一样，什么学士、硕士、博士，我们自己搞我们自己的苏联式的。这是真正准备破釜沉舟就是永远的割裂，老死不相往来的这个态势。他一旦决定要这样子，就等于是确定要跟东方、跟南方联手，东方的中国，南方的中东联手。<br/>
 <br/>现在我觉得中俄联手最大的问题在于印度，因为我相信从中国的观点来看，印度是所谓的老鼠屎，任何一个国际组织里面，这其实是一年多前在我博客里面也提过，结果后来已经变成大陆舆论的共识了。就是大家都知道这个印度的确是，你就不要跟他们扯，他们如果要跟美国合作，就让他们去美国合作，反正头痛的，谁跟他走的近谁就头痛。那问题是我想俄国不是因为跟印度合作愉快，而是因为他还是怕中国的体量，经济体量太大，所以他还是会想要把印度拉进来制衡。从中国来看，这不是怕被制衡的问题，而是印度真的是加入哪一个国际组织，哪个国际组织就瘫痪了，对不对？我觉得这会是他们两个人谈判的最大的一个障碍。<br/>
-<br/><h2><h2 id="美国通胀" onclick="scrollPage('toc')">美国通胀</h2></h2>
+<br/><h2><h2 id="美国通胀" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国通胀" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国通胀</h2></h2>
         <div class="LI">
         <div class="USER" id="220617[龙行天下]_美国通胀">
         <span class="tag with-pills" data-md5="220617[龙行天下]_美国通胀" data-tag="美国/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融" data-md5="220617[龙行天下]_美国通胀" onkeydown="enter(event,$(this))"></span>
@@ -377,10 +378,10 @@
 <br/><a onclick="seek(3709)">唐湘龙 01:01:49</a> <br/>没错，好。当然这些的情绪都还在变化当中。我每个月会透过电话连线，因为疫情，王孟源的工作的关系，他人在美国，所以我们透过网路、透过视讯访问王孟源。今天一开始的时候讯号有一点点不稳定，跟大家说明一下。但是我们随着每个月的这样一个访问，我们可以去 follow 一些国际的大的趋势，你可以去关注那些大的趋势，但重点不在于就是说要证明着我们的判断是不是一定准确，一定精准、如何，但是那个趋势的演进，训练我们自己去理解跟去推论当某个事态发生的时候，它背后到底代表什么含义？以及这个事态发生了之后接下去会发生什么影响？这个就是在国际时事观察时候非常重要的部分了。<br/>
 <br/><a onclick="seek(3800)">王孟源 01:03:20</a> <br/>抱歉，讲的有点超时间，有时候管不住。<br/>
 <br/><a onclick="seek(3802)">唐湘龙 01:03:22</a> <br/>哈哈哈哈，不会，我也是。好，我们下个月见，来，谢谢孟源，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -508,5 +509,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

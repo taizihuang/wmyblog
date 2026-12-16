@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('新冠死亡率')">新冠死亡率</a></div><div><a onclick="scrollPage('新冠的经济影响')">新冠的经济影响</a></div><div><a onclick="scrollPage('波音衰败之源')">波音衰败之源</a></div><div><a onclick="scrollPage('737 Max 事故原因和后续')">737 Max 事故原因和后续</a></div><div><a onclick="scrollPage('资本管理')">资本管理</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1_kzidyjSfQE2om02NSm41hE8yAkyvnrEthkX4p06TFU/edit">《波音：一个皇朝的终结》</a></h1>
-<p class="DATETIME">2020-03-13</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1_kzidyjSfQE2om02NSm41hE8yAkyvnrEthkX4p06TFU/edit">《波音：一个皇朝的终结》</a></h1>
+<p class="PAGE_META">2020-03-13</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="200313[八方论谈]_开头">
         <span class="tag with-pills" data-md5="200313[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="200313[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -246,7 +247,7 @@
 <br/>那么首先谈波音，我把我手边几个我刚从网上 Download 下来的一些有关于波音的最近的消息跟您报告一下。第一个就是，波音它要一个很大的贷款，它的英文是 13.825 个billion；第二个标题是 The cost of Boeing 的 737 Max ，对 Boeing 所造成的损失是 18.7 个billion，然后他说 and still counting 就是到目前为止，所以这将来的数字还不止这么多；第三个标题他说 Tesla 目前已经超过了波音，成为美国现在最有价值的公司；第四个标题他说《Is Boeing Done For》，说波音是不是已经完了？这个新闻标题是说在它的股价跌了 64% 之后，他问这个问题，也是波音已经完了？这也是今天的节目中我们要为您谈的讨论的一些问题。<br/>
 <br/>那么现在我们首先把我们的好朋友请入我们的画面之中。孟源，你好。<br/>
 <br/><a onclick="seek(107)">王孟源 01:47</a> <br/>很荣幸再上你的节目。<br/>
-<br/><h2><h2 id="新冠死亡率" onclick="scrollPage('toc')">新冠死亡率</h2></h2>
+<br/><h2><h2 id="新冠死亡率" onclick="scrollPage('toc')"><a class="ANCHOR" href="#新冠死亡率" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>新冠死亡率</h2></h2>
         <div class="LI">
         <div class="USER" id="200313[八方论谈]_新冠死亡率">
         <span class="tag with-pills" data-md5="200313[八方论谈]_新冠死亡率" data-tag="医学"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学" data-md5="200313[八方论谈]_新冠死亡率" onkeydown="enter(event,$(this))"></span>
@@ -280,7 +281,7 @@
 <br/><a onclick="seek(1195)">史东 19:55</a> <br/>富豪精英财阀，这又是一个制度上的可怕的不公平。<br/>
 <br/><a onclick="seek(1201)">王孟源 20:01</a> <br/>其实你看现在欧美，他们诊断出来确诊的大部分都是政商精英，Tom Hanks，对不对？为什么 Tom Hanks 一下就被确诊了？因为他有钱，他可以负担得起，所以他去……<br/>
 <br/><a onclick="seek(1216)">史东 20:16</a> <br/>OK，了解。<br/>
-<br/><h2><h2 id="新冠的经济影响" onclick="scrollPage('toc')">新冠的经济影响</h2></h2>
+<br/><h2><h2 id="新冠的经济影响" onclick="scrollPage('toc')"><a class="ANCHOR" href="#新冠的经济影响" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>新冠的经济影响</h2></h2>
         <div class="LI">
         <div class="USER" id="200313[八方论谈]_新冠的经济影响">
         <span class="tag with-pills" data-md5="200313[八方论谈]_新冠的经济影响" data-tag="医学/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="医学/经济" data-md5="200313[八方论谈]_新冠的经济影响" onkeydown="enter(event,$(this))"></span>
@@ -298,7 +299,7 @@
 <br/><a onclick="seek(1552)">王孟源 25:52</a> <br/>中小型银行会。但是因为他们是中小型银行，所以可以让他们倒。我想美国联邦政府会让他们倒，就是因为他们都有保险的，就是他们的那个零售的存款人都已经有 FDIC 的保险了，他们这个所以要倒就倒不关联邦政府的事。但是我之所以提这个是是说目前美国这个衰退的核心，在金融上面。这个基本上它的债务问题比 2008 年还要大，只是不同类的。它是加起来刚刚我提的1.8 trillion，再加上 0.3 trillion，就已经 2.1 trillion 了，对不对？ 21000 亿，这个已经比 2008 年的次贷 13000 亿还要多了，对不对？然后但是差别在于上一次这些次贷会直接打击大银行，这一次不会打击大银行，所以它的性质是比较像 2000 年的那一次， 2000 年那一次也是股市，还有那个企业借贷，为什么会这样？为什么说？我说股市跟借债会连在一起？很多大公司你当然有页岩油这样子，是借了一大堆钱，几千亿来是来挖石油井的，但是呢，一般的公司你不需要这种 capital investment，他们借了这几万亿来是干什么呢？是来 Stock Buyback，就是为什么这个美国的股票会一直往上升。其中一个原因就是那些总裁跟经理，借了一大堆钱之后，把这些钱来回购自己的股票，低利息的，他反正你这个现在的利息这么低。这也是因为那个量化宽松之后，有 4 万多5万亿的美金，反正在到处流，那你不借白不借，你说 1% 2% 年利率的利息，借了以后你就回购自己的股票，那股票每两年翻一翻，这有什么好处？董事会非常的高兴，华尔街日报把你吹捧成经营之神，然后你自己的股票期权也大赚特赚，因为你这些总裁他们年薪就是 2000 万、 3000 万，这其实是小钱，你这些期权一赚就是好几亿了，对不对？所以过去这几十年玩的这种花样，这变本加厉，所以这一次这个其实是像 2000 年那一次的衰退一样，只不过规模会比 2000 年要大上四五倍。而美国的国力跟那个经济的承受力都已经不如 20 年前了，所以这次的话%<br/>
 <br/><a onclick="seek(1722)">史东 28:42</a> <br/>而且中国也不会帮你了。<br/>
 <br/><a onclick="seek(1724)">王孟源 28:44</a> <br/>而且不像 2008 年那样子，中国会出手帮忙。所以他的这个性质是像... 论性质是像 2000 年，但是论规模是像 2008 年，可能会甚至更多更大。原本去年我还没有认为规模会这么大，但是因为新冠疫情是没办法预测的，这个新冠疫情至少让这个规模变成原先我预测的 3 倍。<br/>
-<br/><h2><h2 id="波音衰败之源" onclick="scrollPage('toc')">波音衰败之源</h2></h2>
+<br/><h2><h2 id="波音衰败之源" onclick="scrollPage('toc')"><a class="ANCHOR" href="#波音衰败之源" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>波音衰败之源</h2></h2>
         <div class="LI">
         <div class="USER" id="200313[八方论谈]_波音衰败之源">
         <span class="tag with-pills" data-md5="200313[八方论谈]_波音衰败之源" data-tag="美国/工业/管理/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/工业/管理/金融" data-md5="200313[八方论谈]_波音衰败之源" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/><a onclick="seek(2199)">王孟源 36:39</a> <br/>其实他（Calhoun ）不能够攻击他（ Muilenburg）的，因为他（Calhoun ）从 2009 年就是董事会的成员。<br/>
 <br/><a onclick="seek(2205)">史东 36:45</a> <br/>对，我也想这个问题，你是董事会的成员。<br/>
 <br/><a onclick="seek(2207)">王孟源 36:47</a> <br/>所以事实上这个访问一出来之后，两天之后他就公开道歉了，他说他不应该说那句话，所以我认为他是真心的，他真的是认为这个真的 Muilenburg 太过分了。我从去年 4 月开始写波音，然后想要揭穿他们这些文化上的……<br/>
-<br/><h2><h2 id="737 Max 事故原因和后续" onclick="scrollPage('toc')">737 Max 事故原因和后续</h2></h2>
+<br/><h2><h2 id="737 Max 事故原因和后续" onclick="scrollPage('toc')"><a class="ANCHOR" href="#737 Max 事故原因和后续" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>737 Max 事故原因和后续</h2></h2>
         <div class="LI">
         <div class="USER" id="200313[八方论谈]_737Max事故原因和后续">
         <span class="tag with-pills" data-md5="200313[八方论谈]_737Max事故原因和后续" data-tag="美国/工业/管理/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/工业/管理/政治" data-md5="200313[八方论谈]_737Max事故原因和后续" onkeydown="enter(event,$(this))"></span>
@@ -357,7 +358,7 @@
 <br/><a onclick="seek(4273)">王孟源 01:11:13</a> <br/>没有再装回。，所以我飞上去以后被风一吹，它那个蒙皮就被吹掉了。这种事情不是我的错，因为我的飞行前检查没有包括那一块蒙皮。但是你说出这种事如果是出在汽车上面，有没有危险呢？没有什么危险，就弄点噪音，你停到路边去，然后看一看就好了。但是我那个时候吓得心脏都快要跳出来了。<br/>
 <br/><a onclick="seek(4296)">史东 01:11:36</a> <br/>有关于波音这个事情，我想因为就像任何一个，我前几个节目和播谈这个国民党，我在讲，我在说，我在说国民党。老实讲我也不是国民党的党员，我对国民党老实讲是一个老的品牌，我跟他从小在一起长大的，对不对？多少有点感情。你这个品牌慢慢的没有之后，我总是觉得有点惋惜。我想波音也是同样一个状况，这么久的公司，我刚刚在节目前看了一下， 103 年了，一个公司要维持 103 年真的是不简单呐。<br/>
 <br/><a onclick="seek(4331)">王孟源 01:12:11</a> <br/>对不对？美国最后的一个机械工业的明珠就这样子被搞毁了，是他们自己搞毁的，真的不是竞争者把他们弄掉了。<br/>
-<br/><h2><h2 id="资本管理" onclick="scrollPage('toc')">资本管理</h2></h2>
+<br/><h2><h2 id="资本管理" onclick="scrollPage('toc')"><a class="ANCHOR" href="#资本管理" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>资本管理</h2></h2>
         <div class="LI">
         <div class="USER" id="200313[八方论谈]_资本管理">
         <span class="tag with-pills" data-md5="200313[八方论谈]_资本管理" data-tag="金融/管理/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="金融/管理/逻辑" data-md5="200313[八方论谈]_资本管理" onkeydown="enter(event,$(this))"></span>
@@ -390,10 +391,10 @@
 <br/><a onclick="seek(5460)">史东 01:31:00</a> <br/>对，我一直觉得对一个人，在这个世界上的一个人最好的一句赞美词，是我在一本书上以后无意间看到的，但是给我印象非常的深刻，就是这个世界因为你的存在而变得更好。<br/>
 <br/><a onclick="seek(5479)">王孟源 01:31:19</a> <br/>我想我能做的贡献里面，这是最重要的，所以我会一直往这个方向努力。<br/>
 <br/><a onclick="seek(5487)">史东 01:31:27</a> <br/>对，是的这也是我个人努力的方向，所以说这个我们有志一同，我们互相鼓励。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -521,5 +522,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

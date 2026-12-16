@@ -95,11 +95,36 @@ class TranscriptRenderTests(unittest.TestCase):
         page = (self.paths.html_dir / "200101[test].html").read_text(
             encoding="utf-8"
         )
-        self.assertIn('<h2 id="Intro" onclick="scrollPage(\'toc\')">Intro</h2>', page)
+        self.assertIn(
+            '<h2 id="Intro" onclick="scrollPage(\'toc\')">'
+            '<a class="ANCHOR" href="#Intro" '
+            'onclick="event.stopPropagation()" '
+            'aria-label="复制章节链接" title="复制章节链接">#</a>'
+            "Intro</h2>",
+            page,
+        )
         self.assertIn('<a onclick="scrollPage(\'Intro\')">Intro</a>', page)
         self.assertTrue((self.paths.html_dir / "transcript.html").exists())
+        index = BeautifulSoup(
+            (self.paths.html_dir / "transcript.html").read_text(
+                encoding="utf-8"
+            ),
+            "lxml",
+        )
+        self.assertIsNotNone(
+            index.select_one("header.PAGE_HEADER .PAGE_TITLE")
+        )
+        self.assertIsNotNone(index.select_one(".RSS_BTN"))
+        self.assertIsNotNone(index.select_one("ul.ARCHIVE_LIST"))
 
         soup = BeautifulSoup(page, "lxml")
+        self.assertIsNotNone(soup.select_one('script[src="anchor.js"]'))
+        self.assertIsNotNone(
+            soup.select_one("header.PAGE_HEADER .PAGE_TITLE")
+        )
+        self.assertIsNotNone(
+            soup.select_one("nav.SITE_NAV a[aria-current='page']")
+        )
         tags = soup.select(".tag.with-pills")
         self.assertEqual(len(tags), 1)
         container = tags[0]

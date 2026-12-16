@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('批评周小川谈稳定币的文章')">批评周小川谈稳定币的文章</a></div><div><a onclick="scrollPage('Trump发稳定币的原因')">Trump发稳定币的原因</a></div><div><a onclick="scrollPage('美国AI基建的泡沫')">美国AI基建的泡沫</a></div><div><a onclick="scrollPage('中美稀土战')">中美稀土战</a></div><div><a onclick="scrollPage('中澳、中加的贸易谈判')">中澳、中加的贸易谈判</a></div><div><a onclick="scrollPage('提问：CPI、政策选择、AGI和AI编程、汇率')">提问：CPI、政策选择、AGI和AI编程、汇率</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1ayehbKN0OpKkPMxBgM8giNHaJRy9GYJdSSSd40hterM/edit">《中美對抗失控：稀土、人民幣、穩定幣》</a></h1>
-<p class="DATETIME">2025-10-17</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1ayehbKN0OpKkPMxBgM8giNHaJRy9GYJdSSSd40hterM/edit">《中美對抗失控：稀土、人民幣、穩定幣》</a></h1>
+<p class="PAGE_META">2025-10-17</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_开头">
         <span class="tag with-pills" data-md5="251017[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="251017[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/>不只是这样，其实在地缘政治当中，中美的对抗在濒临失控的这个 chicken game 的时候，其实地缘政治不可能稳定。所以你看到许多的地缘政治当中的剧烈的晃动，不管你今天看的是日本，看的是阿根廷，看的是非洲的政变，或者是欧盟本身的体系性的这种的混乱。它基本上面的都是在中美的对抗的大格局下面的的衍生的。<br/>
 <br/>好，等这天等很久了。因为我跟孟源一个月只有一次的连线的机会，所以今天我们把把这个大的框架，以及上上个月孟源就已经做了准备，有关稳定币的问题，其实这都是中美对抗框架当中的非常关键的部分。所以今天我定的标题就是，中美对抗的失控，在（稀土）、人民币的国际化以及稳定币（这个层面）。<br/>
 <br/>接下去的时间都是王孟源。来，在我们线上透过连线，现在美东的时间相差标准时间 12 个小时，换到我们这边现在早上的九点半钟，对于王孟源来讲，是他的半夜，好像在深夜的九点半钟。来，在我们线上的王孟源，孟源欢迎。<br/>
-<br/><h2><h2 id="批评周小川谈稳定币的文章" onclick="scrollPage('toc')">批评周小川谈稳定币的文章</h2></h2>
+<br/><h2><h2 id="批评周小川谈稳定币的文章" onclick="scrollPage('toc')"><a class="ANCHOR" href="#批评周小川谈稳定币的文章" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>批评周小川谈稳定币的文章</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_批评周小川谈稳定币的文章">
         <span class="tag with-pills" data-md5="251017[龙行天下]_批评周小川谈稳定币的文章" data-tag="中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理" data-md5="251017[龙行天下]_批评周小川谈稳定币的文章" onkeydown="enter(event,$(this))"></span>
@@ -286,7 +287,7 @@
 <br/><a onclick="seek(1560)">王孟源 26:00</a>
 <br/>你说他讨论的这里面同样的是有一个错误的隐性假设，所以他连正确的建议都没有列出来让你选，这个都是很奇怪的。你如果去看中国任何一个金融专家，他所写的文章都是因为有一些莫名其妙的隐性假设，正确的选项连列出来都没有，就是一副存心是要让高层选错误的选项去当美元的狗。<br/>
 <br/>周小川谈稳定币，他谈了你新发一个数字型货币，或者尤其是稳定币这种类型的数字货币，你必须要担心的问题，有什么问题呢？比如说你监管，你的那个利润要怎么分配，你将来如果要回收要怎么样回收，这些都是技术上的细节。最大的问题是，他从头到尾都有一个隐性假设，这个隐性假设就是稳定币由私人发行。我没有说周小川是汉奸，易纲是汉奸，这个是有无可辩驳的明确证据。但是周小川他可以说，我之所以犯这个错误，只不过是先入为主。因为美国人 Trump 他谈的稳定币就是由私人发行。<br/>
-<br/><h2><h2 id="Trump发稳定币的原因" onclick="scrollPage('toc')">Trump发稳定币的原因</h2></h2>
+<br/><h2><h2 id="Trump发稳定币的原因" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump发稳定币的原因" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump发稳定币的原因</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_Trump发稳定币的原因">
         <span class="tag with-pills" data-md5="251017[龙行天下]_Trump发稳定币的原因" data-tag="美国/政治/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/政治/金融" data-md5="251017[龙行天下]_Trump发稳定币的原因" onkeydown="enter(event,$(this))"></span>
@@ -309,7 +310,7 @@
 <br/>为什么会这样子？因为他谨慎，他不想刺激通货膨胀，他也不想刺激外汇，使全世界的外汇持有者抛售美元的。我说他的储备货币的份额从 60%，15年前的 60% 降到现在 56%，他还是会紧张的。你如果降到 30%的话，这就接近腰斩，就会有十几二十万亿的美元从外国的中央银行抛回美国的本土的市场，那绝对会造成一个通货膨胀的雪崩。美国的最好的计划就是稳稳妥妥地、慢慢地、偷偷地通货膨胀，5%、6%这样子没有危机，但是通货膨胀能够把你的债务慢慢地像日本这样把它消除掉。<br/>
 <br/>作为反殖民的势力，你的义务是不是尽快地打倒美元的储备货币地位？打倒美元储备货币的地位，就是让它的份额赶快腰斩，从 50%几、60% 到 30%，这样子就会刺激一个通胀危机。我一直说 2021 年那个通胀危机的时候，易纲出手拯救了美国。然后我事后的评论就说，我预计在 2030 年之前会有下一波，而这下一波会是由他的政府的预算赤字的主宰的。当时美国的结构性赤字是 1 万亿，到去年已经成为 2 万亿，今年还是两万多亿。<br/>
 <br/>那个时候 Trump 还没有上台，你不能够算入他的这个关税会闹得有多疯。现在我们应该看出来了，他已经是比我们的预期的还要离谱。我们刚刚讲到跟米莱来做对比的时候，对不对？你来至少还知道表演归表演，现实归现实。他嘴巴上面讲的都是我要崇拜美国，我是 Trump 的忠实小弟。但是实际上跟中国做起生意来，他还是完全不排斥的，对不对？但是 Trump 就不是这样子，Trump 是真的觉得他可以靠这一套瞒天过海，把美国的泡沫越吹越大。然后就靠不上不下的通胀，把整个什么债务问题、赤字问题、泡沫问题通通解决掉。<br/>
-<br/><h2><h2 id="美国AI基建的泡沫" onclick="scrollPage('toc')">美国AI基建的泡沫</h2></h2>
+<br/><h2><h2 id="美国AI基建的泡沫" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国AI基建的泡沫" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国AI基建的泡沫</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_美国AI基建的泡沫">
         <span class="tag with-pills" data-md5="251017[龙行天下]_美国AI基建的泡沫" data-tag="应用技术/AI技术/金融/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="应用技术/AI技术/金融/经济" data-md5="251017[龙行天下]_美国AI基建的泡沫" onkeydown="enter(event,$(this))"></span>
@@ -328,7 +329,7 @@
 <br/>对，这都是寅吃卯粮。根本的问题是预算赤字太多了，美元超发太多了。美元超发不只是美联储账目上的那 6.5万亿美元，还有全世界中央银行所持有的外汇加起来 24 万亿，这些只要出了一点问题，24 万亿里面只要有 1/3 回流，美联储就收不下来。现在的这个稳定币也只是火上加油，对不对？你如果又卖了 1 万亿，到时候危机来的时候，大家是先卖美元，还是先卖稳定币，对不对？<br/>
 <br/>上个礼拜只不过是因为中美的贸易冲突升级了，然后 Trump 反射式地说我要加百分之百的关税，所有的这些虚拟的资产都是先垮的。而且最有意思的是他们还有一大堆期货。我在我的博客上讲了很多次，像这种所谓的高等金融这种衍生品，都是为了榨取，为了割韭菜而设置的东西。果然当天早上，Trump 还没有公布之前，有一个大鲸鱼忽然开了一个账户做空，然后 Trump 宣布以后，这些都都掉下去。我想你也知道这个新闻，到下午收盘的时候，他就结账了，然后就卷款跑路了。卷了多少钱呢？1 亿 9200万，一天之内。他这个叫做 Front Run，就是跑在新闻的前面了。<br/>
 <br/>我为什么非常的不鼓励大家去搞这些虚拟的金融产业呢？因为到处都有这些割韭菜的人，除了这些 Front Running，他们那些庄家也在一天到晚地割你们。所以你这个钱送进去以后，整体的几率是很大的负值。所以不要碰，除非你是你自己… 你如果不晓得… 你如果坐在那边，坐在这个赌桌上面，不晓得哪一个是凯子的话，你就是凯子。<br/>
-<br/><h2><h2 id="中美稀土战" onclick="scrollPage('toc')">中美稀土战</h2></h2>
+<br/><h2><h2 id="中美稀土战" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中美稀土战" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中美稀土战</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_中美稀土战">
         <span class="tag with-pills" data-md5="251017[龙行天下]_中美稀土战" data-tag="中国/美国/外交/工业/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/工业/经济" data-md5="251017[龙行天下]_中美稀土战" onkeydown="enter(event,$(this))"></span>
@@ -344,7 +345,7 @@
 <br/>你想想看这种精炼稀土，美国人以前也精炼过，对不对？80年前、70年前他们已经建立过一次了，现在反而是在那边一筹莫展。七八年前 PPT 现在还是 PPT，OK？真的美国的经济已经印度化了。这也是为什么我一再刚刚强调人民币不能自由兑换。你自由兑换的话就等于是开门揖盗。欧美这些金融化之后的金融财阀都引进来来搜刮你的财富。一旦发生，你本土的财阀也会跟他们合流。在日本就是这样子，30 年前就是这样子。日本现在的金融搜刮是不是只有美国人在搞？不是，日本的银行业也一起搞。<br/>
 <br/>所以，人民币不能够自由兑换，其实最大的原因是第三点，保护实业，对不对？你可以看到丧失实业能力之后，美国的这个惨象。我刚刚说，我觉得中国的决策人也没有想到美国人会烂到这个地步。你七八年了，稀土这个东西还是八字没有一撇，所以他才会不断地加码。我觉得是就在过去这一两个月，他们内部有深刻的讨论，然后说发现美国人比他们想象的还要弱。所以以往都是忍气吞声的一条小狗，忽然转过头来变成大野狼，回头咬了一口，所以美国人才一下子受不了。<br/>
 <br/>我认为中方的决策，他们的惯例都是非常谨慎的。他们如果有失误的话，都是失之于过于的胆怯，你不够决断。如果他们做出了这个决断，要跟美国硬杠，就代表他有必胜的决心。你要知道连普京这样的强人，他都不敢跟 Trump 硬干，对不对？现在全世界 Putin 现在只敢跟欧盟对着干，对不对？他还是尽可能的满足 Trump 的好胜心跟虚荣心。但是中方现在是完全不理他。所以我们现在有很热闹的戏可以看。因为这是美国成为世界霸主以来，第一次在霸凌其他国家的时候遭遇到这么强的反噬，而且他没有什么好的办法来应对，所以这一件事情怎么收场？非常有趣。<br/>
-<br/><h2><h2 id="中澳、中加的贸易谈判" onclick="scrollPage('toc')">中澳、中加的贸易谈判</h2></h2>
+<br/><h2><h2 id="中澳、中加的贸易谈判" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中澳、中加的贸易谈判" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中澳、中加的贸易谈判</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_中澳、中加的贸易谈判">
         <span class="tag with-pills" data-md5="251017[龙行天下]_中澳、中加的贸易谈判" data-tag="中国/其他地区/澳大利亚/加拿大/经济/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A">澳大利亚</a><a class="tag-pill" href="../search/?include=%E5%8A%A0%E6%8B%BF%E5%A4%A7">加拿大</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="中国/其他地区/澳大利亚/加拿大/经济/外交" data-md5="251017[龙行天下]_中澳、中加的贸易谈判" onkeydown="enter(event,$(this))"></span>
@@ -370,7 +371,7 @@
 <br/>第二个就是美国，过去他喜欢用结盟的方式拉帮结派。可是因为川普上来了之后，他的盟友的体系正在快速的削弱甚至瓦解当中。盟友对于美国的不信任已经已经是板上钉钉的事情。而美国最核心的朋友圈，这昂萨的体系里面，这几个国家在过去很少被一个细部的讨论。<br/>
 <br/>其实昂萨体系是一个非常不均衡的体系。除了美国拥有强大的金融跟跟它的跟它的一部分的制造业实力之外，英国是它的最主要的筹码。可是如果像澳洲，像是加拿大，像是纽西兰，基本上面是非常的农工的产业体系体体系的这些的体系基本上都没有独立存活的的能力。谁的经济力量强大，谁对他的需求多，他就必须要在经济上面依附在能够让他产生需要经济体。过去他们跟美国结合，是因为他们所生产的农工矿的原料基本上供应美国的需要，所以不发生问题。可是当今天美国本身跟它是一个竞争关系的时候，澳洲、加拿大跟纽西兰，他在政治的选择上面，在因为他的经济选择只有一个，这就是中国的市场。所以政治的选择势必是要改变，这个对于国际体系的影响是很大的。<br/>
 <br/>第一个是非常感谢孟源的准备。尤其孟源刚刚讲的第一段，再讲我稳定币，讲到人民币的体系未来如何？作为一个强大的支付货币，但是不能够满足自由兑换的要求，以保护了自己的实业体系。这件事情这个基本的论述，我建议大家再仔细地看一下来。<br/>
-<br/><h2><h2 id="提问：CPI、政策选择、AGI和AI编程、汇率" onclick="scrollPage('toc')">提问：CPI、政策选择、AGI和AI编程、汇率</h2></h2>
+<br/><h2><h2 id="提问：CPI、政策选择、AGI和AI编程、汇率" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：CPI、政策选择、AGI和AI编程、汇率" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：CPI、政策选择、AGI和AI编程、汇率</h2></h2>
         <div class="LI">
         <div class="USER" id="251017[龙行天下]_提问：CPI、政策选择、AGI和AI编程、汇率">
         <span class="tag with-pills" data-md5="251017[龙行天下]_提问：CPI、政策选择、AGI和AI编程、汇率" data-tag="经济/应用技术/AI技术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a></span><input type="search" class="tag-edit-input" value="经济/应用技术/AI技术" data-md5="251017[龙行天下]_提问：CPI、政策选择、AGI和AI编程、汇率" onkeydown="enter(event,$(this))"></span>
@@ -452,10 +453,10 @@
 <br/><a onclick="seek(5243)">王孟源 01:27:23</a>
 <br/>谢谢大家。<br/>
 <br/><a onclick="seek(5245)">唐湘龙 01:27:25</a>
-<br/>跟孟源他说晚安，下个月见。也感谢所有的观众朋友收看今天的龙行天下，周末快乐，拜拜。<br/></div>
+<br/>跟孟源他说晚安，下个月见。也感谢所有的观众朋友收看今天的龙行天下，周末快乐，拜拜。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -583,5 +584,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

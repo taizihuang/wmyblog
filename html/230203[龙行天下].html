@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战争现状')">俄乌战争现状</a></div><div><a onclick="scrollPage('美国大选')">美国大选</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1WKVwiTcBAwDzC5EhJc1Wh2sE9myuPkMiKvRkU9jLr58/edit">《俄乌战争会扩大吗？》</a></h1>
-<p class="DATETIME">2023-02-03</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1WKVwiTcBAwDzC5EhJc1Wh2sE9myuPkMiKvRkU9jLr58/edit">《俄乌战争会扩大吗？》</a></h1>
+<p class="PAGE_META">2023-02-03</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="230203[龙行天下]_开头">
         <span class="tag with-pills" data-md5="230203[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="230203[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -246,7 +247,7 @@
 <br/><a onclick="seek(121)">王孟源 02:01</a> <br/>大家好，新年快乐。我在这里是没有过年。<br/>
 <br/><a onclick="seek(125)">唐湘龙 02:05</a> <br/>对对对对，就是我感觉上面就是跟你讲新年快乐呢，其实也很别扭。好，所以你在过年你也不会说想要出去玩一玩，不会。<br/>
 <br/><a onclick="seek(134)">王孟源 02:14</a> <br/>就是送几个……我连圣诞卡都懒得寄，我都是直接 email 给亲朋好友说，哈哈哈，新年快乐。<br/>
-<br/><h2><h2 id="俄乌战争现状" onclick="scrollPage('toc')">俄乌战争现状</h2></h2>
+<br/><h2><h2 id="俄乌战争现状" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战争现状" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战争现状</h2></h2>
         <div class="LI">
         <div class="USER" id="230203[龙行天下]_俄乌战争现状">
         <span class="tag with-pills" data-md5="230203[龙行天下]_俄乌战争现状" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="230203[龙行天下]_俄乌战争现状" onkeydown="enter(event,$(this))"></span>
@@ -328,7 +329,7 @@
 <br/><a onclick="seek(3326)">王孟源 55:26</a> <br/>对对对，台海战役会不会发生？其实这个俄乌战争已经把它尖锐化了，一方面是把它从 2022 年、 2023 年推迟到 2024 年，到 2025 年是有……就是原本发生在 2023 年、 2024 年、 2025 年、 2026 年的几率都差不多，现在在短期内发生的几率已经掉到很低，然后在 2025 年前后发生的几率提高了。为什么会提高？这个要看民主党在下次大选有没有胜选，因为民主党如果胜选的话，现在 Neocon 的大本营是民主党，就是拜登本身是一个 Neocon 的政权。如果我说民主党胜选，我没有说拜登胜选，因为现在看来拜登，我其实已经讲了 2 年了，拜登很可能会被替换掉。<br/>
 <br/><a onclick="seek(3394)">唐湘龙 56:34</a> <br/>你现在仍然这样子觉得吗？他很可能 3 月份就会宣布竞选连任了。你认为一个现任总统来讲，他如果宣布他要竞选连任，在民主党里面有人挡得住吗？<br/>
 <br/><a onclick="seek(3406)">王孟源 56:46</a> <br/>有，其实你现在去看的话，第一个先替换掉的应该是副总统。因为这个贺锦丽这位小姐很不得人缘，而且大家知道她太笨了。他们当然也希望有一个傀儡，但是这个傀儡也不能够笨到那个地步了。所以那个如果要换 Biden 的话，必须要先换贺锦丽。嗯所以大家等着看好了。如果换了拜登的话，他反正有一个备用的人选。已经备用待机很久了，就是 Pete Buttigieg。我在我的博客上面还写了，还专门为他写了一篇文章。大概两年前还专门写了一篇文章，有空的话大家可以去看看，为什么他会是下一个民主党的明星。就是台湾如果不想要在未来三四年发生被 Neocon 当作棋子而牺牲，然后引发台海战争的话，唯一的希望就是Trump当选总统。<br/>
-<br/><h2><h2 id="美国大选" onclick="scrollPage('toc')">美国大选</h2></h2>
+<br/><h2><h2 id="美国大选" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大选" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大选</h2></h2>
         <div class="LI">
         <div class="USER" id="230203[龙行天下]_美国大选">
         <span class="tag with-pills" data-md5="230203[龙行天下]_美国大选" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="230203[龙行天下]_美国大选" onkeydown="enter(event,$(this))"></span>
@@ -355,10 +356,10 @@
 <br/>… 顺便上次王博士提到的那本书，我在亚马逊上面直接搜索书名还是搜不到，最后搜到作者真名后，在其他的著作里面翻了三四页才找到的。应该不是巧合。你看王孟源推荐的书，因为这个议题已经好几个人反映过了，王孟源讲了他们去找不到，给他拼命找，所以他们对王孟源是很服气的。好了，今天过完年之后，在元宵节之前， 2 月份第一次王孟源的上线，第一个感谢王孟源，再跟你说新年快乐，这个月还有一回，到了月底的时候我们还会再请孟源上线。感谢孟源。<br/>
 <br/><a onclick="seek(4526)">王孟源 01:15:26</a> <br/>大家节日快乐。<br/>
 <br/><a onclick="seek(4528)">唐湘龙 01:15:28</a> <br/>好，同样也感谢我们所有的观众朋友，听众朋友，经过一个月之后再听到王孟源的声音，是不是有振聋起聩的感觉？好，感谢收看今天的龙行天下，谢谢孟源，谢谢了所有的观众，下个礼拜见，拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -486,5 +487,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

@@ -181,11 +181,15 @@ class TranscriptRenderer:
             tag_token = f"{tag_prefix}{index}@@"
             heading.string = chapter_token
             heading.insert_after(tag_token)
+            heading_title_attr = _html.escape(heading_title, quote=True)
 
             # The original page wrapped the heading in an extra <h2>; keep the
             # generated markup stable for the existing CSS and anchors.
             replacements[chapter_token] = (
-                f'<h2 id="{heading_title}" onclick="scrollPage(\'toc\')">'
+                f'<h2 id="{heading_title_attr}" onclick="scrollPage(\'toc\')">'
+                f'<a class="ANCHOR" href="#{heading_title_attr}" '
+                'onclick="event.stopPropagation()" '
+                'aria-label="复制章节链接" title="复制章节链接">#</a>'
                 f"{heading_title}</h2>"
             )
             replacements[tag_token] = f"""

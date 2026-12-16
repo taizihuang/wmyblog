@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('逻辑辩证是求真的重要方法')">逻辑辩证是求真的重要方法</a></div><div><a onclick="scrollPage('逻辑辩证同样适用于社科研究')">逻辑辩证同样适用于社科研究</a></div><div><a onclick="scrollPage('东西方的理性人本主义')">东西方的理性人本主义</a></div><div><a onclick="scrollPage('昂撒的民选制不是普世价值，是英美霸权确定后的结果')">昂撒的民选制不是普世价值，是英美霸权确定后的结果</a></div><div><a onclick="scrollPage('现代白左文化起源于北欧')">现代白左文化起源于北欧</a></div><div><a onclick="scrollPage('民选制度图利财阀')">民选制度图利财阀</a></div><div><a onclick="scrollPage('民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例')">民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例</a></div><div><a onclick="scrollPage('观察者网是交流窗口：了解内政、发表观点、影响舆论')">观察者网是交流窗口：了解内政、发表观点、影响舆论</a></div><div><a onclick="scrollPage('从情、理、法看舆论、政治和教育风气')">从情、理、法看舆论、政治和教育风气</a></div><div><a onclick="scrollPage('俄乌冲突的新发展')">俄乌冲突的新发展</a></div><div><a onclick="scrollPage('美国CPI被严重低估')">美国CPI被严重低估</a></div><div><a onclick="scrollPage('升学指标腐化美国高校生源质量')">升学指标腐化美国高校生源质量</a></div><div><a onclick="scrollPage('美国CPI被严重低估（续）')">美国CPI被严重低估（续）</a></div><div><a onclick="scrollPage('立陶宛对俄禁运是Neocon的反扑')">立陶宛对俄禁运是Neocon的反扑</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1HWscAznOKt2MoF8M1wb2gomaF4j_9zLbijmyVAhbhYQ/edit">《对谈王孟源》</a></h1>
-<p class="DATETIME">2022-06-21</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1HWscAznOKt2MoF8M1wb2gomaF4j_9zLbijmyVAhbhYQ/edit">《对谈王孟源》</a></h1>
+<p class="PAGE_META">2022-06-21</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: Fanboy<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: Fanboy<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_开头">
         <span class="tag with-pills" data-md5="220621[八方论谈]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220621[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/>各位朋友你好，我是史东。在今天节目中为您请到的是王孟源。每次王孟源其实上节目呢，都有很多很多非常重要的事情要跟我们谈。我想今天一定也不会例外。讲到这儿，就先和孟源打一声招呼。孟源，谢谢，欢迎。<br/>
 <br/><a onclick="seek(32)">王孟源 00:32</a> <br/>大家好，很荣幸啊。<br/>
 <br/><a onclick="seek(35)">史东 00:35</a> <br/>我们今天要谈些什么？<br/>
-<br/><h2><h2 id="逻辑辩证是求真的重要方法" onclick="scrollPage('toc')">逻辑辩证是求真的重要方法</h2></h2>
+<br/><h2><h2 id="逻辑辩证是求真的重要方法" onclick="scrollPage('toc')"><a class="ANCHOR" href="#逻辑辩证是求真的重要方法" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>逻辑辩证是求真的重要方法</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_逻辑辩证是求真的重要方法">
         <span class="tag with-pills" data-md5="220621[八方论谈]_逻辑辩证是求真的重要方法" data-tag="分析方法/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95">分析方法</a></span><input type="search" class="tag-edit-input" value="分析方法/" data-md5="220621[八方论谈]_逻辑辩证是求真的重要方法" onkeydown="enter(event,$(this))"></span>
@@ -261,7 +262,7 @@
 <br/>事实上没有其他的手段可以追求真相。有些人认为，这种理性逻辑只能够用来研究科学，也就是自然科学。当你谈到一些非理性的对象，比如说人本身就是非理性的，他们就会说“这个你不能够用理性来衡量”。这其实是错误的。从观察到接收、分析（事实）其实是一种信号（处理），你观察的对象如果是非理性的话，它其实是会制造一些噪音，也就是不确定性。你要解除这个不确定性，就是要提高信噪比。你要从这些不确定性里面抓出其中的主轴，你的理性分析反而更为重要。就是如果你的麦克风去接（听）一个人的、录一个声音的时候，如果那个声音有很大的噪音的时候，你不能说那我这个麦克风就用最烂的。其实你这时候反而需要最好的麦克风，这样子才有可能设法事后尽可能地隔离噪音。<br/>
 <br/>我这里想用一个比喻啊，就是... 但我真的没有想要侮辱人，所以先跟大家解释一下。就是你用科学方法，用逻辑辩证去研究自然现象的时候，像是一个人、一个医生去看一个病人，你们两个完全可以对话。但是你用科学方法去研究社会现象或者人性的时候，这就有点像一个兽医要去治一匹马或者是一头牛。这个时候，你的过程就没有那么精确、那么便利，因为你至少没有办法问他，你哪里痛，你这个感觉是怎么样子，所以这之间就会有一些噪音，有一些隔阂。但是这并不代表你可以放弃理性，反过来说：要医马的话，那个兽医本身也必须是一匹马；或者你要医牛的话，就必须要是一头牛。那个是不对的，完全是错误的。<br/>
 <br/>所以，我想跟大家讲一下。但是这并不代表不是理工科出身、没有逻辑辩证经验和习惯的人他作为一个人的价值有任何的损失。个人的价值不在于理性... 人类整体的价值在于理性，国家整体治理的价值在于理性，但是个人不一样。一个世界头号的舞蹈家，他可能是全人类的珍宝，但是他完全不需要知道逻辑辩证。<br/>
-<br/><h2><h2 id="逻辑辩证同样适用于社科研究" onclick="scrollPage('toc')">逻辑辩证同样适用于社科研究</h2></h2>
+<br/><h2><h2 id="逻辑辩证同样适用于社科研究" onclick="scrollPage('toc')"><a class="ANCHOR" href="#逻辑辩证同样适用于社科研究" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>逻辑辩证同样适用于社科研究</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_逻辑辩证同样适用于社科研究">
         <span class="tag with-pills" data-md5="220621[八方论谈]_逻辑辩证同样适用于社科研究" data-tag="分析方法/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95">分析方法</a></span><input type="search" class="tag-edit-input" value="分析方法/" data-md5="220621[八方论谈]_逻辑辩证同样适用于社科研究" onkeydown="enter(event,$(this))"></span>
@@ -273,7 +274,7 @@
 <br/>这个说法是对也不对。就是你要是当地的、地方性的政治社会议题是什么的性质，如果是有关哪一个人、哪一个机构内部运作的详细情况的事情，我当然不会有那个消息。不过事实上你如果去看我的博客，就会知道我一向遇到这种问题，我就说我不是适合评论的人。另外还有一些专业是我没有专业能力或者兴趣，或历史研究过的。比如说税制，或者中国的农业政策这种事情，只要有读者在我的博客发问，我马上就说超出我的能力，无可奉告。所以这个点我是承认是有道理的，但是我在博客上已经很小心的避免了。<br/>
 <br/>但是还有一些议题，尤其是例如国际战略的议题，这个是不需要知道内部组织的细节也可以找出最优解的。我很喜欢用的一个例子是，假设我是一个外星人，我一辈子都在太空真空无重力状态生活长大，然后相对的你是在地球出生长大，你一辈子都在重力场里面，但是我很可能我对爱因斯坦的重力方程式很熟，你一辈子每一秒都生活在重力场，你能写得出爱因斯坦的重力方程式吗？不见得，对不对？所以你要看这个问题是什么样。<br/>
 <br/>这些是我想补充一下上一次所谈有关科学方法跟逻辑辩证的应用，在应用的时候该注意的一些基本原则。<br/>
-<br/><h2><h2 id="东西方的理性人本主义" onclick="scrollPage('toc')">东西方的理性人本主义</h2></h2>
+<br/><h2><h2 id="东西方的理性人本主义" onclick="scrollPage('toc')"><a class="ANCHOR" href="#东西方的理性人本主义" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>东西方的理性人本主义</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_东西方的理性人本主义">
         <span class="tag with-pills" data-md5="220621[八方论谈]_东西方的理性人本主义" data-tag="中国/欧洲/政治/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/欧洲/政治/逻辑" data-md5="220621[八方论谈]_东西方的理性人本主义" onkeydown="enter(event,$(this))"></span>
@@ -285,7 +286,7 @@
 <br/>这个理性的人本主义如果用在 21 世纪会产生什么样的版本呢？很明显的就是社会主义。我们现在说的所谓的社会主义，就是理性的人本主义应用在 21 世纪的工业社会里面。换句话说，我认为如果孔子复生的话，他现在也会是一个社会主义者，而且是一个有着强大政府监管的社会主义，也就是类似现在中国有的体制。中国这个体制不足以自行；他这个内部的好坏、文化、风气、纪律，那都是另外一回事。我们并不是说你有了理性的人本主义，就一切解决了。但是我们必须要了解，事实上当前中国的这个体制跟儒家的理念是大致符合的，就是依托社会跟政府组织发挥效率，然后再加上公共道德来为全民谋求公益的最大化。这个过程中尊重专业、尊重理性、尊重事实，尊重科学。现在中国最大的问题可能是那个道德层面。<br/>
 <br/>我想说的是，西方有没有理性的人本主义呢？也有。因为人本主义是一个非常合理、非常自然的公理，一个非常自然的价值观，所以古希腊... 如果去看他们的哲学思想，也是理性的人本主义。但是正如儒家跟墨家有不同的着重，他们也有他们自己的偏重。他们其实更接近儒家，这个就是苏格拉底跟柏拉图的的说法。<br/>
 <br/>但是我要强调的是，苏格拉底一辈子最鄙视的就是民选制，他最后是被雅典的全民公投判处死刑。因为他因言获罪。我们说希腊、罗马的文化，我们要先想清楚，它的精华到底是苏格拉底的理性人本主义，还是公民普选制呢？很明显的，苏格拉底认为它是糟粕，普选制是个糟粕。而且我想任何理性的评估也会发现它是糟粕。因为他们一旦遇到挑战，几十年内他们的霸权就消亡了。<br/>
-<br/><h2><h2 id="昂撒的民选制不是普世价值，是英美霸权确定后的结果" onclick="scrollPage('toc')">昂撒的民选制不是普世价值，是英美霸权确定后的结果</h2></h2>
+<br/><h2><h2 id="昂撒的民选制不是普世价值，是英美霸权确定后的结果" onclick="scrollPage('toc')"><a class="ANCHOR" href="#昂撒的民选制不是普世价值，是英美霸权确定后的结果" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>昂撒的民选制不是普世价值，是英美霸权确定后的结果</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_昂撒的民选制不是普世价值，是英美霸权确定后的结果">
         <span class="tag with-pills" data-md5="220621[八方论谈]_昂撒的民选制不是普世价值，是英美霸权确定后的结果" data-tag="美国/政治/逻辑/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="美国/政治/逻辑/历史" data-md5="220621[八方论谈]_昂撒的民选制不是普世价值，是英美霸权确定后的结果" onkeydown="enter(event,$(this))"></span>
@@ -299,7 +300,7 @@
 <br/>然后你现在反过来看，为什么大家都相信民主？因为十九世纪的霸主英国跟二十世纪的霸主美国都在推销，但是他们称霸并不是民选制的结果；而是民选制反而是他们称霸的结果。事实上他的这个民选制是拿着希腊的前例，而且是希腊核心哲学认为是糟粕的一个前例，用来掩盖修饰他们极度的阶级不平等。<br/>
 <br/>所以我觉得我们读历史必须要用逻辑辩证仔细地去检验一个细节，仔细地去考虑因果关系。如果比如说时间有先后的话，后发生的事情就不可能是先发生的事情的。这样就可以得到正确的结论，而不会被简单的印象影响。<br/>
 <br/>这些简单的错误印象就是比如说像日本在明治维新现代化的时候，他们以为什么都照抄就可以了，对不对？日本人照抄的那个的程度，在 1950 年的时候，他们从美国进口了几套发电机，二十年之后需要维修的时候，请美国原厂的工程师去看这个发电机有什么问题。他们发现日本人自己仿造了几台，发现这些仿造的上面都有一些额外的钻孔。那个工程师就说，哎，奇怪，我们的图纸上没有这个这些孔。这个日本人就说，我们是照着你的那个原件仿制的，怎么可能有错呢？那个工程师就去原件看了一下，然后看到那个钻孔的附近有一些螺丝拴紧的痕迹。哦，他说这是当初用轮船运过来的时候，为了要在固定在轮船上，所以特别开的孔，结果你们也是照样钻了。我觉得这个民选制，就是我们当初引入西方启蒙时代的理性的人本主义的时候，顺便引进过来的钻孔。<br/>
-<br/><h2><h2 id="现代白左文化起源于北欧" onclick="scrollPage('toc')">现代白左文化起源于北欧</h2></h2>
+<br/><h2><h2 id="现代白左文化起源于北欧" onclick="scrollPage('toc')"><a class="ANCHOR" href="#现代白左文化起源于北欧" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>现代白左文化起源于北欧</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_现代白左文化起源于北欧">
         <span class="tag with-pills" data-md5="220621[八方论谈]_现代白左文化起源于北欧" data-tag="美国/政治/宣传/文化/其他地区/瑞典"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E6%96%87%E5%8C%96">文化</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E7%91%9E%E5%85%B8">瑞典</a></span><input type="search" class="tag-edit-input" value="美国/政治/宣传/文化/其他地区/瑞典" data-md5="220621[八方论谈]_现代白左文化起源于北欧" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/><a onclick="seek(1931)">王孟源 32:11</a> <br/>你说的是 Juneteenth。<br/>
 <br/><a onclick="seek(1932)">史东 32:12</a> <br/>是的，对，然后我听着我很吃惊，然后我去看了一下，大部分的美国州并没有 adopt 这个Juneteenth。<br/>
 <br/><a onclick="seek(1946)">王孟源 32:26</a> <br/>他们越是这种强推，反动越厉害。就像五十年前硬是把堕胎合法化，你这种事情应该有了全民共识以后，通过国会立法来做。结果呢，你是用走后门把他强推过去。强推过去以后呢，反而凝集反对力量成为永久的窗口。这个是富豪、巨富需要障眼法，所以才有意制造出来的。一样的，其他的白左的议题，所以你看我们到现在还在承受这个后果。就是拜登一旦通胀起来，然后搞得民不聊生，马上就是想办法把这个堕胎的事情又变成一个议题。他那个大法院还没有宣布，他们就想办法泄露，这泄露的是谁呀？一定是民主党的，就是为了要动员民主党。你这一方面共和党可以用来动员他们的群众，民主党也可以用来动员他们的群众。所以，两个党内的权贵、政要都不想要解决这个问题。问题很简单嘛，你就达成共识以后，在国会里面用民主的方法解决了，他不要<br/>
-<br/><h2><h2 id="民选制度图利财阀" onclick="scrollPage('toc')">民选制度图利财阀</h2></h2>
+<br/><h2><h2 id="民选制度图利财阀" onclick="scrollPage('toc')"><a class="ANCHOR" href="#民选制度图利财阀" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>民选制度图利财阀</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_民选制度图利财阀">
         <span class="tag with-pills" data-md5="220621[八方论谈]_民选制度图利财阀" data-tag="政治/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="政治/逻辑" data-md5="220621[八方论谈]_民选制度图利财阀" onkeydown="enter(event,$(this))"></span>
@@ -334,7 +335,7 @@
 <br/><a onclick="seek(2272)">王孟源 37:52</a>
 <br/>Biden 比 Trump 优秀，他也只是两个人之中比较优秀的那个，不是 3 亿多人里面最优秀的那个，对不对？所以我们实际观察到的事实，你如果用严谨的逻辑去推论的话，得到的结论就跟昂撒宣传媒体、思想界想要给你的印象南辕北辙。他们为什么要给你这个印象？为什么花了 200、300 年，多少人花了一辈子整个学术生涯，建立在演绎这些说法上面？因为他有实用，为了他的国家跟制度涂脂抹粉，所以自然就会有财阀去资助他们。<br/>
 <br/><a onclick="seek(2314)">史东 38:34</a> <br/>对，有钱能使鬼推磨啊。这种事情，历史上事情也多了。只是站在我个人的，可能是因为职业上的这种敏感度啊。我一直对于这种西方啊，你说昂撒所使用的这种手段而使他们达到今天的这种地位啊。我觉得需要有很好很好的研究才行，这些手段到底是什么手段，他后面的理论基础，就你刚刚讲到就是创造一些理论基础来justify他们的行为，他们的行动。这整个这个历程我觉得是一个很好的一个观察跟学习的一个案例。<br/>
-<br/><h2><h2 id="民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例" onclick="scrollPage('toc')">民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例</h2></h2>
+<br/><h2><h2 id="民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例" onclick="scrollPage('toc')"><a class="ANCHOR" href="#民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例">
         <span class="tag with-pills" data-md5="220621[八方论谈]_民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例" data-tag="宣传/逻辑/中国/政治/美国/军事战略/中国台湾"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a></span><input type="search" class="tag-edit-input" value="宣传/逻辑/中国/政治/美国/军事战略/中国台湾" data-md5="220621[八方论谈]_民众的愚蠢是普遍现象，以八九学运、海湾战争、李登辉上台为例" onkeydown="enter(event,$(this))"></span>
@@ -371,7 +372,7 @@
 <br/><a onclick="seek(3217)">史东 53:37</a> <br/>他人在东岸还是西岸？<br/>
 <br/><a onclick="seek(3221)">王孟源 53:41</a> <br/>好像在西岸吧，我不晓得我只知道他还在美国，还在当大律师。<br/>
 <br/>… 片花略<br/>
-<br/><h2><h2 id="观察者网是交流窗口：了解内政、发表观点、影响舆论" onclick="scrollPage('toc')">观察者网是交流窗口：了解内政、发表观点、影响舆论</h2></h2>
+<br/><h2><h2 id="观察者网是交流窗口：了解内政、发表观点、影响舆论" onclick="scrollPage('toc')"><a class="ANCHOR" href="#观察者网是交流窗口：了解内政、发表观点、影响舆论" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>观察者网是交流窗口：了解内政、发表观点、影响舆论</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_观察者网是交流窗口：了解内政、发表观点、影响舆论">
         <span class="tag with-pills" data-md5="220621[八方论谈]_观察者网是交流窗口：了解内政、发表观点、影响舆论" data-tag="中国/宣传/博客建设"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E5%8D%9A%E5%AE%A2%E5%BB%BA%E8%AE%BE">博客建设</a></span><input type="search" class="tag-edit-input" value="中国/宣传/博客建设" data-md5="220621[八方论谈]_观察者网是交流窗口：了解内政、发表观点、影响舆论" onkeydown="enter(event,$(this))"></span>
@@ -406,7 +407,7 @@
 <br/><a onclick="seek(4376)">史东 01:12:56</a> <br/>就是现在离开的那个编辑？<br/>
 <br/><a onclick="seek(4377)">王孟源 01:12:57</a> <br/>离开的那位编辑。对，他因为他是我博客读者，所以他对我很信任嘛。他如果有什么题目的话跟我邀稿。不过大部分时间是我心情好了写了一篇文章，然后我觉得应该对大陆的知识分子推广的时候，我就会跟他联络说你看你能不能用。大部分时间他会想办法用。但是有的时候总编辑不管。就是我……我一直感觉那个总编辑不太喜欢我，大概因为就是我不是体制内的，OK？所以我不需要讲中国这个人情；我讲人情我也不可能升官，对不对？那我的影响力就是说实话，所以我如果为了人情而不说实话的话，这完全没有正面（作用）。<br/>
 <br/><a onclick="seek(4434)">史东 01:13:54</a> <br/>那你就不值钱了嘛。<br/>
-<br/><h2><h2 id="从情、理、法看舆论、政治和教育风气" onclick="scrollPage('toc')">从情、理、法看舆论、政治和教育风气</h2></h2>
+<br/><h2><h2 id="从情、理、法看舆论、政治和教育风气" onclick="scrollPage('toc')"><a class="ANCHOR" href="#从情、理、法看舆论、政治和教育风气" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>从情、理、法看舆论、政治和教育风气</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_从情、理、法看舆论、政治和教育风气">
         <span class="tag with-pills" data-md5="220621[八方论谈]_从情、理、法看舆论、政治和教育风气" data-tag="宣传/政治/教育/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="宣传/政治/教育/逻辑" data-md5="220621[八方论谈]_从情、理、法看舆论、政治和教育风气" onkeydown="enter(event,$(this))"></span>
@@ -448,7 +449,7 @@
 <br/><a onclick="seek(5457)">史东 01:30:57</a> <br/>我对这个毒教材的事情，我一方面同意你的观察，就是有很多人基本上就是崇拜西方的价值观念们的影响力来影响中国的教材。我们在台湾看到，我们在香港看到；我们现在中国看到这个现象，所以我不得不讲这是一个 organized action； 而不是一个，而不只是一个国内一部分的人，他们对西方的价值观念的憧憬，而做出来的事情，你有什么感觉？<br/>
 <br/><a onclick="seek(5515)">王孟源 01:31:55</a> <br/>我认为这是在恶劣程度跟潜在影响，都是我们刚刚讨论的三个事件中最深远最严重的一个；偏偏也是最可能不会有真正改革的一个。所以非常的不幸，那我在一年前我就说过我会尽全力来推动中国在学术跟教育上的改革。我在我博客上曾经很不客气的说，国务院有两个大毒瘤一个是科技部，他的学术管理很糟糕；另外一个是教育部，他的学校教育管理很糟糕。怎么说呢？你只能希望如果社会有了这个共识，或许能够传达到。您如果这边听众有体制内的亲戚朋友的话，请你推荐他们来我的博客看看、来学、来了解为什么我会把科技部跟教育部称为两大毒瘤。这绝对是情商为零的说法，但是我觉得在当前的社会局势之下是有必要的。高层了，对不对？<br/>
 <br/><a onclick="seek(5596)">史东 01:33:16</a> <br/>对，必须要面对事实。这是一个开始。<br/>
-<br/><h2><h2 id="俄乌冲突的新发展" onclick="scrollPage('toc')">俄乌冲突的新发展</h2></h2>
+<br/><h2><h2 id="俄乌冲突的新发展" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌冲突的新发展" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌冲突的新发展</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_俄乌冲突的新发展">
         <span class="tag with-pills" data-md5="220621[八方论谈]_俄乌冲突的新发展" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220621[八方论谈]_俄乌冲突的新发展" onkeydown="enter(event,$(this))"></span>
@@ -491,7 +492,7 @@
 <br/><a onclick="seek(7090)">史东 01:58:10</a> <br/>从原来的 20% 到现在的 62%<br/>
 <br/><a onclick="seek(7093)">王孟源 01:58:13</a> <br/>一夜之间。我说过了，你有没有注意到你的柴油的价格涨了百分之百，半年之内涨了百分之百，原油价格可只是涨了 50%，最后一个去抢那个低价的资本市场，就是那个对方的企业支持不下去了需要破产注资的时候，这下没得抢俄国的，但是有更好更多的，就是德国跟欧盟其他国家的企业。他们眼看着欧盟的的那个经济要垮了嘛，首当其冲的就是，其实欧盟的实力在于什么？他的这个向心力的来源是什么？向心力是拿着德国的钱去补助周边的那些小国，这样周边的小国才会想着急着进来，但是问题是德国付了钱没有掌握到对欧盟的控制，原本 Merkel 在的时候她还可以管得住 von der leyen，但 Merkel 一下台 von der leyen 就自由了，就成为美国人... 完全是美国人的走狗。所以德国出钱让美国人去把欧盟跟俄国里面打垮一个或者两个都打垮，然后可以渔翁得利。这就是 Neocon 的如意算盘。我说这个渔翁得利不是，我说美国其实指的不是美国这个国家。因为你看美国付出了什么样的代价？他这个军费是美国国库付的、美元的地位因为扣押外汇额而一落千丈。这所谓占便宜的这个美国是美国的权贵阶级，也就是 Neocon 幕后的老板。所以你不管怎么弄都是他们赢，唯一能够停止这种吸血的就是打倒昂萨霸权。现在因为俄国这样成功了然后旁边还站着一个中国，中国可以提供技术跟资金跟基建，刚好跟俄国互补起来就成了整个第三世界的一个替代选择。你不再需要美国跟欧洲来提供这些服务，所以我们会现在看到全世界揭竿而起的现象是很合理的。<br/>
 <br/>但是我其实已经开始担心就是我们其实正在面临一个全球战略结构的转型期。这个转型的程度是二战以来仅见。但是你看二战后的时候，重建新的国际组织跟结构的时候，话语权在谁的手里？在战胜国的手里。所以我从一开始就说中国必须要积极参与主动出击。我一直说这是确保胜利的必要手段。但是你就算胜利已经确保了，你不需要中国出手也会胜利的话，是不是中国就应该袖手旁观呢？到时候建立新的国际结构的时候，你的话语权是不是会要看你贡献多少，你在做国际结构设计的选择的时候，中国如果现在不出手，将来的话语权就会降低，这是一种很明显的无形的损失。所以我觉得很不幸的是，现在他们因为 20 大的问题呢，现在没有积极出手的这个余裕，这是有点不幸。我们只能够希望俄国作为一个主导者，不会像昂萨那样吃干抹净。我想他不会像昂萨那么糟糕了，就是最起码他不像昂萨那样喜欢来阴的。明枪易躲暗箭难防嘛，对不对。我觉得有很大的几率是昂萨霸权在这一次地这个危机就会倒下去了，但是这个取决他们怎么处理这个通胀，所以呢接下来我们应该讨论通胀。<br/>
-<br/><h2><h2 id="美国CPI被严重低估" onclick="scrollPage('toc')">美国CPI被严重低估</h2></h2>
+<br/><h2><h2 id="美国CPI被严重低估" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国CPI被严重低估" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国CPI被严重低估</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_美国CPI被严重低估">
         <span class="tag with-pills" data-md5="220621[八方论谈]_美国CPI被严重低估" data-tag="美国/经济/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/经济/" data-md5="220621[八方论谈]_美国CPI被严重低估" onkeydown="enter(event,$(this))"></span>
@@ -514,7 +515,7 @@
 <br/><a onclick="seek(7966)">史东 02:12:46</a> <br/>这个笑话我听过，传神。<br/>
 <br/><a onclick="seek(7972)">王孟源 02:12:52</a> <br/>美国的经济学界就是这样啊。我必须说，中国的社科界，中国的经济能够维持到现在还有相当的实力，而且实业一直发展，它的经济学的理论没有去盲从美国是一个好事，一件非常难得的事情。在 1980年代、1990 年代，美国整个经济学跟商学院腐化的过程中，中国只模仿了他们的商学院，没有全面模仿他们的经济系，这是一个很好的事、很了不起的事情。我不知道其中的细节，但是它对国家的发展是有很大的正面影响。<br/>
 <br/>好，回头讲 Summers。我这里想提的就是，你看他是一个学二代，他最后成为美国经济学界目前最诚实的人之一，这是一件好事对不对，为什么？因为你这个养尊处优的公子固然可能成为纨绔子弟，也可能因为他不必担心汲汲营营地去赚钱，而能够修养出好的品德来。我前面提到陈履安的儿子，这就是另外一个例子。所以大家对官二代跟富二代不要有自然的反感。就是他个人的素质才是你应该着重的事情。当然整个社会体制里面应该有充足的阶级流动性，不能龙生龙，凤生凤。因为天生的智商、品格还有教育的品质都会有落差，所以你不能够变成一种实质的封建制。现在美国的资本是什么？就是封建，贵族封建。只不过这个贵族不是看你的头衔，而是看你的 Billions，看你有多少个亿在银行里面，然后他们要锁定他们的优势。锁定优势最好的办法就是控制高等教育的管道，还有就业的管道。<br/>
-<br/><h2><h2 id="升学指标腐化美国高校生源质量" onclick="scrollPage('toc')">升学指标腐化美国高校生源质量</h2></h2>
+<br/><h2><h2 id="升学指标腐化美国高校生源质量" onclick="scrollPage('toc')"><a class="ANCHOR" href="#升学指标腐化美国高校生源质量" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>升学指标腐化美国高校生源质量</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_升学指标腐化美国高校生源质量">
         <span class="tag with-pills" data-md5="220621[八方论谈]_升学指标腐化美国高校生源质量" data-tag="美国/教育/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="美国/教育/管理" data-md5="220621[八方论谈]_升学指标腐化美国高校生源质量" onkeydown="enter(event,$(this))"></span>
@@ -525,7 +526,7 @@
 <br/>这个现象是什么时候开始的呢？刚好就是我来美国之后的第二年，也就是我前面讲的 1989 年。我那个时候的室友是一个 MIT 的研究生，物理系的研究生，他有一天气冲冲地回来，我说你在 MIT 遇到什么事情这么让你不高兴。他说他们这些新生变成现在1/3是女生，然后征收来的那些女生真的是笨到极点了。刚好 1989 年就是 MIT 改变入学标准的那一年，就是为了要满足 quota 要有 1/3 的女生而放弃了统一的标准。我在这里不是要侮辱女性，但是你这种根据身份政治来做 quota 的结果呢一定就是 race to the bottom，素质越来越差。<br/>
 <br/>正确地保护弱势族裔的做法是给予他们机会。你看现在凡是搞白左的社会，出头的那些少数族裔都是 unqualified 的，通通是不称职的。欧洲的 von der Leyen 女人、Lithuania 的总理女人、Estonia 的总理女人、Moldova 的总统女人、芬兰的总理女人、瑞典的总理女人、德国的外交部长女人，刚好就是这次把对俄外交搞砸的主要推手。你看在俄方战胜的最大功臣是谁：一个是它的中央银行行长 Nabiullina；另外一个是 RT 的总编。两个也都是女人，为什么会有这么大的反差？因为俄国的提拔唯才是用，他真的不是只因为你的性别就提拔你，你这样一来 Nabiullina 凭自己的本事升上来，底下旁边的人才会服气、才能够真正做出最明智的政策选择。否则你一个笨蛋坐在台上，这个组织马上就烂掉了，不管手下有多少个能人。<br/>
 <br/>事实上在美国的组织，政府组织也是腐化的很快。美国的腐化是全面的，这个白左化只是其中之一，同时是财阀搞裙带关系。看起来好像财阀是共和党右派，然后白左是民主党左派，其实它是共同的，就是选拔对他们私利最忠诚的、不称职的人员。正因为他们自己知道自己不称职，所以不会择善固执，不会在公益上坚持。他们知道他们的地位完全都是靠幕后的财阀所赐予的，所以幕后的财阀才能够放心地予取予求。太多了，这个通道太多了，但是这不是他们设计出来的，而是它们自然演化出来的，因为他们有几十年去实验跟发现。<br/>
-<br/><h2><h2 id="美国CPI被严重低估（续）" onclick="scrollPage('toc')">美国CPI被严重低估（续）</h2></h2>
+<br/><h2><h2 id="美国CPI被严重低估（续）" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国CPI被严重低估（续）" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国CPI被严重低估（续）</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_美国CPI被严重低估（续）">
         <span class="tag with-pills" data-md5="220621[八方论谈]_美国CPI被严重低估（续）" data-tag="美国/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/经济" data-md5="220621[八方论谈]_美国CPI被严重低估（续）" onkeydown="enter(event,$(this))"></span>
@@ -538,7 +539,7 @@
 <br/>他的这个结论就是，你可以看看现在 2022 年这场通胀呢，其实供给面的贡献呢会比 40 年前还要高。因为你可以看到现在什么东西都有短缺，人手短缺、原材料短缺、运输短缺等等的。那美国现在缺货的东西越来越多像是奶粉之类的，那这原因呢是什么呢？就是我以前说过的寡头独占，所以他们的预备的余量不够。出了什么意外，（而且最近这两年意外很多），那供给链就不顺了，那这样一来你这个即使假设现在美联储把贴现率提高到 20% 呢，三年之内降低可能也还不到5%，那现在的通胀率是 8.6% 降低 5% 以后也还是 3.6%，所以你可以看出这个供给面上面<br/>还大有可为。所以我从 3 月这个俄乌战争一开始，我就说中国应该采纳专心设计的金融跟货币政策来提高美国供给面的...<br/>
 <br/><a onclick="seek(8616)">史东 02:23:36</a> <br/>提高美国供给面的成本。<br/>
 <br/><a onclick="seek(8620)">王孟源 02:23:40</a> <br/>对，这样就会加速美国的金融危机。这是从战略角度出发的一个可能性。但是呢，事实上现在已经很明显了中国不会主动出手做什么，所以大概要等到年底吧。<br/>
-<br/><h2><h2 id="立陶宛对俄禁运是Neocon的反扑" onclick="scrollPage('toc')">立陶宛对俄禁运是Neocon的反扑</h2></h2>
+<br/><h2><h2 id="立陶宛对俄禁运是Neocon的反扑" onclick="scrollPage('toc')"><a class="ANCHOR" href="#立陶宛对俄禁运是Neocon的反扑" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>立陶宛对俄禁运是Neocon的反扑</h2></h2>
         <div class="LI">
         <div class="USER" id="220621[八方论谈]_立陶宛对俄禁运是Neocon的反扑">
         <span class="tag with-pills" data-md5="220621[八方论谈]_立陶宛对俄禁运是Neocon的反扑" data-tag="其他地区/立陶宛/美国/俄罗斯/乌克兰/外交/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E7%AB%8B%E9%99%B6%E5%AE%9B">立陶宛</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="其他地区/立陶宛/美国/俄罗斯/乌克兰/外交/" data-md5="220621[八方论谈]_立陶宛对俄禁运是Neocon的反扑" onkeydown="enter(event,$(this))"></span>
@@ -558,10 +559,10 @@
 <br/><a onclick="seek(8855)">史东 02:27:35</a> <br/>再回到那个通胀这个事情，做个结论。<br/>
 <br/><a onclick="seek(8859)">王孟源 02:27:39</a> <br/>总结论就是当前美国面临的局势呢，其实是至少跟 1980 年代是同一个级别的。而那美国的内部他的实业呢，远比 40 年前要虚弱很多，所以我相信即使中国不出手，俄国也会设法下死手把他打倒，免得他卷土重来。因为这个已经撕破脸了，俄国已经摆明了就是要跟你完全决裂。如果有这个机会的话，俄国会主导来把美国跟欧洲彻底打趴。<br/>
 <br/>现在这问题是因为欧盟自己主动地牺牲自己，所以变成欧盟成为美国去吸血的一个对象。我刚我刚刚提过，当然德国经济垮了以后美国人可以用他们的那些美元废纸去买德国的实业 BASF，或者其他的那些真正有价值的实业。所以说不定我觉得有相当的几率是欧盟垮掉成为第三流国家，更是解体，然后呢美国熬过这个病。我认为其实这是最大的几率。那当然如果运气好一点的话呢，就是欧盟也蒙混过关，那再严重一点的话就是美国也跟着垮。<br/>
-<br/>所以现在的，就是最可能的 scenario 是：欧盟整个崩溃，我说崩溃是经济崩溃，他的政治也可能崩溃但是那个比较不确定。然后美国靠着对欧盟吸血而勉强过关，然后我们再静等下一场经济危机。与此同时呢，俄国跟中国以及其他的第三世界开始重新整合建立一个新的国际秩序。</div>
+<br/>所以现在的，就是最可能的 scenario 是：欧盟整个崩溃，我说崩溃是经济崩溃，他的政治也可能崩溃但是那个比较不确定。然后美国靠着对欧盟吸血而勉强过关，然后我们再静等下一场经济危机。与此同时呢，俄国跟中国以及其他的第三世界开始重新整合建立一个新的国际秩序。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -689,5 +690,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

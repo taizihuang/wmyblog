@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国打击中国手段的演变')">美国打击中国手段的演变</a></div><div><a onclick="scrollPage('美国的全球关税战')">美国的全球关税战</a></div><div><a onclick="scrollPage('中国对关税战的应对')">中国对关税战的应对</a></div><div><a onclick="scrollPage('中国强硬应对的三个原因')">中国强硬应对的三个原因</a></div><div><a onclick="scrollPage('欧盟屈服与否很关键')">欧盟屈服与否很关键</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1SRBsgSydfwIdVguuOKIJrxmjUjCYiPZnhEiG5pUQ894/edit">《美國的關稅、中國的冷靜，哪一個讓世界更震驚？》</a></h1>
-<p class="DATETIME">2025-04-18</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1SRBsgSydfwIdVguuOKIJrxmjUjCYiPZnhEiG5pUQ894/edit">《美國的關稅、中國的冷靜，哪一個讓世界更震驚？》</a></h1>
+<p class="PAGE_META">2025-04-18</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="250418[龙行天下]_开头">
         <span class="tag with-pills" data-md5="250418[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="250418[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -254,7 +255,7 @@
 <br/>尤其在川普，在从 4 月 2 号他的解放日开始，祭出所谓的关税大战。 4 月 2 号到现在为止也才不过两个礼拜多一点，可是川普的关税大战已经经过了几个转折，本来 4 月 10 号要正式生效，可是 4 月 9 号他突然暂缓 90 天。可是暂缓 90 天，对中国的部分来讲却不断地加码。<br/>
 <br/>川普的所有的操作的路数我们可以先放着。但是当你回想，其实也不过两个多礼拜之前，川普用一种他特有的这种的夸张的，这种的略带的兴奋的那种的表情告诉大家说，就是解放日这一天我们等太久了，这一天终于来了。但是跟今天你看到的川普，即使昨天他很积极地参与美国跟日本的关税谈判，以总统的身份在第一时间亲自进场，面对的是美国在日本的谈判代表，其实这个在外交规格上面几乎是不会发生的反应。川普对于急着要和日本，要逼日本就范这件事情变得非常的重要。因为如果连日本都不就范的话，他这一次的关税战最后会灰头土脸，一事无成。这是我的看法了。<br/>
 <br/>好，不过今天总体来讲我们回到一个最基本的位置上面，就是王孟源是怎么看这件事情的，尤其关税战背后的两个逻辑，会让川普收手的原因，跟上个星期四美国的国债的大跌，这个当然是一个非常重要因素。王孟源本身是在金融市场里面工作过非常久的时间的，而且对全球的金融，对货币战争，王孟源一直都有自己独特的观点。我们就回到基准点，这场的关税大战，美国为什么？川普为什么一定要这样子做？到现在为止两个多礼拜的时间，美国出现了什么变化。<br/>
-<br/><h2><h2 id="美国打击中国手段的演变" onclick="scrollPage('toc')">美国打击中国手段的演变</h2></h2>
+<br/><h2><h2 id="美国打击中国手段的演变" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国打击中国手段的演变" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国打击中国手段的演变</h2></h2>
         <div class="LI">
         <div class="USER" id="250418[龙行天下]_美国打击中国手段的演变">
         <span class="tag with-pills" data-md5="250418[龙行天下]_美国打击中国手段的演变" data-tag="中国/美国/外交/战略/经济/宣传/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/战略/经济/宣传/" data-md5="250418[龙行天下]_美国打击中国手段的演变" onkeydown="enter(event,$(this))"></span>
@@ -272,7 +273,7 @@
 <br/>然后到了 2021 年又换成拜登上台以后，他就是：你们奥巴马跟 Trump 都是小孩子，小孩子才做选择题，我是既要又要，他的这个策略就是一方面要打击俄国跟中国，先打击俄国，然后打败俄国以后把俄国瓜分了，然后这个时候趁机统和整个欧盟，进入北约，重振北约，然后再挟这个威势制造一个台海冲突，然后再以制裁打破中国，然后再瓜分中国，就像瓜分俄国这样。这如意算盘没有成功，但是它有一个预案。就是你如果打俄国没有打赢的话，死在最前面，在经贸上面，在产业竞争上面，死的最惨的是欧盟。在这个欧盟失血的过程中，美国反而得利。<br/>
 <br/>我在我的博客三年前就开始计算，他们一年大约是 5000 ~ 1 万亿美元，三年大概就是乘以 3，其中大部分是从美国底层民众还有欧洲的民众这边拿过来的。我老实说，他们的这个计谋是顶尖的计谋，就是说如果我作为他们的军师，我没有能力说我要让全国的教育水准一下子提高，我没有办法说全国的人民一下子精神团结，我没有办法说一下子有一个组织严密的政党，我没有办法说一下创造出一个纪委或监委去抓贪腐。如果我没有这个办法，我只能是以一个参谋、一个军师的身份来建议策略，拜登所采取的策略是对美国最有利的，他们选择了最狡诈、获利率最高的一个策略。虽然没有得到最好的结果，但是得到了次好的结果。<br/>
 <br/>现在 Trump 再重来，他一样的也是想要同时做到再工业化跟围堵中国两个目标，只不过是把优先顺序稍微又换回来，又变成再工业化是最重要的，围堵中国是次要的。拜登的那个过程中，我刚刚讲到，他从欧洲搜刮的有很大一部分是欧洲的产能，尤其是化工冶金，对不对？这是因为他们自己断了廉价的俄国天然气。你没有廉价的天然气就没有办法搞化工，没有办法搞冶金，所以很多产能就转移到美国去了。这是过去三年所发生的。但是欧洲的底蕴不只是化工跟冶金，现在Trump 看上的就是汽车，对不对？Trump 现在搞这个关税，我刚刚讲过是为了达成再工业化不计一切代价，但是顺带的能够伤害中国多少就伤害多少，这是它的战略目标。<br/>
-<br/><h2><h2 id="美国的全球关税战" onclick="scrollPage('toc')">美国的全球关税战</h2></h2>
+<br/><h2><h2 id="美国的全球关税战" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国的全球关税战" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国的全球关税战</h2></h2>
         <div class="LI">
         <div class="USER" id="250418[龙行天下]_美国的全球关税战">
         <span class="tag with-pills" data-md5="250418[龙行天下]_美国的全球关税战" data-tag="美国/经济/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/经济/外交/战略" data-md5="250418[龙行天下]_美国的全球关税战" onkeydown="enter(event,$(this))"></span>
@@ -299,7 +300,7 @@
 <br/><a onclick="seek(1689)">王孟源 28:09</a> <br/>对，这种高端产业当然不是每个都像晶圆厂一样这样要四五年，但是你两三年总是要的吧。你建一个化工厂要不要两三年？对不对？尤其是美国。所以 Trump 的目标就是要把欧盟、日本、韩国、加拿大，再加上墨西哥啊。加拿大跟墨西哥比较特殊一点。他们的那些制造业、汽车产业，还有冶金业，Trump 也想要，但是他背后的老板很可能是美国财团。他不管，你就是先签回来，因为我的选民 50 州的选民，没有加拿大那一州的选民，也没有墨西哥的选民，所以第一类的对象就是要把你的高端产能拿过来，而且是在美国没有开放市场，美国没有拿出任何代价强迫对方自己掏钱搬运产能过来，然后解决雇佣美国工人的问题，就是好事占尽，坏事做绝，但是他自己一分钱都不掏出来，这就是他的如意算盘。<br/>
 <br/>第二个把的对象就是第三世界国家，像是越南、印尼这些低端制造业的国家。这些国家他们生产的那些东西，比如说缝牛仔裤这个东西有可能在美国复苏吗？没有。所以 Trump 并不是真的要把那些工厂搬回来，他是要去讹诈那些国家。讹诈什么？叫他们以高价购买美国的质差价高的货品。比如说他的天然气，但是还有下面一点，先讲到第三类，然后我再回头讲另外一类。我看到你放的一个短视频广告，说我这次急着要跟你讲，就是礼拜一的时候，我跟你讲说要谈这件事情。为什么我礼拜一的时候要急着跟你讲这件事情呢？因为就是我预见这件事情，我想把它讲出来以后，然后 Trump 再宣布，这样我比较有先见之明。结果他昨天宣布了，所以就算了。<br/>
 <br/><a onclick="seek(1849)">唐湘龙 30:49</a> <br/>哈哈哈，没关系，还是可以说。<br/>
-<br/><h2><h2 id="中国对关税战的应对" onclick="scrollPage('toc')">中国对关税战的应对</h2></h2>
+<br/><h2><h2 id="中国对关税战的应对" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国对关税战的应对" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国对关税战的应对</h2></h2>
         <div class="LI">
         <div class="USER" id="250418[龙行天下]_中国对关税战的应对">
         <span class="tag with-pills" data-md5="250418[龙行天下]_中国对关税战的应对" data-tag="中国/美国/外交/经济/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/经济/战略" data-md5="250418[龙行天下]_中国对关税战的应对" onkeydown="enter(event,$(this))"></span>
@@ -321,7 +322,7 @@
 <br/><a onclick="seek(2546)">唐湘龙 42:26</a> <br/>下一步啊，现在还早啊。<br/>
 <br/><a onclick="seek(2550)">王孟源 42:30</a> <br/>美国跟中方有大约 4000 亿美元一年的贸易逆差，但这指的是货品贸易逆差。但是美国跟中国之间的服贸其实是有顺差的，那你这个顺差的地方你不去打，你就光打自己逆差的地方本身在战略上就是一个失分。<br/>
 <br/>更加的重要的是金融货币层面，Trump 为什么有底气这样子胡搞？美国其实只占国际贸易的 10%。一个只占国际贸易 10% 份额的国家能够这样子霸凌全世界的经贸体系，凭的是什么？凭的是美元呐。因为你们都要你们手上累积的几十万亿的美元，总是要有地方花。你们用的都是我的国际金融体系，国际金融体系都是围绕着美元建立的。所以真正要得满分的话，你必须要去替换美元。这也正是我今天想要深入讨论的一件事情。<br/>
-<br/><h2><h2 id="中国强硬应对的三个原因" onclick="scrollPage('toc')">中国强硬应对的三个原因</h2></h2>
+<br/><h2><h2 id="中国强硬应对的三个原因" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国强硬应对的三个原因" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国强硬应对的三个原因</h2></h2>
         <div class="LI">
         <div class="USER" id="250418[龙行天下]_中国强硬应对的三个原因">
         <span class="tag with-pills" data-md5="250418[龙行天下]_中国强硬应对的三个原因" data-tag="中国/美国/外交/经济/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/经济/战略" data-md5="250418[龙行天下]_中国强硬应对的三个原因" onkeydown="enter(event,$(this))"></span>
@@ -353,7 +354,7 @@
 <br/>美国的下一场经济金融危机就有可能在 2030 年之后才到来，但是如果这是他的计划的话，他会尽快地清洗中国的金融领导阶层，然后尽快地建立替代美元的新国际货币，那么美国真正的金融危机，美元的真正崩溃，美国霸权真正的瓦解就会在 2030 年之前到来。所以这个我是不知道是哪一件事情，但是我只是说这是一个可能。<br/>
 <br/><a onclick="seek(3998)">唐湘龙 01:06:38</a> <br/>在中美的这一波的对抗，因为今天接下去就是耶稣受难日，然后就复活节，对西方来讲，尤其对川普政府来讲，他现在他就一直把宗教要放到校园里面了，这当然是一个这个蛮重要的节日啊。复活节之后，我预期就是说这种，就是说当这种宗教性的气氛淡了之后，一些政治性的这动作就可能会增加。中美之间现在卡在这种，就是说川普要等电话等不到，然后双边的海运、空运其实都大幅的减少，剧烈的减少。在这种的情况下面来讲，这一波的关税站为核心的这种贸易对抗接下去会怎么走？就会用一个怎么样的方式来暂时的终结。虽然我同意你刚刚讲的，就是说它不会是一个一次性的。中国人常常讲打的一拳开，免得百拳来，就是当你知道后面有 100 拳的时候，你的前面在这一拳的时候，你就不能够忍，你忍了之后后面就很麻烦了。中国的话态度就不一样了。<br/>
 <br/><a onclick="seek(4064)">王孟源 01:07:44</a> <br/>对，无限博弈，但是毛泽东也懂这件事情。他就说打的一拳开，免得百拳来，对不对？同样一个道理。文科没有借口。<br/>
-<br/><h2><h2 id="欧盟屈服与否很关键" onclick="scrollPage('toc')">欧盟屈服与否很关键</h2></h2>
+<br/><h2><h2 id="欧盟屈服与否很关键" onclick="scrollPage('toc')"><a class="ANCHOR" href="#欧盟屈服与否很关键" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>欧盟屈服与否很关键</h2></h2>
         <div class="LI">
         <div class="USER" id="250418[龙行天下]_欧盟屈服与否很关键">
         <span class="tag with-pills" data-md5="250418[龙行天下]_欧盟屈服与否很关键" data-tag="欧洲/美国/外交/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="欧洲/美国/外交/经济" data-md5="250418[龙行天下]_欧盟屈服与否很关键" onkeydown="enter(event,$(this))"></span>
@@ -378,10 +379,10 @@
 <br/>… 就是这留了胡子之后的王孟源还是王孟源，其实我刚看到时候我也不太习惯。<br/>
 <br/><a onclick="seek(4599)">王孟源 01:16:39</a> <br/>我刚进银行业的时候，我就用我的中文名字翻译成英文名字叫做 Meng，WANG Meng-yuan。所以美国人他们不太会发这些音，他们的 Meng 跟 Ming 分不出来。刚好美国有一个很流行的漫画叫做 《Flash Gordon》里面的那个大反派就是一个中国皇帝，叫做 Ming the Merciless，所以那个时候就开玩笑叫我 Ming the Merciless，纯粹就是… Ming the Merciless 的胡子就是这样的。<br/>
 <br/><a onclick="seek(4631)">唐湘龙 01:17:11</a> <br/>… 可以在自己的工作场域可以让人有敬畏之心的，那都是好事情… 感谢孟源的连线，感谢，谢谢，大家好，受益良多。来下个月的同一时间，龙行天下见。感谢莫言，感谢所有的观众朋友，下回见，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -509,5 +510,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

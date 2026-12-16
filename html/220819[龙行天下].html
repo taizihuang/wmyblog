@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div><div><a onclick="scrollPage('欧洲能源短缺')">欧洲能源短缺</a></div><div><a onclick="scrollPage('中沙外交')">中沙外交</a></div><div><a onclick="scrollPage('提问')">提问</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1JaXOrGrMNXnDVNFrBkaqTKN4O7MEKBaLAZHiZ26Hsn4/edit">《全球能源战，中美一盘棋！》</a></h1>
-<p class="DATETIME">2022-08-19</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1JaXOrGrMNXnDVNFrBkaqTKN4O7MEKBaLAZHiZ26Hsn4/edit">《全球能源战，中美一盘棋！》</a></h1>
+<p class="PAGE_META">2022-08-19</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: Aaron<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: Aaron<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220819[龙行天下]_开头">
         <span class="tag with-pills" data-md5="220819[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220819[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -245,7 +246,7 @@
         <br/>
 <br/><a onclick="seek(28)">唐湘龙 00:28</a> <br/>龙行天下。好，欢迎收看龙行天下，我是唐湘龙。今天星期五的时间， 9 点半的时段，一小时... 最少一小时，但是我必须要再多预留一点点的时间，因为今天龙行天下的来宾是王孟源。不管你过去认不认识王孟源，你也可能像我一样的，是这两三年的时间才会注意到王孟源的谈论。当然有很多人说，我注意王孟源很久，偶尔我会遇到这样子的听众朋友，但是我高度推荐王孟源是因为不只是我现在访问他，而是在过去我在看到王孟源那些视频或者他的博客的时候，我觉得第一个他比我聪明，第二个他在谈事情的时候比我有深度。所以我就主动地邀请王孟源成为龙行天下的固定来宾，把每个月最少 1 小时的时间割让给王孟源。当然在结束的 7 月... 7 月的时候我邀了王孟源三次，几乎把 7 月都给了王孟源，让王孟源对于国际的政经形势可以做一些比较总体式的谈论。因为在地缘政治板块上面，随着俄乌战争的进展，随着全球的这种的地缘板块的破碎化，这种国际政治的问题越来越显得复杂，政经交错一般人不是太容易掌握到脉络，这个时候王孟源的分析非常的重要。好了，先介绍我们的来宾，来在我们线上的那透过视讯连线，在美国的王孟源，早安。<br/>
 <br/><a onclick="seek(135)">王孟源 02:15</a> <br/>大家好，我很高兴再上你的节目。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="220819[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="220819[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220819[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -288,7 +289,7 @@
 <br/><a onclick="seek(1724)">王孟源 28:44</a> <br/>对，叫做 skyeye 5000。我今天想要上节目谈这件事，我就想会不会是他们又用 skyeye 5000 来做这个自杀性攻击那个那个Crimea的基地？所以我去看了，结果发现skyeye 5000 是他们在欧洲的经销商的商标。这个真正的制造商是厦门的云轮，厦门云轮科技公司。他们生产的那个产品线叫做 Mugin UAV ，而且刚好有两个产品线，一个是正常起飞的，就是普通的小飞机这样子从跑道上起飞的，两个月前可能是用了那个，但是它还有另外一个生产线是垂直起飞的，就是有那个小的，小的像大疆无人机那样子，可以先垂直起飞，然后再转成普通飞机这样飞。这两型飞机它的载重分别是 25 公斤跟 15 公斤。你如果是 25 公斤跟 15 公斤的高爆药，那就很厉害，就相当于 3、5 发的重炮的炮弹，就足以引发那个在加油加弹的时候飞机这样的连环爆炸。<br/>
 <br/><a onclick="seek(1811)">唐湘龙 30:11</a> <br/>是，所以无人机，就算是民用的无人机，经过小小的改装之后，做这种就小规模的有杀伤力的攻击是办得到的。<br/>
 <br/><a onclick="seek(1821)">王孟源 30:21</a> <br/>对，大家如果有兴趣的话可以到阿里巴巴上去，这个一台才...<br/>
-<br/><h2><h2 id="欧洲能源短缺" onclick="scrollPage('toc')">欧洲能源短缺</h2></h2>
+<br/><h2><h2 id="欧洲能源短缺" onclick="scrollPage('toc')"><a class="ANCHOR" href="#欧洲能源短缺" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>欧洲能源短缺</h2></h2>
         <div class="LI">
         <div class="USER" id="220819[龙行天下]_欧洲能源短缺">
         <span class="tag with-pills" data-md5="220819[龙行天下]_欧洲能源短缺" data-tag="欧洲/经济/工业/能源"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E8%83%BD%E6%BA%90">能源</a></span><input type="search" class="tag-edit-input" value="欧洲/经济/工业/能源" data-md5="220819[龙行天下]_欧洲能源短缺" onkeydown="enter(event,$(this))"></span>
@@ -311,7 +312,7 @@
 <br/><a onclick="seek(2720)">唐湘龙 45:20</a> <br/>好。因为我们今天跟孟源在讨论了之后，我把题目就定为就说全球能源大乱斗，因为孟源刚刚已经提到了中国的能源政策的一个大的战略调整，德国我们再可以再观察个一两个月，大概就会知道今年冬天欧洲的这些个国家大概会乱成什么样子，因为对俄罗斯是没有压力的。<br/>
 <br/>俄罗斯今年的第二季它的公布的数字，如果可靠，它今年的第二季它的外贸的剩余是创新高的，他现在的口袋越来越深，它的通膨率跟它的利率都已经回到了战前的水准，它的通膨，它的第二季虽然还是负成长，不过状况其实都比欧洲很多的国家要来的更缓和。<br/>
 <br/><a onclick="seek(2777)">王孟源 46:17</a> <br/>他们的经济同比是负成长，通胀同比是还是正的？但是你如果用环比的话，从一季到一季的话，经济是正成长，而且是……<br/>
-<br/><h2><h2 id="中沙外交" onclick="scrollPage('toc')">中沙外交</h2></h2>
+<br/><h2><h2 id="中沙外交" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中沙外交" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中沙外交</h2></h2>
         <div class="LI">
         <div class="USER" id="220819[龙行天下]_中沙外交">
         <span class="tag with-pills" data-md5="220819[龙行天下]_中沙外交" data-tag="中国/其他地区/沙特/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%B2%99%E7%89%B9">沙特</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="中国/其他地区/沙特/外交" data-md5="220819[龙行天下]_中沙外交" onkeydown="enter(event,$(this))"></span>
@@ -360,7 +361,7 @@
 <br/><a onclick="seek(4460)">王孟源 01:14:20</a> <br/>但是真正的国安层面、战略层面去和解的话，我觉得需要俄国人去穿针引线。我相信俄国人已经很积极地做了五、六个月的工作，只是没有公开而已。<br/>
 <br/><a onclick="seek(4475)">唐湘龙 01:14:35</a> <br/>好，当然<br/>
 <br/><a onclick="seek(4477)">王孟源 01:14:37</a> <br/>我稍早提到说可能买了1000架... 就是这个报道，我认为是可信，但不是完全，我们先姑且相信就是他买了 1000 架（察打一体）无人机。这个等于是准同盟，对不对？就现在跟中俄之间的准同盟关系一样。<br/>
-<br/><h2><h2 id="提问" onclick="scrollPage('toc')">提问</h2></h2>
+<br/><h2><h2 id="提问" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问</h2></h2>
         <div class="LI">
         <div class="USER" id="220819[龙行天下]_提问">
         <span class="tag with-pills" data-md5="220819[龙行天下]_提问" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220819[龙行天下]_提问" onkeydown="enter(event,$(this))"></span>
@@ -376,10 +377,10 @@
 <br/><a onclick="seek(4801)">唐湘龙 01:20:01</a> <br/>好，我们的这么当然，在内地的观众朋友，可能你就比较辛苦一点，你不见得能够看得到联合报，联合报在台湾算是一个相对来讲我觉得不只是它的平衡感，而是联合报是我既做新闻工作联合搞的。联合报的质感要比其他的台湾的媒体都要好很多很多，不管这政治立场如何，即使是立场接近的联合报也都要好很多...<br/>
 <br/><a onclick="seek(4941)">王孟源 01:22:21</a> <br/>好，谢谢大家的关爱，有空还是到我的博客去看，然后有更多的讨论议题，而且可以讲得比较精确。<br/>
 <br/><a onclick="seek(4950)">唐湘龙 01:22:30</a> <br/>就是好。所以如果有一些直接你要你觉得比较深度的问题，我觉得你直接开在孟源的博客也好，或者是在联合报你留话，以我觉得的王孟源的个性，只要你有点到他的点，他一定会回复。感谢孟源，感谢周末快乐，也感谢我们所有的观众朋友线上的收看收听，周末快乐，大家平安，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -507,5 +508,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

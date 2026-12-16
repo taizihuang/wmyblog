@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开场')">开场</a></div><div><a onclick="scrollPage('美军放弃采购 E-7，增购 E-2D')">美军放弃采购 E-7，增购 E-2D</a></div><div><a onclick="scrollPage('Trump战略转向：Musk、Gabbard、Epstein')">Trump战略转向：Musk、Gabbard、Epstein</a></div><div><a onclick="scrollPage('美国核心CPI指数为 4%，并不危险')">美国核心CPI指数为 4%，并不危险</a></div><div><a onclick="scrollPage('从NIIP看美国资本净流出增加')">从NIIP看美国资本净流出增加</a></div><div><a onclick="scrollPage('提问：控糖')">提问：控糖</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1Af4wtbmWsj8SZQZVo3vsIPsRUCGC2Zb01NAZNUE-Jm8/edit">《川普戰略轉向！台灣軍力迷航》</a></h1>
-<p class="DATETIME">2025-07-18</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1Af4wtbmWsj8SZQZVo3vsIPsRUCGC2Zb01NAZNUE-Jm8/edit">《川普戰略轉向！台灣軍力迷航》</a></h1>
+<p class="PAGE_META">2025-07-18</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开场" onclick="scrollPage('toc')">开场</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开场</h2></h2>
         <div class="LI">
         <div class="USER" id="250718[龙行天下]_开场">
         <span class="tag with-pills" data-md5="250718[龙行天下]_开场" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="250718[龙行天下]_开场" onkeydown="enter(event,$(this))"></span>
@@ -249,7 +250,7 @@
 <br/>我们当然是很难过。但是我上个月其实最着急的还不是因为它要死去，而是我不希望因为自己的疏忽或懒惰，我错失了它还可以有的生命，即使是三个礼拜。那我既然已经做到了挽救它的最后三个礼拜的生命，我就无愧于心。所以谢谢大家的安慰。有一些人私下来写电邮，也跟我问过。<br/>
 <br/><a onclick="seek(213)">唐湘龙 03:33</a> <br/>好，我们回到了今天的孟源准备的主题。我标题上面的《川普战略转向！台湾军力迷航》，这个会是我们两个的核心的概念。后面其实还有一个，一个更重要段落是，我一直希望孟源有机会可以透过他很特殊的视角，尤其他在金融圈子里面待了非常久，以王孟源的 IQ 以及在金融圈的实务经这些经验，他经常走在金融科技 Fintech 产业的前沿的位置，他是怎么去看像这种稳定币这样的一种新的、现在被热炒的这种的货币形态？<br/>
 <br/>好，不过我们今天就循着这个顺序，我们先从台湾的军力迷航谈起。因为在过去我跟孟源私下聊，因为孟源本身我们都从台湾来，所以我们其实在任何的场合当中谈到台湾的时候，我们都还是会有一些的情感因素的。但是这一次孟源觉得应该是要讨论一下台湾的军力配置的时候，为什么？<br/>
-<br/><h2><h2 id="美军放弃采购 E-7，增购 E-2D" onclick="scrollPage('toc')">美军放弃采购 E-7，增购 E-2D</h2></h2>
+<br/><h2><h2 id="美军放弃采购 E-7，增购 E-2D" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美军放弃采购 E-7，增购 E-2D" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美军放弃采购 E-7，增购 E-2D</h2></h2>
         <div class="LI">
         <div class="USER" id="250718[龙行天下]_美军放弃采购E-7，增购E-2D">
         <span class="tag with-pills" data-md5="250718[龙行天下]_美军放弃采购E-7，增购E-2D" data-tag="美国/中国/军事战略/军事装备"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87">军事装备</a></span><input type="search" class="tag-edit-input" value="美国/中国/军事战略/军事装备" data-md5="250718[龙行天下]_美军放弃采购E-7，增购E-2D" onkeydown="enter(event,$(this))"></span>
@@ -277,7 +278,7 @@
 <br/><a onclick="seek(1607)">唐湘龙 26:47</a> <br/>特别是前几年了，疫情期间的时候。<br/>
 <br/><a onclick="seek(1612)">王孟源 26:52</a> <br/>对。所以我今天举这个例子，除了再一次，除了补充我两个月前所讨论的那个有关预警机的这件事情，然后刚好又有美国的这个预警机采购的新决定之外，我想要把这个再连回我们所看到的这些经济上或者是政治上的一些小新闻， 一般的读者不会把它们放在一起。但是就像拿着这个消息来跟我发问的那个朋友一样，他也是没有想到。因为我明明我的博客上讲了那么多次，然后我两个月前在上一个节目讲过，但他就没有想到这个两件事其实是一回事。<br/>
 <br/>好，今天有关这件事情就讲到这里，我们开始讲第二个话题。<br/>
-<br/><h2><h2 id="Trump战略转向：Musk、Gabbard、Epstein" onclick="scrollPage('toc')">Trump战略转向：Musk、Gabbard、Epstein</h2></h2>
+<br/><h2><h2 id="Trump战略转向：Musk、Gabbard、Epstein" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump战略转向：Musk、Gabbard、Epstein" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump战略转向：Musk、Gabbard、Epstein</h2></h2>
         <div class="LI">
         <div class="USER" id="250718[龙行天下]_Trump战略转向：Musk、Gabbard、Epstein">
         <span class="tag with-pills" data-md5="250718[龙行天下]_Trump战略转向：Musk、Gabbard、Epstein" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="250718[龙行天下]_Trump战略转向：Musk、Gabbard、Epstein" onkeydown="enter(event,$(this))"></span>
@@ -307,7 +308,7 @@
 <br/>但是还有另外一层意义，就是这个东西让北约跟欧盟的那些。欧盟非常的振奋，他去忽悠他们，对不对？这样子一来就可以提高这些欧盟领导人在关税问题上妥协的动力。它也许不是一个决定性的因素，但是他们可以看到。你看我不是在乌克兰这件事情上，听了你们的提议，我已经跟你妥协了，对不对？那你们在 8 月 1 号之前要在关税战上面做出一个决定，就听我的，对不对？这是一个当前最严重的一个问题。这是他可能有过的考虑。<br/>
 <br/>但是还有一个他没有考虑到的效应。就是忽然让 BRICS 跟上合又有了一点存在感。就是因为你如果要二次制裁那些跟俄国贸易的国家的话，刚好就是 BRICS。印度跟中国是最大的两个俄国石油购买者对不对？本来金砖跟上合有印度这个搅屎棍在里面，它从一开始就说这只能够是一个座谈会，但是有了这一件事变得反而很少数的一个例外，出现了印度可能会出一点力气的情况，这也算是一种无法预见的好处。然后接下去就看 8 月底，9 月份的时候，莫迪应该是会到北京了，毕竟他的防长跟外长都已经到了，所以莫迪看起来是在中国。因为今年对中国很重要，今年是抗战胜利 80 周年，所以下半年的时候中国的活动会很多，上合峰会因为锁定在 8 月底到 9 月 1 号，因为 Putin 也要来，所以对莫迪来讲，大概就不能不来。所以这也是五年来大概中印的高层，中印的外长在中国见面的第一次。他们至少有一个重要的议题可以... 这也是拜 Trump 之赐。<br/>
 <br/>至于那个 Epstein 的案子，现在有人建议什么 special council，就是特别检察官，这个美国特别检察官在 1970 年代还有点意义，到越到后来越是花瓶，做做样子，我在最近这几十年真的想不出有哪一个特别检察官真的查出一些什么。总统如果不想让你查的话，你再怎么特别的检察官也没有什么用。<br/>
-<br/><h2><h2 id="美国核心CPI指数为 4%，并不危险" onclick="scrollPage('toc')">美国核心CPI指数为 4%，并不危险</h2></h2>
+<br/><h2><h2 id="美国核心CPI指数为 4%，并不危险" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国核心CPI指数为 4%，并不危险" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国核心CPI指数为 4%，并不危险</h2></h2>
         <div class="LI">
         <div class="USER" id="250718[龙行天下]_美国核心CPI指数为4%，并不危险">
         <span class="tag with-pills" data-md5="250718[龙行天下]_美国核心CPI指数为4%，并不危险" data-tag="美国/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/经济" data-md5="250718[龙行天下]_美国核心CPI指数为4%，并不危险" onkeydown="enter(event,$(this))"></span>
@@ -336,7 +337,7 @@
 <br/>我刚刚要讲的是新车跟旧车的价钱。在 2022 年造就了 Stellantis  的 CEO 拿回家 4000 万的红利之后，慢慢地回复，他们现在大概回到 2020 年价位的 1.5 倍，就是从两年之内变成两倍，然后为了后来的三年慢慢回到 1.5 倍。但是在过去的半年，这个价钱又稳定住了，它就不再往下掉了。就是说现在美国的新车的价格，新车跟旧车价格比起历史的长期趋势还是高了 50%，然后它又不往下掉了，不往下掉就代表通货膨胀的压力又回来了。<br/>
 <br/>所以 Powell 美联储的主席，死活都不愿意降息。不听 Trump 的积极降原因是，因为他是一个谨慎负责、尽职的人。你不要说理论上这些通胀、关税战一大堆的东西，贸易障碍会引发通胀，你就算看已经发生的这些现象，你都会感觉到有危险，你不能够拼命地去降息。但是问题是 Trump 绝对会把他换掉，等到他任期到了，一定会把他换掉，再换一个。所以我其实在 3 年前这些大趋势都已经预见到了，所以我也说下一轮的金融危机会是一个因为联邦自治财政引发的货币危机。就是通胀跟贬值。源头是联邦的刺激跟国债，然后通过这个刺激跟国债对美元的购买力的削弱、通胀的爆发，造成财富的外流，然后社会爆发一场运动。而且我那个时候预言是  2028 年到 2030 年。这个大家要注意到，这个时间点就很敏感。如果是到最早的那段，就是 2028 年就发生的话，Trump 的继承人基本就完蛋了，共和党基本就完蛋，就变成是民主党，下一任的民主党；如果是到 2029 年还是 2030 年才爆发的话，共和党就有机会连任。那到时候连任的很有可能是在他的副总统 Vance 跟他的国务卿 Rubio。<br/>
 <br/>我刚刚讲了一大堆国务卿，财政部，我刚刚讲贝森特。然后跟你说。他跟国务卿 Rubio 两个人竞争。但是这两个人一个是民粹派，一个是建制派，所以这里面有很大的不确定性。不管怎么样， Trump 基本上是一步一步地走上，为了捡了芝麻而丢了西瓜，而且是捡芝麻放进自己的口袋，然后把国家的西瓜砸在地上的选择。其实稳定币也是同样的东西。在讲稳定币之前，我先把我要讲的这个讲清楚。<br/>
-<br/><h2><h2 id="从NIIP看美国资本净流出增加" onclick="scrollPage('toc')">从NIIP看美国资本净流出增加</h2></h2>
+<br/><h2><h2 id="从NIIP看美国资本净流出增加" onclick="scrollPage('toc')"><a class="ANCHOR" href="#从NIIP看美国资本净流出增加" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>从NIIP看美国资本净流出增加</h2></h2>
         <div class="LI">
         <div class="USER" id="250718[龙行天下]_从NIIP看美国资本净流出增加">
         <span class="tag with-pills" data-md5="250718[龙行天下]_从NIIP看美国资本净流出增加" data-tag="美国/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融" data-md5="250718[龙行天下]_从NIIP看美国资本净流出增加" onkeydown="enter(event,$(this))"></span>
@@ -352,7 +353,7 @@
 <br/><a onclick="seek(4657)">王孟源 01:17:37</a> <br/>对，各跑了一兆多。而且你在考虑它这个增加的速度，这个曲线从一兆这样子，然后慢慢地滑下来，是一个指数曲线。在 2024 年的一季、二季、三季、四季，每一季都正向地增加两兆，然后到 2025 年一季增加了两兆。你从这个原始趋势到这个新的趋势，一来一回不是两兆，而是 4 兆。这一件事反映的不是关税战，而是 Trump 当选。也就是说金融界的这些交易员，他们的鼻子是最灵的，他们事先就已经知道，就如同我一样，知道会有这个大漂亮法，他们就知道会有这些关税战。他们在这些事情发生之前，大漂亮法案是6月底、7月初，关税战是 4 月打到现在，要到 8 月才能够看出一点苗头来，但是在去年底到今年初的时候，已经有两兆多的财富跑掉了。你想想看，等到关税战跟大漂亮法案这些消息，确实就是从第一季到第二季，然后第二季再到第三季，是不是又会有更多的财富要跑？因为原本只是他的竞选承诺，但是现在却是彻底落实了，这又多了一重负面的影响。<br/>
 <br/>所以我跟大家讲一下，看到这个 NIIP 的资料以后，我基本可以确定，我过去三年预测美国会有一个下一场金融危机，在 2028 年到 2030 年之间发生，基本是更加的板上钉钉，而且他的性质就是像我预测那样，然后... 我们大概没有时间讲稳定币了。<br/>
 <br/>（编注：参见<a href="180084896.html#180084896_note10" style="color:blue">博客后注</a>）<br/>
-<br/><h2><h2 id="提问：控糖" onclick="scrollPage('toc')">提问：控糖</h2></h2>
+<br/><h2><h2 id="提问：控糖" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：控糖" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：控糖</h2></h2>
         <div class="LI">
         <div class="USER" id="250718[龙行天下]_提问：控糖">
         <span class="tag with-pills" data-md5="250718[龙行天下]_提问：控糖" data-tag="医学"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学" data-md5="250718[龙行天下]_提问：控糖" onkeydown="enter(event,$(this))"></span>
@@ -377,10 +378,10 @@
 <br/><a onclick="seek(5500)">唐湘龙 01:31:40</a> <br/>对，因为刚好川普也很鸡婆的，昨天主动地要求可口可乐的配方... 配方是商业界永远不会消失的热门话题，他要求可口可乐改配方用蔗糖。刚好借着这个机会可以唤起大家对于糖摄取的重视。<br/>
 <br/>好，因为今天整整的耽误了王孟源的一个半小时的时间。我每次跟孟源都会谈很多，因为大家五花八门的问题很多，不过今天孟源提的这 3 个问题，其实我觉得都很深刻，视角也都很特别，我建议大家每一个都仔细地再听一遍。感谢人在美国透过一个越洋的连线，他在美东已经是深夜了，感谢孟源。<br/>
 <br/><a onclick="seek(5550)">王孟源 01:32:30</a> <br/>谢谢大家，下个月见。<br/>
-<br/><a onclick="seek(5552)">唐湘龙 01:32:32</a> <br/>下个月见。好，也感谢所有的观众朋友们收看今天的龙行天下，周末快乐，下回见，拜拜。</div>
+<br/><a onclick="seek(5552)">唐湘龙 01:32:32</a> <br/>下个月见。好，也感谢所有的观众朋友们收看今天的龙行天下，周末快乐，下回见，拜拜。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -508,5 +509,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

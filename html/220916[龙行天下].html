@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('军事信息')">军事信息</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div><div><a onclick="scrollPage('wokeness')">wokeness</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1fvIbFW20UysxQV3MehGvvMQ7WJP_NmMy85b57OtLLr0/edit">《俄乌战争反转了吗？》</a></h1>
-<p class="DATETIME">2022-09-16</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1fvIbFW20UysxQV3MehGvvMQ7WJP_NmMy85b57OtLLr0/edit">《俄乌战争反转了吗？》</a></h1>
+<p class="PAGE_META">2022-09-16</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220916[龙行天下]_开头">
         <span class="tag with-pills" data-md5="220916[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220916[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/>今天在跟孟源沟通之后，我们设定了三段的主题，当然最重要的是我们先从俄乌战争谈起。在过去几个月的时间，几乎每个月跟孟源在连线的时候，我们大概都会了解一下俄乌战争的最新的情况，这个情况不是一些单纯的大国战略等等，而是战场上面的讯息其实很有限，而且里面都会包含着很多很多真假不分、虚实末变，有许多是官宣，有许多是被被网络上面刻意编造过之后意图带风向的假消息。这使得你要了解俄乌战争真实的情况变得非常的困难，你要去追踪很多的管道，正反面的管道的讯息，同时要很有耐心的去做交叉比对，在比对的过程当中要确定一些的事实面，它到底代表怎样意涵，这绝对不是简单的事情，即使在战场当中，你现在即使身处战场你也不见得能够做得到好。因此跟孟源在谈这些事情，尤其在从上个月到这个月，我想在俄乌战场最大的转变就是乌克兰反攻了。好，乌克兰反攻，你看到整个西方媒体的叙事，以及在基辅泽伦斯基官宣的内容来看，都是一副越来越胜券在握，然后觉得自己好像，好像非常的强大，非常的强势，除了拒绝谈判之外也不断的放话就是我要打到莫斯科，我要收回克里米亚，我绝对不跟俄罗斯谈判等等。西方似乎也都在呼应这样的主张，也不断地源源不绝地，比过去看起来更积极地在供应乌克兰的一些军需的要求，真的是这样吗？好，这个是非常重要的一段了，比较完整的就俄乌战争的分析，现在在所有的媒体当中不太容易看到。<br/>
 <br/>第二个部分我们再来看，因为美国即将要大选了，再过一个多月的时间，这个大选本身，不管是其中选举的现在的气氛也好，或者是在其中选举的酝酿的过程当中所导致的美国社会的许多的价值观、意识形态的尖锐的对立，已经全面的台面化了。王孟源除了做政治观察之外，他毕竟很长时间是在美国生活工作的，他自己怎么看这件事的事情，他有他的观察。最后我们再来看通膨，美国刚刚公布 3 月份的通膨的数字，公布完之后美股大跌 1276 点，两年多以来最大的单日跌幅，它都告诉你，市场上面觉得通膨并没有退，美国的通膨仍然很严重。国际上面的通膨的数字起起落落或许有一些，但基本上都在历史的高点的附近，通膨到底接下去会怎么走？<br/>
 <br/>好，今天来先介绍我们的来宾，今天在线上的是人在美国的王孟源，欢迎。<br/>
-<br/><h2><h2 id="军事信息" onclick="scrollPage('toc')">军事信息</h2></h2>
+<br/><h2><h2 id="军事信息" onclick="scrollPage('toc')"><a class="ANCHOR" href="#军事信息" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>军事信息</h2></h2>
         <div class="LI">
         <div class="USER" id="220916[龙行天下]_军事信息">
         <span class="tag with-pills" data-md5="220916[龙行天下]_军事信息" data-tag="俄罗斯/乌克兰/其他军事/宣传/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事/宣传/逻辑" data-md5="220916[龙行天下]_军事信息" onkeydown="enter(event,$(this))"></span>
@@ -268,7 +269,7 @@
 <br/>一般来说，一般的话题你做分析的时候是没有这么方便的，因为你的第一手资料本身就会很可疑，而且会有很多很多的第一手资料，再经过转述之后，第二手、第三手，更加的... 所以在一般做研究的时候，一个很重要的是你尽可能的去直接找第一手资料，然后你要怀疑第一手资料，然后想办法的想办法过滤或者是还原事实。但是在这一次的俄乌战争中没有什么太大的必要。<br/>
 <br/><a onclick="seek(837)">唐湘龙 13:57</a> <br/>为什么？<br/>
 <br/><a onclick="seek(838)">王孟源 13:58</a> <br/>就是因为这个 Rybar 这个瓶颈，因为 Rybar 本身就已经具有：第一个它很完整，它基本上所有的战争细节它都报告。第二个它本身就很严谨，其他的第一手的、当地的报道直接出来的资料跟他的质和量都完全比不上。你如果两有冲突的话，照逻辑来说都必须要先相信 Rybar，你就不必要去管其他的第一手。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="220916[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="220916[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220916[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -328,7 +329,7 @@
 <br/>不过言归正传，就是我预期普京不会大幅的升级，不会有宣战，不会有动员。它有一点可能，有一些可能会升级为反恐作战。至于是征兵吗？我个人认为应该征兵 5 万或到 10 万，但是目前还没有明确的迹象，可能他只征兵两三万也有可能，就是他们刚刚好成立了第三军，这个是原本就准备，第三军大概也是两三万人。<br/>
 <br/><a onclick="seek(3351)">唐湘龙 55:51</a> <br/>好。现在已经到了9月的中旬了，天气开始变冷了。天气会决定在整个的欧洲东部的战场，从二战、一战以来都一样，就是天气会是一个非常重要的因素，所以在这个时候去征兵看起来也不合理，因为接下去天气会使得双方面的作战进入到了一个经验值可能胜于一切。过去大家普遍认为就是说天气是俄罗斯的好朋友，所以当天气开始变冷的时候，对俄罗斯来讲，它的经验值会加权、会提高。这个下个月之后，下个月我再跟王孟源连线的时候，那时候天气大概就已经相当冷了，那个时候战场当中态势会变得更清楚。<br/>
 <br/><a onclick="seek(3400)">王孟源 56:40</a> <br/>还没有要两个月，差不多要到时候 11 月那个树叶都掉光的时候，森林的隐蔽效应就没有了。<br/>
-<br/><h2><h2 id="wokeness" onclick="scrollPage('toc')">wokeness</h2></h2>
+<br/><h2><h2 id="wokeness" onclick="scrollPage('toc')"><a class="ANCHOR" href="#wokeness" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>wokeness</h2></h2>
         <div class="LI">
         <div class="USER" id="220916[龙行天下]_wokeness">
         <span class="tag with-pills" data-md5="220916[龙行天下]_wokeness" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="220916[龙行天下]_wokeness" onkeydown="enter(event,$(this))"></span>
@@ -359,10 +360,10 @@
 <br/>… 好，那因为时间的关系，今天比预期时间多了 20 分钟。那非常感谢人在美国的孟源。还有很多的议题还没有谈到，但是没关系，下个月的时间孟源还是会在龙行天下的栏目里面会固定出现。感谢孟源，感谢龙行天下的观众。<br/>
 <br/><a onclick="seek(4768)">王孟源 01:19:28</a> <br/>谢谢你，谢谢大家的捧场，一定，很高兴有这个机会。<br/>
 <br/><a onclick="seek(4773)">唐湘龙 01:19:33</a> <br/>好好，也谢谢。好，拜拜。来，我们下个月见，拜拜跟大家说周末快乐。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -490,5 +491,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

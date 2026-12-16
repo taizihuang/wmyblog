@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('哥本哈根诠释不符合逻辑')">哥本哈根诠释不符合逻辑</a></div><div><a onclick="scrollPage('量子相干性')">量子相干性</a></div><div><a onclick="scrollPage('物理尺度')">物理尺度</a></div><div><a onclick="scrollPage('量子的含义')">量子的含义</a></div><div><a onclick="scrollPage('非定域性和贝尔实验')">非定域性和贝尔实验</a></div><div><a onclick="scrollPage('密码学和量子通讯')">密码学和量子通讯</a></div><div><a onclick="scrollPage('知识分子的品格')">知识分子的品格</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1380MnCAmHp656Q2vEUd_tEpuPniLrdru1V1BVLShmNA/edit">《量子通讯在中国》</a></h1>
-<p class="DATETIME">2017-11-15</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1380MnCAmHp656Q2vEUd_tEpuPniLrdru1V1BVLShmNA/edit">《量子通讯在中国》</a></h1>
+<p class="PAGE_META">2017-11-15</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 云知困、arbitrage<br/>
-<br/><h2><h2 id="哥本哈根诠释不符合逻辑" onclick="scrollPage('toc')">哥本哈根诠释不符合逻辑</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 云知困、arbitrage<br/>
+<br/><h2><h2 id="哥本哈根诠释不符合逻辑" onclick="scrollPage('toc')"><a class="ANCHOR" href="#哥本哈根诠释不符合逻辑" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>哥本哈根诠释不符合逻辑</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_哥本哈根诠释不符合逻辑">
         <span class="tag with-pills" data-md5="171115[八方论谈]_哥本哈根诠释不符合逻辑" data-tag="基础科研/量子技术/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a></span><input type="search" class="tag-edit-input" value="基础科研/量子技术/" data-md5="171115[八方论谈]_哥本哈根诠释不符合逻辑" onkeydown="enter(event,$(this))"></span>
@@ -278,7 +279,7 @@
 <br/>我在准备这个... 我看到说一个猫在一个盒子里，装一个盒子，然后一个盒子有个炸弹，这种比喻我并不是十分的了解。<br/>
 <br/><a onclick="seek(545)">王孟源 09:05</a>
 <br/>这就是你当你看一个微观的电子或光子，它的量子波是有所谓的相干性，相干性的意思就是说它不是或正或负，而是又正又负。我们的古典的例子，你掷一个骰子的话，那个结果不是一，就是二，就是三，就是四，就是五，就是六——这种关系叫做【或】，只能其中的一个成立，一跟二不可能同时成立。但是在量子世界里面，量子波是可以同时占据不同的结果的，这种叫做相干性。这个相干性跟我们在巨观世界里面观察到的就不一样。所以你去做观察的时候，必须要有一个转变。你如果去观察单个电子或一个光子的时候，这个电子跟光子从（微观来看的）相干到我们现在巨观来看去相干... 就是没有这种相干性，就是不能同时有不同的结果，只能是正或负，可能是一，或者二，或者三，或者四，或者五，这跟量子世界是一个很大的不同。这就是 Bohr 错误的关键。他认为这个转变是来自观察者的心智。这个观察者做了一个很神秘的动作，这个动作叫做观察。当你的两只眼睛瞪上去的时候，这个量子波会崩溃掉，会影响量子波。<br/>
-<br/><h2><h2 id="量子相干性" onclick="scrollPage('toc')">量子相干性</h2></h2>
+<br/><h2><h2 id="量子相干性" onclick="scrollPage('toc')"><a class="ANCHOR" href="#量子相干性" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>量子相干性</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_量子相干性">
         <span class="tag with-pills" data-md5="171115[八方论谈]_量子相干性" data-tag="基础科研/量子技术/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a></span><input type="search" class="tag-edit-input" value="基础科研/量子技术/" data-md5="171115[八方论谈]_量子相干性" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/>对，这个例子举的非常好。因为我们光讲几次方的话，可能这个观众或者听众没有办法意识到这个量有多大，对不对？<br/>
 <br/><a onclick="seek(1200)">王孟源 20:00</a>
 <br/>你想想看，我们宇宙的整个寿命也只不过是 137 亿年。没有多少，10^10 年。那一年也只不过是10 的几次方个秒，你算起来宇宙的生命还不到 10^20 秒。这个就马上数字一下就非常大了。以前佛经里面讲恒河沙数，恒河沙数大概也就是10^10、10^11，没有多大。这个 Google 的意思就是10^100，这已经超过整个宇宙里面原子的数目。整个宇宙的原子的数目，我以前在我的部落格估计过，大概是 10^80。所以 Google 其实是一个野心很大，口气很大的名字。Google 这个数字超过了整个宇宙原子的数目，10 的 100 次方。它的意思就是说他们能够看到很多很多的网页，实际上有点夸张。<br/>
-<br/><h2><h2 id="物理尺度" onclick="scrollPage('toc')">物理尺度</h2></h2>
+<br/><h2><h2 id="物理尺度" onclick="scrollPage('toc')"><a class="ANCHOR" href="#物理尺度" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>物理尺度</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_物理尺度">
         <span class="tag with-pills" data-md5="171115[八方论谈]_物理尺度" data-tag="基础科研/量子技术/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a></span><input type="search" class="tag-edit-input" value="基础科研/量子技术/" data-md5="171115[八方论谈]_物理尺度" onkeydown="enter(event,$(this))"></span>
@@ -347,7 +348,7 @@
 <br/>那么换句话说是越微观，它的影响力相对来讲就越大。<br/>
 <br/><a onclick="seek(1690)">王孟源 28:10</a>
 <br/>对。事实上如果不是量子力学的话，如果我们的古典力学的规则一直走到很小的尺度去的话，原子根本就不能存在。原子之所以存在，是因为电子没办法塌陷到原子核里面去。你可以想象电子是在那个原子的外围这样绕的嘛，对不对？但是它们的那个电荷是相反的，应该是互相吸引才对。那为什么电子不能够一头栽进这个原子核左右里面，就是因为有量子现象。量子现象的基本就是说它有量子波。那有量子波的时候，它就不完全是一个点粒。而且这个量子波随着你的质量越轻，它的宽度波长就越大，也就是它宽度越大。所以电子基本上它的这个叫做 Constant wavelength，就是它的最小的波长就是我们一般所说原子的大小也就是 0.1 纳米左右。<br/>
-<br/><h2><h2 id="量子的含义" onclick="scrollPage('toc')">量子的含义</h2></h2>
+<br/><h2><h2 id="量子的含义" onclick="scrollPage('toc')"><a class="ANCHOR" href="#量子的含义" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>量子的含义</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_量子的含义">
         <span class="tag with-pills" data-md5="171115[八方论谈]_量子的含义" data-tag="基础科研/量子技术/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a></span><input type="search" class="tag-edit-input" value="基础科研/量子技术/" data-md5="171115[八方论谈]_量子的含义" onkeydown="enter(event,$(this))"></span>
@@ -361,7 +362,7 @@
 <br/>史东<br/>所以说这个中文的翻译有一点点误导，对不对？量子的这个词让人家感觉这是一个 Particle。<br/>
 <br/><a onclick="seek(1940)">王孟源 32:20</a>
 <br/>其实它的意思是说有限的能阶，而不是连续的，就是 Discrete。Quantum 的意思就是Discontinuous、Discrete 的意思。所以它的名字是从量子物理... 刚开始还没有建立量子力学，因为量子力学大概从 1900 年 Planck——刚刚讲了很多次那个 h 常数，叫做 Planck 常数——是第一个做量子物理的人，从 Planck 开始，然后接下去爱因斯坦跟着做。那时候叫做量子物理，主要就是因为他们第一个了解的特性是它这个不连续的特性。但是后来等到到 1920 年代，就是 20 多年之后，整个量子力学确立的时候，他们了解到真正奇怪的... 量子力学真正奇怪的特性是相干性和纠缠性。我们刚刚讲到这个，为什么我们目前的这些通信加密的问题会面临一个危机，就是现在这个量子计算机可以利用相干性的问题。你如果有 128 个电子，每个电子都可以尝试零或者一，它可以同时尝试——因为这个量子力学的特性，它有相干性，所以它不是零或者一，而是又是零，又是一。那你有 128 个...<br/>
-<br/><h2><h2 id="非定域性和贝尔实验" onclick="scrollPage('toc')">非定域性和贝尔实验</h2></h2>
+<br/><h2><h2 id="非定域性和贝尔实验" onclick="scrollPage('toc')"><a class="ANCHOR" href="#非定域性和贝尔实验" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>非定域性和贝尔实验</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_非定域性和贝尔实验">
         <span class="tag with-pills" data-md5="171115[八方论谈]_非定域性和贝尔实验" data-tag="基础科研/量子技术/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a></span><input type="search" class="tag-edit-input" value="基础科研/量子技术/" data-md5="171115[八方论谈]_非定域性和贝尔实验" onkeydown="enter(event,$(this))"></span>
@@ -392,7 +393,7 @@
 <br/>但是到了 1960 年代，有一个很了不起的物理学家叫做贝尔 John Bell。他是爱尔兰人，他针对这个问题做了很深刻的思考。然后他就说这个其实是可以做实验来验证的，为什么？他就说如果爱因斯坦的假设是对的，就是量子力学的外壳被剥掉以后，它的深层里面、底层里面没有这个非定域性的话，你做实验会发现某一个特别的量。这个就是做什么实验... 这个实验就是我们刚刚讲的，你把这个两个电子或者两个光子做纠缠，然后扯开来，然后同时来做测量。你做这个实验的时候，会有一个统计的数字，这个统计数字永远都不能够超过 2——它定义了一个量，这个量永远都不能够超过2。那你只要去做实验，如果这个实验的结果发现这个统计结果是超过 2 的时候，你就知道爱因斯坦假设是错了嘛，对不对？这些实验后来就叫做贝尔实验。<br/>
 <br/>为什么我绕了这么一大圈来讲这个？因为量子通讯基本上就是贝尔实验，就是潘建伟他本身就是做了一辈子的贝尔实验。我还在念博士的时候，这些人只能够把两个粒子弄到几公分开。在过去的这 20 几年、30 年，他们能够把两个粒子弄到 1000 公里外了。 这样一来你就可以用来做通讯。这个的特点是什么？不是那个超光速的的性质，这个超光速的性质是在历史上引起大家会有兴趣，有理论跟实验兴趣的原因。但是在实际上量子通讯上，它这个超光速的性质是无关紧要，没有用的。<br/>
 <br/>我绕了这么一大圈来解释，除了这个历史上的源头之外，还有一个很重要的要点大家必须要记住。就是这个贝尔的实验测量值是一个统计上的数字。就是你一对光子或者一对电子，是没办法做通讯的，你必须要一直送这样一对一对的，这样送出去。送出去的时候，可以是直接用激光跟那个墨子卫星做联系，也可以是用激光、我们的传统的地面的光纤通讯。但是只有一对是没办法统送什么讯息的，0 跟 1 都不能够送。它这个必须用统计的方法来确认。就是你要送好几十对或甚至几百对，才能够确认一个位元。<br/>
-<br/><h2><h2 id="密码学和量子通讯" onclick="scrollPage('toc')">密码学和量子通讯</h2></h2>
+<br/><h2><h2 id="密码学和量子通讯" onclick="scrollPage('toc')"><a class="ANCHOR" href="#密码学和量子通讯" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>密码学和量子通讯</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_密码学和量子通讯">
         <span class="tag with-pills" data-md5="171115[八方论谈]_密码学和量子通讯" data-tag="基础科研/量子技术/其他理工"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E7%90%86%E5%B7%A5">其他理工</a></span><input type="search" class="tag-edit-input" value="基础科研/量子技术/其他理工" data-md5="171115[八方论谈]_密码学和量子通讯" onkeydown="enter(event,$(this))"></span>
@@ -437,7 +438,7 @@
 <br/><a onclick="seek(3964)">王孟源 1:06:04</a>
 <br/>你说到重点了，中国在传统的 Cryptology 里面是有相当的专业能力。事实上有些保密... 以前的密码系统，目前常用的密码系统有的有几种，其中有几种最先进的技术是在中国的。比如说山东大学有一个很有名的女教授。但是我的印象是在量子密码，就是这个量子通讯的理论方面，因为是全新的，我看到论文上那些专家都是国外的。就我找了半天，就只有这个在挪威的年轻的中国人。但是这是一个很大的弱点。就像你刚刚讲的，必须要理论跟工程方面都是世界先进，你才能够确保它无懈可击。而且你必须要有信心，是真正理论上完全无懈可击。你把你工程做的再好，自欺欺人，反而是授人以柄，对不对？<br/>
 <br/>所以我觉得你讲到一个重点，就是目前潘建伟名气弄得很大，其实中国最需要投资的是在背后的这个理论，这个理论目前世界上，至少学术界我看到公开的还没有定论说要做到什么程度才能够真正算是无懈可击。但你这个东西理论上都还没有确定，光把工程做到很好没有太大的意义。所以我是希望大陆的决策者跟一般的关心这件事情民众都能了解到它事实上是一个跟 NSA 的斗争，这个保密与破密之间斗争，间谍对间谍的一个很尖端的行业，没有什么商业价值。但是它在国家安全上面是非常重要。所以你如果非要做的话，必须要把一群很聪明的数学家找，来把这个 Quantum cryptology 的理论这全新的还没有建立的理论建立起来。中国必须要在这个行业也是世界先进，否则光是在那个实验工程上领先没有什么太大的意义，这就是我的整体的结论。<br/>
-<br/><h2><h2 id="知识分子的品格" onclick="scrollPage('toc')">知识分子的品格</h2></h2>
+<br/><h2><h2 id="知识分子的品格" onclick="scrollPage('toc')"><a class="ANCHOR" href="#知识分子的品格" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>知识分子的品格</h2></h2>
         <div class="LI">
         <div class="USER" id="171115[八方论谈]_知识分子的品格">
         <span class="tag with-pills" data-md5="171115[八方论谈]_知识分子的品格" data-tag="经济/人生态度"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E4%BA%BA%E7%94%9F%E6%80%81%E5%BA%A6">人生态度</a></span><input type="search" class="tag-edit-input" value="经济/人生态度" data-md5="171115[八方论谈]_知识分子的品格" onkeydown="enter(event,$(this))"></span>
@@ -458,10 +459,10 @@
 <br/>非常好。王老师再次的说一声谢谢，谢谢你的时间。<br/>
 <br/><a onclick="seek(4773)">王孟源 1:19:33</a>
 <br/>谢谢你给我这个机会，谢谢。那我们下回见，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -589,5 +590,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

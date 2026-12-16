@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('访谈内容回顾：门罗主义、乌东八州')">访谈内容回顾：门罗主义、乌东八州</a></div><div><a onclick="scrollPage('日元Carry Trade开始反转')">日元Carry Trade开始反转</a></div><div><a onclick="scrollPage('美国经济有衰退的信号，开始降息，将推高通胀')">美国经济有衰退的信号，开始降息，将推高通胀</a></div><div><a onclick="scrollPage('美联储重启量化宽松')">美联储重启量化宽松</a></div><div><a onclick="scrollPage('当前美国金融投资呈现K型分布')">当前美国金融投资呈现K型分布</a></div><div><a onclick="scrollPage('美联储释放的5万亿美元流动性只能撑一年')">美联储释放的5万亿美元流动性只能撑一年</a></div><div><a onclick="scrollPage('Ellison 收购媒体平台，准备从政')">Ellison 收购媒体平台，准备从政</a></div><div><a onclick="scrollPage('美国发生恶性通胀时，人民币应该升值')">美国发生恶性通胀时，人民币应该升值</a></div><div><a onclick="scrollPage('中国发行美元债；高层仍未准备金融斗争')">中国发行美元债；高层仍未准备金融斗争</a></div><div><a onclick="scrollPage('北美殖民地独立的主要原因在于铸币权被收回')">北美殖民地独立的主要原因在于铸币权被收回</a></div><div><a onclick="scrollPage('提问：核聚变、Epstein')">提问：核聚变、Epstein</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1NguKF6nQKElasz1gMiNwQmN1ALR23hbOEPI3omWDads/edit">《國際經貿大鬥爭！中國贏得第一戰！》</a></h1>
-<p class="DATETIME">2025-12-19</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1NguKF6nQKElasz1gMiNwQmN1ALR23hbOEPI3omWDads/edit">《國際經貿大鬥爭！中國贏得第一戰！》</a></h1>
+<p class="PAGE_META">2025-12-19</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_开头">
         <span class="tag with-pills" data-md5="251219[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="251219[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -271,7 +272,7 @@
 <br/>今天请孟源的上线。因为孟源的整理... 反正你不在的时候，我都公开讲过。我说我所有的节目，所有的来宾里面，只有王孟源上节目的时候，我不知道该怎么准备，因为他准备的题目，基本上面我都不擅长。<br/>
 <br/>好，不过今天的两个非常重要的一个主题。一个我们先看到美国，美国当下的金融跟他的经济环境。这个虽然是在过去我们隔段时间就会谈到的，可是你看到川普最近除了他的引起了全球的震动的 national security strategy 的这个报告之外。另外你看他昨天特别地花了 20 分钟的时间做全国演说，夸耀他本身的经济的成绩。虽然看起来民调大部分不买单了，不过经济显然是美国当下重要的问题。而金融面你看到现在的黄金白银都在大大涨，全球股市相对都在高档，大家都在宽松银根，大部分的国家这些举债都非常的严重。好，那全球的经济对标在美国的美元美债上面，现在看起来都都有点那种惴惴不安的感觉。<br/>
 <br/>后面的部分我们再来谈一个，因为之前那叫红旗河是吧，一个大桥的工程。那个大桥的，那个红旗桥的工程，是一个很壮观的跨山谷的桥梁，那个是典型的中国大陆的这种基建狂魔才做得出来的这样的一个桥梁工程。可是，那个桥梁工程，因为山壁坍方，那个桥梁倒塌了。当然事前的监测，看起来是有效的，所以在倒塌前的时候，就已经在做各种的人车的疏散，所以，没有造成伤亡。不过做一个重大的工程来讲，一个困难度很高的工程来讲，出现这个问题的时候，背后仍然是有一些值得检讨的。好，所以我把标题摆在那，当基建狂魔遇到了工程灾难的时候，怎么办？好，不过我们今天先从美国的当下的经济现状开始，因为这问题不只是困扰美国，全世界都非常的困扰。<br/>
-<br/><h2><h2 id="访谈内容回顾：门罗主义、乌东八州" onclick="scrollPage('toc')">访谈内容回顾：门罗主义、乌东八州</h2></h2>
+<br/><h2><h2 id="访谈内容回顾：门罗主义、乌东八州" onclick="scrollPage('toc')"><a class="ANCHOR" href="#访谈内容回顾：门罗主义、乌东八州" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>访谈内容回顾：门罗主义、乌东八州</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_访谈内容回顾：门罗主义、乌东八州">
         <span class="tag with-pills" data-md5="251219[龙行天下]_访谈内容回顾：门罗主义、乌东八州" data-tag="美国/政治/俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="美国/政治/俄罗斯/乌克兰/军事战略" data-md5="251219[龙行天下]_访谈内容回顾：门罗主义、乌东八州" onkeydown="enter(event,$(this))"></span>
@@ -284,7 +285,7 @@
 <br/>另外一个例子就是，上个月大家都在说 Trump 已经提出 28 条和谈协议，所以大家都在说俄乌谈好，就好像快要定了。我就很简单地讲，这个只是能够让俄国上谈判桌。因为上个月的时间比三个月前还要紧，所以我没有仔细解释。也是同样有博客的读者到我的博客去问，说这是不是代表到了谈判桌就能谈出什么东西？我说绝对不可能。俄国上谈判桌纯粹只是一种战术运用，因为他可以顺水推舟来离间美欧的关系，所以这场仗还是要打到最后水落石出。<br/>
 <br/>水落石出是什么时候？就是乌方真正没人、没钱、没武器的时候。到时候俄国的战略目标会是占领乌东八州。这个就是我从三年多前就讲到现在，一旦俄国开始部分动员，就是 2022 年 9 月他开始部分动员之后，就可以确定，Putin 如果不打下乌东八州不会停手。这个打下来... 如果是乌克兰愿意和谈让出来最好，但是事实上如果你不推翻当前的政权是不可能的，因为他们是一个纳粹政权，他的真正的资助是那些新纳粹，亚速，所以所以一定要战局打个水落石出。这个东西也是上个月我上了节目以后就有读者来问，然后我详细地解释过了。<br/>
 <br/>所以我今天讲的东西专业性更高，比这些国际战略的东西专业性还要更高。如果有问题的话，我建议大家去看看是不是有老读者发问，然后我解释细节。<br/>
-<br/><h2><h2 id="日元Carry Trade开始反转" onclick="scrollPage('toc')">日元Carry Trade开始反转</h2></h2>
+<br/><h2><h2 id="日元Carry Trade开始反转" onclick="scrollPage('toc')"><a class="ANCHOR" href="#日元Carry Trade开始反转" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>日元Carry Trade开始反转</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_日元CarryTrade开始反转">
         <span class="tag with-pills" data-md5="251219[龙行天下]_日元CarryTrade开始反转" data-tag="日本/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%97%A5%E6%9C%AC">日本</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="日本/经济/金融" data-md5="251219[龙行天下]_日元CarryTrade开始反转" onkeydown="enter(event,$(this))"></span>
@@ -318,7 +319,7 @@
 <br/>升息的后果当然也就是立刻地扭转 Carry Trade 获利的三个条件中的两个。第一个利息上升，第二个利息上升就导致汇率上，那就这就导致 Carry trade 必须要反转。你知道这些金融界的人，他们像鲨鱼一样，他们的嗅觉是最敏锐的，所以立刻几十万亿的美元的 Carry trade 开始收缩了。收缩的结果就是在国外，在美国、澳洲、加拿大、纽西兰，炒作金融、投机性金融资产的那些资金开始缩水。这就代表这些金融资产泡沫，我说过本质是一种美元泡沫，美元太多了。但是它体现在金融经贸体系的... 就是所有的金融资产都在涨的泡沫，当然里面有先有后，当前最大的就是 AI 泡沫，真的已经是到几十万亿的。现在这个 Carry Trade 开始反转，就是一个在十字路口开始转弯的一个因素。<br/>
 <br/>我们再看看，加拿大的央行宣布，他们大约预期在 2026 年不会再降息。澳洲的中央银行更激进，他跟日本一样，也说我们即将在 2026 年转为加息。这些都是因为他们的通货膨胀已经苗头出现，或者是老百姓已经受不了了。所以他我们必须要转向于鹰派。中央银行的鹰派，就是比较着重通货膨胀，而不是防范经济衰退。<br/>
 <br/>（编注：日本利率、汇率和股市的联动，可以参考 <a href="./179876353.html#4b89dc62c2d31fabfa36ded79d4db072" style="color:blue">这条问答</a>和下面一条问答。）<br/>
-<br/><h2><h2 id="美国经济有衰退的信号，开始降息，将推高通胀" onclick="scrollPage('toc')">美国经济有衰退的信号，开始降息，将推高通胀</h2></h2>
+<br/><h2><h2 id="美国经济有衰退的信号，开始降息，将推高通胀" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国经济有衰退的信号，开始降息，将推高通胀" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国经济有衰退的信号，开始降息，将推高通胀</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_美国经济有衰退的信号，开始降息，将推高通胀">
         <span class="tag with-pills" data-md5="251219[龙行天下]_美国经济有衰退的信号，开始降息，将推高通胀" data-tag="美国/经济/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融/管理" data-md5="251219[龙行天下]_美国经济有衰退的信号，开始降息，将推高通胀" onkeydown="enter(event,$(this))"></span>
@@ -353,7 +354,7 @@
 <br/>所以你就可以想象。美国在 2026 年甚至到 2027 年就是美元要贬值，它的通货膨胀，我不管明面上的数字是怎么的光鲜，现在的数字是 3% 左右。但是实际上比较精确的几个分项目是 4% 几，就是零售服务业的零售跟服务业的通货膨胀率。因为美国的通货膨胀率是细分成几十种，这里面有几条是比较精确的。不管怎么样，即使这些比较精确地表现出四点几的，实际上真实的通货膨胀率是比这个更高的，我说的真实利率是中产阶级消费者所能感知到的，因为这个现象是确定性的。<br/>
 <br/>在过去这几十年，计算通货膨胀的公式被扭曲得面目全非，已经不再是求真的做出来的东西，而是为了政治上好看。全世界都是这样子，我举一个很简单得例子。比如说这个电脑，你如果按照通货膨胀率的的计算方法，当前的电脑比 20 年前的电脑效率、性价比提高了几千倍，所以它就也就浓缩了三个数量级的效果，就把这些相似的电子产品的价钱都能拉下来。因为他说我们现在的 iphone 比 20 年前的的电话功能强了 5000 倍，它的价钱提高了五倍，所以这个等于是通缩了 1000 倍。但是你自己想想，消费者看来，你现在拿一个 iphone 真的比 20 年前的电话他的贡献的消费价值真的成长了 5000 倍吗？没有，对不对？完全是数学公式创造出来的假象。你如果真的把现在的 iphone 跟 20 年前的电话拿出来说，价值真的相差 5000 倍。我觉得没有一个人会相信，你这个相差 100 倍是有可能，将近 5000 倍真的很高。<br/>
 <br/>但是 Trump 不在乎这些，他在乎的是股市。现在推动股市的就是 AI。我刚刚讲过了，Powell 还稍微有关心一点通货膨胀，所以他一直抵抗到现在才开始这样。<br/>
-<br/><h2><h2 id="美联储重启量化宽松" onclick="scrollPage('toc')">美联储重启量化宽松</h2></h2>
+<br/><h2><h2 id="美联储重启量化宽松" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美联储重启量化宽松" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美联储重启量化宽松</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_美联储重启量化宽松">
         <span class="tag with-pills" data-md5="251219[龙行天下]_美联储重启量化宽松" data-tag="美国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="美国/金融/管理" data-md5="251219[龙行天下]_美联储重启量化宽松" onkeydown="enter(event,$(this))"></span>
@@ -371,7 +372,7 @@
 <br/>所以现在美国财政部去借钱，其实重点是放在中短期，为什么呢？因为长期利率主要是市场对通货膨胀率的预期，中短期利率主要是美联储的隔夜利率，也就是一天的利率所影响的。一天累积个 300 次，就是一年的，对不对？一年的利率主要是受隔夜利率的影响。隔夜利率是美联储用政策去定的，能够去影响；长期利率则是由大家，基本上是所有的买家估计通货膨胀。所以正常来说短期利率会低于长期利率。尤其现在美国已经进入减息周期了，过去两年已经进入减息周期了，所以当然是短期利率看起来更合适。所以虽然这两者看起来差不多，但是他们还是——现在看起来都是短期利率是大约比 4% 低一点，然后长期利率大约是比 5% 多一点，其实差的不多,但是他们还是放弃了这个纪律，然后开始把国债的重点往短期转。<br/>
 <br/>这个趋势在 Trump 上台以后变本加厉。我想主要原因是，反正到时候如果有什么危险... 其实这是美国作为霸主的态度：就是我不需要好好地做预期了，不需要好好地做计划，不需要好好地遵守什么纪律，反正出了事以后就用暴力强迫，把这个代价转嫁给其他人。你看这一次的贸易关税，美国的制造业没有了他也强抢，把这个代价转嫁给台湾跟日本、韩国，对不对？如果到时候真的国债的利率转换不利的时候，他就把把这些所谓的盟友叫来，然后说，你们通通给我认购百年期的国债。这不是很简单的解决吗？根本不需要事先什么未雨绸缪，什么先知。所以美国这种治国方式其实就是熊孩子治国，尤其是 Trump。反正到时候闹一场自然就有糖果吃，对不对？<br/>
 <br/>我刚刚讲到美联储其实已经开始量化宽松。所以我刚今天所讲的这些东西，大家应该没有任何的疑点。就是未来的这一年，在 2025 年 12 月走向一个新的转折点。就是美国在他的纪律、他的谨慎、他的风险防范上面又掉了一阶。世界的利率差跟汇率的走向做了一个转折，做了一个锐角的转折。<br/>
-<br/><h2><h2 id="当前美国金融投资呈现K型分布" onclick="scrollPage('toc')">当前美国金融投资呈现K型分布</h2></h2>
+<br/><h2><h2 id="当前美国金融投资呈现K型分布" onclick="scrollPage('toc')"><a class="ANCHOR" href="#当前美国金融投资呈现K型分布" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>当前美国金融投资呈现K型分布</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_当前美国金融投资呈现K型分布">
         <span class="tag with-pills" data-md5="251219[龙行天下]_当前美国金融投资呈现K型分布" data-tag="美国/金融/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/金融/经济" data-md5="251219[龙行天下]_当前美国金融投资呈现K型分布" onkeydown="enter(event,$(this))"></span>
@@ -389,7 +390,7 @@
 <br/>所以我现在讲的这个美国面临的金融危机，就是在两三年之内的一个金融危机。这不是我个人的意见，其实是市场里面有 25% 的人，非常认同。你如果不是预测马上要有金融危机了... 以前是金融危机已经来了，你事后诸葛亮，然后才把这个资金配置到现金去。现在是有 25% 人，这是历史高峰的程度，在没有金融危机，而且事实上泡沫还在越吹越大的时候，就已经可以知道。他们在预测说，未来一两年、两三年会有泡沫爆破的危险，对不对？所以等到这个 AI 泡沫爆破，也许是2027 年，或者是前后... 这种雪崩的确实时间点是很难预测，你只能说一定会雪崩。地震也是一样。<br/>
 <br/>泡沫爆破的时候会有连锁反应，我跟你讲一下这个连锁反应大致是怎么样。第一个是其他的高风险的投机工具，这里面接下来传递下来的可能就是像 Junk Bond 垃圾债券，原本就是所谓的高风险债券。美国在 2008 年之后做了一个改革叫 Frank-Dodd 法案，把他的正式的大银行戴上手铐，所以他们都很难再像 2008 年之前一样去做投资。所以现在真正玩得最欢的是所谓的 shadow bank，就是我讲的影子银行，像什么 Private Credit 私募信贷，还有 Life Insurance。本来应该很保守经营的人寿保险，他们也下场了，做了这些信贷来追求高的获利。再下面就是一大堆的Hedge Fund 跟甚至连 pension fund。就是美国现在金融纪律已经没有了，对冲基金原本就是投机的，但是连 pension fund… pension fund是什么？养老金基金。养老金基金它原本应该是很保守的，像 life insurance, pension fund 这种原本应该很保守，现在都已经是投机的。<br/>
 <br/>再举一个例子，像刚刚那个 oracle 要借将近 1000亿，他后来把它取消了一半。不是因为他觉得这个有风险，而是买不到电力。买不到电，所以就被迫取消了一部分。不过，他们去借这几百亿的时候是跟谁借？是通过银行发公司债，银行不可能把这些公司债全部卖出去，剩下的公司债银行会拿在手里吗？银行不敢，银行会把它包装起来转卖给这些影子银行，就是这些追求高获利的影子银行，还在投机游戏的。对冲基金本来就是集资来搞投资的一个机构，所以他们是天然的买家。如果 AI 泡沫之后，他们就会通过所谓的包装起来卖出来。这其实是一模一样的金融衍生品。如果是 2008 年的金融衍生品，是把房地产的房债封起来转卖给下游的买家，现在也是一样。<br/>
-<br/><h2><h2 id="美联储释放的5万亿美元流动性只能撑一年" onclick="scrollPage('toc')">美联储释放的5万亿美元流动性只能撑一年</h2></h2>
+<br/><h2><h2 id="美联储释放的5万亿美元流动性只能撑一年" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美联储释放的5万亿美元流动性只能撑一年" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美联储释放的5万亿美元流动性只能撑一年</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_美联储释放的5万亿美元流动性只能撑一年">
         <span class="tag with-pills" data-md5="251219[龙行天下]_美联储释放的5万亿美元流动性只能撑一年" data-tag="美国/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/金融" data-md5="251219[龙行天下]_美联储释放的5万亿美元流动性只能撑一年" onkeydown="enter(event,$(this))"></span>
@@ -401,7 +402,7 @@
 <br/>也就是原本他们允许这些大银行去买所谓的优质资产，也就是国债，他们的杠杆率限制原本是20%比1，他把它放宽到… 不是 20%，对不起，是20比1。现在打算要把它放宽成 23 比1。这样子多出来是多少呢？多出了 5 万亿美元，大银行手头中的 5 万亿美元现金可以用来购买国债。<br/>
 <br/>这是什么意思？我刚刚讲的 AI 的这些东西是投机性的泡沫的一关，但是这里面真正要把美元霸权体系推翻，真正的最大的危险是国债。因为美国现在的结构性赤字已经接近 3 万亿的。他这个这才是真正造成美联储必须走钢丝，而且这个钢丝越来越细的。所以美联储调整这个 SLR 的政策，释放了 5 万亿，这其实就是要部分弥补 Carry trade…<br/>
 <br/>刚刚节目开始，我在讲日本的 Carry trade。日本 Carry trade 如果反转的话，目前的估计是有几万亿的 Carry trade 必须要反转。这其中可能影响到国债的有一个估算，这个也都是专业的估算，细节我就不讲了。第一个，他这个估算的比较高的、比较多的一个的数字就是 1.5 万亿。就是在未来这两年，会有 1.5 万亿原本投资在美国国债的资金回流到日本去。<br/>
-<br/>所以你可以看出美联储也是在未雨绸缪，对不对？你一方面要填补结构性赤字，已经提升到将近 3 万亿美元的程度，一方面又要弥补可能是 1 万亿左右，甚至高达 1.5 万亿的 Carry trade。所以他就直接靠大笔一挥，改了你的规范，然后就释放了 5 万亿到国债市场。这个能够填补窟窿填补多久呢？就是一年。你的赤字是 3 万亿，对不对？Carry trade 的反转是一万亿多一点，这样子是差不多一年的。所以我过去这三年一直预测，在 2028-2030 年这个时段，会有国债危机发生，这个走的越来越近。<br/><h2><h2 id="Ellison 收购媒体平台，准备从政" onclick="scrollPage('toc')">Ellison 收购媒体平台，准备从政</h2></h2>
+<br/>所以你可以看出美联储也是在未雨绸缪，对不对？你一方面要填补结构性赤字，已经提升到将近 3 万亿美元的程度，一方面又要弥补可能是 1 万亿左右，甚至高达 1.5 万亿的 Carry trade。所以他就直接靠大笔一挥，改了你的规范，然后就释放了 5 万亿到国债市场。这个能够填补窟窿填补多久呢？就是一年。你的赤字是 3 万亿，对不对？Carry trade 的反转是一万亿多一点，这样子是差不多一年的。所以我过去这三年一直预测，在 2028-2030 年这个时段，会有国债危机发生，这个走的越来越近。<br/><h2><h2 id="Ellison 收购媒体平台，准备从政" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Ellison 收购媒体平台，准备从政" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Ellison 收购媒体平台，准备从政</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_Ellison收购媒体平台，准备从政">
         <span class="tag with-pills" data-md5="251219[龙行天下]_Ellison收购媒体平台，准备从政" data-tag="美国/政治/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="美国/政治/宣传" data-md5="251219[龙行天下]_Ellison收购媒体平台，准备从政" onkeydown="enter(event,$(this))"></span>
@@ -431,7 +432,7 @@
 <br/>那 Trump 找出来接手的人是谁呢？就是 Ellison 跟 Kushner 重组的一个公司，准备要跟他竞价。所以你可以看得出，Ellison 除了在布局 AI，准备在这个投机泡沫中大赚一笔之外，也是准备要复制 musk 的经历，买下关键的传媒。我觉得他如果成功的话就很有趣的。Tiktok 跟 CNN… 尤其是 CNN 以前是骂 Trump 骂最凶的，被他买下来以后就会变成捧他的臭脚，捧最高兴。<br/>
 <br/><a onclick="seek(4013)">唐湘龙 01:06:53</a>
 <br/>对，这恶心的事情。<br/>
-<br/><h2><h2 id="美国发生恶性通胀时，人民币应该升值" onclick="scrollPage('toc')">美国发生恶性通胀时，人民币应该升值</h2></h2>
+<br/><h2><h2 id="美国发生恶性通胀时，人民币应该升值" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国发生恶性通胀时，人民币应该升值" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国发生恶性通胀时，人民币应该升值</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_美国发生恶性通胀时，人民币应该升值">
         <span class="tag with-pills" data-md5="251219[龙行天下]_美国发生恶性通胀时，人民币应该升值" data-tag="中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理" data-md5="251219[龙行天下]_美国发生恶性通胀时，人民币应该升值" onkeydown="enter(event,$(this))"></span>
@@ -449,7 +450,7 @@
 <br/>是升值，但是原因是因为我刚刚讲的，日元的利率扭转了，加拿大的利率扭转了，澳大利亚的利率扭转，扭转以后他们的汇率就扭转了。他们现在用的是一套公式，这是平均起来，你必须要跟着他们涨，但是涨的还没有他们多。你这样子根本没有什么战略力量。<br/>
 <br/>事实上，他们的真正主要的借口是，中国大陆的内部的经济还是在比较接近通缩的阶段，所以利率没有太大的升值空间。但是我想提醒读者，这个借口如同当初易纲讲的，巴拉巴拉的其他东西都是谎话。因为全世界的主要经济在那个不可能三角里面都是选择… 不可能三角是什么？你不能够人为地定利率，你不能... 如果想要人为地定利率，人为地定汇率，然后货币还要自由转换的话，这三者是不可能并存的。你必须要有所牺牲的。<br/>
 <br/>全世界的主要经济体都是选择人为地定利率，然后自由地兑换，但是你不能人为地定汇率。只有中国是选择人为地定利率，人为地定汇率，然后货币不能自由兑换。那这代表什么？你的国内的经济说，你的利率不能够提上去，那没有关系，其他的国家就两手一摊，那你这个汇率是由利率决定的。但是中国不一样，中国是选择人民币不能自由汇兑，所以你的汇率也可以自己人为地定，对不对？所以他这个借口就是骗外行人。我希望潘功胜不会重蹈覆辙，利用这个借口。<br/>
-<br/><h2><h2 id="中国发行美元债；高层仍未准备金融斗争" onclick="scrollPage('toc')">中国发行美元债；高层仍未准备金融斗争</h2></h2>
+<br/><h2><h2 id="中国发行美元债；高层仍未准备金融斗争" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国发行美元债；高层仍未准备金融斗争" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国发行美元债；高层仍未准备金融斗争</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_中国发行美元债；高层仍未准备金融斗争">
         <span class="tag with-pills" data-md5="251219[龙行天下]_中国发行美元债；高层仍未准备金融斗争" data-tag="中国/美国/金融/外交/管理/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/金融/外交/管理/战略" data-md5="251219[龙行天下]_中国发行美元债；高层仍未准备金融斗争" onkeydown="enter(event,$(this))"></span>
@@ -472,7 +473,7 @@
 <br/>其实时间已经不够了，我们没有办法讲第二个话题。<br/>
 <br/><a onclick="seek(4731)">唐湘龙 01:18:51</a>
 <br/>没关系，这个话题我们可以保留到下一次。<br/>
-<br/><h2><h2 id="北美殖民地独立的主要原因在于铸币权被收回" onclick="scrollPage('toc')">北美殖民地独立的主要原因在于铸币权被收回</h2></h2>
+<br/><h2><h2 id="北美殖民地独立的主要原因在于铸币权被收回" onclick="scrollPage('toc')"><a class="ANCHOR" href="#北美殖民地独立的主要原因在于铸币权被收回" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>北美殖民地独立的主要原因在于铸币权被收回</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_北美殖民地独立的主要原因在于铸币权被收回">
         <span class="tag with-pills" data-md5="251219[龙行天下]_北美殖民地独立的主要原因在于铸币权被收回" data-tag="美国/金融/历史/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/金融/历史/政治" data-md5="251219[龙行天下]_北美殖民地独立的主要原因在于铸币权被收回" onkeydown="enter(event,$(this))"></span>
@@ -501,7 +502,7 @@
 <br/>就不会是局限在经贸，而是会在金融。这个东西是中国的弱点。<br/>
 <br/><a onclick="seek(5323)">唐湘龙 01:28:43</a>
 <br/>如果需要的更全面的准备。因为中国在金融上面来讲，一直是非常的防御的，是很很保守的。这当然跟你的社会主义体制，对资本的操作的熟悉度，它需要经过一个学习的过程。但是这一关终究是要是要过的...<br/>
-<br/><h2><h2 id="提问：核聚变、Epstein" onclick="scrollPage('toc')">提问：核聚变、Epstein</h2></h2>
+<br/><h2><h2 id="提问：核聚变、Epstein" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：核聚变、Epstein" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：核聚变、Epstein</h2></h2>
         <div class="LI">
         <div class="USER" id="251219[龙行天下]_提问：核聚变、Epstein">
         <span class="tag with-pills" data-md5="251219[龙行天下]_提问：核聚变、Epstein" data-tag="基础科研/核聚变/美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变/美国/政治" data-md5="251219[龙行天下]_提问：核聚变、Epstein" onkeydown="enter(event,$(this))"></span>
@@ -524,10 +525,10 @@
 <br/>Epstein 那件事情，其实已经，我认为它是已经被证实了，就是 Trump 本身没有去搞那些未成年女孩子，他做这个是为了他的朋友，至于这个朋友是老朋友还是新朋友，我们现在不知道。可是他去打压那个报告，扭转了他竞选之前的承诺，是因为他跟某些人做了交易。那些人真正是害怕真正所有的资料曝光。后续其实是很复杂，因为为了这件事情，实质上是 Trump 对 MAGA 的一个严重的背叛，它是有后果，然后就是 Marjorie Taylor Greene 已经辞职了。<br/>
 <br/><a onclick="seek(5590)">唐湘龙 01:33:10</a>
 <br/>不管怎么样，就是这个白宫幕僚长的爆料，我觉得他是有一个目的性的爆料的。我认为这只是所有的这些的黑幕可能快压不住的时候的一个转移焦点的做法，后续一定会有后续性，不会只是这一波浮华世界的报道而已。<br/>
-<br/>… 感谢孟源，下个月见，拜拜。<br/></div>
+<br/>… 感谢孟源，下个月见，拜拜。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -655,5 +656,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

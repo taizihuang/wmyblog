@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('通胀模型')">通胀模型</a></div><div><a onclick="scrollPage('美国金融现状')">美国金融现状</a></div><div><a onclick="scrollPage('中国外交转向')">中国外交转向</a></div><div><a onclick="scrollPage('金砖会议')">金砖会议</a></div><div><a onclick="scrollPage('俄乌战场现状')">俄乌战场现状</a></div><div><a onclick="scrollPage('苏格兰独立')">苏格兰独立</a></div><div><a onclick="scrollPage('提问')">提问</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1ddGAfNQJhPr4BgemADRshQdp6ZprKjcMWM6JShffRRI/edit">《美国的货币危机与中国的三份文件》</a></h1>
-<p class="DATETIME">2023-02-24</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1ddGAfNQJhPr4BgemADRshQdp6ZprKjcMWM6JShffRRI/edit">《美国的货币危机与中国的三份文件》</a></h1>
+<p class="PAGE_META">2023-02-24</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 栗子<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 栗子<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_开头">
         <span class="tag with-pills" data-md5="230224[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="230224[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -249,7 +250,7 @@
 <br/>最后，如果我们时间还够的时候，我们再来看一下，就是大不列颠会被变成小不列颠，这是过去，我曾经用开玩笑的口吻就是，大不列颠有没有可能变小不列颠？因为你看到北边的苏格兰，那个味道现在越来越浓厚。南边的北爱尔兰那个味道越来越浓厚，都想要跟着脱欧之后的英国 Say goodbye。但是，现在当苏格兰的首席的部长，其实你就可以把她当做苏格兰的总理。苏格兰的这个担任了八年的首席部长请辞了，这个请辞，有点哀怨，有点壮志未酬身先死的味道，那到底接下去？大不列颠会是个怎么样的情况？苏格兰又会是个怎么样的情况？然后这个有机会也谈到。<br/>
 <br/>好在我们节目开始之前的时候，因为王孟源已经在线上了哈。那我刚讲了，我希望我们的观众朋友今天在线上的来先给王孟源的刷一波，来在我们线上的他，透过越洋视讯连线，他人在美东跟我的视讯刚好是相反的，所以当我早上轻轻松松地在做节目的，说王孟源也是有点辛苦的，因为他已经是晚上的九点半钟，晚上的十点多了哈。在这个时间的做节目，确实是有点辛苦，但在我们线上的王孟源，孟源欢迎。<br/>
 <br/><a onclick="seek(264)">王孟源 04:24</a> <br/>很高兴再来跟大家聊聊天。<br/>
-<br/><h2><h2 id="通胀模型" onclick="scrollPage('toc')">通胀模型</h2></h2>
+<br/><h2><h2 id="通胀模型" onclick="scrollPage('toc')"><a class="ANCHOR" href="#通胀模型" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>通胀模型</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_通胀模型">
         <span class="tag with-pills" data-md5="230224[龙行天下]_通胀模型" data-tag="美国/经济/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="美国/经济/逻辑" data-md5="230224[龙行天下]_通胀模型" onkeydown="enter(event,$(this))"></span>
@@ -270,7 +271,7 @@
 <br/><a onclick="seek(1369)">王孟源 22:49</a> <br/>被灌水。<br/>
 <br/><a onclick="seek(1371)">唐湘龙 22:51</a> <br/>对，被刻意压低的通膨数字给灌水。<br/>
 <br/><a onclick="seek(1374)">王孟源 22:54</a> <br/>如果不相信我这么说，我对美国的这个 2.1% 这个数字这样的评论，大家想想去年的这个经济环境日本凭什么成长 1.4%。日本过去 40 年的的成长基本上是负值，三十几年的基本上负值，去年有那么好吗？他一下子成长了 1.4%。英国更惨，英国现在的那个通货膨胀率还是二位数字的，他居然能够成长4%，哪有这个道理。这很明显的是因为他们把 CPI 就是那个通货膨胀率给误算了，少算了一大堆。 我想美国至少少算了 1%、日本可能也少算了 1%、英国这至少少算了 2%，可能是 3%。就是这些国家其实日本没有成长 1%，那英国跟美国顶多就是成长 1%。所以我先跟大家讲一下，就是当前的这个经济态势其实一点都不乐观。完全你唯一能说的正面的一个大好处就是他原本一年之前有急性的问题，现在已经转化成为慢性的问题，就是不再有我刚刚说的那种dynamic load 的把那个整个成立结构完全打垮的那个危险，就是没有立即的危险。<br/>
-<br/><h2><h2 id="美国金融现状" onclick="scrollPage('toc')">美国金融现状</h2></h2>
+<br/><h2><h2 id="美国金融现状" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国金融现状" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国金融现状</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_美国金融现状">
         <span class="tag with-pills" data-md5="230224[龙行天下]_美国金融现状" data-tag="美国/金融/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/金融/经济" data-md5="230224[龙行天下]_美国金融现状" onkeydown="enter(event,$(this))"></span>
@@ -285,7 +286,7 @@
 <br/>我刚刚讲了半天的现金的问题、美国金融管道的现金的问题是什么？就是它的效应其实是等同量化紧缩的，因为它就像一个吸尘器一样把那个现金从金融管道里面吸走了，只不过是美联储的量化紧缩，是吸到他美联储的账上。美联储基本上是一个美元的黑洞嘛，那个进去以后就不见了。但是联邦政府把这个吸过来以后，他也是把它浪费，花掉了。所以对债市的... 我这里的债市是指广义的债市不是指国债，用英文讲是所谓的 credit market 的影响是跟量化紧缩相同的。所以他的效应就是到今年年底下半年，会一下的让原本今年量化紧缩 0.5 万亿变成紧缩 1.5 万亿，而且这个是急性的。我刚刚特别讲道，你这个经济的这种危机或者是不利的态势他是急性跟慢性有很大的差别的。（如果）他是一个很急性的，在一两个月之内就会消灭 1 万亿的现金，那这就有可能在今年下半年第四季的时候造成现部分的现金短缺。一个更大的危险是这个时间点对美国来说非常的糟糕，为什么？因为第 15 届金砖会议是今年 8 月要开，而且我预期是今年 8 月在南非开会的时候沙特阿拉伯、就是大陆说是沙特 Saudi 他会加入金砖，我自己个人预期或者说希望是与其同时会宣布由建立金砖货币，然后 Saudi 会转为用金砖货币来做石油定价。而且，这些能源国还有这些第三世界国家都会很快的大幅的把他们的储备、他们的外币储备从美元向金砖货币转换。<br/>
 <br/><a onclick="seek(2210)">唐湘龙 36:50</a> <br/>好，在我我过去看过的资料，美国的实体发行的货币就是我们可以抓在手上的绿色的那张Greenback，那 Greenback 大概是 6 兆多美金，但是在账面上面，美国的总体金融体系里面的财富加上着乘数效应大概是 21、22 兆美金，跟他的一年的总体的 GDP 的产值差不多，但他债务现在大概在已经在 31、32 兆美美金。在他现在的货币现在的困境，你刚提到就是说耶伦急着要跟中国对话跟国债没有什么关系。但是中国或者日本美国的主要的国债的持有的这些的国家最近大概方向比较一致都在抛售美债。这个抛售短时间，第一个就是中国有政治企图吗？第二个就是他会对美国发生什么影响吗?<br/>
 <br/><a onclick="seek(2271)">王孟源 37:51</a> <br/>我是希望这个金砖货币还有所有的外汇储备的政策是一个协同性的战略性的去美元化。因为美国在一年之前成功度过那个通胀危机之后问题转为慢性，那你要再重新创立一个急性的问题，我认为在未来的三五年，这个是最好的机会。然后我其实特别建议说提那三个新的文件，用意也就在这里，你开场白的时候提到的那三个超部长级的文件是我建议的嘛，我之所以建议是我认为它代表着中国外交大战略的一个成熟、一个转变、一个坚定化，而这个刚好就是在20大之后新旧交替，现在就是刚好在新旧交替，对不对？<br/>
-<br/><h2><h2 id="中国外交转向" onclick="scrollPage('toc')">中国外交转向</h2></h2>
+<br/><h2><h2 id="中国外交转向" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国外交转向" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国外交转向</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_中国外交转向">
         <span class="tag with-pills" data-md5="230224[龙行天下]_中国外交转向" data-tag="中国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/外交/战略" data-md5="230224[龙行天下]_中国外交转向" onkeydown="enter(event,$(this))"></span>
@@ -301,7 +302,7 @@
 <br/><a onclick="seek(2804)">王孟源 46:44</a> <br/>我觉得他们是想的太多了。事实上，第一是不需要。俄国的军工，已经进入全面动员。<br/>
 <br/><a onclick="seek(2810)">唐湘龙 46:50</a> <br/>你在你你在半个月前特别讲过，俄国的军工实力，是远超过我们的评估的<br/>
 <br/><a onclick="seek(2819)">王孟源 46:59</a> <br/>对，所以完全没有必要；第二个，这也不是中国传统的的方式；第三个，是你真正有效的打击点。我在过去博客写了9年，我从第一年就开始讲到现在。而且我刚刚讲贸易战刚开始，四五年前贸易战，5年前贸易战刚开始的时候，我就讲要对等反击。对等反击不是你贸易禁运或者什么或者是收关税，我也对等地收关税。不是！对等是找对方的痛点，用对等强度去打击。这痛点是什么？就是美元嘛！从博客一开始9年前就解写到现在，你要真正消灭美国到处霸凌的能力，他的那个基础要釜底抽薪的话，就是打击美元，美元是他的力量的泉源也是他的软肋。<br/>
-<br/><h2><h2 id="金砖会议" onclick="scrollPage('toc')">金砖会议</h2></h2>
+<br/><h2><h2 id="金砖会议" onclick="scrollPage('toc')"><a class="ANCHOR" href="#金砖会议" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>金砖会议</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_金砖会议">
         <span class="tag with-pills" data-md5="230224[龙行天下]_金砖会议" data-tag="中国/外交/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/外交/金融/管理" data-md5="230224[龙行天下]_金砖会议" onkeydown="enter(event,$(this))"></span>
@@ -310,7 +311,7 @@
 <br/><a onclick="seek(2879)">王孟源 47:59</a>
 <br/>所以，我真的认为习近平如果到莫斯科去谈的话，主要谈的就是这个金砖扩大，在今年 8 月扩大之后，调整新的国际架构的一些细节。就是基本原则，就是原则虽然大家都知道，但是你必须要正式的会面，然后把它用白纸黑字写下来，但这白纸黑字他可能不会公布了。但是他们会面，是必须要把原则用精确的文字把它敲定下来。这个我觉得这样是很好的，因为虽然说中共二十大之后的新旧交替，现在正在进行，但是这里面最重要的就是把以前的那些金融体系、人民银行的人都换掉了。但是换掉以后新上来的人我还没有信心，因为还没有看过他们是怎么处事的，我只知道换掉的那些人是早就该走了。但是，俄国的中央银行的行长 Nabiullina，我是有信心的。因为我观察她观察了10年了，所以如果是中俄这样紧密合作的话，我觉得在金砖货币这件事上，不会搞砸，细节上不会搞差，不会搞错。就是因此，这是为什么，我今天又想要谈今年年底的美国的货币财政问题，然后又要谈中共的态度的改变，外交战略态度的改变。因为这两件事情我觉得都是共通的：那个他们的焦点就是今年 8 月的那个金砖会议。<br/>
 <br/><a onclick="seek(2996)">唐湘龙 49:56</a> <br/>好，如果……当然，就像刚孟源提到的，最近这一两个礼拜西方的媒体对于习近平——因为王毅已经到了到了莫斯科嘛，而且王毅到莫斯科看也看得出来，就是 Putin 也好，莫斯科对他呢是非常温暖的接待。那不管是坐的位置也好，然后 Putin 的亲自的接见，那些的肢体语言，那不像是表演，就是中俄之间的互动，他们有共同的就是说战略利益。这个战略利益呢，使得大家唇齿相依也好，有规划共同的未来也好，总而言之中俄的关系，现在看起来真的是坚若磐石——习近平呢，如果说接下去四五月的到访，那美国也好，西方的媒体不断的在下针，下药，觉得这个时候怎么怎么还有人敢去莫斯科访问呢？你到底想到莫斯科干什么呢？<br/>
-<br/><h2><h2 id="俄乌战场现状" onclick="scrollPage('toc')">俄乌战场现状</h2></h2>
+<br/><h2><h2 id="俄乌战场现状" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场现状" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场现状</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_俄乌战场现状">
         <span class="tag with-pills" data-md5="230224[龙行天下]_俄乌战场现状" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="230224[龙行天下]_俄乌战场现状" onkeydown="enter(event,$(this))"></span>
@@ -321,7 +322,7 @@
 <br/><a onclick="seek(3067)">王孟源 51:07</a> <br/>好吧，那就总结两三句好了。我上个月已经总结过了，我上个月总结其实只不过是，重新地重复我在 11 月讲过的东西。我不是真正的普通的媒体名嘴，我不是事后诸葛亮然后蹭热门出来凑热闹这种人。你要谈一个议题，有意义的谈话的话呢，必须是预测嘛，那如果预测完全精确的话，你不需要未来的 4 个月 5 个月的也每次都重复。<br/>
 <br/>大家有兴趣的话到我的博客去看，就是我 4 个月、5 个月前讲的，完全都还是有效。就是基本上，俄国原本就立在不败之地，就是他们原本真正害怕的是在金融跟经济贸易上被打垮，这也是原本美国的计划。但是呢开战一个半月之后，到 3 月底 4 月初呢，就已经很明显的是俄方在这里大获全胜，而且下一个战线，就是外交战线也已经大获全胜。所以呢，在军事上 Putin 始终是有恃无恐，因为顶多就是退个几百公里嘛，对不对？你因为以1 打 2 ，对方的你的军力是 1:2 的时候，如果是真的没办法，你就退个几百公里，然后再等我这些一切都准备好，内部国内国外等民心士气都准备好的时候，我再征兵。他现在征兵征得差不多完了，他随时都可以投入那些部队。现在投入的部队还不到1/2对不对，可以投入的部队是50万，现在投入的才只有20万，你随时还有30万可以。而且呢，现在的战线只有800公里，他另外还有2,000多公里的战线可以随时启动。这，他这是胜券在握，根本一点意义都没有，我现在都已经懒得跟大家谈谈这些。其实这完全是在猫玩老鼠的态势，就是完全就是等着，跟他玩一玩，好，你们北约要送什么武新武器了，你们再炒一炒，好，再送新武器来，然后我看看怎么应对，然后把他打掉，然后你们再送下一波。反正北约现在的军工这么实力这么弱。俄国真正的对手是北约嘛，尤其是在波兰还有波罗的海三小国，还有芬兰那个阵线，那在未来5-10年那是真正的潜在问题所在。那你现在先把他们的军工消耗掉，把他们的财政跟那经济给打好好地打击一顿，对未来5-10年都是有好处的。所以，那他们必须这样偷偷摸摸地转送到乌克兰，那从波兰跟乌克兰的边境送到前线1000多公里，然后一路上被俄国这样子高兴打就就打，对他们来说非常好的态势，对不对？你高兴送武器你就送嘛，反正你能够送到前线的只有 1/3，2/3 我帮你打掉了。这比你收在你自己的库房里面，到时候真的北约跟俄国正式开战的时候，可以一起打过来，这样好的好很多嘛。所以，我跟大家说，这种事情没有什么太大的意义，就是胜负已定，基本上只是时间问题<br/>
 <br/><a onclick="seek(3305)">唐湘龙 55:05</a> <br/>唯一大家只要想一个画面，就是说如果今年习近平因为 3 月份开两会嘛，大概两会期间呢，就是说中国领导人出访的机会大概比较小，所以可能 3 月底 4 月，就春天春暖花开的时候呢，习近平会不会呢到莫斯科跟 Putin 见面。重点刚刚我们提到的两件事情都是很重要，不过那个是时间点，以现在大家对俄乌战场的分析，今年的就俄乌的一个大决战，会不会呢在在春季的时候展开，很有可能。如果以时间点来看很有可能呢，就是呢习近平呢在访莫斯科的那个前后，正是俄乌在乌克兰战场上面的，俄乌的大决战的时候。好，那个画面大家自己先脑补一下，到时候呢我们再来讨论。<br/>
-<br/><h2><h2 id="苏格兰独立" onclick="scrollPage('toc')">苏格兰独立</h2></h2>
+<br/><h2><h2 id="苏格兰独立" onclick="scrollPage('toc')"><a class="ANCHOR" href="#苏格兰独立" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>苏格兰独立</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_苏格兰独立">
         <span class="tag with-pills" data-md5="230224[龙行天下]_苏格兰独立" data-tag="英国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="英国/政治" data-md5="230224[龙行天下]_苏格兰独立" onkeydown="enter(event,$(this))"></span>
@@ -343,7 +344,7 @@
 <br/><a onclick="seek(4284)">唐湘龙 01:11:24</a> <br/>好，因为时间的关系，好，所以受益良多。今天，今天跟孟源大概只能聊到这地方，我简单刚有关于苏格兰的问题。苏格兰的独立它牵动到一个欧陆的因素，就是说当欧盟越强大的时候，我认为苏格兰想要寻求独立，以一个国家实体加入欧盟的那个念想就会越强烈，那这个中间是联动，尤其在英国脱欧了之后。可是现在的欧盟是在一个空前虚弱的状态，因为俄乌战争的关系，俄乌战争把北越给打高了，美国再度成为欧洲的共主，欧盟被边缘化弱化了，欧盟的功能正在大幅的萎缩。这或许跟英国为什么强烈的去支持就说乌克兰，因为乌克兰打越久，欧盟就越虚弱的情况就是在下面它就断了苏格兰的想要独立的这个念想，因为欧盟不在这有那么大的吸引力，这在舆论的发动上面来讲伤害是非常大的。好，这个是我的逻辑了，我们要敢跟。<br/>
 <br/><a onclick="seek(4358)">王孟源 01:12:38</a> <br/>我不完全同意。第一个，苏格兰想要独立并不是主要，并不是想要加入欧盟，而是想要脱离英国，因为他们认为他们被英国人骗了，就因为事实上英国从 12 世纪一直打到 17 世纪， 18 世纪才成功的吸收了苏格兰，对不对？所以他有很长几百年的时间是世仇。所以你如果去看他们的基础教育的话，苏格兰的小孩子都会学那段历史，都知道他们打了几百年的战争，那，嗯，所以所谓的脱离英联邦去加入欧盟是一个借口，真正的动力是要跟英国一刀两断，但这段实际上另外一个要考虑的因素是你实际上它的经贸也是跟英国结合得远远比欧盟更紧密，所以你如果真正要独立的话，一个合理的方案就是名义上独立，但是你仍然跟英国有关税同盟，有自由贸易，是完全的自由贸易。所以欧盟这个因素我觉得不要过考虑。<br/>
 <br/><a onclick="seek(4449)">唐湘龙 01:14:09</a> <br/>好。当然毕竟以今天的英国的大英国大不列颠的总体的国力来讲，其他的国力除了金融以外，大部分都表现在表现在苏格兰身上，包括他的资源，他的许多的身材，那个苏格兰的影响是很大的。好，这个是英国接下去即使暂时挡住了，就像是西班牙挡住了，就说加泰隆隆尼亚的独立一样，那个都是用很丑陋的方式去打压，那也都是千年的几百年以上的世仇的关系，可是碰到国家主角的问题，你就发现这些平常强调民族自觉、著名自觉的这些老民主国家的那个嘴脸就出来了。<br/>
-<br/><h2><h2 id="提问" onclick="scrollPage('toc')">提问</h2></h2>
+<br/><h2><h2 id="提问" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问</h2></h2>
         <div class="LI">
         <div class="USER" id="230224[龙行天下]_提问">
         <span class="tag with-pills" data-md5="230224[龙行天下]_提问" data-tag="中国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国/政治" data-md5="230224[龙行天下]_提问" onkeydown="enter(event,$(this))"></span>
@@ -362,10 +363,10 @@
 <br/><a onclick="seek(4851)">王孟源 01:20:51</a> <br/>你说的... 比那个还严重，是自从欧洲开始，全球大航海、大殖民之后。 500 年来，白人/西欧白人占据世界顶端地位的这个崩解，这个体系的崩解的开始。也就是 500 年一次的变革，不是几十年一次的变革。<br/>
 <br/><a onclick="seek(4875)">唐湘龙 01:21:15</a> <br/>好，就这样，就是这个 WASP，WASP 的这个这时代的终结的味道。好，那时间的关系，星期五的时间，感谢孟源在二月的时候被我绑架了两次，提供了非常精彩的内容，感谢呢，人在美东的王孟源，感谢。好，那也结束了。那也祝呢所有的我们的观众朋友呢，周末快乐。那下个礼拜见。拜。<br/>
 <br/><br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -493,5 +494,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

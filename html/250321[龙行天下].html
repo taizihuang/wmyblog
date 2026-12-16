@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('Trump 从俄乌战场抽身')">Trump 从俄乌战场抽身</a></div><div><a onclick="scrollPage('Zelensky 白宫争吵')">Zelensky 白宫争吵</a></div><div><a onclick="scrollPage('Trump 放弃对俄强硬')">Trump 放弃对俄强硬</a></div><div><a onclick="scrollPage('Trump 当前民意正盛')">Trump 当前民意正盛</a></div><div><a onclick="scrollPage('McKinley 的关税政策')">McKinley 的关税政策</a></div><div><a onclick="scrollPage('美国经济危机的导火索：银行危机')">美国经济危机的导火索：银行危机</a></div><div><a onclick="scrollPage('美国关税战的经济影响')">美国关税战的经济影响</a></div><div><a onclick="scrollPage('Putin要的是乌东八州')">Putin要的是乌东八州</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1kT4am_K52ywHquYqzVJRzr8XqyhD3VWMazYpp98iE_Y/edit">《美俄各懷鬼胎！歐洲想當「魔丸」？》</a></h1>
-<p class="DATETIME">2025-03-21</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1kT4am_K52ywHquYqzVJRzr8XqyhD3VWMazYpp98iE_Y/edit">《美俄各懷鬼胎！歐洲想當「魔丸」？》</a></h1>
+<p class="PAGE_META">2025-03-21</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_开头">
         <span class="tag with-pills" data-md5="250321[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="250321[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -245,7 +246,7 @@
 <br/><a onclick="seek(22)">唐湘龙 00:22</a> <br/>… 今天呢，针对川普上来了之后，整个的国际的大国的政治，地缘政治的剧烈变动。尤其是现在美俄之间的感觉上面各怀鬼胎，勾心斗角，川普跟 Putin 这两个普世价值，刚才刚通过电话，在通完电话了之后，看起来对于整个的乌克兰的情势，未来的演变来讲，仍然是扑朔迷离的。再加上川普，不管是他在内部的一个总体经济方面的整理，美国的经济现在开始出现了一些的变数。对于北约的一个态度，川普昨天签署的行政命令是要关闭教育部，但是他同时也对北约释出了讯号，美国是不是要放弃了北约的指挥权，还是只是一个装腔作势，进一步恐吓欧洲国家的味道。好。这些都在今天的总体性的框架里面。最后如果有时间的时候，我们会回头来看一下。王孟源因为之前好不容易回来台湾待个两个月的时间，台湾的一些的媒体又让王孟源升华了，大开眼界。好了，在我们的线上，美东的王孟源，欢迎。<br/>
 <br/><a onclick="seek(129)">王孟源 02:09</a> <br/>大家好，很高兴这个月再来跟大家谈谈这个世界的真相。<br/>
 <br/><a onclick="seek(135)">唐湘龙 02:15</a> <br/>来，今天从这里开始。<br/>
-<br/><h2><h2 id="Trump 从俄乌战场抽身" onclick="scrollPage('toc')">Trump 从俄乌战场抽身</h2></h2>
+<br/><h2><h2 id="Trump 从俄乌战场抽身" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump 从俄乌战场抽身" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump 从俄乌战场抽身</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_Trump从俄乌战场抽身">
         <span class="tag with-pills" data-md5="250321[龙行天下]_Trump从俄乌战场抽身" data-tag="俄罗斯/乌克兰/美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/外交/战略" data-md5="250321[龙行天下]_Trump从俄乌战场抽身" onkeydown="enter(event,$(this))"></span>
@@ -264,7 +265,7 @@
 <br/>但是就像我刚刚讲的，我跟我儿子都认为 Trump 不够聪明，所以他会去尝试。我们两个都同意呢，又不能够再赌。好，到最后再进一步，我们两个终于有了一个赌约，就是我儿子说 Trump 去跟Putin 讹诈的时候。Putin 会给他吃软钉子。这个我也同意，吃了软钉子以后，我们终于有一个不同意的，就是我儿子认为 Trump 就会开始来硬的，我说这个言之过早。<br/>
 <br/>我不认为在 11 月，四个月前可以确定 Trump 会用到直接来硬的，这个原因是什么呢？因为那个时候他已经开始任命一些官员了，那之后任命的全都是 MAGA 的那些反建制派，很明显的，他已经要开始跟建制派对着干。所以这有两个结论，第一个是他是内政优先，第二个是他身边会有一些人会原本就是反对跟俄国对着干的，比如说 Tulsi Gabbard，比如说 Elon Musk。但是我的儿子也知道这些事情，他认为 Tulsi Gabbard 跟 Elon Musk 都不会去主宰那个外交政策，所以如果外交政策来了一个建制派的内奸或者是鹰派的，就会导致这个事情升级。所以我们俩就对赌。<br/>
 <br/>对赌以后，结果两三天之后 Rubio 就被任命为国务卿。这是 11 月底的事，好像是 11 月底了。那时候我心里疙瘩了一下，说，哇，不好了，我这一次要输了，哈哈哈。结果我们回顾一下，等到Trump 完全任命他的内阁以后，他的内阁二十几个重要的官员的成员里面就只有三个是建制派或者鹰派，是传统一些的新保守者 Neocon。其中 Rubio 是一个比较墙头草的人物，另外两个比较强硬的。刚好这三个人全都是在外交跟国安的问题上面。另外一个是 Waltz，他的国家安全顾问。第三个，也是这里最关键的就是 Kellogg，他的头衔是俄乌事务官员。所以 Trump 的内阁里面最喜欢打仗的那三个刚好就是负责俄乌的那三个人。所以我从十一月跟我儿子对赌之后一直有点忐忑，因为这个人事任命，不是很友善，但是结果事情完全按照我们两个同意的那条路线一直发展下去。<br/>
-<br/><h2><h2 id="Zelensky 白宫争吵" onclick="scrollPage('toc')">Zelensky 白宫争吵</h2></h2>
+<br/><h2><h2 id="Zelensky 白宫争吵" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Zelensky 白宫争吵" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Zelensky 白宫争吵</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_Zelensky白宫争吵">
         <span class="tag with-pills" data-md5="250321[龙行天下]_Zelensky白宫争吵" data-tag="俄罗斯/乌克兰/美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/外交/战略" data-md5="250321[龙行天下]_Zelensky白宫争吵" onkeydown="enter(event,$(this))"></span>
@@ -289,7 +290,7 @@
 <br/><a onclick="seek(1260)">唐湘龙 21:00</a> <br/>对对对，这到底是什么原因？<br/>
 <br/><a onclick="seek(1263)">王孟源 21:03</a> <br/>这个是几十年来的公开的秘密，甚至上网络上有他自己发的，他吸了古柯碱以后，瞳孔增大，眼睛迷离的那一些视频，都是他几年之前发了好几个。所以基本上是可以确定他是很喜欢服用古柯碱的。所以他之所以让 Bessent 等了几个小时，很可能就是他因为精神压力所以用了古柯碱，所以必须要恢复。<br/>
 <br/>结果他到白宫那天... 所以我说他在白宫那一天的表现还算清醒，很显然他那天没有用古柯碱。然后我为什么这样子说呢？就是他在跟 Vance 辩论的时候，他还能够想到用到一个很好的话题，就是有的时候你看辩论的那个角度，他提到俄国曾经违反停火协议几十次。这个当然是谎言，实际上是他们在屠杀俄裔人民的时候，俄军试图干涉。但是这里的重点是它发生在什么时候？发生在Trump 的第一任期的时候，所以 Trump 就没有办法 dismiss，说这是 Biden 任期的事情，我不管。所以你就可以注意到，如果回去看那个视频，那时候看到之后就说，诶，这一招很妙。结果 Vance 就赶快转换话题说你对我们不尊敬，这个尊敬不尊敬的这个话题为什么会忽然转出来呢？就是因为 Zelensky 出了一个妙招，他让 Trump 那边答不出来，没办法简单地说这个是 Biden 时期的事情，我不管。<br/>
-<br/><h2><h2 id="Trump 放弃对俄强硬" onclick="scrollPage('toc')">Trump 放弃对俄强硬</h2></h2>
+<br/><h2><h2 id="Trump 放弃对俄强硬" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump 放弃对俄强硬" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump 放弃对俄强硬</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_Trump放弃对俄强硬">
         <span class="tag with-pills" data-md5="250321[龙行天下]_Trump放弃对俄强硬" data-tag="俄罗斯/乌克兰/美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/外交/战略" data-md5="250321[龙行天下]_Trump放弃对俄强硬" onkeydown="enter(event,$(this))"></span>
@@ -327,7 +328,7 @@
 <br/><a onclick="seek(2293)">唐湘龙 38:13</a> <br/>没有错。<br/>
 <br/><a onclick="seek(2294)">王孟源 38:14</a> <br/>4 月是春夏了，对不对？他原本的间隔就是两个月，你中间有一个月不打，Putin 他有没有出任何代价？没有代价，根本就是空口白话。另外他还模仿 Zelensky 的官员在一个礼拜前所讲的，也是附加一大堆的条件。他也是要求说停火可以，你们先停止所有的金援跟军援，我们谈出一个和平的框架，我们就可以停火，对不对？这也是同样不可能达成的条件，所以又可以证明他根本就不想停火。<br/>
 <br/>我讲到这里，我想读者听众可以自己作出结论。这一件事情发展到这里就已经是俄国完胜了，接下来就是美国抽身。抽身的过程中尽量想办法带着一些小的利益。但是 Trump 现在已经放弃讹诈Putin 的任何可能性，他就只好乖乖地卷起尾巴，然后想办法 save face，就是保持面子，保持脸面的策略。美国对保持脸面地撤退是很有专长的，你看历史上有不知道有多少例子。哈哈哈。<br/>
-<br/><h2><h2 id="Trump 当前民意正盛" onclick="scrollPage('toc')">Trump 当前民意正盛</h2></h2>
+<br/><h2><h2 id="Trump 当前民意正盛" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump 当前民意正盛" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump 当前民意正盛</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_Trump当前民意正盛">
         <span class="tag with-pills" data-md5="250321[龙行天下]_Trump当前民意正盛" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="250321[龙行天下]_Trump当前民意正盛" onkeydown="enter(event,$(this))"></span>
@@ -339,7 +340,7 @@
 <br/>他头两个月的执政非常的成功，我为什么要提这一点呢？第一个是大家要知道，乌克兰这个根本就不是美国选民注重的重点，他怎么乱搞都可以。尤其在他的民意这么高涨的条件下，这些补选的事情，一般的民众不注意，主流媒体刻意不去报道。但是我问你，参众两院的议员在不在乎？他们最在乎的事情就是选举的结果。最新的选举结果，补选的结果显示的这个新的风向标对他们来说是最重要的。所以参众两院你看看，去年，四个月前选举，其实共和党虽然都赢了，但是赢的都很少。众议院 500 多票，他只多出五六票，参议院名义上有 53 个，可是实际上里面有几个死硬的建制派派，就是 McConnell 这些人，所以也是常常有惊无险。但是一旦这个补选结果出来以后，连一个跑票的都没有了。<br/>
 <br/>所以从这一点，第一个结论就是 Trump 在处理乌克兰跟俄国的事情上有 100% 绝对的自由。第二个是我们要讨论的第二个话题，就是它的关税政策。他的这个关税政策现在有很多人在讲，说会造成经济危机。我因为我们时间不太够了，我可能不可能讲得很详细，我先把结论给大家。结论就是，第一个，可以造成危机，可以造成衰退，但是会是温和的衰退，造成大危机的可能性很低。第二个，大家回顾一下，Trump 在第一个任期时候，他是不是头三年都拼命地把股票还有经济搞上去，结果到第四年的时候他再垮了，是吧？你想想看他是不是会有学习到一个经验？你如果有一些政策，尤其是像关税这种，如果有比俄乌和平要更重要的竞选承诺，就是他要用关税的意义代表他不择手段地为他的蓝领选民争取工作，这是他讨好他的民粹派民意的一个重要的手段，也是一个招牌。他必须要去做，但是他又不傻，他也知道关税会影响经济。你要这种事情第一个影响经济，第二个影响国会，会有反对。两个考虑放在一起都应该是第一年尽快地去做，因为你造成一个衰退以后，两三年之后经济早早就复苏了。<br/>
 <br/>Trump 的重点是要帮助 Vance 当选。重点是 2028 年的经济被要好。2026 年的经济好不好他不在乎。你期中选举是在年底，年初的经济怎么样不怎么重要。而且你现在掌控两院，你先把所有的改革都做了，到时候你即使期中选举没有选好也不要紧，对不对？<br/>
-<br/><h2><h2 id="McKinley 的关税政策" onclick="scrollPage('toc')">McKinley 的关税政策</h2></h2>
+<br/><h2><h2 id="McKinley 的关税政策" onclick="scrollPage('toc')"><a class="ANCHOR" href="#McKinley 的关税政策" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>McKinley 的关税政策</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_McKinley的关税政策">
         <span class="tag with-pills" data-md5="250321[龙行天下]_McKinley的关税政策" data-tag="美国/政治/外交/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="美国/政治/外交/历史" data-md5="250321[龙行天下]_McKinley的关税政策" onkeydown="enter(event,$(this))"></span>
@@ -357,7 +358,7 @@
 <br/>这个蔗糖工会带领其他的… 不是工会… 蔗糖商会代表带着几个其他的商会把这个消减关税的法案给灌水了以后，结果它从 49% 只下降了一点点， 40% 多，只下到 40% 出头。<br/>
 <br/>然后 1896 年 McKinley 当选总统，到 1897 年。当然这个关税又要往上调，但是它同样的是很有节制。他安排让国会里面的一个盟友叫做 Dingley，有兴趣的这可以去找这个 Dingley 法案， 1897 年的 Dingley 法案，把这个关税上调到哪里？我记得第一个关税法案，他 10 年前的关税方案，他把它调到 49、 38 到 49，然后 49 到 40 出头，现在 40 出头，他又提到 47。所以他其实是非常温和谨慎的。尤其他当了总统以后，对不对？所以他这个是锣鼓喧天的说我要涨关税，结果关税从 40 出头涨到 47，你说这有涨多少？没有多少，对不对？所以难怪他任期之内并没有出什么事情。你提升关税并没有影响自由贸易，因为你涨的实在是不多。也没有引发报复，对不对？<br/>
 <br/>当时欧洲不要说英国了，整个欧洲西欧加起来它的经济体量还是比美国大的。美国在 1890 年成为世界第一大经济体，那也只是刚刚超过英国，对不对？英国、法国、德国、意大利这些、俄国全部加起来，他们要比美国大很多，在 19 世纪末的时候。所以你搞这些关税，你只要不要把这些真正的世界先进经济集团惹毛了，就没有事。所以事实上也是没有事情。<br/>
-<br/><h2><h2 id="美国经济危机的导火索：银行危机" onclick="scrollPage('toc')">美国经济危机的导火索：银行危机</h2></h2>
+<br/><h2><h2 id="美国经济危机的导火索：银行危机" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国经济危机的导火索：银行危机" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国经济危机的导火索：银行危机</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_美国经济危机的导火索：银行危机">
         <span class="tag with-pills" data-md5="250321[龙行天下]_美国经济危机的导火索：银行危机" data-tag="美国/经济/金融/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融/历史" data-md5="250321[龙行天下]_美国经济危机的导火索：银行危机" onkeydown="enter(event,$(this))"></span>
@@ -379,7 +380,7 @@
 <br/>接下来从这里一下子跳下去，下一个主要的经济危机就已经是 2008 年了。为什么会一下子跳这么久，一下子跳了 70 年。原因不是美联储，我刚刚已经讲过了，事实上在这个大萧条的时候，美联储是造成了恶化的罪魁祸首之一，因为他的银根政策完全走错了方向。真正保障美国有 70 年没有严重经济危机的因素是 1933 年罗斯福刚上台就推动的 Glass–Steagall 法案。这个方案是讲什么呢？它严格限制了银行投机本身去投机或者是把钱借给投机人的程度，也就是说它保障了银行不参与那些泡沫，所以在那之后的经济危机跟金融危机，美国没有大银行倒闭。连续有 70 年没有大银行倒闭，就没有很严重的经济危机。<br/>
 <br/>所以我要讲的就是为什么到 2008 年又有了。因为到 Reagan 上任以后他们就蠢蠢欲动了，Reagan 不是 outsourcing，把经济都外包去了。外包出去以后，你要维持利润就必须要金融化。金融化虚拟化以后就发现 Glass–Steagall 是一个紧身衣，非常的不舒服，所以 Clinton 任期就把它拆了一半，拆的其实是大半了，然后到了小 Bush 任期就把它全部拆掉了。全部拆掉以后，不到 5 年，70 年未见的经济危机就出现了，就是 2008 年这个 Great Recession。<br/>
 <br/>所以我觉得这个是一个很重要的经验教训。你如果不想要有严重到不得了的经济危机，这么严重的经济危机，你必须要是美国这种世界霸主，或者是完全就是躲在美洲这个角落，其他的强权对他毫无威胁的，你才能够缓得过气的。像中国这样子强敌环绕的环境，你最好是不要冒险，不冒险最好的方法，就是对银行业严格的监管。没有银行的连锁倒闭，就不会有超级经济危机。<br/>
-<br/><h2><h2 id="美国关税战的经济影响" onclick="scrollPage('toc')">美国关税战的经济影响</h2></h2>
+<br/><h2><h2 id="美国关税战的经济影响" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国关税战的经济影响" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国关税战的经济影响</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_美国关税战的经济影响">
         <span class="tag with-pills" data-md5="250321[龙行天下]_美国关税战的经济影响" data-tag="美国/经济/外交/战略/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/经济/外交/战略/" data-md5="250321[龙行天下]_美国关税战的经济影响" onkeydown="enter(event,$(this))"></span>
@@ -395,7 +396,7 @@
 <br/>但是我说它的代价也不是太大，为什么呢？第一个，现在是他任期的第一年，就算造成一个经济衰退，只要不是那种超级衰退。而我说因为美国大银行现在很健康，所以不会有超级衰退；再加上 Trump 本来就是拿这个做一个谈判的筹码，他不是真的要把这个关税定死，而且定得很高，这是谈判的筹码，不是真的一次就提到 50% 或者是 60% ，然后定在那边，然后大家互相报复，无限地上升。不是这样子的，所以不是这样子就不会有超级衰退。那么对他来说完全是可以牺牲的，很小的一个代价。<br/>
 <br/>我再做一个评论。我刚刚说这个 Dodd-Frank 只恢复了一半的 Glass-Steagall，另外一半是什么？另外一半就是过去这 30 年，他们在放松 Glass-Steagall 的时候，美国兴起了一个新的东西，叫做影子银行。就是名义上不是银行，但是它其实是从事银行的业务。这个中国也有很多，事实上你可以说恒大本身就是影子银行的一个版本。影子银行在 Dodd-Frank 里面完全没有收入，这是美国整个金融体系，财政体系里面的罩门之一。<br/>
 <br/>我一直说在 2029 年、2030 年，当美国的联邦财政无以为继的时候，有可能会产生一个超级危机。我是不是说那个时到那个时候大银行的钱就会用完了？不是。我认为是大银行就是像 JP Morgan 到那个时候可能全部手上还是会有一两万亿的储备金。但是问题是如果山塌下来，这一座山是美国的联邦政府，而且他旁边的影子银行业规模已经比正规银行业这些大银行加起来还要大，而他们都垮了，那么就有可能产生一个超级危机。这也就是说，它并没有真正打破这个超级经济危机的规律，一样是需要银行连锁倒闭，但是这些银行不再是大银行，而是影子银行。但是因为大银行可以当中流砥柱，所以必须这个泡沫爆破，必须要是一个很大的泡沫而已。美国的泡沫没有比联邦政府的财政更大的。<br/>
-<br/><h2><h2 id="Putin要的是乌东八州" onclick="scrollPage('toc')">Putin要的是乌东八州</h2></h2>
+<br/><h2><h2 id="Putin要的是乌东八州" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Putin要的是乌东八州" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Putin要的是乌东八州</h2></h2>
         <div class="LI">
         <div class="USER" id="250321[龙行天下]_Putin要的是乌东八州">
         <span class="tag with-pills" data-md5="250321[龙行天下]_Putin要的是乌东八州" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="250321[龙行天下]_Putin要的是乌东八州" onkeydown="enter(event,$(this))"></span>
@@ -416,10 +417,10 @@
 <br/><a onclick="seek(4965)">唐湘龙 01:22:45</a> <br/>这已经是一个非常复杂的逻辑。反正土耳其这两天股市正在大跌崩盘的时候，反正中东的情势是另外的一套的故事。美国就算现在从乌东这边能抽身，中东如果出问题，恐怕美国还是卡在里面，会卡非常久。<br/>
 <br/>刚孟源讲了两波，一个就是说俄乌战争的停止基本上面可能还需要蛮长的时间，所有的谈判才刚开始，停火是遥遥无期的，不要想太多。第二个就是说美国的经济可能会有温和的衰退，但是那种崩溃式的反应现在不要太期待，基本上面它还是在一个可控的状态好。所以对于川普的政策理解... 当然最重要就是说，刚刚孟源，因为孟源在美国，孟源刚举的那两个众议员的改选的那个case，它反映的就即使在过去的深蓝州，在非常蓝的州里面的选举的结果之后，现在如果再选一次，川普可能会赢更多，而不是赢更少。所以这两个月的时间，川普在美国的施政的总体来讲，看民调是看不太出来，因为有许多是左媒做的，但是从总体的这个投票行为来看的话，川普现在是非常稳定的。<br/>
 <br/>… 我其实还有好几个问题，包括刚刚王孟源也，我最感兴趣的是他回来台湾待了两个多月之后，他对台湾媒体又到了一个全新的理解的境界了。不过今天大概没有时间来谈这个，应该是非常有趣的观察，我们下个月再来谈吧。<br/>
-<br/>… 感谢孟源。好，感谢大家，更感谢所有的观众朋友的收看，下个礼拜见，拜拜。</div>
+<br/>… 感谢孟源。好，感谢大家，更感谢所有的观众朋友的收看，下个礼拜见，拜拜。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -547,5 +548,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

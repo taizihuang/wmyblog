@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('盎撒的宣传霸权')">盎撒的宣传霸权</a></div><div><a onclick="scrollPage('Putin动手原因')">Putin动手原因</a></div><div><a onclick="scrollPage('俄军没有速战速决')">俄军没有速战速决</a></div><div><a onclick="scrollPage('美国逼迫德国制裁')">美国逼迫德国制裁</a></div><div><a onclick="scrollPage('俄军的战术')">俄军的战术</a></div><div><a onclick="scrollPage('战场可能前景')">战场可能前景</a></div><div><a onclick="scrollPage('美国的战略')">美国的战略</a></div><div><a onclick="scrollPage('民主党内部反对声音')">民主党内部反对声音</a></div><div><a onclick="scrollPage('美国战略的可能前景')">美国战略的可能前景</a></div><div><a onclick="scrollPage('第三世界反殖民')">第三世界反殖民</a></div><div><a onclick="scrollPage('政治制度和公益')">政治制度和公益</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1SbqnG4nRAl4JsOzMe9v3YgfHv1EP39z3NSzWZOYJ-EU/edit">《俄乌冲突》</a></h1>
-<p class="DATETIME">2022-03-22</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1SbqnG4nRAl4JsOzMe9v3YgfHv1EP39z3NSzWZOYJ-EU/edit">《俄乌冲突》</a></h1>
+<p class="PAGE_META">2022-03-22</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_开头">
         <span class="tag with-pills" data-md5="220322[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="220322[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -244,7 +245,7 @@
         <br/>
 <br/><a onclick="seek(25)">史东 00:25</a>
 <br/>各位朋友，你好，我是史东。今天的节目中继续跟您谈的是，当然您关注的问题，就是关于乌克兰和俄国之间的冲突的问题。我们现在这一个两个礼拜多以来，事情的发展可以说是各种方面，各种角度，我们都可以看得到，也都可以谈得到。在今天节目中我们非常高兴为您请到的是您的好朋友王孟源，王先生来和我们谈谈这个事情，我们是想从他的这个观察之中知道一下他对这个事情关心的角度是什么。讲到这我们就把孟源请入我们的画面之中，孟源，谢谢，欢迎。这个事情大家都关心，然后当然我第一句话问你，就是说你关心的角度是什么？你关心的哪是哪些事情？<br/>
-<br/><h2><h2 id="盎撒的宣传霸权" onclick="scrollPage('toc')">盎撒的宣传霸权</h2></h2>
+<br/><h2><h2 id="盎撒的宣传霸权" onclick="scrollPage('toc')"><a class="ANCHOR" href="#盎撒的宣传霸权" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>盎撒的宣传霸权</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_盎撒的宣传霸权">
         <span class="tag with-pills" data-md5="220322[八方论谈]_盎撒的宣传霸权" data-tag="美国/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="美国/宣传" data-md5="220322[八方论谈]_盎撒的宣传霸权" onkeydown="enter(event,$(this))"></span>
@@ -264,7 +265,7 @@
 <br/><a onclick="seek(700)">史东 11:40</a> <br/>其实我的想法，孟源，你讲的这个现象我完全同意，而且我有一个解释，就是像现在为什么这样？因为这个媒体的强势跟弱势之间差别太大了，所以他们处于弱势的话，他们一定要步步为营才行。处于强势的话就可以漫天撒谎，因为他们知道，他们撒谎之后，他们所得到的这种后坐力是 minimized，是最小的一种后坐力。<br/>
 <br/><a onclick="seek(738)">王孟源 12:18</a> <br/>我想这里最重要的一点是，这不是偶然的，这是他们几百年来的套路。你如果去看美国的话，他在他称霸之前，从 1812 年之后他对外发动了上百场的战争，但是没有一场战争是他主动去跟一个同级的强权做军事斗争。比如说你看一战、二战都是欧洲已经打起来了，然后他最后等了几年以后才下去，渔翁得利。在 20 世纪初的时候打美西战争，把 Porto Rigo 跟 Philippine 拿下来，还有一大堆太平洋的岛屿，这个时候也是因为西班牙很弱，所以是所有殖民帝国里面最弱的，所以他才挑软的柿子来吃。<br/>
 <br/>而且如果对历史有点记忆的人就知道，他们那一次也是利用一个所谓的 false flag，就是找假借口栽赃才搭起来的。栽赃是怎样的？他们那个美国有一艘战斗舰叫做缅因号，他到加勒比海的西班牙所属的港口去访问，结果在港口里面莫名其妙的就爆炸了。你去访问的时候出了事，第一件事应该看看是不是意外。美国人不管，因为刚好这是他觉得是一个很好的机会去把西班牙的海外殖民地吃下来，他马上就咬定是西班牙人破坏的，这是美西战争的开始。所以你后来到 2003 年说伊拉克有 WMD，那个根本就是 200 年来的老伎俩，你必须要对历史完全健忘才会觉得奇怪。<br/>
-<br/><h2><h2 id="Putin动手原因" onclick="scrollPage('toc')">Putin动手原因</h2></h2>
+<br/><h2><h2 id="Putin动手原因" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Putin动手原因" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Putin动手原因</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_Putin动手原因">
         <span class="tag with-pills" data-md5="220322[八方论谈]_Putin动手原因" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="220322[八方论谈]_Putin动手原因" onkeydown="enter(event,$(this))"></span>
@@ -282,7 +283,7 @@
 <br/>但是我从一开始就说这个态度完全取决于德国，整个事件的结局完全取决于德国。结果就是这个 Scholz 在 2 月 15 号去莫斯科，他们两个不欢而散的时候，一开始我还不相信，一个当到总理的人会笨成那个样子？所以我想说，也许是有一些小事上没有谈好，但是从事后来看，他事后… 当时还在办冬奥对不对？冬奥的时候大家休会，等到冬奥结束以后，其实也没有什么重要的事，就是只是炮战开始稍微升温点，然后 Putin 就打了。这是很明显的事。现在回头去看，很明显的是那一次的会议非常的失败，就是他对 Scholz 完全失望，就是 Scholz 之鲁钝，他们连谈都谈不到一块去。所以他知道很明显的是，他一旦动手打乌克兰，北溪就没有意义了，Minsk 协议也没有意义了。就是他过去这七八年努力的结果，统统要泡汤。你说要能够下这种决心，你必须要对德国的新总理完全失望才有可能。如果不是完全失望的话，你总是可以希望他回心转意，因为你七八年的努力就这样子放弃了，他的北溪的欧盟公司现在全部裁员掉了。<br/>
 <br/><a onclick="seek(1298)">史东 21:38</a> <br/>对，今天我已经宣布破产了，我看到消息。<br/>
 <br/><a onclick="seek(1302)">王孟源 21:42</a> <br/>对，就是反正打乌克兰打下来以后有现成的管道，你还需要北溪干什么，对不对？所以他之所以去打，基本上就是因为他知道 Scholz 完全没有 Merkel 的智慧，就是英美的一个傀儡，知道这样子再谈判下去的话，只会给美方额外的时间来压迫他。这样子勉强可以说可以动手。<br/>
-<br/><h2><h2 id="俄军没有速战速决" onclick="scrollPage('toc')">俄军没有速战速决</h2></h2>
+<br/><h2><h2 id="俄军没有速战速决" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄军没有速战速决" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄军没有速战速决</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_俄军没有速战速决">
         <span class="tag with-pills" data-md5="220322[八方论谈]_俄军没有速战速决" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="220322[八方论谈]_俄军没有速战速决" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/><a onclick="seek(1827)">史东 30:27</a> <br/>跟你讲那个我在之前我访问另外一位上海的学者，他说这个数字，有网友说你有这个数字，你就已经打到莫斯科去了，哈哈哈。<br/>
 <br/><a onclick="seek(1884)">王孟源 31:24</a>
 <br/>这是西方媒体在过去这三四个礼拜拼命地说俄国俄军作战不利的原因之一。<br/>
-<br/><h2><h2 id="美国逼迫德国制裁" onclick="scrollPage('toc')">美国逼迫德国制裁</h2></h2>
+<br/><h2><h2 id="美国逼迫德国制裁" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国逼迫德国制裁" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国逼迫德国制裁</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_美国逼迫德国制裁">
         <span class="tag with-pills" data-md5="220322[八方论谈]_美国逼迫德国制裁" data-tag="美国/德国/外交/经济/俄罗斯/乌克兰"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%BE%B7%E5%9B%BD">德国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a></span><input type="search" class="tag-edit-input" value="美国/德国/外交/经济/俄罗斯/乌克兰" data-md5="220322[八方论谈]_美国逼迫德国制裁" onkeydown="enter(event,$(this))"></span>
@@ -333,7 +334,7 @@
 <br/><a onclick="seek(2250)">王孟源 37:30</a> <br/>RT America 已经没了。<br/>
 <br/><a onclick="seek(2252)">史东 37:32</a> <br/>对对对，就是它，我那个原来 RT America 是被 redirect，不是我自己。是，就是他们大概有些什么运作？就是你到他 RT America 他会 redirect 到 RT.Com 还是到 RT 什么？就是莫斯科的 RT 。<br/>
 <br/><a onclick="seek(2267)">王孟源 37:47</a> <br/>就是俄国本部还有，而且你去的话，因为这个他们接受所谓 Denial of service Attack，所以他你进去的时候还要先等几秒钟，他先确定你是一个真人，才会让你进去。<br/>
-<br/><h2><h2 id="俄军的战术" onclick="scrollPage('toc')">俄军的战术</h2></h2>
+<br/><h2><h2 id="俄军的战术" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄军的战术" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄军的战术</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_俄军的战术">
         <span class="tag with-pills" data-md5="220322[八方论谈]_俄军的战术" data-tag="俄罗斯/乌克兰/军事战术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E6%9C%AF">军事战术</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战术" data-md5="220322[八方论谈]_俄军的战术" onkeydown="enter(event,$(this))"></span>
@@ -377,7 +378,7 @@
 <br/><a onclick="seek(3432)">史东 57:12</a> <br/>一个打，如果打上了，你存心想不杀人呐或者不伤人呐，这个仗很难打。<br/>
 <br/><a onclick="seek(3440)">王孟源 57:20</a> <br/>不伤平民。对，花时间。即使是你愿意要杀死敌人，但是你不想伤害平民的话也是一样很花时间。所以我想即使在 Mariupol 大概也还要两三个礼拜才能够打完。打完以后现在俄国有，我想大概有五六个旅在那边把它包围起来，这五六个旅拿出来以后，就可以从南线再往整个东乌克兰那一半的腹地打，打下去以后就可以真正把它切成两半，切成两半以后就可以对剩下的那六七万部队做包围。至于基辅跟 Kharkov 这些大城市，他们真的是不会强力攻坚的，因为这些城市事实上也没有什么战略意义，就是现在那边有很多部队在防守，但都是民兵或者是武装警察这种三线的部队，你歼灭他们没有什么意思，所以我预期他们还是继续的围而不打，就是在未来的两三个礼拜还围而不打。<br/>
 <br/>这样一来你当然会说，他可以一个月内结束的战局为什么要拖到两三个月？其实从战略上还有一个考虑，就是他如果签合约的话，有两个考虑：第一个是乌克兰由谁来继承，谁来跟他，谁代表乌克兰跟他签合约；第二个是欧盟要不要有国家参与这个合约来背书？我先谈这个欧盟的问题，欧盟的话，很显然的 Scholz 是个白痴，我相信 Putin 已经认定 Scholz 是个白痴，他这个能够交涉的对象就只有 Macron，就是法国总统。Macron 现在正在大选，要到 4 月底才选完，你这个 4 月底选完之前，Macron 显然是不能够违逆大众媒体报道，对不对？所以你要跟 Macron 交涉，只有从 4 月底开始才能够交涉。所以现在打完没有什么好急的，对不对？从欧盟那边来看是这样子。在乌克兰的话，其实我在博客上反复地讨论说，我认为 Putin 这一次出手用军事解决这个问题，很可能的因素是他过去 8 年实在受够了。事实上不止 8 年，从他上台开始北约一直东扩，他对这个...你可以看得出他对这个英美的这套好话说尽，坏事做绝的这一套真的是受够了。然后他是真的希望能够拯救说俄语的同胞，在乌克兰的同胞，所以他是有点情绪化。但是我相信他在这个用兵的这个如何收尾，他还是会理性地预先地考虑。这个收尾最困难的一点就是谁能够代表乌克兰来跟他谈判。我们先看看他现在他跟乌克兰要求的，事实上就是要求他在宪法里面定 6 条原则，第一个是绝对不加入北约，第二条是不迫害俄国人跟说俄语，第三个是要禁止 Neo Nazi，纳粹右翼，极端右翼，第四个是要 demilitarized ，就是要有限度的非均军事化，第五个是要承认Crimea 回归俄国，第六个是承认东乌的那两个州独立，两个共和国独立。<br/>
-<br/>片花略...<br/><h2><h2 id="战场可能前景" onclick="scrollPage('toc')">战场可能前景</h2></h2>
+<br/>片花略...<br/><h2><h2 id="战场可能前景" onclick="scrollPage('toc')"><a class="ANCHOR" href="#战场可能前景" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>战场可能前景</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_战场可能前景">
         <span class="tag with-pills" data-md5="220322[八方论谈]_战场可能前景" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220322[八方论谈]_战场可能前景" onkeydown="enter(event,$(this))"></span>
@@ -403,7 +404,7 @@
 <br/><a onclick="seek(4104)">史东 01:08:24</a> <br/>不要独立出去，还是我的自治区。<br/>
 <br/><a onclick="seek(4106)">王孟源 01:08:26</a> <br/>不要独立出去。那这有两个解决方案，一个是像现在 Georgia 的那个解决方案，就是一中各表嘛，俄国人承认他们独立，但是乌克兰不承认他们独立，这叫做一中各表嘛。另外一个是俄国退让一步，让这两个回到当初 Minsk 协议，就是让他们高度自治。我觉得这一点是刚刚我谈过，Putin 6 个条件里面唯一一个俄方有可能退让的，其他都是 non negotiable。这个可以……你现在的在讨价还价都是浪费时间，就是双方都有更多的死伤，而且大部分都是乌克兰人。<br/>
 <br/>我刚刚说过这个俄乌的战损比大概是1:4，就是乌克兰要大概 4 倍，这还没有包括平民，然后还有经济上的损失。所以你从人道主义的立场来看，如果我是 Zelensky 现在就赶快跟他谈判，说你前面 5 条我全部接受，但是第 6 条我要他们回到当初 Minsk 协议的高度自治方案，这个是有可能让Putin 同意的。同意的话，你如果因为你又送给他这个正统性，就是我是Zelensky ，我是正统总统，我们和解，这样我觉得是有足够的补偿，Putin 是可愿意接受。但是当然 Zelensky 只想着自己的前途，他的前途是必须要讨好他背后的那些真正的势力，这背后势力就是乌克兰的财主。现在，以前是乌克兰财主，现在是英美的那个建制派，就是 MI6 跟 CIA 的那一帮。所以现在的问题是我们根本不能确定怎么发展。我相信是连 Putin 他自己也没办法确定事情会怎么发展。他当然是有一套计划，然后最理想的计划如果失败了，他会有备用的手段。就是我刚刚提到那个备用人选都已经准备好了，但是你说他有没有把握成功？当然是没有。我想这样，这就是我在战术方面可以讨论的，其他的就是国际上战略。<br/>
-<br/><h2><h2 id="美国的战略" onclick="scrollPage('toc')">美国的战略</h2></h2>
+<br/><h2><h2 id="美国的战略" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国的战略" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国的战略</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_美国的战略">
         <span class="tag with-pills" data-md5="220322[八方论谈]_美国的战略" data-tag="美国/外交/战略/俄罗斯/乌克兰/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a></span><input type="search" class="tag-edit-input" value="美国/外交/战略/俄罗斯/乌克兰/" data-md5="220322[八方论谈]_美国的战略" onkeydown="enter(event,$(this))"></span>
@@ -429,7 +430,7 @@
 <br/><a onclick="seek(5031)">史东 01:23:51</a> <br/>就像考试一样，如果考试我可以作弊的话，我何必去读书呢？哈哈哈，对不对？，民主制度也是这样子，你如果可以做作弊。<br/>
 <br/><a onclick="seek(5041)">王孟源 01:24:01</a> <br/>Jake Sullivan 已经是他们所谓出类拔萃，但是他唯一懂的就是这种权势斗争。他就是对经济跟这个战略没有真的懂。<br/>
 <br/><a onclick="seek(5052)">史东 01:24:12</a> <br/>所以说我觉得杨洁篪是看不起他，也不是一定没有道理，也是有道理的。我想杨洁篪是对他的认识可能比我们对他的认识来的更深切一点。<br/>
-<br/><h2><h2 id="民主党内部反对声音" onclick="scrollPage('toc')">民主党内部反对声音</h2></h2>
+<br/><h2><h2 id="民主党内部反对声音" onclick="scrollPage('toc')"><a class="ANCHOR" href="#民主党内部反对声音" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>民主党内部反对声音</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_民主党内部反对声音">
         <span class="tag with-pills" data-md5="220322[八方论谈]_民主党内部反对声音" data-tag="美国/政治/外交/俄罗斯/乌克兰/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a></span><input type="search" class="tag-edit-input" value="美国/政治/外交/俄罗斯/乌克兰/" data-md5="220322[八方论谈]_民主党内部反对声音" onkeydown="enter(event,$(this))"></span>
@@ -452,7 +453,7 @@
 <br/><a onclick="seek(5483)">史东 01:31:23</a> <br/>对，你叫我写我就写吧，哈哈哈。<br/>
 <br/><a onclick="seek(5486)">王孟源 01:31:26</a> <br/>你也必须写一篇这种文章就写出来，以后不管内容多么差劲，那个华盛顿邮报还是必须要照印嘛，对不对？这件事情很… 虽然我不能够确定，就是事实上你也不永远都不可能确定，因为他们永远都不可能对公开真相。但是它是有很严重的后果。这个严重的后果是什么呢？就是 Hunt Biden 所谈的那些事情。远远比他们几年前用来弹劾要罢免 Trump 的那些罪名还要严重得多，因为这是真正的贪腐，利用外交对来做国际贪腐。然后现在民主党的选情非常的恶劣，基本上大家可以确定他期中选举会损失国会，至少损失众议院。如果损失了众议院跟参议院两个都损失的话，共和党可以很简单地提起罢免案，民主党又刚好内部的金融系离心离德，对建制派非常不满的话，那这个罢免案就有通过的可能。美国历史上还没有成功罢免的总统，所以我觉得很有意思。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="美国战略的可能前景" onclick="scrollPage('toc')">美国战略的可能前景</h2></h2>
+<br/><h2><h2 id="美国战略的可能前景" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国战略的可能前景" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国战略的可能前景</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_美国战略的可能前景">
         <span class="tag with-pills" data-md5="220322[八方论谈]_美国战略的可能前景" data-tag="俄罗斯/乌克兰/美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/外交/战略" data-md5="220322[八方论谈]_美国战略的可能前景" onkeydown="enter(event,$(this))"></span>
@@ -483,7 +484,7 @@
 <br/><a onclick="seek(6188)">王孟源 01:43:08</a> <br/>而且对这个。<br/>
 <br/><a onclick="seek(6194)">史东 01:43:14</a> <br/>我相信他自己，我相信我想至少 Zelensky 有这一点智慧，他知道他自己跑不掉。<br/>
 <br/><a onclick="seek(6204)">王孟源 01:43:24</a> <br/>我觉得很难说。就是如果 Putin 跟他保证说会要让他继续当总统，而且当完总统之后不会追究他。他固然可以信任 Putin，但是问题是这些乌克兰内部的新纳粹分子，还有 CIA 都可能会要他的命，放不过他，所以这个是很危险的事情。因为事实上 CIA 还算是客气的，比 CIA 还要狠辣的是 MI6，所以这件事情因为我看至少还要 2 个月才能够尘埃落定，因为我稍早的时候提过，就是要等法国大选先结束，然后俄国在战场上也是打的非常的温吞的，不急的，所以要把 Mariupol 拿下来，把亚速营全部歼灭就已经是 4 月的事情了。然后然后再把部队调动一下，调到去打 Odesa。Odesa 其实没有什么战略意义。Dnipro 然后彻底包围基辅，那又是一两礼拜，完全包围之后，人家如果拒不投降，一定不投降了。又是要围上好几个礼拜。这个事情不到 5 月是不可能结束了。现在看这个样子。<br/>
-<br/><h2><h2 id="第三世界反殖民" onclick="scrollPage('toc')">第三世界反殖民</h2></h2>
+<br/><h2><h2 id="第三世界反殖民" onclick="scrollPage('toc')"><a class="ANCHOR" href="#第三世界反殖民" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>第三世界反殖民</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_第三世界反殖民">
         <span class="tag with-pills" data-md5="220322[八方论谈]_第三世界反殖民" data-tag="外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="外交/战略" data-md5="220322[八方论谈]_第三世界反殖民" onkeydown="enter(event,$(this))"></span>
@@ -507,7 +508,7 @@
 <br/><a onclick="seek(7026)">史东 01:57:06</a> <br/>不是，我的意思就是说你在看你，今天我们谈这个大局势，这个走向，这些东西，我一直觉得冥冥中是就是他的这种身不由己，我只能用命运两个字来诠释，懂你意思吗？并不是说他希望这样，他也知道这样子做不对，他也知道这么后会有这种结果，但是人基本……<br/>
 <br/><a onclick="seek(7053)">王孟源 01:57:33</a> <br/>这是恶贯满盈。自作自受，恶贯满盈。<br/>
 <br/><a onclick="seek(7054)">史东 01:57:34</a> <br/>一而再再而三地就会有出现一些情况，一些态势，把他往那个方向推，包括他自己的智商也是在里面，也是这种态势的元因素之一，对不对？这个就是我所谓的命运。这就是说 out of your control，就是完全，你只能说。<br/>
-<br/><h2><h2 id="政治制度和公益" onclick="scrollPage('toc')">政治制度和公益</h2></h2>
+<br/><h2><h2 id="政治制度和公益" onclick="scrollPage('toc')"><a class="ANCHOR" href="#政治制度和公益" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>政治制度和公益</h2></h2>
         <div class="LI">
         <div class="USER" id="220322[八方论谈]_政治制度和公益">
         <span class="tag with-pills" data-md5="220322[八方论谈]_政治制度和公益" data-tag="政治/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="政治/逻辑" data-md5="220322[八方论谈]_政治制度和公益" onkeydown="enter(event,$(this))"></span>
@@ -529,10 +530,10 @@
 <br/><a onclick="seek(7510)">王孟源 02:05:10</a> <br/>但是问题是这种虚假的宣传，因为它不是建筑于事实跟逻辑之上，所以它没有普世性。他们自己自称是普世的、普世价值的，其实没有普世性，因为就是一种宗教性的口号。对他的这个所谓的民主、自由这些东西事实上是自相矛盾的，很多自相矛盾的东西，所以你要推广的时候，第三世界一开始将信将疑地采纳了，到现在还有很多人在相信。但是慢慢的，大家看事实越看越多，所以美国的这套说辞后来就演化变成专门针对欧美的这些受过大学教育的白左来做。那这样一旦开始专门化之后，他就失去了对第三世界洗脑的能力，也就是奠立了我们现在看到的这个全世界离心离德的这个现象的基础。<br/>
 <br/>20 世纪一个很重要的社会结构转变，而且是全面的结构转变，就是大学教育的普及，即使是先进国家欧美在 100 年前的时候是能够受大学教育的人口的不到 5%，现在各个行业，只要是... 即使新进工业国家，像台湾或者是中国都有 25%、30% 的人可以受大专级的教育，你这种成倍增加以后，这些人他们的信仰体系你不能够保证他们就跟你的那个原先的英美的体制保持一致，因为你只有 5% 的时候，你可以确定这些知识分子他它本身不是财主，就是为财主服务的中产阶级。你如果一旦这个扩展到 25%、30% 或者更高的时候，他们就会有很多人脱离这个上层社会，就是有这个知识能力，但是没有那个收入来配合，这时候你要在满足他们的意识形态跟信仰的需求就比较复杂，所以他们才会发展出新的这一套白左的东西用来麻痹这些人。<br/>
 <br/><a onclick="seek(7665)">史东 02:07:45</a> <br/>我曾经听有一个人讲过，你不要以为在西方世界上他们希望你有独立思考的能力，恰恰相反，他们最怕的就是你独立思考的能力。好，我们谈到这儿，暂时谈到这儿，好不好？<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -660,5 +661,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

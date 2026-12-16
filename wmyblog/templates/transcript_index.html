@@ -3,7 +3,7 @@
     <head>
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport>
     <meta charset=utf-8>
-    <link rel="stylesheet" href="../html/init.css">
+    <link rel="stylesheet" href="./init.css">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
     <script>
@@ -13,45 +13,17 @@
         gtag('config', 'G-1F5ZFPC2V2');
     </script>
     <style>
-    .LI li{
-    list-style-type: disc;
-    }
-    .LI li{
-    margin-bottom:8px;
-    }
-    .LI a{
-    text-decoration: none;
-    color:#000;
-    }
-    .LI .title{
-    color:#000;
-    }
-    .LI .title:hover{
-    color:#f40;
-    }
-    .LI .TIME{
-    font-size:12px;
-    color:#999;
-    float:right;
-    }
     .toc {
+        margin-top: 2px;
+        color: #999;
         font-size: 12px;
-        margin-left: 5px;
+        line-height: 1.7;
     }
-    #rss_btn {
-        font-family: Arial;
-        text-decoration: none;
-        font-size: 13px;
-        color: #FFF;
-        background: #f2853d;
-        padding: 1px 5px;
-        border: 1px solid #ed6b2a;
+    .toc a {
+        color: #666;
     }
-    h1 {
-        margin-bottom: 0px;
-    }
-    span {
-        margin-bottom: 20px;
+    .toc a:hover {
+        color: #3a99e3;
     }
     </style>
     <title>王孟源访谈</title>
@@ -60,19 +32,25 @@
     <nav class="SITE_NAV" aria-label="站点导航">
     <a href="../index.html">首页</a>
     <a href="./new_comment.html">最新回复</a>
-    <a href="./transcript.html">最新访谈</a>
+    <a href="./transcript.html" aria-current="page">最新访谈</a>
     <a href="../search/">博客搜索</a>
     </nav>
     <div class="BODY">
-    <h1>王孟源访谈</h1>
-    <div style="margin-bottom: 40px"><a href="https://wmyblog.site/podcast/podcast.xml" id="rss_btn">subscribe</a></div>
-    <h3>说明：读者 <a href="https://github.com/taizihuang/wmyblog/issues/14#issuecomment-3212855317">Robin Chen</a> 将博客文章和问答都转成了音频，欢迎大家下载收听。</h3><br><br>
-    <ul class="LI">
+    <header class="PAGE_HEADER">
+    <div class="PAGE_HEADER_TOP">
+    <h1 class="PAGE_TITLE">王孟源访谈</h1>
+    <a class="RSS_BTN" href="https://wmyblog.site/podcast/podcast.xml" aria-label="播客 RSS 订阅" title="播客 RSS 订阅">
+    <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M0 64C0 46.3 14.3 32 32 32c229.8 0 416 186.2 416 416c0 17.7-14.3 32-32 32s-32-14.3-32-32C384 253.6 226.4 96 32 96C14.3 96 0 81.7 0 64zM0 416a64 64 0 1 1 128 0A64 64 0 1 1 0 416zM32 160c159.1 0 288 128.9 288 288c0 17.7-14.3 32-32 32s-32-14.3-32-32c0-123.7-100.3-224-224-224c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>
+    </a>
+    </div>
+    <p class="PAGE_NOTE">说明：读者 <a href="https://github.com/taizihuang/wmyblog/issues/14#issuecomment-3212855317">Robin Chen</a> 将博客文章和问答都转成了音频，欢迎大家下载收听。</p>
+    </header>
+    <ul class="ARCHIVE_LIST">
     %for url, name, time, toc_list in art_li:
     <li>
         <%url = url.replace("[", "%5b").replace("]", "%5d")%>
-        <a class="title" href="../html/${url}.html">${name}</a>
         <div class="TIME">${time}</div>
+        <a class="title" href="../html/${url}.html">${name}</a>
         %for toc in toc_list:
         <div class="toc"><a href="../html/${url}.html#${toc}">${toc}</a></div>
         %endfor

@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('英国政治')">英国政治</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1_ax7hPLZRIYB3fBUMeoopljZLLJAQ5y8kTFJdRlxOAE/edit">《英国即将崩溃！俄罗斯终将胜利！》</a></h1>
-<p class="DATETIME">2022-10-21</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1_ax7hPLZRIYB3fBUMeoopljZLLJAQ5y8kTFJdRlxOAE/edit">《英国即将崩溃！俄罗斯终将胜利！》</a></h1>
+<p class="PAGE_META">2022-10-21</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 栗子<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 栗子<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="221021[龙行天下]_开头">
         <span class="tag with-pills" data-md5="221021[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="221021[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/><a onclick="seek(52)">王孟源 00:52</a> <br/>很高兴再和大家聊天。<br/>
 <br/><a onclick="seek(54)">唐湘龙 00:54</a> <br/>好，因为我在上个礼拜的时候我没有经过王孟源的同意，我释放了一点小小的讯息，我说本周王孟源，王孟源的单元里面有彩蛋，大家很好奇这彩蛋是什么呢？因为我本来以为王孟源会回到台湾，能够来到现场让我看到真人，但是很抱歉了，因为时间的关系，孟源有事情，所以还是没有办法来到现场，不过我们仍然透过视讯的连线请孟源跟大家解读一下最近的一些国际形势的转变。<br/>
 <br/>本来你看到我们的标题，我想再外行的人也应该会感觉到乌克兰的战争，这场的俄乌战争已经到了关键的决战的时刻了，所有的准备动作看起来大战一触即发，会是在克尔松的这个区块。好，这个我们先放后面，因为在 12 个小时不到的时间出现了一个非常重要的变数。<br/>
-<br/><h2><h2 id="英国政治" onclick="scrollPage('toc')">英国政治</h2></h2>
+<br/><h2><h2 id="英国政治" onclick="scrollPage('toc')"><a class="ANCHOR" href="#英国政治" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>英国政治</h2></h2>
         <div class="LI">
         <div class="USER" id="221021[龙行天下]_英国政治">
         <span class="tag with-pills" data-md5="221021[龙行天下]_英国政治" data-tag="英国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="英国/政治" data-md5="221021[龙行天下]_英国政治" onkeydown="enter(event,$(this))"></span>
@@ -277,7 +278,7 @@
 <br/>他们的问题就是在你刚讲过的，为什么 Truss 没有当场就被强迫要辞职？就是你刚刚讲的，因为现在这个选举的话，如果保守党去马上提前大选的话，马上工党就上去。所以保守党在上个周五之后，过去这一个礼拜还是在想方设法能拖就拖，而且问题在于他们这个金融系虽然是出手把它搞掉，我原本上个周末还觉得既然他们敢出手搞掉的话，应该是有把握能够获利才可以，就是至少能够当一年，但是后来去看不是这样子，因为接任财相的是谁？这很明显的是土豪派也知道，金融系给出手搞他们，所以存心要报复。就是我宁可放弃政权，但是也不会要交到 Sunak 所代表的金融系的手里。因为你看看他交给的财相是谁？Hunt 是白左派，然后还有那个 Penny Mordaunt，也就是几个月前选举的时候异军突起的，那个也是白左派。所以你看现在他们这个局势就变成很微妙，因为是三方竞逐，就是这个白左派认为有机可乘，可以在两大派系互相不满的之际来鹬蚌相争渔翁得利。另外一些方面，土豪系还是有些人不愿意就直接释放权力，所以才会有让Johnson 回锅的这个说法，因为土豪派没有其他的人派的出来了。他那个储君刚刚上任 45 天就下台。<br/>
 <br/><a onclick="seek(1889)">唐湘龙 31:29</a> <br/>就夭折了。<br/>
 <br/><a onclick="seek(1893)">王孟源 31:33</a> <br/>他只好找上一任的来，所以目前这个局面就很微妙。我觉得其实最可能的是白左派跟土豪派有妥协，但妥协的结果不一定是 Johnson，也不一定是 Penny Mordaunt，但有可能会这两个选一个，然后 Hunt 连任财相这样，就是金融系虽然是出手把 Truss 搞掉了，但是没有得到什么实利，对不对？保守党会尽可能的拖到 2024 年在大选，就是因为他们的法律规定是至少每 5 年要一次大选，他上一次大选是 2019 年，是吗？所以还有两年。你反正一大选就一定会失去政权，还不如自己派系里面妥协一下。这 3 个派系里面虽然白左派是最弱，但是现在土豪派变成人人喊打的老鼠了，所以他们有可能胜出，就是 Penny Mordaunt 有可能胜出成为首相，然后最可能的是无论 Penny Mordaunt 胜出或者是 Johnson 胜出，我觉得 Hunt 都有可能要连任财相。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="221021[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="221021[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事/" data-md5="221021[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -316,10 +317,10 @@
 <br/><a onclick="seek(4347)">唐湘龙 01:12:27</a> <br/>感谢部分略过<br/>
 <br/><a onclick="seek(4440)">唐湘龙 01:14:00</a> <br/>龙哥能不能每个月加开一档专门的王博士？我不是说了吗，不是我的问题，他是很内向很谨慎的人。<br/>
 <br/><a onclick="seek(4453)">王孟源 01:14:13</a> <br/>我的原则是我要阅读 20 个小时我才愿意发表1个小时，我不是空口说白话的。我刚刚在节目里面批评说小学生去查雨季，其实你看看目前台湾的政坛，愿意去把基本事实到维基百科去查一查的，已经算是好的了。<br/>
-<br/><br/>感谢部分略过</div>
+<br/><br/>感谢部分略过</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -447,5 +448,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

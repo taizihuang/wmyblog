@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('北溪调查')">北溪调查</a></div><div><a onclick="scrollPage('昂撒宣传')">昂撒宣传</a></div><div><a onclick="scrollPage('硅谷银行')">硅谷银行</a></div><div><a onclick="scrollPage('葡萄与宗教')">葡萄与宗教</a></div><div><a onclick="scrollPage('巴赫穆特')">巴赫穆特</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1wZk4IEa11NOkqKP_fr2jhpyTGhNm2zNrrfAASGEs1aQ/edit">《美國金融危機最後傷到誰？》</a></h1>
-<p class="DATETIME">2023-03-17</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1wZk4IEa11NOkqKP_fr2jhpyTGhNm2zNrrfAASGEs1aQ/edit">《美國金融危機最後傷到誰？》</a></h1>
+<p class="PAGE_META">2023-03-17</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 栗子<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 栗子<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="230317[龙行天下]_开头">
         <span class="tag with-pills" data-md5="230317[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="230317[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -249,7 +250,7 @@
 <br/>好，欢迎回到龙行天下，我是唐湘龙。来今天星期五的时间 9 点半钟到 10 点半钟，有时候会长一点，很多的议题讲不完。今天是 3 月份的第三个星期五，通常没有意外的话，表定的第三个星期五就会是王孟源博士，王博士的讲座时间，我之所以叫讲座，就是说当这个栏目开了之后，跟孟源这样子聊了也快一年的时间。我的想法就是说，我就不讲话，我就少讲话。其实王孟源的自己的准备的内容就够精彩。而且王孟源自己的叙事的风格，我觉得你让他专注的讲，对于我们的观众来讲收获最大。所以我就把自己退到旁边，就是除了去控制时间，然后尽可能的让王孟源准备的内容都能够讲得到。这个大概是我的工作。好，今天王孟源的时间，因为王孟源一口气开出了 4 个题目的菜单，连题目的顺序我都不动了。就是按照王孟源的准备一个一个来。<br/>
 <br/>我先介绍我们的来宾人在美国，刚开场之前我在跟他哈拉郭文贵的事儿，就是觉得反正华人圈子里面光怪陆离的事情很多，可是在华人圈子里面，当我发现有王孟源这一咖的时候，是我觉得这一年最大的收获。好了，在我们一些线上的，人在美国的王孟源。欢迎。<br/>
 <br/><a onclick="seek(158)">王孟源 02:38</a> <br/>好，非常荣幸。<br/>
-<br/><h2><h2 id="北溪调查" onclick="scrollPage('toc')">北溪调查</h2></h2>
+<br/><h2><h2 id="北溪调查" onclick="scrollPage('toc')"><a class="ANCHOR" href="#北溪调查" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>北溪调查</h2></h2>
         <div class="LI">
         <div class="USER" id="230317[龙行天下]_北溪调查">
         <span class="tag with-pills" data-md5="230317[龙行天下]_北溪调查" data-tag="俄罗斯/乌克兰/美国/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/其他军事" data-md5="230317[龙行天下]_北溪调查" onkeydown="enter(event,$(this))"></span>
@@ -261,7 +262,7 @@
 <br/>这个稍微有点常识的人都知道是童话故事。我跟你讲一下，为什么？因为北溪被炸掉的那一段，它的水深超过 80 米、将近 100 米。scuba diving 的极限是什么？即使是 20 年的教练也不能够超过 40 米。所以你要到达 80 多米去作业的话，不是你的随便在海滩上租一个scuba，旅游游客的东西就能做的，而是全世界只有军方，而且是就是联合国五常的军方，再加上少数最大的石油勘探的专业服务公司，才有在 80 多米作业的能力，就是装置那个炸药。为什么我说这个作业不是你光是潜到 80 米就完了？因为北溪是在 80 多米那种深度的一个管道、天然气道要承受很大的，每 10 米就是一个大气压，所以 80 多米就是 8 倍多的大气压。所以他的管道用的是高强度的钢， 40 多 millimeter 的厚度，然后再加上特种水泥。非常强的一个墙壁，它的这个抵抗力，抵抗炸药的能力基本跟二战之后的主战坦克的正面装甲差不多。这不是你随便放个手榴弹那边就可以把它炸掉的。你要炸开北溪的话，而且他一炸就是，8 个管道里面 6 个，一炸就成功了，这代表他用的装药是很大，而且必须是定向装药。所谓的 shaped charge，这种东西是只有军方才能够提供的，所以你可以把原油公司，石油公司，就是 Schlumberger 这种专门替钻油平台做潜水的那些大公司也可以排除。因为他们必须要用专业的高爆炸药，然后定向，然后还要有专门能够把它定位的一大堆装置，每个装置大概重几百公斤，你要装 8 个，这是要一对专业人员用一天或者两天的时间才能够装置，在事先的话可能要几周由大国的军火商专门设计器材才能够做到。这种事情你怎么可能是 6 个人租个游艇跑出去，然后几个小时做，这是骗小孩的事情。<br/>
 <br/>所以你从这里来看，从纽约时报这篇假新闻你所能得到的正确结论其实是三点。第一个，他们是重施故技，就是昂萨体系里面他们并不禁止、一般并不禁止你说实话，他只是用 1 万种的谎话、傻话来把你的实话淹没。这是他们操控舆论来以假乱真的手段。我们中国人感觉上我们的直觉就是有谎话，这个你就不能够让他讲，或者官方有一个说法的话，他就不让其他人讲。但是昂萨的体系是刚好相反的，他鼓励你去说傻话、去说谎话。如果 99.99% 的话都是谎话、傻话的话，能够听到实话的人就很少，而且听到的话他也会以为是阴谋论。就是你鼓励了这么多假的阴谋论之后，真的阴谋被揭穿以后也会被人家当成阴谋论，对不对？所以我第一个结论、第一个感言是这是印证了他们的这个文化里面的老套。<br/>
 <br/>第二个是他们真的把当代的自己的人民，然后还有支持他们的欧洲人民，还有像是附庸国家日本、韩国跟台湾的人民当成白痴。你想想看，这么这么可笑的童话故事，他们敢这样堂而皇之的散布出来，然后自由时报绝对不会指出我刚刚提出的这些简单的事实，这种事情你随便问一个潜水教练，他就会跟你讲不可能，对不对？但是台湾有媒体去查这种事吗？没有。第三个你可以做的结论是，德国的传媒界比美国跟英国自己受昂萨的控制还要严谨。你看这一次全世界只有两个媒体同步发行，结果是美国跟德国同步，而且德国的报道还更详细。就是纽约时报还比较有点顾忌，还要故意含糊其词一点，德国人毫无顾忌，他们真的就把自己的国民当成傻子一样来骗，对不对？<br/>
-<br/><h2><h2 id="昂撒宣传" onclick="scrollPage('toc')">昂撒宣传</h2></h2>
+<br/><h2><h2 id="昂撒宣传" onclick="scrollPage('toc')"><a class="ANCHOR" href="#昂撒宣传" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>昂撒宣传</h2></h2>
         <div class="LI">
         <div class="USER" id="230317[龙行天下]_昂撒宣传">
         <span class="tag with-pills" data-md5="230317[龙行天下]_昂撒宣传" data-tag="美国/宣传/政治/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="美国/宣传/政治/历史" data-md5="230317[龙行天下]_昂撒宣传" onkeydown="enter(event,$(this))"></span>
@@ -281,7 +282,7 @@
 <br/><a onclick="seek(1343)">王孟源 22:23</a> <br/>你最起码不能够顶撞。<br/>
 <br/><a onclick="seek(1347)">唐湘龙 22:27</a> <br/>这个也合理。<br/>
 <br/><a onclick="seek(1352)">王孟源 22:32</a> <br/>而且我们会要求德国的媒体界不能够质疑这件事情。所以你要配合，到时候如果有媒体界的人不高兴去跟你们政府抗议，你们不要讲话，就是我觉得是这样的一回事。好我们赶快讲，第二个话题，然后我们的话题不赶快的话。<br/>
-<br/><h2><h2 id="硅谷银行" onclick="scrollPage('toc')">硅谷银行</h2></h2>
+<br/><h2><h2 id="硅谷银行" onclick="scrollPage('toc')"><a class="ANCHOR" href="#硅谷银行" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>硅谷银行</h2></h2>
         <div class="LI">
         <div class="USER" id="230317[龙行天下]_硅谷银行">
         <span class="tag with-pills" data-md5="230317[龙行天下]_硅谷银行" data-tag="美国/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融" data-md5="230317[龙行天下]_硅谷银行" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/><a onclick="seek(2731)">唐湘龙 45:31</a> <br/>没错。<br/>
 <br/><a onclick="seek(2732)">王孟源 45:32</a> <br/>中国的人民银行在过去三年他对美元的外汇储备所持有的美债减持了不到 10%。我刚刚解释过，这些 10 年期的美债，它的价值在过去这一年下降了 25%。我顺便提一下，是因为人民银行的那些主管真的是一言难尽所以，这个事情我几年前就讲了。<br/>
 <br/><a onclick="seek(2764)">唐湘龙 46:04</a> <br/>对，但是问题是人民好像易刚这些都还是继续留任的，所以你显示说现在的大陆，因为这个事情孟源已经讲过几回，对大陆的这些现在的金融体系实际上面在操作的操盘手。孟源一直觉得操作的手法跟心法都很有问题。但是孟源在提醒就是说这件事情其实大家过度关注美国，认为会引发美国的金融崩溃，但是孟源是说没有这么的严重，这件事情基本上是局部的、是个别的，但是这些火往外面烧的时候，美国本身的问题可能还没有美国以外的这些这些国家来的大。重点就在看今年的下半年，真正的美元的生存战，应该是今年金砖国家开会之后，那个时候才会看的比较清楚，今年有可能是美元要打生存战的一年，这个下半年的时候我们再来看。<br/>
-<br/><h2><h2 id="葡萄与宗教" onclick="scrollPage('toc')">葡萄与宗教</h2></h2>
+<br/><h2><h2 id="葡萄与宗教" onclick="scrollPage('toc')"><a class="ANCHOR" href="#葡萄与宗教" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>葡萄与宗教</h2></h2>
         <div class="LI">
         <div class="USER" id="230317[龙行天下]_葡萄与宗教">
         <span class="tag with-pills" data-md5="230317[龙行天下]_葡萄与宗教" data-tag="基础科研/宗教/生物/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E5%AE%97%E6%95%99">宗教</a><a class="tag-pill" href="../search/?include=%E7%94%9F%E7%89%A9">生物</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="基础科研/宗教/生物/历史" data-md5="230317[龙行天下]_葡萄与宗教" onkeydown="enter(event,$(this))"></span>
@@ -347,7 +348,7 @@
 <br/>我这么说不是完全的猜测，因为我刚刚说过人类转为半定居的状态最早也只能够是 14000 年，但是在以色列它已经找到一个 13000 年前的遗址，是一个，我刚刚说他们在这边住几个月，然后再换一个地方，那边有一个洞，是他们每年居住半年的一个洞。在这个洞里面找到了酿啤酒的地方， 13000 年，比那个最早的庙早了1500年。所以我觉得很有意思的是，我的推测是这个啤酒是造成后来 1500 年之后那些半定居的游猎民族群愿意集合起来盖个庙的原因。就是他们去这个庙定期的集合，集合起来干什么？就是那些家族的家族长，大家用啤酒把自己灌醉，然后享受神性，跟神沟通一下。这是宗教的起头。然后这也能够解释为什么 500 年后他们就急着驯服葡萄，因为当时除了你的家族内部的事务，能够跨家族的事务是什么？唯一的就是这个早期的宗教，这个是当时社会最大的凝聚力，所以会能够强到推动他们去驯服一个不管吃饱的东西，葡萄这种东西，必然是当时社会最重要的事情，当时社会最重要的事情就是宗教。<br/>
 <br/><a onclick="seek(4067)">唐湘龙 01:07:47</a> <br/>孟源刚刚讲的就是说今天我们所经历的宗教。当然我们谈到宗教的时候，大部分不管你的信仰是什么，大概都会抱着某种的虔诚的神圣或者仪式性的表达。宗教也确实是人类开始进到文明了之后，人类的熟识社会跟神性社会之间互动的时候，大家建立了一套的规范跟应对的模式。但是孟源只是从一个人类学的角度里面告诉你，就是说今天我们看到的宗教的语言，为什么有时候我们听不懂？有很可能他的创造者，他的起源是一群的酒鬼，基本上面可能是我们今天来讲，可能是违禁品、毒品的成瘾者。好，这个可能是创造的宗教的那个氛围非常重要的基础，血缘可以凝聚一个家庭，但是只有宗教能够凝聚一个社群，在整个人类开始开始规模化的那种社群扩张的过程当中，宗教真正的意义在这个地方。<br/>
 <br/>（编注：参考<a href="150052301.html#150052301_note7" style="color:blue">博客后注</a>）<br/>
-<br/><h2><h2 id="巴赫穆特" onclick="scrollPage('toc')">巴赫穆特</h2></h2>
+<br/><h2><h2 id="巴赫穆特" onclick="scrollPage('toc')"><a class="ANCHOR" href="#巴赫穆特" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>巴赫穆特</h2></h2>
         <div class="LI">
         <div class="USER" id="230317[龙行天下]_巴赫穆特">
         <span class="tag with-pills" data-md5="230317[龙行天下]_巴赫穆特" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="230317[龙行天下]_巴赫穆特" onkeydown="enter(event,$(this))"></span>
@@ -367,10 +368,10 @@
 <br/><a onclick="seek(4589)">王孟源 01:16:29</a> <br/>不是热脸贴了冷屁股，而是我有两个管道去跟他们接触。其中一个管道是无疾而终，就是我写了建议给他们，他们根本不理，的确是热脸贴。另外一个管道是反过来跟我讲，说韩国瑜是扶不起的阿斗，你还是不要浪费时间。<br/>
 <br/><a onclick="seek(4611)">唐湘龙 01:16:51</a> <br/>因为那个时候我知道王孟源，但是我还不直接跟王孟源互动，所以我不知道这件事情。但是这冯一伟是说，一则为中国感到可喜，一则为台湾感到可悲。<br/>
 <br/>好，今天时间的话关系非常感谢王孟源王博士，我们透过越洋的这样的一个视讯的方式来到了龙行天下的现场。感谢孟源。好，下回聊。拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -498,5 +499,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

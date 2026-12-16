@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('Repo 回顾')">Repo 回顾</a></div><div><a onclick="scrollPage('逻辑框架，以巴拿马为例')">逻辑框架，以巴拿马为例</a></div><div><a onclick="scrollPage('脱欧的背景')">脱欧的背景</a></div><div><a onclick="scrollPage('脱欧的政治博弈')">脱欧的政治博弈</a></div><div><a onclick="scrollPage('英国的未来')">英国的未来</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1H8bvO2w-znPD3mLlrjN3BJRXc4X9BaYQTMMDtHRBXWE/edit">《英国脱欧的来龙与去脉》</a></h1>
-<p class="DATETIME">2019-10-27</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1H8bvO2w-znPD3mLlrjN3BJRXc4X9BaYQTMMDtHRBXWE/edit">《英国脱欧的来龙与去脉》</a></h1>
+<p class="PAGE_META">2019-10-27</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="191027[八方论谈]_开头">
         <span class="tag with-pills" data-md5="191027[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="191027[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -246,7 +247,7 @@
 <br/>那么这个事情到底是怎么回事？它的前因是什么？它的后果会是如何？它对于全世界会有什么样的影响？今天我们的这个来宾，我们的好朋友，他在他的这个部落格上曾经写过一篇文章，不过在今天节目中会有一些更新的信息会加进来和我们介绍这个问题。我们的朋友就是王孟源王先生。首先跟王先生打一声招呼，孟源说一声谢谢，说一声欢迎。<br/>
 <br/><a onclick="seek(86)">王孟源 01:26</a> <br/>很荣幸再上你的节目。<br/>
 <br/><a onclick="seek(88)">史东 01:28</a> <br/>是的，有关于这个议题，主要的要看你来跟我们解释解释这个事情的前因和后果了。<br/>
-<br/><h2><h2 id="Repo 回顾" onclick="scrollPage('toc')">Repo 回顾</h2></h2>
+<br/><h2><h2 id="Repo 回顾" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Repo 回顾" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Repo 回顾</h2></h2>
         <div class="LI">
         <div class="USER" id="191027[八方论谈]_Repo回顾">
         <span class="tag with-pills" data-md5="191027[八方论谈]_Repo回顾" data-tag="美国/经济/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融/管理" data-md5="191027[八方论谈]_Repo回顾" onkeydown="enter(event,$(this))"></span>
@@ -257,7 +258,7 @@
 <br/><a onclick="seek(139)">王孟源 02:19</a> <br/>换句话说事情不但没有缓解，而且是越来越糟糕，最新的消息是欧盟，欧元银行，跟英国中央银行，还有中国的人民银行都已经开始做他们的 QE（Quantitative Easing），所以这件事发生的基本上就是我两个多礼拜前讨论的。对，但是发生得非常快，就是...<br/>
 <br/><a onclick="seek(170)">史东 02:50</a> <br/>这个 QE 的动作是不是他们做最坏打算的动作？<br/>
 <br/><a onclick="seek(174)">王孟源 02:54</a> <br/>我想基本上就是在过去这两个礼拜，所有的中央银行都感觉到苗头不对了。就是他们大概在内部也做了个跟我所讲的同样的分析，然后也都知道大概全球性的经济衰退大概明年上半年是跑不掉了，所以他们都希望能够赶快动手来缓解那个 impact，所以我想基本上这个反映的就是我在两个多礼拜前已经说过。那时候我认为有部分的原因是那些银行他们觉得苗头不对，他们不但手头上现金很紧，而且觉得苗头不对，会有一个经济衰退，所以他们不愿意放弃他们的现金。实际上的原因，大家所有的中央银行大概都感觉到了，就是现在有现金短缺，还有经济衰退的问题。所以我先利用 5 分钟，从上一集到现在两个多礼拜的时间的新发展讨论一下。<br/>
-<br/><h2><h2 id="逻辑框架，以巴拿马为例" onclick="scrollPage('toc')">逻辑框架，以巴拿马为例</h2></h2>
+<br/><h2><h2 id="逻辑框架，以巴拿马为例" onclick="scrollPage('toc')"><a class="ANCHOR" href="#逻辑框架，以巴拿马为例" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>逻辑框架，以巴拿马为例</h2></h2>
         <div class="LI">
         <div class="USER" id="191027[八方论谈]_逻辑框架，以巴拿马为例">
         <span class="tag with-pills" data-md5="191027[八方论谈]_逻辑框架，以巴拿马为例" data-tag="分析方法/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95">分析方法</a></span><input type="search" class="tag-edit-input" value="分析方法/" data-md5="191027[八方论谈]_逻辑框架，以巴拿马为例" onkeydown="enter(event,$(this))"></span>
@@ -275,7 +276,7 @@
 <br/><a onclick="seek(639)">王孟源 10:39</a> <br/>纯盈余，对，是非常有吸引力的钱。那到了 2003 年， Liberia 终于稳定下来，他们做的第一件事情就是跟大陆复交，这已经是十几年前的事了，大家也许不记得。他复交以后马上就第一件事就是签一条约，就是让 Liberia 挂旗的货船进大陆的时候有特别的方便，就是费用还有程序上面都有特别方便，这样子他才能够慢慢地有点竞争力。到现在他每年进账大概 2000 万，但是巴拿马还是排名第一的。巴拿马跟台湾断交的时候，刚好是 Liberia 那个条约已经快要到期了，15 年快要到期了，正在重新签约。我想我讲到这里你应该可以了解我要说什么，哈哈哈。因为大陆这几年它的那个经济地位，还有在国际贸易上的地位实在是已经首屈一指了，对不对？你这个如果要干这种货船宗主国的生意的话，你第一个要讨好的政权就是大陆，所以巴拿马我想就很自然地那时候承受到比尼加拉瓜要大很多的压力。<br/>
 <br/>好，讲到这里，顺便再谈一下那个现在排名还是巴拿马第一，Liberia 第二。第三的一个非常非常小的国家，Marshall Islands 马绍尔群岛，那个太平洋中的一个小国，上个月刚刚跟大陆复交。跟台湾断交的是 Solomon Islands，他们倒没有这个生意。这些 Solomon Islands 跟 Marshall Island 都是等于是澳洲的后院，因为他们基本上都是还是执行帝国主义的外交政策，这也都有自己的外交后院。我的感觉是如果 Marshall Islands 在明年跟台湾断交，然后跑去跟大陆建交的话，大家不要太吃惊。因为事实上从当选开始到现在，大陆已经不再搞这种外交战了，所以他没有再去特意地追求这种事情，都是愿者上钩，姜太公钓鱼的方式，那他们这些鱼哪一个愿意上钩？就看他的经济哪一个对大陆的依赖最深了，对不对？<br/>
 <br/>所以你看我讨论这件事，讨论巴拿马跟尼加拉瓜的比较之间，我只讲了一条，但是在经济跟政治上，你可以讨论几百甚至几千起的，但是我觉得，我的贡献就是我去思考这些问题，研究这些问题，我把最重要的一条抓出来，然然后看看这一条能不能够对未来的事情做出预测。这就是科学的方法，也是我一辈子的原则。我想如果有人觉得我的博客做的预测比较精确的话，这是一个重要的原因。<br/>
-<br/><h2><h2 id="脱欧的背景" onclick="scrollPage('toc')">脱欧的背景</h2></h2>
+<br/><h2><h2 id="脱欧的背景" onclick="scrollPage('toc')"><a class="ANCHOR" href="#脱欧的背景" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>脱欧的背景</h2></h2>
         <div class="LI">
         <div class="USER" id="191027[八方论谈]_脱欧的背景">
         <span class="tag with-pills" data-md5="191027[八方论谈]_脱欧的背景" data-tag="英国/政治/金融/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="英国/政治/金融/经济" data-md5="191027[八方论谈]_脱欧的背景" onkeydown="enter(event,$(this))"></span>
@@ -318,7 +319,7 @@
 <br/><a onclick="seek(2175)">史东 36:15</a> <br/>哈哈哈，太棒了，这句话说得太好，太传神了。<br/>
 <br/><a onclick="seek(2182)">王孟源 36:22</a> <br/>这是一个英国的评论家他讲的，他说那些脱欧派的民众都是 Turkey voting for Christmas。所以这是他的底气，因为土豪他们那边占了 90% 的公众媒体跟 social network，所以说这个媒体是抓在他们手上。他在下议员为什么没办法抓超过 1/6？是因为他的对手包括了实业家，你现在还必须要做进出口贸易的那些人，还也包括了金融业。伦敦的那个金融业是... 英国对金融业的依赖比美国还要深，因为它的那个去工业化比美国还要更进一步。你如果跟欧盟断绝关系以后，金融业一定都统统跑掉了，整个伦敦那百万个高薪的工作，就不只是你直接被雇用了……<br/>
 <br/><a onclick="seek(2241)">史东 37:21</a> <br/>就比我们曾经谈到的香港面临的状况更要严峻。<br/>
-<br/><h2><h2 id="脱欧的政治博弈" onclick="scrollPage('toc')">脱欧的政治博弈</h2></h2>
+<br/><h2><h2 id="脱欧的政治博弈" onclick="scrollPage('toc')"><a class="ANCHOR" href="#脱欧的政治博弈" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>脱欧的政治博弈</h2></h2>
         <div class="LI">
         <div class="USER" id="191027[八方论谈]_脱欧的政治博弈">
         <span class="tag with-pills" data-md5="191027[八方论谈]_脱欧的政治博弈" data-tag="英国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="英国/政治" data-md5="191027[八方论谈]_脱欧的政治博弈" onkeydown="enter(event,$(this))"></span>
@@ -365,7 +366,7 @@
 <br/><a onclick="seek(4055)">史东 01:07:35</a> <br/>好像看这个样子，看到这刚刚我讲的这个 2020 年的 1 月 1 号，这个期限呢？即使过了也可以无限制脱欧，只不过是...<br/>
 <br/><a onclick="seek(4067)">王孟源 01:07:47</a> <br/>只不过是他们有几个月的利润。对。<br/>
 <br/><a onclick="seek(4070)">史东 01:07:50</a> <br/>就是说这次也是一个，对脱欧派来讲也是一个退而求其次的状况。<br/>
-<br/><h2><h2 id="英国的未来" onclick="scrollPage('toc')">英国的未来</h2></h2>
+<br/><h2><h2 id="英国的未来" onclick="scrollPage('toc')"><a class="ANCHOR" href="#英国的未来" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>英国的未来</h2></h2>
         <div class="LI">
         <div class="USER" id="191027[八方论谈]_英国的未来">
         <span class="tag with-pills" data-md5="191027[八方论谈]_英国的未来" data-tag="英国/政治/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="英国/政治/经济" data-md5="191027[八方论谈]_英国的未来" onkeydown="enter(event,$(this))"></span>
@@ -414,10 +415,10 @@
 <br/><a onclick="seek(4882)">史东 01:21:22</a> <br/>非常好，非常好。谢谢，谢谢，谢谢。<br/>
 <br/><a onclick="seek(4884)">王孟源 01:21:24</a> <br/>高兴能够有你这个平台能大家分享这些。很好。<br/>
 <br/><a onclick="seek(4888)">史东 01:21:28</a> <br/>很好，这个平台永远为大家存在，永远为你存在。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -545,5 +546,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

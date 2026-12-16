@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('新冠病毒')">新冠病毒</a></div><div><a onclick="scrollPage('大陆解封')">大陆解封</a></div><div><a onclick="scrollPage('中国汇率市场无作为')">中国汇率市场无作为</a></div><div><a onclick="scrollPage('Westphalia 体系和现状')">Westphalia 体系和现状</a></div><div><a onclick="scrollPage('核聚变和高能物理')">核聚变和高能物理</a></div><div><a onclick="scrollPage('Pattberg')">Pattberg</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1iByLafuHKCeYC-peZRSajLYqe_Ec2yFH0_-WJh2rOrU/edit">《大陆解封会如何影响全球经济？》</a></h1>
-<p class="DATETIME">2022-12-16</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1iByLafuHKCeYC-peZRSajLYqe_Ec2yFH0_-WJh2rOrU/edit">《大陆解封会如何影响全球经济？》</a></h1>
+<p class="PAGE_META">2022-12-16</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 栗子<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 栗子<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_开头">
         <span class="tag with-pills" data-md5="221216[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="221216[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -248,7 +249,7 @@
 <br/><a onclick="seek(176)">唐湘龙 02:56</a> <br/>好，那这个王孟源又怎么看？因为这个全球未来的能源配置也有直接的关联。再来，最后我们有时间要来关注一下，当这个议题出现了之后，就是前两天美国用政府的等级，用国务院的等级，那敲锣打鼓地向全世界宣布，那美国在人造太阳这件事在核融合这件事情上面有了突破。那因为出现了能量能量增益争议，就是输入的能量小于，就是说输出的能量，换句话说它已经那具备某种将来可以作为能源产生的发电的形式，而且无碳无污染。<br/>
 <br/><a onclick="seek(215)">唐湘龙 03:35</a> <br/>好，但是这个因为我外行，那从一个人造太阳在大陆在这方面已经走了非常非常久了，如果从商业运用的角度来讲，一般认为大陆中国可能走的比美国更前面，那这两者之间又有什么样的不同？好，这个待会请到了专家，那王孟源是高能物理方面的专家，来在我们线上的人，在美国的王孟源，欢迎孟源。<br/>
 <br/><a onclick="seek(238)">王孟源 03:58</a> <br/>大家好，非常高兴跟大家再聊一聊。一开场先向大家致歉，因为今天，我的家里在过去这一个月还有未来这个月都会一直在整修，今天刚好有 3 波工人过来，尤其是那个中央空调。所以我没有时间坐下来好好的想，或者也是写作。那么准备也不是特别的充分，不过我想也好，因为刚好这个月没有什么真正的黑天鹅事件。所以不需要去详细的解释。那我们今天湘龙给我的这些题目其实都是我在博客跟节目以前都已经讨论过了。我一向不喜欢当事后诸葛亮。你如果是可以预见的事情，合理可以预见的事情就应该事先讨论规划，所以今天就基本上是以复盘的姿态去看看我以前的推论，然后跟现实的演进做一点比较，然后做一些比较深入的探讨、联想，比较抽象一点的讨论，所以希望大家能够适应，就是不是像过去这几个月详细的谈，比如说俄乌战争，我详细的谈那个战术、战略之间的比较，今天比较不会有那么完整的架构，而只是比较随性的谈一些事情。<br/>
-<br/><h2><h2 id="新冠病毒" onclick="scrollPage('toc')">新冠病毒</h2></h2>
+<br/><h2><h2 id="新冠病毒" onclick="scrollPage('toc')"><a class="ANCHOR" href="#新冠病毒" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>新冠病毒</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_新冠病毒">
         <span class="tag with-pills" data-md5="221216[龙行天下]_新冠病毒" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="221216[龙行天下]_新冠病毒" onkeydown="enter(event,$(this))"></span>
@@ -292,7 +293,7 @@
 <br/><a onclick="seek(1347)">王孟源 22:27</a> <br/>现在大陆这两天出现了血浆短缺，为什么？因为你捐血的人。<br/>
 <br/><a onclick="seek(1354)">唐湘龙 22:34</a> <br/>大量的减少。<br/>
 <br/><a onclick="seek(1354)">王孟源 22:34</a> <br/>必须要检验核酸，对不对？那个如果，如果大家不愿意上街，也没有办法专门为了捐血而检验核酸，或者是光是检验核酸很麻烦这件事情，大家就不愿意捐血了，对不对？捐血的人少了以后你的你就没有血浆了。这些事情都是可以预见的。<br/>
-<br/><h2><h2 id="大陆解封" onclick="scrollPage('toc')">大陆解封</h2></h2>
+<br/><h2><h2 id="大陆解封" onclick="scrollPage('toc')"><a class="ANCHOR" href="#大陆解封" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>大陆解封</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_大陆解封">
         <span class="tag with-pills" data-md5="221216[龙行天下]_大陆解封" data-tag="中国/政治/管理/医学"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="中国/政治/管理/医学" data-md5="221216[龙行天下]_大陆解封" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/><a onclick="seek(1681)">唐湘龙 28:01</a> <br/>意思就是说从 who 的对于这个疫情的追踪跟监管来讲，大概到明年的第一季， who 就是 case close，接下去就是常态化了，跟那孟源刚讲的那是一样的，但是当这个讲得很残忍，孟源刚提到就是说这可能 120 万左右，现在推估从台湾的 case 去推估大陆现在的解封的方式可能会增加 120 万左右的额外的死亡，里面有许多因为它不在全球经济分工体系里面会 touch 到的部分，所以它可能也不是这么被重视。但是它终究是人命。所以那这跟呢？解封的模式，跟你的准备，跟你的政策态度是有关的。好，那大陆这样现在的解封如果到明年上面看起来就是说解封的解封的方式跟解封的理由，逻辑，很大的一个理由，逻辑大概跟经济是有关的。那大陆现在的解封的速度跟它的方式对大陆的经济以及明年的全球经济会有什么影响？<br/>
 <br/><a onclick="seek(1747)">王孟源 29:07</a> <br/>现在就是有这段混乱的时间，而且我觉得真正让我担心的是要等到三月才换手。然后换上来的这些人还也需要一段时间来适应。搞清楚状况对不对？你再怎么聪明，再怎么有经验，你做一个新的职位，你总是要一段时间。几个礼拜是最最最基本的，一般人需要几月，所以我对中国短期的经济发展不是特别的乐观，就是短期就是 3- 6 个月以下，但是可是我希望没有什么太大的黑天鹅事件，没有什么运气不好的突发事件必须要处理。你如果有什么突发事件，那事实上，这个新冠解禁这个关已经过了，就是过得非常的不漂亮，但是已经过了。未来的这半年没有什么明显的难关嘛？所以你除非就是有什么黑天鹅事件的话，否则这个交接并没有什么太大的问题。就是他们虽然一开始会搞不清楚状况，但是如果没有什么大事情的话，那个现存的官僚体制就是自动的，以自动导航的态度继续运行 3 到 6 个月应该是没有什么问题。<br/>
 <br/><a onclick="seek(1846)">王孟源 30:46</a> <br/>那然后中国的经济经过承受了这些额外死亡的阵痛之后，大家开始上街，然后服务业开始恢复，这会是我预期在半年之后会是全球经济重新有点复苏迹势的火车头。<br/>
-<br/><h2><h2 id="中国汇率市场无作为" onclick="scrollPage('toc')">中国汇率市场无作为</h2></h2>
+<br/><h2><h2 id="中国汇率市场无作为" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国汇率市场无作为" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国汇率市场无作为</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_中国汇率市场无作为">
         <span class="tag with-pills" data-md5="221216[龙行天下]_中国汇率市场无作为" data-tag="中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理" data-md5="221216[龙行天下]_中国汇率市场无作为" onkeydown="enter(event,$(this))"></span>
@@ -330,7 +331,7 @@
 <br/>很多人要批评那些合资企业不争气，这有他的道理，因为他们毕竟是地方政府设立的，而不是中央政府成立起来专门为了突破那些技术的。不过你看先天的背景也是，我们现在用的这个内燃机汽车的技术已经有 140 年的历史，对不对？这个在欧美他们是精益求精，欧美跟日本精益求精，你一下子要从后来追上，赶上这种非常成熟的技术是非常非常困难，而且它的规模这么大，所需要的资金这么多，所以这一次刚好有电动车。然后，我对中共政府执政能力的信心其实就是来自像他们发展电动车产业这样的案例来。非常的成功。对，非常非常成功，真的是可以写进教科书里面去。<br/>
 <br/>而且你看像是引进特斯拉，用 特斯拉来倒逼国内的汽车厂，而且他把重点都抓对了，就是真正这个核心技术是什么？电动车的核心技术，第一号，远远第一号就是电池，电机是其次，电机是第二号。但是特斯拉是做车子的还是做电池的？做车子，电池在中国手里。对。<br/>
 <br/>那你把特斯拉弄到国内，虽然好像在卖车的这个行业稍微有点牺牲。但是你是不是在支持电池的产业？对不对？就是你真正抓对重点了，就是重点是电池产业。那你把特斯拉弄来对电池产业好不好？好得不了，那所以这一次你可以看他们这个扶持电动车这个产业这件事不止十年了。是十几年前就开始的。这个你去看他们这个政策的调整，非常的灵活，非常的有前瞻性，所以就是因为有这样的案例，所以我以为你处理新冠解禁应该是一点问题都没有。这就好像拿过诺贝尔奖的人，连普通的维积分都做不出来。<br/>
-<br/><h2><h2 id="Westphalia 体系和现状" onclick="scrollPage('toc')">Westphalia 体系和现状</h2></h2>
+<br/><h2><h2 id="Westphalia 体系和现状" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Westphalia 体系和现状" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Westphalia 体系和现状</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_Westphalia体系和现状">
         <span class="tag with-pills" data-md5="221216[龙行天下]_Westphalia体系和现状" data-tag="美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/外交/战略" data-md5="221216[龙行天下]_Westphalia体系和现状" onkeydown="enter(event,$(this))"></span>
@@ -352,7 +353,7 @@
 <br/><a onclick="seek(3420)">王孟源 57:00</a> <br/>所以我为什么讲这么多。是因为中东已经觉醒了。全世界的第三主义国家都觉醒了。这一次习近平去中东并不是因为中国做对了什么。中国实际上做的只不过是自己发展起来，没有靠国际资本，靠自己的资本、内生的资本跟内生的努力。开发了一些工业，而且这个工业的产能到达能够对欧美做替代的程度。基本上除了半导体之外，你还有什么东西不能替代？对，那如果这样子的话，其他的第三世界国家就没有必要再依赖欧美，反正他们也不能够明目张胆的进去直接做侵略。就像 200 年前那样子，他们要侵略之前必须要先搞颜色革命。那现在搞颜色革命的这件事情又被俄国给搞翻了、翻脸，然后现在你只要，你只要摆明说我不支持你这些黄金的十亿人，我要跟中国跟俄国基于 Westphalia国家主权相对平等的做合作，那我就可以指望排除国际资本，然后为我自己国家的前途做独立的奋斗。<br/>
 <br/><a onclick="seek(3530)">王孟源 58:50</a> <br/>他们是因为这样子才会站到中俄这边，才会愿意跟美国翻脸，就是不是直接翻脸，但是至少是不再予许予求。习近平这次的访问是这个现象，这个大趋势，这个几百年来的一个大现象的一个结果，不是一个因素，要说有什么起因的话。它所造成的果还没有呈现，而这个这果我也是讲了 3 年多了，就是你必须要把美元霸权打下来。我 3 年多前开始说这个未来的这次通胀危机，或者台湾说是通膨危机，会是一个打垮美国霸权的基础的良机，就在于你只要能够把美国的通胀长久化、危机化，<br/>
 <br/><a onclick="seek(3590)">王孟源 59:50</a> <br/>美元的国际份额就会下滑，下滑之后，他们当初美元份额上升所占的那些便宜就必须要吐出来。那美国以现在如此虚弱的状态，如果他必须要吐出这些当初占的便宜的话，很可能整个霸权就会崩溃。那当然，因为中国在人民银行的那些内贼的影响，这次是不用了，除了他们之外，当然欧盟的那些内贼也是很帮忙。哈哈哈，所以我不敢说哪一边帮的比较多，但是这些都是牺牲自己国家利益来帮助美国的。<br/>
-<br/><h2><h2 id="核聚变和高能物理" onclick="scrollPage('toc')">核聚变和高能物理</h2></h2>
+<br/><h2><h2 id="核聚变和高能物理" onclick="scrollPage('toc')"><a class="ANCHOR" href="#核聚变和高能物理" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>核聚变和高能物理</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_核聚变和高能物理">
         <span class="tag with-pills" data-md5="221216[龙行天下]_核聚变和高能物理" data-tag="基础科研/核聚变/高能物理/学术管理/中国"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86">高能物理</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变/高能物理/学术管理/中国" data-md5="221216[龙行天下]_核聚变和高能物理" onkeydown="enter(event,$(this))"></span>
@@ -380,7 +381,7 @@
 <br/><a onclick="seek(4368)">唐湘龙 01:12:48</a> <br/>好，这当然也大概说明了为什么这些年的诺贝尔的物理学奖，就是高能物理几乎都没有受到太多的青睐。好，因为时间的关系了。不过我跟孟源在沟通今天节目的时候，你说你要推荐一本书，你忘了。<br/>
 <br/><a onclick="seek(4388)">王孟源 01:13:08</a> <br/>差点忘记了。其实我的博客有讲。我自从 2016 年开始无意间引发了大对撞机的论战，因为我说这个高能物理是个忽悠，这个反应起来对国家的损害就是他们想要去建一个大对撞机，这个对撞机实际上应该是总花费会达到 1000 亿美元的程度，当然他们是低估了十几二十倍。然后 2016 年的时候就因为我的一篇很诚实的博文，我说这是骗人的东西，结果被香港的一家媒体，拿去转印的，转阴以后，有人因为——你知道丘成桐是香港人吗？丘成桐刚好是这个忽悠集团的一个成员。<br/>
 <br/><a onclick="seek(4452)">王孟源 01:14:12</a> <br/>那这个香港的媒体你也知道了，他最喜欢去搞事，所以他们就把我那篇文章拿去给丘成桐看，然后丘成桐就把我臭骂了一顿，说我这个人名不见经传，然后什么？没有，什么成就。我当然没有成就了，那个忽悠人这种事情我怎么会有什么成就？整个高能物理就是忽悠的，一介忽悠嘛。我怎么可能会在那边搞出什么成就来？那他骂我的时候骂我倒也罢了，把我顺便讲到杨振宁杨先生，说杨先生绝对不会讲这种没水准的话。结果又有人大陆也有人喜欢搞事，就把这些这篇文章拿去给杨振宁先生，他说啊，我不管你说我有没有水准，但是我同意这个，OK。<br/>
-<br/><h2><h2 id="Pattberg" onclick="scrollPage('toc')">Pattberg</h2></h2>
+<br/><h2><h2 id="Pattberg" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Pattberg" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Pattberg</h2></h2>
         <div class="LI">
         <div class="USER" id="221216[龙行天下]_Pattberg">
         <span class="tag with-pills" data-md5="221216[龙行天下]_Pattberg" data-tag="美国/政治/宣传/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="美国/政治/宣传/" data-md5="221216[龙行天下]_Pattberg" onkeydown="enter(event,$(this))"></span>
@@ -412,10 +413,10 @@
 <br/><a onclick="seek(4978)">王孟源 01:22:58</a> <br/>是有感情的。对对对，这种事情，你想我为什么会成为一个社会主义者…<br/>
 <br/><a onclick="seek(5155)">王孟源 01:25:55</a> <br/>新年快乐。<br/>
 <br/><a onclick="seek(5156)">王孟源 01:25:56</a> <br/>拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -543,5 +544,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

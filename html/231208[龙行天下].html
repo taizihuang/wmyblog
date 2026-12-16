@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,19 +231,20 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('估计俄乌战场交换比')">估计俄乌战场交换比</a></div><div><a onclick="scrollPage('俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突')">俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突</a></div><div><a onclick="scrollPage('Zaluzhny比Zelensky更适合跟俄国和谈')">Zaluzhny比Zelensky更适合跟俄国和谈</a></div><div><a onclick="scrollPage('比亚迪的诚实公关')">比亚迪的诚实公关</a></div><div><a onclick="scrollPage('巴以冲突是反殖民斗争，迫使美国外交战略收缩')">巴以冲突是反殖民斗争，迫使美国外交战略收缩</a></div><div><a onclick="scrollPage('习拜会的重点是军事外交而非经贸')">习拜会的重点是军事外交而非经贸</a></div><div><a onclick="scrollPage('美国对华经贸脱钩，中国整顿内部经济')">美国对华经贸脱钩，中国整顿内部经济</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/12fD2T0QECM1TxmC4y0VGzYKimDHN2mnmMSE2Hbq-kqE/edit">《務必看懂國際政治三大趨勢》</a></h1>
-<p class="DATETIME">2023-12-08</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/12fD2T0QECM1TxmC4y0VGzYKimDHN2mnmMSE2Hbq-kqE/edit">《務必看懂國際政治三大趨勢》</a></h1>
+<p class="PAGE_META">2023-12-08</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_开头">
         <span class="tag with-pills" data-md5="231208[龙行天下]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="231208[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(0)">唐湘龙 00:00</a> <br/>好，欢迎来到龙行天下，我是唐湘龙，来，今天星期五的时间，龙行天下的单元。跟大家报告一个好消息，就是上个月不见了的王孟源回来了。来，在我们线上的，人在美国，我刚问了他一下，说你周围的温度几度，他说大概在零度左右，所以你看到王孟源今天虽然人在室内盛装打扮来的，上个月失去了王孟源，终于回来了，来孟源跟大家打招呼。同时我要预告一下，就这个月，这个月有两次王孟源，补一次。除了今天这之外，下下周的星期五的时间仍然是王孟源的时间，一方面是因为要弥补上个月许多人的xxxx，因为上个月是失去王孟源之后，我接到了非常多的抱怨。<br/>
-<br/><h2><h2 id="估计俄乌战场交换比" onclick="scrollPage('toc')">估计俄乌战场交换比</h2></h2>
+<br/><h2><h2 id="估计俄乌战场交换比" onclick="scrollPage('toc')"><a class="ANCHOR" href="#估计俄乌战场交换比" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>估计俄乌战场交换比</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_估计俄乌战场交换比">
         <span class="tag with-pills" data-md5="231208[龙行天下]_估计俄乌战场交换比" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="231208[龙行天下]_估计俄乌战场交换比" onkeydown="enter(event,$(this))"></span>
@@ -264,7 +265,7 @@
 <br/><a onclick="seek(890)">王孟源 14:50</a> <br/>就是普通的炮弹，没有什么制导，就是那种，台湾有很多。<br/>
 <br/><a onclick="seek(895)">唐湘龙 14:55</a> <br/>打每一发真的心都会痛。<br/>
 <br/><a onclick="seek(899)">王孟源 14:59</a> <br/>对，8000 块欧元就是一辆小的基本的车了，微型车，对不对？他们原本两年前说要支援 100 万发，结果到现在，过去两年总共生产了 6 万发，就是它的产能就是这么可怜，他们新生产的只有6万发，他们倒是从库存有 30 万发，全部都送过去了，然后又从亚洲，像是南韩那里买了 12 万发。所以总共送了不到一半，就是 48 万发。你想想看，俄国自己一年就可以打掉 1000 多万发，欧盟两年才省吃俭用弄出 48 万发，其中还只有6万发是现生产的。<br/>
-<br/><h2><h2 id="俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突" onclick="scrollPage('toc')">俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突</h2></h2>
+<br/><h2><h2 id="俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突">
         <span class="tag with-pills" data-md5="231208[龙行天下]_俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="231208[龙行天下]_俄乌和谈的五大原因：兵员、武器、财政、美国大选、巴以冲突" onkeydown="enter(event,$(this))"></span>
@@ -278,7 +279,7 @@
 <br/>然后第五个原因是以巴冲突。美国人要整俄国人就说要让乌克兰加入北约，然后俄国人就不得不出兵去打，这是他的痛点。美国人要整中国的话也很简单，只要叫台湾独立，那么中国就不得不出兵去打。然后美国人就可以联合日韩跟欧洲来做制裁，因为你出兵嘛，你侵略嘛。但是过去这两个月出现的就是一个现世报的报应的情形，而且中俄还没有去安排，不像美国用 CIA 跟国务院这样特意去安排。是巴勒斯坦人看到了，哈马斯看到了俄乌战争的启发，自己揭竿而起来响应它。美国如果有一个类似的痛点是必救的，就是以色列。没错，以色列这件事情很快的就变成国际谴责的一个焦点。在这个谴责之下，以色列就没有办法用他们，即使他们有一个部长说要用核子弹把他全部轰平。你如果去看那个加沙走廊的话，其实是很小，人口密度又很高。如果是你无限制地使用重火力，尤其是空投的弹药去炸的话，基本上是没有防御的可能。里面的那两三百万人，你把它抹掉 3/4 都是可以的。但是问题是外交态势不容许，不容许的话，美国就更急着要解决这件事情，尤其 Biden 特别尴尬。<br/>
 <br/>我以前解释过，美国的 Neocon 到处煽风点火一切都以战争来解决的这个思想是在 1996 年才确立的。一开始的时候是在小布希的政权里面进入政府，进入他们的国防部跟国务院，但是在 2009 年的时候他们政权更替，这时候奥巴马上台，奥巴马本人并不能够接受这种穷兵黩武的思想，但是 Hillary 可以，所以当时在原本在小 Bush——这些很奇怪的一个现象——在美国政坛上很少看到政党轮替的时候，一大批的国防部跟国务院的高官留任，而且是统统转到了国务院。Hillary 当了四年的国务卿，后来退休了，退休的时候这些人就另投明主。这个人是谁？就是当时的副总统 Biden，他们这些 Neocon 就从国务院... 有的留任在国务院的人就进了 Biden 的团队。所以后来 Biden 在 2021 年掌权之后，他马上又接收了这些 Neocon 的团队。也就是说这些 Neocon 其实只有在 Trump 那四年离开了政府，否则在过去的这二十几年一直都是主管着美国的外交国际战略政策。<br/>
 <br/>但是你 democrat 这个民主党原本是在，比如说在越战的时候是反战的那一派，现在因为 Hillary 遗留下来的遗产，接收了这些 Neocon 这些战争贩子，这就非常尴尬，因为一旦共和党如果掌权的话，比如说 Trump 对以色列还可以无限制的支持，反正就硬着头皮不管这个国际外交态势，至少它国内的共和党选民是会全力支持的。但是民主党是一个所谓的 big tent 这个大帐篷，美国国内的回教徒都是属于民主党的。民主党明年大选的话，如果 Biden 真的是就是不顾一切的去为以色列背书的话，那些回教选民就会抛弃民主党，那么在原本胜算就不大的这个大选形势之下，基本上就必败无疑。<br/>
-<br/>所以这个就是为什么现在这个民主党政权来搞 Neocon，比共和党政权来搞 Neocon，面对以巴冲突还要更为尴尬的原因，也就是为什么他们真正开始急了。其实在半年多前我就说当时的 Sullivan，Sullivan 是Biden 团队里面负责他搞选举的，搞连任竞选的，所以他当时就已经开始有点担心这件事情，拖到 2024 年的话，这个俄乌战士拖到 2024 年的话会对大选有影响。他当时就开始半年多前就开始放一些试探的气球，现在你就可以看到他急了。一方面是没人，没钱、没武器、没弹药，然后国际局势跟大选又都不容许这样无限的打下去，这时候就有一个和解的动力。<br/><h2><h2 id="Zaluzhny比Zelensky更适合跟俄国和谈" onclick="scrollPage('toc')">Zaluzhny比Zelensky更适合跟俄国和谈</h2></h2>
+<br/>所以这个就是为什么现在这个民主党政权来搞 Neocon，比共和党政权来搞 Neocon，面对以巴冲突还要更为尴尬的原因，也就是为什么他们真正开始急了。其实在半年多前我就说当时的 Sullivan，Sullivan 是Biden 团队里面负责他搞选举的，搞连任竞选的，所以他当时就已经开始有点担心这件事情，拖到 2024 年的话，这个俄乌战士拖到 2024 年的话会对大选有影响。他当时就开始半年多前就开始放一些试探的气球，现在你就可以看到他急了。一方面是没人，没钱、没武器、没弹药，然后国际局势跟大选又都不容许这样无限的打下去，这时候就有一个和解的动力。<br/><h2><h2 id="Zaluzhny比Zelensky更适合跟俄国和谈" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Zaluzhny比Zelensky更适合跟俄国和谈" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Zaluzhny比Zelensky更适合跟俄国和谈</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_Zaluzhny比Zelensky更适合跟俄国和谈">
         <span class="tag with-pills" data-md5="231208[龙行天下]_Zaluzhny比Zelensky更适合跟俄国和谈" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="231208[龙行天下]_Zaluzhny比Zelensky更适合跟俄国和谈" onkeydown="enter(event,$(this))"></span>
@@ -292,7 +293,7 @@
 <br/><a onclick="seek(2102)">唐湘龙 35:02</a> <br/>孟源，我请问一件事情，然后我要继续再问你的以巴的中东的情势的未来。就是这场的战争，俄乌战争，当然就在我们今天现场的连线，昨天美国的参议院已经拒绝了拜登的 1000 亿的那个拨款的法案，这个拨款的法案里面看得出来，其实 100 亿给以色列， 600 亿是给乌克兰的，但是没有了这个这笔的就是说援助法案之后，乌克兰大概无以为继，那个对乌克兰的信心是一个非常沉重的打击。可是我们回头去看这两年的时间了，我觉得他可能留下一个课题，就是在二战结束之后，最大的军事神话北约在这场的发生在欧洲的军事冲突里面的时候，一开始表现得非常的有自信，觉得是可以帮助乌克兰去对付在冷战之后其实一直没有办法有效重建的俄罗斯，所以整个的舆论的那种的吹捧，以及不断的去秀那些奇迹武器的过程当中所展现出来的那种的自信，已经满足这个神话的情感需求，其实过去两年非常的明显，可是当战争打到这个样子的时候，我们就得回头去检讨一下，北约的神话破灭了吗？<br/>
 <br/><a onclick="seek(2186)">王孟源 36:26</a> <br/>他们自己还不知道，但是在第三世界眼中是已经破灭了，而且整个欧盟的核心其实是德国，德国被他们这些绿党这些人乱搞之后，是在外交跟国防还有产业政策上面非常的损伤，德国是今年所有主要经济体中唯一一个负成长，另外一个是韩国，但是韩国还不确定，韩国还没有德国这么惨，德国是过去这三个季度，每一个季度都是负成长。而且我刚刚看到，就是昨天我才刚刚看到最新的数据，就是他们在 11 月，他们的工业产值居然又掉了 0.4%，而且这个不是同比，而是环比，就是 11 月比 10 月又掉了 0.4%，一个月就掉 0.4%，这个是一年掉 5% 的节奏。这个去工业化之快，然后基本上眼看着就只好吃老本了。<br/>
 <br/>德国的… 你能够说它有什么好处呢？好处就在于它，它的赤字跟国债相对是比较低的，即使是以欧洲的水准来说都算是很低的，所以他这个老本大概还可以吃好几年，但是你说要真刀真枪的上战场，或者是在经济战线，你跟中国比电动汽车，或者是在软件 AI 发展，跟美国去比，根本就不可能比的过，他们都没有前途。这就是一个破落户的败家子，现在还才家产还没有开始卖，但是眼看着就只能够一路卖到底了，这是很不幸的。问题是他们连最基本的现实都没办法认清。<br/>
-<br/><h2><h2 id="比亚迪的诚实公关" onclick="scrollPage('toc')">比亚迪的诚实公关</h2></h2>
+<br/><h2><h2 id="比亚迪的诚实公关" onclick="scrollPage('toc')"><a class="ANCHOR" href="#比亚迪的诚实公关" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>比亚迪的诚实公关</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_比亚迪的诚实公关">
         <span class="tag with-pills" data-md5="231208[龙行天下]_比亚迪的诚实公关" data-tag="中国/工业/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="中国/工业/宣传" data-md5="231208[龙行天下]_比亚迪的诚实公关" onkeydown="enter(event,$(this))"></span>
@@ -313,7 +314,7 @@
 <br/><a onclick="seek(2570)">唐湘龙 42:50</a> <br/>你刚问他第二个问题是什么？我说你问比亚迪的第二个问题是什么？<br/>
 <br/><a onclick="seek(2577)">王孟源 42:57</a> <br/>第二个问题是，我问他，他们基本上是你知道他们连轨道车也做，他们那种火车他们也做，就是捷运他们做，他们也做，当然 巴士他们也是很有名的。但我就说你们基本上这种凡是电动的运输工具你们都做，但是你们就是不做大货车，为什么不做大货车？然后他给我一个答案，然后，不过那个不是今天要讲东西没相关，所以不必再多谈。就是他的答案是说因为大货车的销售对象是个体，很多是司机，他们觉得他们不擅长。巴士的话通常是跟市政府打交道，这个一次卖就是几百辆，他们是比较擅长。就是换句话说就是他们觉得自己做营销是弱点，他们就不愿意去做这种零售的事情，我认为这是一个合理的取舍，当然我个人是认为有办法能够绕过这个人，就是你做供应商，你不要搞零售，你去设计一个体系，还有一个标准，然后来对其他的做货车的人提供主要部件，就是像联发科的，你自己不做手机，但是你可以当联发科，不过这个是另外的话题了，我不深谈。<br/>
 <br/>不过你可以，我给你一个 taste，你可以看到我这次去调研，基本上是怎么样的讨论的问题。自己学了很多，然后我相信我所做的评论，偶尔也对这些企业的经有些启发。<br/>
-<br/><h2><h2 id="巴以冲突是反殖民斗争，迫使美国外交战略收缩" onclick="scrollPage('toc')">巴以冲突是反殖民斗争，迫使美国外交战略收缩</h2></h2>
+<br/><h2><h2 id="巴以冲突是反殖民斗争，迫使美国外交战略收缩" onclick="scrollPage('toc')"><a class="ANCHOR" href="#巴以冲突是反殖民斗争，迫使美国外交战略收缩" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>巴以冲突是反殖民斗争，迫使美国外交战略收缩</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_巴以冲突是反殖民斗争，迫使美国外交战略收缩">
         <span class="tag with-pills" data-md5="231208[龙行天下]_巴以冲突是反殖民斗争，迫使美国外交战略收缩" data-tag="其他地区/巴勒斯坦/以色列/军事战略/美国/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6">巴勒斯坦</a><a class="tag-pill" href="../search/?include=%E4%BB%A5%E8%89%B2%E5%88%97">以色列</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="其他地区/巴勒斯坦/以色列/军事战略/美国/外交" data-md5="231208[龙行天下]_巴以冲突是反殖民斗争，迫使美国外交战略收缩" onkeydown="enter(event,$(this))"></span>
@@ -334,7 +335,7 @@
 <br/><a onclick="seek(3203)">唐湘龙 53:23</a> <br/>Fine，OK 最好。但是在谈习拜会以前，你对普丁到中东的看法是什么？看着好像是在谈跟沙特之间的原油的。就是 OPEC+ 架构下面的两个国家的合作的问题。这么简单吗？<br/>
 <br/><a onclick="seek(3223)">王孟源 53:43</a> <br/>不是，也是战略。就是这个反殖民的战略战线要怎么样来反抗？除了这个 OPEC+ 是它的经贸的最直接的一个合作项目。但是你还有国际货币储备，尤其是替代美元这件事情，俄国是非常希望沙特来支援的，俄国已经做到了将近 100% 了。他希望中国跟沙特也能够跟进。这才是釜底抽薪，否则的话美国永远都能够缓得过气了。为什么？因为他只要再多印美元就行了。他的军事不管怎么样乱搞，他不管国内的经济怎么乱搞，反正多印钱嘛，撒钱永远都可以解决。这个钱只要全世界愿意接受，愿意拿这些钞票来换他们的劳动跟他们的矿产跟农产，美国就一定能够喘得过气来。所以 Putin 谈短期的事情谈的一定是 OPEC+。现在油价刚好跌到 70 块美元，对吗？必须要再进一步支撑了。怎么样削减产能？这是一个很头疼的问题，因为都是要牺牲小我完成大我的事情。但是我觉得长期上来说就是这种经贸战略上的问题...<br/>
 <br/>当然以巴直接的问题你怎么解决？以色列当然是希望占领之后把它交还给巴勒斯坦的中央政府，就是要把哈马斯完全消灭，但是这个对阿拉伯国国家来说很可能是不能接受的。所以这个还必须要争吵。以巴的战事，我认为它的真正的影响是在于对美国，强迫美国做战略收缩。至于它的立即的一些战术细节，就是以色列准备在还在思考要怎么打才能够消灭哈马斯，然后成功地把这个加沙走廊转移给巴勒斯坦的中央政权。不过我觉得要考虑对以色列很重要，对美国也很重要，但对世界其他国家不重要。<br/>
-<br/><h2><h2 id="习拜会的重点是军事外交而非经贸" onclick="scrollPage('toc')">习拜会的重点是军事外交而非经贸</h2></h2>
+<br/><h2><h2 id="习拜会的重点是军事外交而非经贸" onclick="scrollPage('toc')"><a class="ANCHOR" href="#习拜会的重点是军事外交而非经贸" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>习拜会的重点是军事外交而非经贸</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_习拜会的重点是军事外交而非经贸">
         <span class="tag with-pills" data-md5="231208[龙行天下]_习拜会的重点是军事外交而非经贸" data-tag="中国/美国/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交" data-md5="231208[龙行天下]_习拜会的重点是军事外交而非经贸" onkeydown="enter(event,$(this))"></span>
@@ -344,7 +345,7 @@
 <br/>第二个就是其他在搞事的，尤其是欧洲。你有没有注意到习拜会一结束立陶宛就就对中国示好，要求重新建立关系是对不对？同样的就是美国都已经站出来说，我现在因为以巴冲突的关系，所以我暂时不想搞中国了，立陶宛还冲在前面干嘛？现在欧盟唯一还会给中国难堪的就只有 von der Leyen 这种不需要选举的人。像立陶宛这种，你不管说他们的那个民意有多么的愚昧，或者是这个政客本身有多么自私，他就算自己可以风光的退休去欧美支持着 NGO 拿高薪，他还是要担心一下自己政党下一次选举的选票。von der Leyen 完全没有这些考虑，所以 von der Leyen 可以坚持跟中俄强硬到底，因为她可以把欧盟的经济搞砸到无限的烂，然后没有任何她自己带关心的后果。她没有政党，她没有选举，她这个经济搞得再烂，民意再怎么沸腾都跟她无关。所以你如果去看的话，就是立陶宛都已经反过来愿意跟中国和解了，但是今天还有昨天跟今天中国跟欧洲的这个经贸谈判，von der Leyen 还是绝对的鹰派，就是这样子。<br/>
 <br/>然后你再看美国对在习拜会所做的承诺，很明显的有仅限于军事战略外交方面的，对经贸上面，对中国没有做任何承诺，你这个从哪里可以看出来？就是他几天前电动车规则的细节，所谓的外国实体的定义的细节解释凸了出来了，是大家认为可能最严厉的一种解释，也就是说只要整个电动车的生产链有中国人手上的有一颗指纹印在上面，你就不能够拿美国的优惠。这很明显的就是代表着习拜会的时候中国跟美国谈的完全就是军事外交的，完全没有谈到经贸上，美国没有做出任何经贸上退让的承诺。<br/>
 <br/><a onclick="seek(3614)">唐湘龙 01:00:14</a> <br/>我们在这两件事情当中，因为上个月的时候是在 APEC 的习拜会，这个主要是其实它习拜会，中美之间的这场的会晤，掩盖了整个 APEC 会议，APEC 变得就不重要了，就是大家都要关注习拜会。今天当我们在连线的时候，von der Leyen 跟 Michel 就是欧盟的总统，现在正在北京，现在中欧的峰会，毕竟过去我们在谈就是说全球的政治问题的时候，最主要的三个的 player 就是中美欧。中美的这场的峰会，它当中我是换一个视角，就是从中国的视角来看的时候，我当这是我很主观的感觉，我认为习近平在这一次的习拜会当中所呈现出来的一个领导人风格，他要展现出来的那种的味道是跟过去不太一样的，他花了一些的功夫做一些比较柔化自己的线条，也柔化中国线条的感觉，不管在镜头上面，或者是之后的跟这些企业界的会晤等等，或者说刻意去邀他在美国的老朋友，在这场当中来讲，习近平做了很多在过去中美关系当中，中国几乎不会做的动作。<br/>
-<br/><h2><h2 id="美国对华经贸脱钩，中国整顿内部经济" onclick="scrollPage('toc')">美国对华经贸脱钩，中国整顿内部经济</h2></h2>
+<br/><h2><h2 id="美国对华经贸脱钩，中国整顿内部经济" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国对华经贸脱钩，中国整顿内部经济" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国对华经贸脱钩，中国整顿内部经济</h2></h2>
         <div class="LI">
         <div class="USER" id="231208[龙行天下]_美国对华经贸脱钩，中国整顿内部经济">
         <span class="tag with-pills" data-md5="231208[龙行天下]_美国对华经贸脱钩，中国整顿内部经济" data-tag="中国/美国/外交/战略/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/战略/经济" data-md5="231208[龙行天下]_美国对华经贸脱钩，中国整顿内部经济" onkeydown="enter(event,$(this))"></span>
@@ -373,10 +374,10 @@
 <br/>孟源刚有讲过哈，他其实是审慎乐观的，不要是太受到了机构的影响，最少中国是有自觉，它现在的面对到了一些的困难，而且它因为有自觉，它也积极的面对，而不是那种就是...我最怕就是政治人物做一些空洞的谈论，只有加油打气的那个很空虚的喊话，如果只是这个样子的话，中国就值得担心了。但是中国官方的应对的策略，到目前为止我觉得最少态度是实事求是的。这孟源刚刚讲的这很重要，好时间的关系，非常非常感谢重新出现在龙行天下的王孟源。感谢。<br/>
 <br/><a onclick="seek(4616)">王孟源 01:16:56</a> <br/>很荣幸跟大家聊天。好，两个礼拜后再见。我会讨论一下我最新的博文，因为里面讨论谈的就是金融殖民这个体系，然后这个体系之下会有的变动，以及中国被踢出这个体系所必须要做的应对，都在我的博文里面讨论过了。所以如果有人愿意先预习的话，欢迎你到我的博客去看看。<br/>
 <br/><a onclick="seek(4645)">唐湘龙 01:17:25</a> <br/>好，感谢孟源的连线，跟大家说周末快乐，下回见。拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -504,5 +505,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

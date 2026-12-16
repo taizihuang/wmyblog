@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('战场假消息：莫斯科号、Mariupol、Bucha')">战场假消息：莫斯科号、Mariupol、Bucha</a></div><div><a onclick="scrollPage('俄乌交战兵力分布')">俄乌交战兵力分布</a></div><div><a onclick="scrollPage('俄国的领土主张')">俄国的领土主张</a></div><div><a onclick="scrollPage('李显龙谈话和美国的宣传、金融霸权')">李显龙谈话和美国的宣传、金融霸权</a></div><div><a onclick="scrollPage('雅典的民主霸权')">雅典的民主霸权</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/12yTp7RgfhPJhRBsRI6QToFLym2MfU8WwPk7aNjpVFcs/edit">《中國能挑戰美國的金融霸權嗎？》</a></h1>
-<p class="DATETIME">2022-04-15</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/12yTp7RgfhPJhRBsRI6QToFLym2MfU8WwPk7aNjpVFcs/edit">《中國能挑戰美國的金融霸權嗎？》</a></h1>
+<p class="PAGE_META">2022-04-15</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220415[龙行天下]_开头">
         <span class="tag with-pills" data-md5="220415[龙行天下]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="220415[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -245,7 +246,7 @@
 <br/><a onclick="seek(44)">唐湘龙 00:44</a> <br/>好的，今天星期五的时间，欢迎来到龙行天下，我是唐湘龙，我在台湾，我在台北。你现在收看的观点平台。星期五的九点半到十点半钟的时间，龙行天下的单元。我从昨天的，不管是在我的其他的节目当中，我都已经预告了，今天的龙行天下，因为因为要安排，不太容易。好，那终于联络上了王孟源，然后王博士。孟源兄，有关于孟源兄的一些的生平简历，我们待会儿会附在后面，我就不浪费时间。<br/>
 <br/>我相信喜欢王孟源很多人，大概背景跟我一样。不是你认识王孟源，不是因为你跟王孟源共事过，不是你认同王孟源的每件事情讲法，可是你会知道他在许多的议题当中呢，他有他自己的叙事的观点，以及他自己的背景，可以去支撑的那个可能是我们一般人不太容易思考到的面向。这个星期的时间我的制作团队把… 因为王孟源的大部分时间他不在台湾，所以呢，我们必须要透过越洋电话连线，所以你看到我除了麦克风之外，我带着耳机。好，接下去的一个小时的时间，跟王孟源，我会谨守我们的观众朋友们对我的提醒：就唐湘龙你讲话，今天的全部都给王孟源。好，没有问题。来，现在在我们线上的人在美国的王孟源博士，欢迎。<br/>
 <br/><a onclick="seek(129)">王孟源 02:09</a> <br/>大家好，非常高兴上你的节目。<br/>
-<br/><h2><h2 id="战场假消息：莫斯科号、Mariupol、Bucha" onclick="scrollPage('toc')">战场假消息：莫斯科号、Mariupol、Bucha</h2></h2>
+<br/><h2><h2 id="战场假消息：莫斯科号、Mariupol、Bucha" onclick="scrollPage('toc')"><a class="ANCHOR" href="#战场假消息：莫斯科号、Mariupol、Bucha" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>战场假消息：莫斯科号、Mariupol、Bucha</h2></h2>
         <div class="LI">
         <div class="USER" id="220415[龙行天下]_战场假消息：莫斯科号、Mariupol、Bucha">
         <span class="tag with-pills" data-md5="220415[龙行天下]_战场假消息：莫斯科号、Mariupol、Bucha" data-tag="俄罗斯/乌克兰/其他军事/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事/宣传" data-md5="220415[龙行天下]_战场假消息：莫斯科号、Mariupol、Bucha" onkeydown="enter(event,$(this))"></span>
@@ -267,7 +268,7 @@
 <br/><a onclick="seek(592)">王孟源 09:52</a> <br/>Bucha 惨案，然后英国的外交部跟美国的国务院都出来指手画脚的破口大骂，说他们是怎么种族灭绝，要求制裁的。但是你如果是去看美国国防部的发言的话，就很有味道，他说目前的统计数字是当地死亡了320人，包括军人和平民，未能确定如何分布。但根据过去一个月在当地的战况，这是完全正常的。完全正常，正常的交战结果。他的这个意思就是说，我们是职业军人，我们有道德，我们不能够撒谎，我们在国务院的那些同僚，他们说 2+2 不等于 4，不过我们不能反驳。但是我可以告诉你，这个答案是比 3 大，但是比 5 小的那个数字。他这个说法就是这个意思。就是我们不能够反驳国务院，但是他们明显是在撒谎。<br/>
 <br/>所以这次这个莫斯科号被击中了以后，双方各执一词。你如果去看美国国防部的评论的话也是很有意思。他是说，我们认为这个火灾引起的几率比较大。就是我想他也是专业人员，他能... 作为这个导弹没办法突破光荣级 S300 的防空圈。而且这种老式的导弹根本就没有什么… 你想想看 70 年代的那个电脑是什么程度？他不可能识别哪一个目标是真正要打的。就是到了目标地点，打开雷达寻标以后，看到哪里有舰只，就第一个舰只就先打过去。你看当年台湾那个从高雄出了意外，不是就打到一艘渔船吗？很小的船。既然莫斯科号是旗舰，而且是在后面前面有一大堆小的 5000 吨级护卫舰，怎么会可能打得到呢？前面那些小舰应该是先遭殃嘛，对不对？所以美国国防部也是这么说，我个人也认为是这样。<br/>
 <br/>不过很不幸的是，因为现在黑海那边天气不好，所以他们试图把这个船拖回去的路上，他沉了。我们可能永远公说公有理婆说婆有理。不过这件事情一个比较简单的办法就是看它的伤亡数字。因为它如果是火灾的话呢，伤亡应该是顶多几十个人。只如果是那种重型的，四五十年前的反舰导弹，当然现在看的很落伍，但是它有一个比较强的地方，就是它超大。他的那个弹头比现在的弹头要大，现在的反舰导弹的。那个弹头大一点的话也是四五百公斤，但是四五十年前的导弹都是几吨级的。所以如果是中了一颗那样的导弹的话，伤亡数就不可能小于 100，所以光这一点就可以分析。不过现在有这个数据的人是俄军，你去问俄军，不管俄军愿不愿意跟你讲，也没办法确实相信。不过相对乌克兰国防部胡说八道，我到目前为止看到俄国的国防部所发的公布的，我还没有看到一次，我认为是故意撒谎的。就是他们基本上不评论自己的战损，他们自己己损伤，伤亡伤亡多少损失，装甲车损失飞机什么的，他们都不评论。不评论的意思就是我不愿意撒谎。因为这种战果呢？自己是最清楚的。敌方来看都是有所谓的战争迷雾，我没有必要为敌方来拨开这个战争迷雾。但是，我自己认定我对敌方有什么杀伤的话，他愿意讲。他讲的话都是很合理的数字。<br/>
-<br/><h2><h2 id="俄乌交战兵力分布" onclick="scrollPage('toc')">俄乌交战兵力分布</h2></h2>
+<br/><h2><h2 id="俄乌交战兵力分布" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌交战兵力分布" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌交战兵力分布</h2></h2>
         <div class="LI">
         <div class="USER" id="220415[龙行天下]_俄乌交战兵力分布">
         <span class="tag with-pills" data-md5="220415[龙行天下]_俄乌交战兵力分布" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220415[龙行天下]_俄乌交战兵力分布" onkeydown="enter(event,$(this))"></span>
@@ -294,7 +295,7 @@
 <br/><a onclick="seek(1695)">王孟源 28:15</a> <br/>然后他们的计划很明显的是，马里乌波尔这边吃下来以后，这四万人目前已经放出去大概三万人了，已经重新去整修部署了。然后从基辅，我们知道两个礼拜前撤下那五万人，也是整修，现在也差不多重新部署完了。而这九万的部队投进去，就足以对剩下的那六万乌东野战兵团构成接近接近3比1的包围。然后这个阶段，我预期他们北边有一个镇叫做 Izyum。<br/>
 <br/>唐湘龙 <br/>伊久姆。<br/>
 <br/>王孟源 <br/>从 Izyum 往南打，然后从南边的那个黑海沿岸往北打，这个大概需要 3 到 4 个礼拜完成合围。完成合围以后就是，英文里面就是说 Shooting Fish in the Barrel，就是在在桶子里面的鱼，你要怎么打都可以。瓮中捉鳖的意思。<br/>
-<br/><h2><h2 id="俄国的领土主张" onclick="scrollPage('toc')">俄国的领土主张</h2></h2>
+<br/><h2><h2 id="俄国的领土主张" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄国的领土主张" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄国的领土主张</h2></h2>
         <div class="LI">
         <div class="USER" id="220415[龙行天下]_俄国的领土主张">
         <span class="tag with-pills" data-md5="220415[龙行天下]_俄国的领土主张" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="220415[龙行天下]_俄国的领土主张" onkeydown="enter(event,$(this))"></span>
@@ -311,7 +312,7 @@
 <br/><a onclick="seek(2170)">王孟源 36:10</a> <br/>你已经死伤了 8000 人了，现在 Putin 的看法是，既然如此的话，我不只要吃下东乌那两个省，我连整个南部的俄语区，就是整个沿海，我都要吃下来。<br/>
 <br/><a onclick="seek(2186)">唐湘龙 36:26</a> <br/>就是整个亚速海的沿岸这边的全部都要吃下来。<br/>
 <br/><a onclick="seek(2188)">王孟源 36:28</a> <br/>全部都要吃下来，但他又不好意思说，我以前开的条件我现在收回来，总是有点不好意思。你要至少要先打下来以后再说嘛。这就是为什么 Nehammer 到俄罗斯以后他不但没有得到什么结果，而且俄方对他的态度很恶劣，就是故意要羞辱他；故意要不谈出什么结果来。这是很明显的。你如果看那个细节，就是他并没有… 他们的会见并不是在 Kremlin，而是在 Putin 的一个办公别墅里面会见，根本就不把他当一回事，就是故意去羞辱他的。故意不谈东西来。<br/>
-<br/><h2><h2 id="李显龙谈话和美国的宣传、金融霸权" onclick="scrollPage('toc')">李显龙谈话和美国的宣传、金融霸权</h2></h2>
+<br/><h2><h2 id="李显龙谈话和美国的宣传、金融霸权" onclick="scrollPage('toc')"><a class="ANCHOR" href="#李显龙谈话和美国的宣传、金融霸权" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>李显龙谈话和美国的宣传、金融霸权</h2></h2>
         <div class="LI">
         <div class="USER" id="220415[龙行天下]_李显龙谈话和美国的宣传、金融霸权">
         <span class="tag with-pills" data-md5="220415[龙行天下]_李显龙谈话和美国的宣传、金融霸权" data-tag="其他地区/新加坡/美国/宣传/金融/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%96%B0%E5%8A%A0%E5%9D%A1">新加坡</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="其他地区/新加坡/美国/宣传/金融/战略" data-md5="220415[龙行天下]_李显龙谈话和美国的宣传、金融霸权" onkeydown="enter(event,$(this))"></span>
@@ -359,7 +360,7 @@
 <br/><a onclick="seek(3295)">王孟源 54:55</a>
 <br/>美国南北战争在一开打的时候，林肯也是以为只要把那个联邦部队到边境那边秀一秀，南方人就会吓坏人，然后就投降。然后结果？打了四年，对不对？最后是把南方打烂了，才获胜。<br/>
 <br/><a onclick="seek(3308)">唐湘龙 55:08</a> <br/>没有错。<br/>
-<br/><h2><h2 id="雅典的民主霸权" onclick="scrollPage('toc')">雅典的民主霸权</h2></h2>
+<br/><h2><h2 id="雅典的民主霸权" onclick="scrollPage('toc')"><a class="ANCHOR" href="#雅典的民主霸权" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>雅典的民主霸权</h2></h2>
         <div class="LI">
         <div class="USER" id="220415[龙行天下]_雅典的民主霸权">
         <span class="tag with-pills" data-md5="220415[龙行天下]_雅典的民主霸权" data-tag="其他地区/希腊/历史/政治/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%B8%8C%E8%85%8A">希腊</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="其他地区/希腊/历史/政治/" data-md5="220415[龙行天下]_雅典的民主霸权" onkeydown="enter(event,$(this))"></span>
@@ -377,10 +378,10 @@
 <br/><a onclick="seek(3705)">王孟源 01:01:45</a> <br/>跟史东谈的时候，通常都是一个话题，然后要讲两个钟头；所以今天只有一个钟头，然后你事先给我六七个话题，我就我就知道绝对不可能。<br/>
 <br/><a onclick="seek(3718)">唐湘龙 01:01:58</a> <br/>没关系，我们因为其实每个话题，其实都可以。我觉得以王孟源的叙事，跟你对一些的材料，根据各种议题的准备，每个问题其实我们都给花更多的时间谈得很深很深入，下回如果您再愿意再上龙行天下，哪怕一个小时，我们只谈一个话题都可以。不管怎么说今天因为在美东的时间，现在都晚上，感谢孟源。<br/>
 <br/><a onclick="seek(3746)">王孟源 01:02:26</a> <br/>谢谢你给我这个机会跟大家聊天。<br/>
-<br/><a onclick="seek(3748)">唐湘龙 01:02:28</a> <br/>非常感谢，非常荣幸，好孟源，谢谢谢谢，我们下回了，今天的龙行天下，能就进行到这地方。</div>
+<br/><a onclick="seek(3748)">唐湘龙 01:02:28</a> <br/>非常感谢，非常荣幸，好孟源，谢谢谢谢，我们下回了，今天的龙行天下，能就进行到这地方。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -508,5 +509,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

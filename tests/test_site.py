@@ -124,6 +124,73 @@ class ArticleNavigationTests(unittest.TestCase):
             self.assertEqual(tag_input["value"], expected[md5])
             self.assertEqual(tag_input["data-md5"], md5)
 
+    def test_article_annotations_and_comments_have_anchor_links(self) -> None:
+        SiteBuilder(self.paths).render_article_pages()
+        page = BeautifulSoup(
+            (self.paths.html_dir / "1.html").read_text(encoding="utf-8"),
+            "lxml",
+        )
+
+        self.assertEqual(
+            page.select_one(
+                "#annotations .LI .USER > a.ANCHOR"
+            )["href"],
+            "#1_note1",
+        )
+        comment_name = page.select_one(".REPLY_LI .USER .NAME")
+        self.assertEqual(
+            page.select_one(
+                ".REPLY_LI .USER > a.ANCHOR"
+            )["href"],
+            "#" + comment_name["id"],
+        )
+        self.assertEqual(
+            [anchor.get_text() for anchor in page.select("a.ANCHOR")],
+            ["#", "#"],
+        )
+        self.assertIsNotNone(page.select_one('script[src="anchor.js"]'))
+
+    def test_page_headers_and_lists_use_shared_layout(self) -> None:
+        builder = SiteBuilder(self.paths)
+        builder.render_article_pages()
+        builder.render_index_page()
+
+        pages = {
+            "home": self.paths.index_file.read_text(encoding="utf-8"),
+            "article": (self.paths.html_dir / "1.html").read_text(
+                encoding="utf-8"
+            ),
+            "latest": (self.paths.html_dir / "new_comment.html").read_text(
+                encoding="utf-8"
+            ),
+        }
+        soups = {
+            name: BeautifulSoup(markup, "lxml")
+            for name, markup in pages.items()
+        }
+        for name, soup in soups.items():
+            with self.subTest(page=name):
+                self.assertIsNotNone(
+                    soup.select_one("header.PAGE_HEADER .PAGE_TITLE")
+                )
+
+        home = soups["home"]
+        self.assertIsNotNone(home.select_one("ul.ARCHIVE_LIST#article-list"))
+        self.assertIsNotNone(
+            home.select_one("nav.SITE_NAV a[aria-current='page']")
+        )
+
+        latest = soups["latest"]
+        self.assertEqual(len(latest.select(".REPLY_LI")), 1)
+        self.assertIsNotNone(latest.select_one(".RSS_BTN"))
+        self.assertIsNotNone(
+            latest.select_one("nav.SITE_NAV a[aria-current='page']")
+        )
+
+        article = soups["article"]
+        self.assertNotIn("fSelect.css", pages["article"])
+        self.assertIsNotNone(article.select_one("header.PAGE_HEADER .PAGE_META"))
+
     def test_index_uses_tags_from_search_data(self) -> None:
         builder = SiteBuilder(self.paths)
         builder.render_article_pages()

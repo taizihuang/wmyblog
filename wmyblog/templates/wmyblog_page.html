@@ -3,7 +3,6 @@ from wmyblog.tags import render_tag_control
 %><%def name="render_tags(tag_str, md5)">${render_tag_control(tag_str, md5)}</%def><!DOCTYPE html><html><head>    
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
-    <link href="fSelect.css" rel="stylesheet" type="text/css">
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -26,8 +25,10 @@ from wmyblog.tags import render_tag_control
     <a href="../search/">博客搜索</a>
     </nav>
     <div class="BODY">
-    <h1>${post_title}</h1>
-    <p class="DATE">${post_date}</p>
+    <header class="PAGE_HEADER">
+    <h1 class="PAGE_TITLE">${post_title}</h1>
+    <p class="PAGE_META">${post_date}</p>
+    </header>
     <div id="selection-popup">搜索博客</div>
     <div class="LI">
     <div class="USER"><span class="NAME" id=${post_md5}></span>
@@ -42,6 +43,7 @@ from wmyblog.tags import render_tag_control
     %for art_id, note_title, note_content, note_date, note_md5, note_tag in note_data:
     <div class="LI">
     <div class="USER" id=${note_md5}>
+    <a class="ANCHOR" href="#${note_md5}" aria-label="复制后注链接" title="复制后注链接">#</a>
     ${self.render_tags(note_tag, note_md5)}
     ${note_content}
     </div>
@@ -53,7 +55,7 @@ from wmyblog.tags import render_tag_control
     <div class="REPLY_LI">
     %for art_id, comment, reply, nickname, comment_date, reply_date, comment_md5, comment_tag, deleted in comment_data:
     <div class="LI">
-    <div class="USER"><span class="NAME" id=${comment_md5}>${nickname.split("| ")[-1]}</span>
+    <div class="USER"><a class="ANCHOR" href="#${comment_md5}" aria-label="复制留言链接" title="复制留言链接">#</a><span class="NAME" id=${comment_md5}>${nickname.split("| ")[-1]}</span>
     <div class="TIME">${comment_date}</div></div>
     ${self.render_tags(comment_tag, comment_md5)}
     %if deleted:
@@ -76,5 +78,6 @@ from wmyblog.tags import render_tag_control
     <a class="ARTICLE_NAV_BTN" href="#comments">留言(${len(comment_data)})</a>
     <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
     </nav>
+    <script src="anchor.js"></script>
     <script src="popup.js"></script>
     </body></html>

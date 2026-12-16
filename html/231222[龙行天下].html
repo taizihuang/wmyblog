@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国利用美元国际储备货币地位反复收割全球')">美国利用美元国际储备货币地位反复收割全球</a></div><div><a onclick="scrollPage('人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币')">人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币</a></div><div><a onclick="scrollPage('ECFA支撑台湾经济')">ECFA支撑台湾经济</a></div><div><a onclick="scrollPage('美国对华经贸脱钩')">美国对华经贸脱钩</a></div><div><a onclick="scrollPage('欧洲实体产业转移到美国，美国经济向好')">欧洲实体产业转移到美国，美国经济向好</a></div><div><a onclick="scrollPage('美国对华经贸脱钩（续）')">美国对华经贸脱钩（续）</a></div><div><a onclick="scrollPage('中国经济粗放式发展：GDP导向、虚伪公关、资本转移')">中国经济粗放式发展：GDP导向、虚伪公关、资本转移</a></div><div><a onclick="scrollPage('对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率')">对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率</a></div><div><a onclick="scrollPage('中国学术界假大空，以熔盐堆开发为例')">中国学术界假大空，以熔盐堆开发为例</a></div><div><a onclick="scrollPage('半导体大基金项目失败，华为进场')">半导体大基金项目失败，华为进场</a></div><div><a onclick="scrollPage('提问：ECFA')">提问：ECFA</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1OHR-SzQkLpx8Zce_tLG6X7uAbOWndOhzFDnh-Mv_3Ag/edit">《中國、美國與ECFA》</a></h1>
-<p class="DATETIME">2023-12-22</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1OHR-SzQkLpx8Zce_tLG6X7uAbOWndOhzFDnh-Mv_3Ag/edit">《中國、美國與ECFA》</a></h1>
+<p class="PAGE_META">2023-12-22</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_开头">
         <span class="tag with-pills" data-md5="231222[龙行天下]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="231222[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -246,7 +247,7 @@
 <br/>星期五的时间，这个月我觉得龙行天下的观众朋友特别期待，特别幸福，就是我凹王孟源两次，上个月错过了王孟源，所以就跟他不断地扒，可能为了凹他两次。那他刚好因为已经到 2023 年底了，所以我就请孟源说好。我们在概念上面来讲，因为今年的事情很多，而且预判明年也仍然是会是多事之年，那不管从一个总体的国际政治的框架，两个星期前请孟源帮大家做了一个总体的分析整理，做了一些预判。好，今天我们把重点摆在过去，许多的观众朋友敲碗，希望孟源发挥他的专长，尤其王孟源在西方的金融体系里面工作很长的时间了，其实这些是我一开始我认识王孟源的时候我最心动的地方就是，我在听王孟源说话的时候，我觉得我周围很少有人在一些的国际来讲，虽然是自己是受到了就是基本上理论物理的自然科学的严谨的训练，可是在社会科学的领域里面，在总体经济的领域里面来讲，又有很好的实务经验。<br/>
 <br/>今天请孟源就我们的标题当中的三个大块的主题，本来我在犹豫说要叫孟源谈谈 ECFA 会不会有点为难孟源，不过孟源自告奋勇说要不要谈一下 ECFA。好，那今天在我们线上的，现在在天寒地冻的美国的东部，而且时差 12 个小时，这边亚洲时间早上的 9 点半钟，在美东时间就是已经开始准备进入深夜了，来，在我们线上的王孟源，欢迎。<br/>
 <br/><a onclick="seek(186)">王孟源 03:06</a> <br/>大家好，非常高兴再跟大家聊一聊。<br/>
-<br/><h2><h2 id="美国利用美元国际储备货币地位反复收割全球" onclick="scrollPage('toc')">美国利用美元国际储备货币地位反复收割全球</h2></h2>
+<br/><h2><h2 id="美国利用美元国际储备货币地位反复收割全球" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国利用美元国际储备货币地位反复收割全球" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国利用美元国际储备货币地位反复收割全球</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_美国利用美元国际储备货币地位反复收割全球">
         <span class="tag with-pills" data-md5="231222[龙行天下]_美国利用美元国际储备货币地位反复收割全球" data-tag="美国/金融/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="美国/金融/历史" data-md5="231222[龙行天下]_美国利用美元国际储备货币地位反复收割全球" onkeydown="enter(event,$(this))"></span>
@@ -270,7 +271,7 @@
 <br/><a onclick="seek(987)">王孟源 16:27</a> <br/>对。我们这一次终于... 过去这三年其实是 50 年来美国经过五轮的金融压榨，又回到了第一轮，就是 1970 年代的那一次通胀危机。而且他们因为有了上次的经验，这一次他们对欧盟、对日本的政治跟经济主导权要强得多。<br/>
 <br/>在 1970 年代的时候，欧洲国家还有日本，他们还有他们的财政政策、货币政策，还有一些独立性。他们在 1971 年抗议之后，不得不跟着美国发债，不得不跟着美国印钞，结果全球通胀搞成滞胀之后，他们觉得这样不对了。他们现在看起来完全是美国的殖民地，予取予求，但是你要知道，1980 年美国为什么经过十年之后，它的滞胀危机才会到达最高峰，原因是在 1980 年，日本这些还有欧洲国家开始弃用美元。你如果看美元占当时国际外汇储备的比率，从 85% 一下就掉到 60%，一年之内就掉了 20 个百分点，为什么？这些国家忽然明白被他们（美国）这样剥削，你即使自己跟着印钞票，只要美元仍然是国际外汇储备所通用的储备货币，你印钞票一定是你吃亏多，占便宜一定是占的少。所以他们到最后终于理解到根本是在于这个国际储备货币的地位，而他们从 1980 年开始互相持有对方的货币来作为储备货币。当时 1980 年代，德国马克跟日元跟英镑都是，那个时候一下子，他们在各国中央银行的储备占有率一下子上去了。<br/>
 <br/>你跟 1980 年代 40 多年前他们的那个脊梁骨对比一下，你就会发现三年前完全没有这回事。就是从 2021 年初到 2022 年中，美国的通胀危机最严重的时候，欧元一下子兑美元贬值了 20%，人民币兑美元贬值了 14%。当时是什么情况？当时是新冠，大家抢着... 而且美国又多印了 3 万亿的财政紧急刺激。当时美国国内大家蹲在家里面，每个人都在买电子产品，买电脑、买平板电脑、买新的手机、买运动脚踏车，这些东西都必须要从中国进口。在洛杉矶的外海有 100G? 的超大型货柜轮，每一个货柜轮上面都有 24000 个货柜箱，在那边排队没办法进来，在这种环境下... 人家抢着要买你的东西，不管你的价钱多少... 你反而还贬值 14%，你说这是多么的多么的乖，多大的自我牺牲精神。<br/>
-<br/><h2><h2 id="人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币" onclick="scrollPage('toc')">人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币</h2></h2>
+<br/><h2><h2 id="人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币" onclick="scrollPage('toc')"><a class="ANCHOR" href="#人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币">
         <span class="tag with-pills" data-md5="231222[龙行天下]_人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币" data-tag="中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理" data-md5="231222[龙行天下]_人民银行的三大错误：外汇价值缩水、缓解美国通胀、阻碍发行替代货币" onkeydown="enter(event,$(this))"></span>
@@ -282,7 +283,7 @@
 <br/>第三个错误就是一年多前，去年年初的时候，俄乌战争一开始，很明显的俄方的中央银行想要跟中国的人民银行联手推出一个取代美元的新国际储备货币，结果被他搞黄了。这个我刚刚讲了，是釜底抽薪解决美国金融搜刮的。<br/>
 <br/><a onclick="seek(1507)">唐湘龙 25:07</a> <br/>对，这是我想问的问题。<br/>
 <br/><a onclick="seek(1508)">王孟源 25:08</a> <br/>这个所牵涉到的，我刚刚讲易纲所犯的第一个错误代价是千亿美元，几千亿美元；他所犯的第二个错误，让美国这一次很轻松地摆脱金融危机，这个可能代价是几万亿美元；但是他把取代美元作为新国际储备货币这件事情搞黄了，这个代价我认为是十万亿、几十万亿美元的代价，为什么？美国我刚刚解释过去这 20 年的金融搜刮就是二三十万亿，你让美国能够活到下一轮再做下一轮的搜刮，至少是 10 万亿的出入。而这个钱是谁出的？中国人出的，全世界的第三世界出的，当然欧盟也出，台湾也出。<br/>
-<br/><h2><h2 id="ECFA支撑台湾经济" onclick="scrollPage('toc')">ECFA支撑台湾经济</h2></h2>
+<br/><h2><h2 id="ECFA支撑台湾经济" onclick="scrollPage('toc')"><a class="ANCHOR" href="#ECFA支撑台湾经济" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>ECFA支撑台湾经济</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_ECFA支撑台湾经济">
         <span class="tag with-pills" data-md5="231222[龙行天下]_ECFA支撑台湾经济" data-tag="中国/中国台湾/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="中国/中国台湾/经济" data-md5="231222[龙行天下]_ECFA支撑台湾经济" onkeydown="enter(event,$(this))"></span>
@@ -294,7 +295,7 @@
 <br/>所以你说台湾为什么会一枝独秀？原因很简单，就是 ECFA。一般的台湾人不晓得这个 ECFA 给台湾占的便宜有多大，台湾通过 ECFA 对大陆的出口占台湾 GDP，不是占总出口，占台湾 GDP 总产能的24%，台湾从大陆的进口只占台湾 GDP 的 11%，所以台湾 GDP 凭空多出来 13%，这个是它的那个顺畅... 而且这里不只是大陆人民买单，台湾人民也跟着一起买单。我这两年回去台湾，一个很大的感慨就是凡是大陆很强的这些新兴工业，像是光伏、电动车，这些东西台湾都是远远的落后，因为你都不让大陆进口，它不但比大陆贵 4-5 倍。举个例子，在我去深圳的时候有研究一下当地的那些电动车，还有电动自行车的价钱，我回到台湾来再看，完全一样的电动自行车、电动车真的就是大陆价钱的 4 倍。然后台湾的那个 Gogoro 是一个换电池的...<br/>
 <br/><a onclick="seek(1797)">唐湘龙 29:57</a> <br/>电动车、电动摩托车。<br/>
 <br/><a onclick="seek(1800)">王孟源 30:00</a> <br/>那个经营模式完全都是美国式的，它的定价也都是美国式的。我说美国式就是比大陆要高 5-10 倍的那个价钱，很多台湾的用户自己抱怨说加入 Gogoro 之后比以前骑油车还要贵一倍。哪有这样子的，你这种插电的东西怎么会比烧油的还要贵一倍？这就是因为它定价过高。它为什么定价过高？因为没有竞争。为什么没有竞争？因为你把大陆的供应商排除在外。大陆的电商... 台湾的电商根本跟大陆没得比，你没有电商就没有竞争，台湾不只是比不上大陆，连美国消费者的那个便利跟权益都比不上，所以 ECFA 这些不公平的现象，台湾这些对大陆的这些占便宜，吃亏的不只是大陆的厂商，吃亏的有很大一部分也是台湾本身的消费者。<br/>
-<br/><h2><h2 id="美国对华经贸脱钩" onclick="scrollPage('toc')">美国对华经贸脱钩</h2></h2>
+<br/><h2><h2 id="美国对华经贸脱钩" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国对华经贸脱钩" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国对华经贸脱钩</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_美国对华经贸脱钩">
         <span class="tag with-pills" data-md5="231222[龙行天下]_美国对华经贸脱钩" data-tag="中国/美国/外交/经济/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/经济/战略" data-md5="231222[龙行天下]_美国对华经贸脱钩" onkeydown="enter(event,$(this))"></span>
@@ -305,7 +306,7 @@
 <br/>下一步就是市场拿走。现在中国的电动车，它的企业已经变成世界第一了，中国今年会变成全世界汽车出口最大国家。他去年超过德国，今年会超过日本。但是你在美国一辆中国制的电动车都看不到，所以美国的电动车就硬是比中国贵一倍。所以现在美国的福特在这个月刚刚宣布，因为电动车卖不动，所以他把投资电动车的投资要大幅地腰斩。为什么卖不动？因为太贵了。为什么太贵？因为你不让大陆的电动车进口，所以基本上是跟台湾一样。台湾的电动车是不是也比大陆贵一倍多，对不对？你比大陆贵一倍多，那接受率当然就不行了。大陆的电动车已经比油车还要便宜的，对不对？现在在美国，你如果看到路上有人开特斯拉，还是一种奢侈品，对不对？还是那种年收入 20 万美元以上的家庭才能够玩得起的大玩具。台湾的话就更离谱，在台湾的话，基本上特斯拉跟法拉利一样的罕见，对不对？偶尔看到一辆，这当作奢侈品。你说这是正常的经济发展的常态吗？不是。你这是在以剥削消费者为代价，让自己国家的整个工业水平落后、隐藏落后作为代价，来独利自己的国内的官商勾结的利益集团。<br/>
 <br/>所以，美国喂的饲料... 我刚刚讲了技术、市场，最后一个是什么？投资。美国现在已经撕下他的面具了，你根本就别想拿到美国的投资，而且还在撤资，从大陆大幅地撤资。毕竟你市场已经都没办法进了，那美国厂商还跟你投资个什么，对不对？为什么上个月有一个大陆的朋友给我微信跟我抱怨说为什么大陆的股市又跌下去了，为什么？他想办法投资港股，连港股跌得一塌糊涂。我说很简单，因为撤资，因为中美在脱钩，所以那些外国的资金在撤掉。香港现在正在看到大规模的服务业从香港向新加坡转移，这个是有益的。因为香港是中国的一部分，所以英美主控的金融业、服务业必须要...<br/>
 <br/><a onclick="seek(2131)">唐湘龙 35:31</a> <br/>离开香港。<br/>
-<br/><a onclick="seek(2132)">王孟源 35:32</a> <br/>从政治要求而撤离。所以你这些国际资本撤离以后，你自然泡沫就吹不起来。<br/><h2><h2 id="欧洲实体产业转移到美国，美国经济向好" onclick="scrollPage('toc')">欧洲实体产业转移到美国，美国经济向好</h2></h2>
+<br/><a onclick="seek(2132)">王孟源 35:32</a> <br/>从政治要求而撤离。所以你这些国际资本撤离以后，你自然泡沫就吹不起来。<br/><h2><h2 id="欧洲实体产业转移到美国，美国经济向好" onclick="scrollPage('toc')"><a class="ANCHOR" href="#欧洲实体产业转移到美国，美国经济向好" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>欧洲实体产业转移到美国，美国经济向好</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_欧洲实体产业转移到美国，美国经济向好">
         <span class="tag with-pills" data-md5="231222[龙行天下]_欧洲实体产业转移到美国，美国经济向好" data-tag="欧洲/德国/美国/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E5%BE%B7%E5%9B%BD">德国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="欧洲/德国/美国/经济" data-md5="231222[龙行天下]_欧洲实体产业转移到美国，美国经济向好" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/>同样的，欧盟现在失去了廉价的能源，然后他又因为货币贬值的关系，在最不应该贬值的时候贬值了百分之二十几，导致欧盟的通胀比美国还要严重。乱印钞票是美国，结果两年前开始到现在，一开始的时候是美国的通胀高于欧盟，结果两年前开始因为或汇率变动的关系变成欧盟的通胀高于美国，一直到现在美国的通胀已经压到 3.7%，欧盟的通胀还是远远高于美国的。这就导致什么？导致美国的这些现在美国最大的产业是什么？金融产业，尤其是影子银行。所谓的影子银行是什么？保险公司、对冲基金，还有其他各式各样的私募基金什么的。他们即使在我刚刚讲到美国的这些资产的泡沫已经重新吹起之后还觉得不过瘾，还要再把它重新吹到三年前的最高点，所以他跑去跟美联储主席要求要降息。原本美联储的计划是还要再升一格，然后才考虑是不是要降息，结果一个礼拜之前他们最新的会议，Powell 投降了。<br/>
 <br/><a onclick="seek(2474)">唐湘龙 41:14</a> <br/>准备要提早降息。<br/>
 <br/><a onclick="seek(2475)">王孟源 41:15</a> <br/>他已经承诺明年会降息 3 次，而且不再加息，就是承诺明年降息 3 次。事实上现在市场已经预估会降息 4 次，但是他只承诺了 3 次，这是什么？就是对金融业投降，重新地要把泡沫最大化。那偏偏他还可以这样干，为什么？因为现在欧盟它的通胀比美国还要高，所以虽然欧盟的经济没完全没有复苏，德国的经济还在衰退之中，然后其他国家也都是成长率零点几，在这种情形下，它反而没办法降息，欧元银行反而没办法降息。所以这样一来美国再景气下来，你想想看又是怎么样子？又是更多的资金跟产能向美国转移。<br/>
-<br/>所以我讲了半天想要跟大家讲的是，美国现在真的就是用英文讲，就是 sitting on the driver seat 一帆风顺。为什么？过去这三年其他的国家实在太乖了。除了俄国之外，没有一个国家的中央银行有脊梁骨的，全都是无脊椎动物。<br/><h2><h2 id="美国对华经贸脱钩（续）" onclick="scrollPage('toc')">美国对华经贸脱钩（续）</h2></h2>
+<br/>所以我讲了半天想要跟大家讲的是，美国现在真的就是用英文讲，就是 sitting on the driver seat 一帆风顺。为什么？过去这三年其他的国家实在太乖了。除了俄国之外，没有一个国家的中央银行有脊梁骨的，全都是无脊椎动物。<br/><h2><h2 id="美国对华经贸脱钩（续）" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国对华经贸脱钩（续）" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国对华经贸脱钩（续）</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_美国对华经贸脱钩（续）">
         <span class="tag with-pills" data-md5="231222[龙行天下]_美国对华经贸脱钩（续）" data-tag="中国/美国/外交/经济/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/经济/战略" data-md5="231222[龙行天下]_美国对华经贸脱钩（续）" onkeydown="enter(event,$(this))"></span>
@@ -329,7 +330,7 @@
 <br/>在这种情况下，中国的对策是什么？第一个，中国一定已经要损失来自美国的直接技术转移的管道，你们可以要自己开。好处是除了半导体之外，其他都没有什么太大的问题。第二个是市场。你电动车不用想要卖到美国去了，这是想都不用想，但是你可以跟欧洲车厂合作，然后在东盟抢日韩机车企的市场份额，这个是可以的。事实上汽车一直是制造业里面营收最高的一个分支。制造业里面哪一个营收最高？汽车，没有之一。中国现在吃下这个，为什么还会现在经济一副很衰败的样子？为什么上海一大堆有钱人往新加坡去逃？他们现在不敢逃到美国去了，也不敢逃到欧洲去了，因为那些俄国的富豪被扣钱，哈哈哈，被关起来的那个资产被扣押的那个前景实在是太可怕了。但是现在大家就很喜欢往新加坡去逃，原因就是中美脱钩，市场跑掉了，而且国际资金也跑掉了，你不能够再利用美元的放牧。<br/>
 <br/>就是美元以前是... 美国所谓的饲料里面，这些外销型的国家所吃的饲料里面，这些都是待宰的猪牛羊了，但是还没有被宰之前，你总是要有一段成长期，对不对？财富要累积，你的劳动要有环境去贡献，这些财富累积，所以你吃的就是技术、市场、还有美元。美元就是资金，对不对？中国现在拿不到廉价资金了。这个廉价是什么意思？美国以前多印这些，它是以一方面是金融借贷，另一方面是以进出口的逆差来把这些资金转移给你，所以你有很多的廉价资金来做投资，这样结果就是你可以粗放地生长，然后每隔十年被人家宰一次。这宰一次，一年、两年，然后再复苏，这里面八年、九年，你可以很粗暴，是吗？这些人... 这些被宰的最早是日本，后来是四小龙，然后是东南亚，然后接下去是中国。这里面来的最晚的是中国，所以成长得最快的也是中国。他所习惯的成长环境也是最粗放的、最容易的，为什么？因为它的治理效率也最高，它的体量也最大，所以越容易造成规模效应、经济规模效应。<br/>
 <br/>我们现在中美脱钩，问题是美国还是全世界最大的那只狗，它真的要摇起来的时候，任何一个国家都是可以被它当尾巴一样来摇。美国搞这个中美脱钩之后，不论如何，中国一定会有逆风。事实上看看中国目前所达到的 GDP 的那个发展水平，他现在竞争得已经成功成为世界第一的是什么样的企业？电动车这个短短十年之前还是高科技的象征，以前掌管汽车先进技术的是哪些国家？德国、日本，这都是世界一流的工业国家，现在变成中国了。中国也许在名目上它的 GDP…  人均 GDP 不是很高，但是它的工业层次其实已经是威胁着要进入第一梯队了。他只不过是来得晚，所以还来不及补齐全部的。有一些东西真的是对资金还有技术累积要求得特别高，然后中国本身体制又有一些缺陷，这个我待会讲，就是半导体，所以到现在还没有补齐。<br/>
-<br/><h2><h2 id="中国经济粗放式发展：GDP导向、虚伪公关、资本转移" onclick="scrollPage('toc')">中国经济粗放式发展：GDP导向、虚伪公关、资本转移</h2></h2>
+<br/><h2><h2 id="中国经济粗放式发展：GDP导向、虚伪公关、资本转移" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国经济粗放式发展：GDP导向、虚伪公关、资本转移" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国经济粗放式发展：GDP导向、虚伪公关、资本转移</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_中国经济粗放式发展：GDP导向、虚伪公关、资本转移">
         <span class="tag with-pills" data-md5="231222[龙行天下]_中国经济粗放式发展：GDP导向、虚伪公关、资本转移" data-tag="中国/经济/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/经济/管理" data-md5="231222[龙行天下]_中国经济粗放式发展：GDP导向、虚伪公关、资本转移" onkeydown="enter(event,$(this))"></span>
@@ -343,7 +344,7 @@
 <br/>中国的另外一个粗放就是学习美国的这种虚伪公关。美国的企业要资金、要骗钱，就是先随便发一个公关稿，说我这个能够赚几万亿，你们只要拿几个亿来给我，我十年之内就会赚几万亿。像什么，像这核聚变、像是量子计算，他们的资本、他们的资本市场可以这样的随意浪费，为什么？因为他们主导了全球的金融体系，这些钱最后还是进了美国的金融大亨的口袋，对不对？所以你中国去学人家这个干什么？到最后还是进了国际金融巨头的口袋，这可不是留在中国。就算进的口袋是中国的，中国级的金融巨头到最后他一样是把资产转移到外面去，人跑到新加坡去。<br/>
 <br/>你刚刚在恒大损失了那么大的那么大的浪费，而且是已经盯上了，有意地要帮那个泡沫泄气，结果还没有想到他会做资产转移，你说这个有多么的笨拙？真的是，我如果是习近平的话大概会有心脏病。这手底下... 你都已经... 本身恒大这个问题就是因为政策有意所创造出来的，就是因为它有三个要求，就是三年前开始说你不能够再随意的对这些房地产商做借贷，结果没有想到他们会把资产转移到美国去。你说这些去处理的那些官员，我真是不知道怎么说，哈哈哈，你到底是人还是猪？<br/>
 <br/><a onclick="seek(3232)">唐湘龙 53:52</a> <br/>因为孟源在过去一段时间，我在和孟源每次谈到这件事情的时候，我都会感觉到就孟源的那个很无奈，就觉得觉得大陆在明明你已经感觉到美国在恐惧中国崛起的过程当中，对中国进行了各种釜底抽薪地打压，然后要去围堵中国。围堵是表面，重要的就是压抑中国的成长，要在整个中美对抗的过程当中全力地去封锁。明明知道美国是在这样做，可是中国在面对到美国的种种动作的时候，因应的手段上面来讲似乎都没有什么太亮眼的地方，以至于始终都有漏洞，在你所有的采取的对应措施当中的漏洞，都抵消了你原来政策的企图。<br/>
-<br/>以现在的情况来讲，刚刚因为孟源在今年初讲的时候，其实我还半信半疑，孟源告诉我说美国的经济没有什么大问题，美国的危机已经过了，但你今天来看的时候，可能是这个样子。虽然很多国际经济的谈论还是认为美国有一些潜在的风险，不过这种风险谈很久了，你总体看下来，它现在比年初的时候好很多，那中国怎么办？<br/><h2><h2 id="对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率" onclick="scrollPage('toc')">对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率</h2></h2>
+<br/>以现在的情况来讲，刚刚因为孟源在今年初讲的时候，其实我还半信半疑，孟源告诉我说美国的经济没有什么大问题，美国的危机已经过了，但你今天来看的时候，可能是这个样子。虽然很多国际经济的谈论还是认为美国有一些潜在的风险，不过这种风险谈很久了，你总体看下来，它现在比年初的时候好很多，那中国怎么办？<br/><h2><h2 id="对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率" onclick="scrollPage('toc')"><a class="ANCHOR" href="#对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率">
         <span class="tag with-pills" data-md5="231222[龙行天下]_对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率" data-tag="中国/经济/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/经济/管理" data-md5="231222[龙行天下]_对中国经济政策的建议：拒绝印钞刺激经济、提高GDP成长效率" onkeydown="enter(event,$(this))"></span>
@@ -363,7 +364,7 @@
 <br/>第二个，就是要提升你这些成长的效率。就是不能够靠资金跟产能的投入。你已经没有那么多内需了，你的外需也因为失去美国系统的，美系的市场也没办法容纳你要求的 4%、5% 的成长率。这里我依然看到很多... 你不懂的人不懂就不懂，这个世界上你没有人真正所有事都懂，但是你不懂的话就不要在公共论坛上面胡说八道。有人说你电动车现在多卖给俄国，多卖给东盟那么多，为什么不能够支撑起 6% 的增长率？我跟你讲，你很简单，去看看电动车过去两年的增长，来跟房地产那个窟窿比一下，你发现他连 1/2 都不到。<br/>
 <br/><a onclick="seek(3987)">唐湘龙 01:06:27</a> <br/>小巫见大巫。<br/>
 <br/><a onclick="seek(3989)">王孟源 01:06:29</a> <br/>哈哈，小巫见大巫。为什么今年经济会这么差？因为即使是全世界制造业最大的一个项目，比起房地产都是小如尖刀，根本比不过。我这个1/2 还是用很宽松地去低估房地产的那个窟窿，你如果去严谨地算，可能会挖出来是 4 倍、5 倍。经济这个东西是几十亿人参与的，它本身就有几十亿的维度。你不能说我看到一个正面的维度，拿起来就以偏概全说这是正面的。<br/>
-<br/><h2><h2 id="中国学术界假大空，以熔盐堆开发为例" onclick="scrollPage('toc')">中国学术界假大空，以熔盐堆开发为例</h2></h2>
+<br/><h2><h2 id="中国学术界假大空，以熔盐堆开发为例" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国学术界假大空，以熔盐堆开发为例" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国学术界假大空，以熔盐堆开发为例</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_中国学术界假大空，以熔盐堆开发为例">
         <span class="tag with-pills" data-md5="231222[龙行天下]_中国学术界假大空，以熔盐堆开发为例" data-tag="基础科研/核聚变/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变/学术管理" data-md5="231222[龙行天下]_中国学术界假大空，以熔盐堆开发为例" onkeydown="enter(event,$(this))"></span>
@@ -379,7 +380,7 @@
 <br/><a onclick="seek(4332)">唐湘龙 01:12:12</a> <br/>哈哈，这么惨吗？第零。<br/> <br/><a onclick="seek(4334)">王孟源 01:12:14</a> <br/>他是用传统压水式的设计，硬是把它转换成用熔岩来做，就是第一代的熔岩堆。它还设计有风格的两种熔岩，所以这样子你才能够追求效率，才能够追求安全性。你只要能够解决他们那两种熔岩之间石墨壁的更换问题，你还有理由去追求它。但是中国的这个实验性的熔岩堆是第零代的，它连性能、安全性、稳定性能不能做，甚至能不能发电功率高于你提供的数据的电力供应都还不能够保证，它完全就是实验性的要来获取一些学术参数的第零代。但你知不知道现在压水堆发展到第几代了？发展到第三代了。第零代的熔岩堆，那个造船厂说要用的熔岩堆就是那个实验堆，那个第零代的熔岩堆，你说这有多离谱？你只要稍微有一点技术概念就知道会有多离谱。但是他们公共论坛上夸夸而谈的就是那些低级红就是，技术智商是 0 的人，他们的声浪占据把握公共论坛上的 99.9%。<br/>
 <br/>为什么，我为什么会忽然扯到这里？这个就是过去三四十年生长在美国放牧环境下有廉价美元、有美国市场、有美国技术转移所得到的心态，一种很浪费，一切求快、求方便、求捷径的心态。它所反映出来最底层的一面，在这里实际上问题最大的是中国的学术科研界所谓的专家，他们都是真正的以诈骗为主业，以科研为副业。<br/>
 <br/><a onclick="seek(4480)">唐湘龙 01:14:40</a> <br/>这样讲太狠了。<br/>
-<br/><a onclick="seek(4483)">王孟源 01:14:43</a> <br/>我不是开玩笑的，真的。他们这一次十四五的排名最前面的几个科研项目都是纯粹的诈骗项目，都是像我刚刚讲的要把熔岩堆拿去当那个船用动力的那种项目，就是根本做不出来核聚变。我刚刚提到的量子计算，为什么现在那个团队现在做量子计算？因为 10 年前它的核心专业其实是量子通讯，结果骗了一波钱以后客户发现一点用都没有，没找不到客户了，所以他才会转行去做量子计算。他的本行本来不是量子计算，但你说像这样的诈骗项目排名最前面，反而是排在后面的有真正的贡献，你说这样好吗？你这样的那些管理的... <br/><h2><h2 id="半导体大基金项目失败，华为进场" onclick="scrollPage('toc')">半导体大基金项目失败，华为进场</h2></h2>
+<br/><a onclick="seek(4483)">王孟源 01:14:43</a> <br/>我不是开玩笑的，真的。他们这一次十四五的排名最前面的几个科研项目都是纯粹的诈骗项目，都是像我刚刚讲的要把熔岩堆拿去当那个船用动力的那种项目，就是根本做不出来核聚变。我刚刚提到的量子计算，为什么现在那个团队现在做量子计算？因为 10 年前它的核心专业其实是量子通讯，结果骗了一波钱以后客户发现一点用都没有，没找不到客户了，所以他才会转行去做量子计算。他的本行本来不是量子计算，但你说像这样的诈骗项目排名最前面，反而是排在后面的有真正的贡献，你说这样好吗？你这样的那些管理的... <br/><h2><h2 id="半导体大基金项目失败，华为进场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#半导体大基金项目失败，华为进场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>半导体大基金项目失败，华为进场</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_半导体大基金项目失败，华为进场">
         <span class="tag with-pills" data-md5="231222[龙行天下]_半导体大基金项目失败，华为进场" data-tag="中国/工业/管理/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="中国/工业/管理/学术管理" data-md5="231222[龙行天下]_半导体大基金项目失败，华为进场" onkeydown="enter(event,$(this))"></span>
@@ -392,7 +393,7 @@
 <br/><a onclick="seek(4902)">唐湘龙 01:21:42</a> <br/>孟源刚最后讲的这一段了，我坦白讲就是很尖锐，但是非常的善意。我过去想过这件事情，可是我没有办法向孟源表达得这么的清楚跟完整。在没有网络时代以前，公知在引导的这个世界；有了网络之后，所谓的网红无知在引导的这个世界，这个其实是很可怕的。<br/>
 <br/>孟源刚讲到就是说中国的经济正在过深水区，因为外部的打压跟内部的结构的调整同时在发生，所以孟源刚刚提到了两点：第一个就不要再盲目地追求不切实际的那种的快速成长的成长率，那个可能已经过了，许多有质量的成长可能才是最重要的；第二个就是避免无谓的浪费，因为这种无谓的浪费... 其实科技诈骗不只是浪费，而其实它是隐性的贪污，用各种很漂亮的名目，但是把国家的资源做错误的配置，甚至于就掏空了。<br/>
 <br/>这个是需要很有智慧，很有洞察力才能够去抓到这些东西，不能够盲目地用美国的那种借着它本身的美元的霸权，可以砸大钱，不计成本的过度浪费的实验性的那种的投资，去维持它的国力跟它的剥削的能力。中国既然不是这种的制度，人民币也没有这样的地位，但是又面对到美国的打压，中国在眼前过深水区的时候,必须要有一套自己的哲学跟自己的，就是接下去过深水区的一个治国的态度，这个难度很高。其实我觉得孟源刚最后讲的这部分，我们甚至于下个月，我认为孟源都还有很大的延伸的空间。<br/>
-<br/><h2><h2 id="提问：ECFA" onclick="scrollPage('toc')">提问：ECFA</h2></h2>
+<br/><h2><h2 id="提问：ECFA" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：ECFA" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：ECFA</h2></h2>
         <div class="LI">
         <div class="USER" id="231222[龙行天下]_提问：ECFA">
         <span class="tag with-pills" data-md5="231222[龙行天下]_提问：ECFA" data-tag="中国/中国台湾/政治/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="中国/中国台湾/政治/经济" data-md5="231222[龙行天下]_提问：ECFA" onkeydown="enter(event,$(this))"></span>
@@ -411,10 +412,10 @@
 <br/><a onclick="seek(5149)">唐湘龙 01:25:49</a> <br/>哈哈哈哈哈，可怜...<br/>
 <br/><a onclick="seek(5214)">王孟源 01:26:54</a> <br/>好，谢谢大家。<br/>
 <br/><a onclick="seek(5216)">唐湘龙 01:26:56</a> <br/>跟孟源说，除了耶诞节快乐，新年快乐，然后 2024 年见，拜拜。拜年快乐，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -542,5 +543,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('戒糖与医疗')">戒糖与医疗</a></div><div><a onclick="scrollPage('俄乌战场核危机')">俄乌战场核危机</a></div><div><a onclick="scrollPage('BB机爆炸')">BB机爆炸</a></div><div><a onclick="scrollPage('西方工业退步')">西方工业退步</a></div><div><a onclick="scrollPage('提问：果糖和蔗糖')">提问：果糖和蔗糖</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1l2zCInnz3dwiF7MOWch9KaLPV-H2kPEOshk3Ve2xLZ4/edit">《西方社會的崩壞》</a></h1>
-<p class="DATETIME">2024-09-20</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1l2zCInnz3dwiF7MOWch9KaLPV-H2kPEOshk3Ve2xLZ4/edit">《西方社會的崩壞》</a></h1>
+<p class="PAGE_META">2024-09-20</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="240920[龙行天下]_开头">
         <span class="tag with-pills" data-md5="240920[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="240920[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -246,7 +247,7 @@
 <br/>好，欢迎来龙行天下。今天龙行天下我们的真正的主持人，要提供给龙行天下非常丰富内容的来宾，人在美国，现在跟我们时差刚好是相反的王孟源，欢迎。<br/>
 <br/><a onclick="seek(34)">王孟源 00:34</a> <br/>很高兴跟大家再聊一聊。<br/>
 <br/><a onclick="seek(36)">唐湘龙 00:36</a> <br/>今天和孟源，我们要谈的几个主题，我们要走得快一点，因为每个都很重要。我们先从一个公共医疗的议题开始；然后之后我们会回头来关注一下目前在中东的真主党所受到的重创，这个国家级的恐怖主义的攻击行动所产生的影响，连带的包括了俄国、北约之间的新平衡关系；再来我们再谈到西方的社会体系的崩坏，做总体来讲，我们现在谈的问题跟整个西方体系的崩坏是有核心关联的；最后我们再来谈一下军训、教育、电网等等的问题。<br/>
-<br/><h2><h2 id="戒糖与医疗" onclick="scrollPage('toc')">戒糖与医疗</h2></h2>
+<br/><h2><h2 id="戒糖与医疗" onclick="scrollPage('toc')"><a class="ANCHOR" href="#戒糖与医疗" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>戒糖与医疗</h2></h2>
         <div class="LI">
         <div class="USER" id="240920[龙行天下]_戒糖与医疗">
         <span class="tag with-pills" data-md5="240920[龙行天下]_戒糖与医疗" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="240920[龙行天下]_戒糖与医疗" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/><a onclick="seek(1503)">唐湘龙 25:03</a>
 <br/>好，这个我们接下去都还会有机会讨论，把它当做是一个社会运动的发动。<br/>
 <br/>（编注：参见<a href="131394982.html#131394982_note8" style="color:blue">博客后注</a>）<br/>
-<br/><h2><h2 id="俄乌战场核危机" onclick="scrollPage('toc')">俄乌战场核危机</h2></h2>
+<br/><h2><h2 id="俄乌战场核危机" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场核危机" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场核危机</h2></h2>
         <div class="LI">
         <div class="USER" id="240920[龙行天下]_俄乌战场核危机">
         <span class="tag with-pills" data-md5="240920[龙行天下]_俄乌战场核危机" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="240920[龙行天下]_俄乌战场核危机" onkeydown="enter(event,$(this))"></span>
@@ -331,7 +332,7 @@
 <br/><a onclick="seek(2200)">王孟源 36:40</a> <br/>对，那个弹药库距离最近的是 Latvia 拉托维亚的隔壁，所以这很明显是乌克兰很不满这个决定，所以呢...<br/>
 <br/><a onclick="seek(2212)">唐湘龙 36:52</a> <br/>把北约这些国家都拖下水。<br/>
 <br/><a onclick="seek(2216)">王孟源 36:56</a> <br/>对，他这个其实就是发泄自己的不满，对吧？而且也跟美国说，你看我连用我自己这种土制的无人机都能够达到俄国的战略目标，你如果把正规的导弹给我，那我不是能够把俄国打得一塌糊涂，对不对？但是我认为 Putin 已经出手了，应该已经是把美国暂时吓住了，在大选之前应该是没有什么太大危险。至少我希望美国人、美国的决策者智商在线，要不然的话我们红海会有很多那个美国军舰燃烧的景象，对不对？因为俄国的反舰导弹要比 Houthi 自己搞出来那些要强，对不对？<br/>
-<br/><h2><h2 id="BB机爆炸" onclick="scrollPage('toc')">BB机爆炸</h2></h2>
+<br/><h2><h2 id="BB机爆炸" onclick="scrollPage('toc')"><a class="ANCHOR" href="#BB机爆炸" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>BB机爆炸</h2></h2>
         <div class="LI">
         <div class="USER" id="240920[龙行天下]_BB机爆炸">
         <span class="tag with-pills" data-md5="240920[龙行天下]_BB机爆炸" data-tag="其他地区/以色列/军事战术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E4%BB%A5%E8%89%B2%E5%88%97">以色列</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E6%9C%AF">军事战术</a></span><input type="search" class="tag-edit-input" value="其他地区/以色列/军事战术" data-md5="240920[龙行天下]_BB机爆炸" onkeydown="enter(event,$(this))"></span>
@@ -359,7 +360,7 @@
 <br/>你如果是批量一次换 1000 个的话，真的是可以做到 15 分钟换一个，因为拆开以后... 主要的原因是这些东西在现代的微电子时代，它真的就是都只是一个小小的主机版，全部都在里面。以色列唯一需要做的就是把主机板换掉。那一块主机板很简单，那个主机板拆出来、放进去、螺丝锁定 ，15 分钟都已经是给他多算。我所要强调的是我们用福尔摩斯的那一句逻辑，就是：If you rule out all the impossible, what remains however improbable must be the truth。就是你不可能的选项，把它排除掉以后，剩下的即使好像再怎么奇怪，必须是事实，对不对？你想想看，是 Mossad 派人到 Gold Apollo 的厂房去改装那 1000 个手机（一个小批次的手机）比较离谱？还是他安排把那些手机做好了以后送到以色列，然后他只保留外壳，把里面的东西换掉比较离谱。我个人觉得后者的...<br/>
 <br/><a onclick="seek(3487)">唐湘龙 58:07</a> <br/>可能性比较大。<br/>
 <br/><a onclick="seek(3489)">王孟源 58:09</a> <br/>可能性要大一万倍，因为它的那个风险要小一万倍，而且那个代价要小一百倍，对不对？你派探员把爆炸物送到 Gold Apollo，还要让 Gold Apollo 金阿波罗的管理层跟工人全都愿意配合，而且不问问题，这个是太困难了。<br/>
-<br/><h2><h2 id="西方工业退步" onclick="scrollPage('toc')">西方工业退步</h2></h2>
+<br/><h2><h2 id="西方工业退步" onclick="scrollPage('toc')"><a class="ANCHOR" href="#西方工业退步" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>西方工业退步</h2></h2>
         <div class="LI">
         <div class="USER" id="240920[龙行天下]_西方工业退步">
         <span class="tag with-pills" data-md5="240920[龙行天下]_西方工业退步" data-tag="德国/其他地区/澳大利亚/工业/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BE%B7%E5%9B%BD">德国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A">澳大利亚</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="德国/其他地区/澳大利亚/工业/管理" data-md5="240920[龙行天下]_西方工业退步" onkeydown="enter(event,$(this))"></span>
@@ -394,7 +395,7 @@
 <br/><a onclick="seek(4551)">王孟源 01:15:51</a> <br/>他过去这两年拿的那几千万奖金不能碰的，因为这是资本主义社会的底线。<br/>
 <br/><a onclick="seek(4558)">唐湘龙 01:15:58</a> <br/>不能。对，就是我们... 因为我们的生活环境跟我们的训练，对于这种的资本家的游戏，我们会有一种的天生的反感，这种的反感一旦形成社会事件的时候，你除了觉得很离谱，之后觉得他们怎么（敢）这么干，可是我跟你说，他们就是这么干，因为他们认为那个是很合理的。<br/>
 <br/><a onclick="seek(4578)">王孟源 01:16:18</a> <br/>不是，不是。因为他们真的就是... 欧美社会，尤其是盎萨系社会，真正的主人是... 他们的民主这个民指的不是官方的，而是非官方的人做主。非官方的人谁做主？当然是谁有钱谁做主了，对不对？他们的民主指的就是资本家做主，民有民治民享，要这样看，才是真的真意。<br/>
-<br/><h2><h2 id="提问：果糖和蔗糖" onclick="scrollPage('toc')">提问：果糖和蔗糖</h2></h2>
+<br/><h2><h2 id="提问：果糖和蔗糖" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：果糖和蔗糖" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：果糖和蔗糖</h2></h2>
         <div class="LI">
         <div class="USER" id="240920[龙行天下]_提问：果糖和蔗糖">
         <span class="tag with-pills" data-md5="240920[龙行天下]_提问：果糖和蔗糖" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="240920[龙行天下]_提问：果糖和蔗糖" onkeydown="enter(event,$(this))"></span>
@@ -422,10 +423,10 @@
 <br/>这个是王孟源的... 就是说生活哲学，所以他刚刚讲，就是他不断地在议题之间思考的时候，他一直在考虑就是说他在哪一个议题领域里面，在当下能够对这个社会最有公益性这种的利他主义，其实是在做知识分子思考的时候非常非常重要的核心原则，但是这个利他主义在我们一般的社会讨论里面比较少被标举出来，这个是慢慢的知识分子的沉沦。这可能是我的感觉。<br/>
 <br/><a onclick="seek(4982)">唐湘龙 01:23:02</a> <br/>好，今天礼拜五的时间，非常感谢孟源在线上，因为对他来讲是跟我们刚好相反的时间，在他晚上的时间上线，感谢孟源。好，谢谢。好，今天没有聊完的，大家都下回聊，拜拜。谢谢。<br/>
 <br/><a onclick="seek(4997)">王孟源 01:23:17</a> <br/>下个月再见。好，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -553,5 +554,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

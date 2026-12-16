@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国已经渡过通胀危机')">美国已经渡过通胀危机</a></div><div><a onclick="scrollPage('中国不能因为GDP增速下降而刺激经济')">中国不能因为GDP增速下降而刺激经济</a></div><div><a onclick="scrollPage('美国长期利率上升约5%，短期对经济影响有限')">美国长期利率上升约5%，短期对经济影响有限</a></div><div><a onclick="scrollPage('美国房地产和股票价格坚挺')">美国房地产和股票价格坚挺</a></div><div><a onclick="scrollPage('金砖货币会加速美国的财政赤字危机')">金砖货币会加速美国的财政赤字危机</a></div><div><a onclick="scrollPage('俄罗斯无人机和火炮供应充足')">俄罗斯无人机和火炮供应充足</a></div><div><a onclick="scrollPage('黑海粮食禁运、集束炸弹')">黑海粮食禁运、集束炸弹</a></div><div><a onclick="scrollPage('提问：基辛格、科研环境、台积电、黑海协议')">提问：基辛格、科研环境、台积电、黑海协议</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1ArOyeY2wkfi5H3EGF6YMbsRhGReJPFAOeGU6WPSK94k/edit">《美國經濟危機警報解除了？》</a></h1>
-<p class="DATETIME">2023-07-21</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1ArOyeY2wkfi5H3EGF6YMbsRhGReJPFAOeGU6WPSK94k/edit">《美國經濟危機警報解除了？》</a></h1>
+<p class="PAGE_META">2023-07-21</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_开头">
         <span class="tag with-pills" data-md5="230721[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="230721[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -248,7 +249,7 @@
 <br/>第二个我们有时间的时候我们再来关注，上个月在跟孟源连线的时候，那时候瓦格纳事件还没有发生。那现在瓦格纳已经正式的离开了俄罗斯，那已经到白俄罗斯去了，我们看到这个普里戈金都已经跟他说欢迎来白俄罗斯，如果你要找瓦格纳的话。好，但是在俄乌战场当中，乌克兰的反攻到底状况如何？以及美国现在甚至于要提供了所谓的子母弹，就是集束炸弹，看起来俄乌冲突有在升高的情况，彼此之间的这个叫板越来越激烈。这个是后面的部分，因为它牵动到欧洲的情绪的时候，当然是一件超级大的事件。<br/>
 <br/>最后大概今天可能不会有时间，否则我对于美国在亚太地区的操作，对印度以及下个月美日韩的三国的峰会这些，就其实对于亚洲的地缘政治的稳定性。亚洲终究东亚，这之所以在这几十年时间发展得非常好，是因为它经历了一个历史上的长和平，几十年的时间，在东亚基本上面没有战争，但是现在看起来在东亚的情势又开始陷入到了新一轮的紧张，这跟美国的地缘操作是有关的。<br/>
 <br/>好，我们先从美国经济谈起好了，来，我们先看一下美国的经济的现况，现在各方的说法非常的分歧，第一个它的通膨过了吗？第二个它摆脱了衰退了吗？第三个就是说美国的股市看起来比预期中好很多。为什么？<br/>
-<br/><h2><h2 id="美国已经渡过通胀危机" onclick="scrollPage('toc')">美国已经渡过通胀危机</h2></h2>
+<br/><h2><h2 id="美国已经渡过通胀危机" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国已经渡过通胀危机" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国已经渡过通胀危机</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_美国已经渡过通胀危机">
         <span class="tag with-pills" data-md5="230721[龙行天下]_美国已经渡过通胀危机" data-tag="美国/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/经济" data-md5="230721[龙行天下]_美国已经渡过通胀危机" onkeydown="enter(event,$(this))"></span>
@@ -262,7 +263,7 @@
 <br/><a onclick="seek(501)">王孟源 08:21</a> <br/>在 2021 年跟 2022 年美国逃过那一劫之后... 其实我已经反复讲了一年多，就是你这个要用汇率或者国债方面的考虑来压迫美的那个时机已经过去了。所以我今天想要讲的就是将这个大结论的一些细节证据的论证分析讲清楚。然后可以从这里再做新的预测，就是美国下一个经济金融方面的难关会是什么样的形态。当然最难预测的是时间点，因为时间点是可以拖的。但是就像 2019 年的时候，我说在未来三年会出事。我可以跟你说这个未来多少年会出事，但是这一次不会是像上一次那样子是一个受通胀压迫的、一个通胀为主导的一个危机。这一次的新的危机是什么呢？我认为是一个财政上的危机，转移到金融方面就是它的长期利率的问题。<br/>
 <br/>我们先谈一谈当前美国的经济，其实它比欧洲要好很多。美国现在的通货膨胀率是 5% 多，欧洲比它高 1%。然后它的经济成长率是 1% 多，大约将近 2%，欧洲比它低 1% 多，德国是在衰退的。你可以从这些看出来... 比如说美联储现在好像是两难，可是它这个两难的程度就比欧元银行要轻松很多。在 2021 年他们量化宽松，两边都搞量化宽松搞到最大的时候，美国量化宽松最高纪录是我刚刚提到的 8.9 万亿美元，但是欧元银行的最高纪录是 8.8 万亿欧元，因为欧元到现在还是比美元稍微值钱一点，其实那个最高峰是比美国要高一点。你如果看现在美国美联储的资产是多少，它现在资产已经削减到 8.27 万亿，也就是大约 8.3 万亿，降了大概 0.6 多万亿，那欧元银行则是从 8.8（万亿）， 一口气削到 7.2（万亿）。<br/>
 <br/>为什么它会做量化紧缩，做的那么紧张呢？因为他们的通货膨胀率太高了。你可以想象，因为 von der Leyen 的政策搞的欧洲的金融资本都往美国、美元方向去窜逃，然后你再看看他们中央银行的紧缩又比美国美联储快了将近 3 倍。你可以想象欧洲现在的资金短缺的问题有多严重。所以它的去工业化不只是丧失了能源，而且也是滚雪球一样，没有了廉价的能源之后，接下来就是产业资本外逃。产业资本外逃之上，金融资本跑得更快。金融资本一跑的话，你更没有办法贷款投资。<br/>
-<br/><h2><h2 id="中国不能因为GDP增速下降而刺激经济" onclick="scrollPage('toc')">中国不能因为GDP增速下降而刺激经济</h2></h2>
+<br/><h2><h2 id="中国不能因为GDP增速下降而刺激经济" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国不能因为GDP增速下降而刺激经济" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国不能因为GDP增速下降而刺激经济</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_中国不能因为GDP增速下降而刺激经济">
         <span class="tag with-pills" data-md5="230721[龙行天下]_中国不能因为GDP增速下降而刺激经济" data-tag="中国/经济/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/经济/管理" data-md5="230721[龙行天下]_中国不能因为GDP增速下降而刺激经济" onkeydown="enter(event,$(this))"></span>
@@ -274,7 +275,7 @@
 <br/><a onclick="seek(796)">王孟源 13:16</a> <br/>韩国还有台湾，对。所以你从什么方面来看都不应该觉得这有什么太大的问题。美国已经摆明了就是要把你干死，结果现在美国受伤，在他们完全脱钩之前还有一点联系，而因为这个联系你受到一点附带的伤害，这需要紧张吗？哈哈哈，这需要紧急的金融操作吗？所以我觉得很好笑。现代的美国、美式经济学跟金融学，他们是对民众搞资本主义，就是不管你们的死活，你们自己去搞；对大资本则搞社会主义，就是大资本出了问题以后，国家赶快要把钱投进去来拯救他们的利润。哈哈，其实是非常可笑。<br/>
 <br/>我上个月提到中国教育部模仿台湾，来把工专跟高职的这些职业教育的根刨掉了，然后凭空创造了三、四百万垃圾文科的大学毕业生，所以造成它的总体失业率在下降，但是年轻人的失业率大幅升高到 20%+，这种现象才是需要改革的。<br/>
 <br/>你至于说紧缩房地产政策，其实就是 2008 年你跟着美国人放水，跟着美国的经济歪论而放水过度。因为那时候他放了4 万亿人民币——其实 1 万亿就够了——但因为他 4 万亿，结果就把那个房地产泡沫涨上去了。涨上去以后又不敢让它一次爆掉，所以一点一点地消，消到现在总算有点看到隧道的尽头的那个灯光了。现在就因为经济成长率从 6.1% 掉到 5.5%，就有人喊着要解除这些改革，其实这是大资本所控制的那些所谓的财经文字打手，他们在拱那些小资本、中产阶级民众来替他们打前阵。你知道古代的时候要攻城的时候，都是不会把你的精锐部队放在前面，都是到附近的那个农村里面抓民夫，然后把他们驱在最前线当炮灰了。（唐湘龙：现在也差不多）对，这些中国的股民就是大资本攻城的炮灰，所以看的是很可笑的。不过我离题了。<br/>
-<br/><h2><h2 id="美国长期利率上升约5%，短期对经济影响有限" onclick="scrollPage('toc')">美国长期利率上升约5%，短期对经济影响有限</h2></h2>
+<br/><h2><h2 id="美国长期利率上升约5%，短期对经济影响有限" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国长期利率上升约5%，短期对经济影响有限" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国长期利率上升约5%，短期对经济影响有限</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_美国长期利率上升约5%，短期对经济影响有限">
         <span class="tag with-pills" data-md5="230721[龙行天下]_美国长期利率上升约5%，短期对经济影响有限" data-tag="美国/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融" data-md5="230721[龙行天下]_美国长期利率上升约5%，短期对经济影响有限" onkeydown="enter(event,$(this))"></span>
@@ -289,7 +290,7 @@
 <br/>事实上 QE 跟 QT 你在考虑它的经济跟金融效果的时候，其实是有两面的：第一面是他把现金塞到金融跟经济体系里面去；第二个是他塞的管道是 Yield curve 的长期的那一端。长期的这一端跟短期的那一端有什么不同？长期的那一端其实是对产业长期的投资，比如说房地产这种投资。你做房贷的时候通常是要一贷... 在美国是一贷最常见的就是 15 年或者是 30 年。因为美元是国际储备货币，所以它的 Mortgage-backed Security，还有它的国债，它的长期端全世界都在买，中国也买了 1 万亿，对不对？日本买了 1 万 2 千亿等等的。全世界都在买，所以它发行起来很方便，所以在美国的房贷大多数都是固定利率的房贷。固定利率的房贷是什么意思？就是过去这 18 个月，美联储是在 2022 年 1 月开始反转，就是从 QT 转成 QE（编注：应为口误，实际为 QE 转为 QT），然后利率从 0% 一直提到现在的 5.25%。这个当然是极短期的利率。<br/>
 <br/>我说美联储提升利率，就是美联储现在是 QT 跟 QE 控制长期利率，然后它的其他窗口直接控制极短期利率，这个短极期的控制是历史上向来如此。他过去这 18 个月短期利率就上升了 5%，从百分之零点几... 然后长期利率，国债是从几乎是 0，就是零点几升到 4.0%，看样子好像只升了三点几，但是其实因为房贷还有企业贷，它们还要有跳票的危险，所以它有所谓的 Risk premium，再加上这个 Risk premium 之后，这些一般消费者跟企业界可以借到的利率也是提升了 5%。就是美国政府的借贷成本提升了 3.5%，但是一般消费者跟企业的借贷成本提升 5%。<br/>
 <br/>（借贷成本）提升了 5% 之后，你如果去看他们的利息支出跟利息收入的话，就是美国国内的那个老百姓的利息支出跟利息收入刚好抵消。这很有趣啊，就是你这个利息上去之后... 美国人其实他的家庭是负债，很喜欢负债。美国的负债率是很高的，但是因为他们也投资了很多国债，还有定期存款这些东西，所以你投资债券、还有投资定期存款这样而增加的收入，刚好跟你贷款所需要还的花费互相抵消。当然这不是说它的影响是零，因为你这个收入增加的是上中产阶级的收入增加，会去投资的人是上中产阶级。那真正要负债的，就是美国人的家庭负债主要的有五、六项，就是像 credit card 信用卡，然后还有汽车贷，然后还有学生贷，然后还有房贷，然后还可以用房子再做抵押、做第二次贷款，这叫 HELOC，这些通常是下中产阶级的问题。<br/>
-<br/>所以你可以看到，这其实是一个财富转移，但是这个财富转移问题大不大？不大。因为你看这些贷款、所有的这些负债，它的利息增加之后，这个负担就跟他们所谓的 disposable income，就是可用的花费来做对比。它这个比率其实还是跟过去的这三、四年差不多，就是完全没有危机要到来的。<br/><h2><h2 id="美国房地产和股票价格坚挺" onclick="scrollPage('toc')">美国房地产和股票价格坚挺</h2></h2>
+<br/>所以你可以看到，这其实是一个财富转移，但是这个财富转移问题大不大？不大。因为你看这些贷款、所有的这些负债，它的利息增加之后，这个负担就跟他们所谓的 disposable income，就是可用的花费来做对比。它这个比率其实还是跟过去的这三、四年差不多，就是完全没有危机要到来的。<br/><h2><h2 id="美国房地产和股票价格坚挺" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国房地产和股票价格坚挺" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国房地产和股票价格坚挺</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_美国房地产和股票价格坚挺">
         <span class="tag with-pills" data-md5="230721[龙行天下]_美国房地产和股票价格坚挺" data-tag="美国/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="美国/经济/金融" data-md5="230721[龙行天下]_美国房地产和股票价格坚挺" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/><a onclick="seek(2255)">唐湘龙 37:35</a> <br/>160 亿美金。<br/>
 <br/><a onclick="seek(2259)">王孟源 37:39</a> <br/>每一个月，就是两年之内成长的三倍。<br/>
 <br/><a onclick="seek(2262)">唐湘龙 37:42</a> <br/>所以它真的从这个数字来看的话，它的制造业的状况是好的。<br/>
-<br/><a onclick="seek(2268)">王孟源 37:48</a> <br/>它的这个制造业之所以会这样子，就是我刚刚讲的 von der Leyen 的功劳。因为现在德国已经在去工业化，所以他这个能够迁到中国的就迁到中国，需要留在这个欧美集团的内部的... 因为现在都有很多贸易壁垒，而且要中美分割了，对不对？那必须要留在这个分割线这边的，他们就迁到美国去，所以他两年之内这个工厂（建设投资）就涨了三倍，所以你想看在这种，像这种数字你只要看一看就知道美国目前的经济没有什么问题了。<br/><h2><h2 id="金砖货币会加速美国的财政赤字危机" onclick="scrollPage('toc')">金砖货币会加速美国的财政赤字危机</h2></h2>
+<br/><a onclick="seek(2268)">王孟源 37:48</a> <br/>它的这个制造业之所以会这样子，就是我刚刚讲的 von der Leyen 的功劳。因为现在德国已经在去工业化，所以他这个能够迁到中国的就迁到中国，需要留在这个欧美集团的内部的... 因为现在都有很多贸易壁垒，而且要中美分割了，对不对？那必须要留在这个分割线这边的，他们就迁到美国去，所以他两年之内这个工厂（建设投资）就涨了三倍，所以你想看在这种，像这种数字你只要看一看就知道美国目前的经济没有什么问题了。<br/><h2><h2 id="金砖货币会加速美国的财政赤字危机" onclick="scrollPage('toc')"><a class="ANCHOR" href="#金砖货币会加速美国的财政赤字危机" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>金砖货币会加速美国的财政赤字危机</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_金砖货币会加速美国的财政赤字危机">
         <span class="tag with-pills" data-md5="230721[龙行天下]_金砖货币会加速美国的财政赤字危机" data-tag="美国/金融/经济/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/金融/经济/战略" data-md5="230721[龙行天下]_金砖货币会加速美国的财政赤字危机" onkeydown="enter(event,$(this))"></span>
@@ -335,7 +336,7 @@
 <br/>这里看起来好像没有什么问题，但是金砖货币会去刨这个根。如果金砖货币变成金本位的话，这些其他的货币像欧元、日元、英镑，他们就可以去买黄金，或者直接换成金砖货币。这样一来他们就不会去弥补美联储抽水的影响，这时候这个抽水的杠杆就会比 2 大，我认为是在一两年内就会增加到超过 3 的一个杠杆值。<br/>
 <br/>再加上美联储现在 QT 抽水是刚好跟 QE 相反... 我刚刚已经讲到 QE 跟 QT 的特点就在于它影响的是长期利率，Yield curve 里面的长期利率——其他的一些那措施全都是集中在短期利率，只有 QE 跟 QT 是长期利率。一方面没有这些从国外来的弥补的力量，因为金砖货币的关系；另一方面这个 QT 又在不断的卖出长期国债。偏偏这个长期国债我刚刚也讲了，它目前长期国债利率已经是 4.0%，已经比美国财政部整体国债的有效利率 3.0% 要高了。这个如果再提升的话，比如说如果提升到 5.0% 的话，它的这个光是利率的支出在五年之内就会翻一倍，翻到 2 万亿，然后这个时候美国的结构性的赤字就会到达 3 万亿。<br/>
 <br/>就是你可以看大约五年之内，美国的每年的利息支出的会加倍，然后它的结构性赤字也会加倍。所以原本现在通胀从零点几加到五点几的时候，其实你是把国债贬值的。因为你是欠了债，我刚刚讲的是是数面上的债，没有算计通胀率。所以你一旦通胀以后就债多不愁。以前欠人家100 块，十年之后的 100 块根本不值钱的。但是问题是，因为金砖货币的关系，还有这个 QT 的关系，美国的财政赤字会从现在开始进入一个高速增长期。这里还有另外一个 10 年期的背景，就是其实也没有 10 年了，就是六、七年之后，美国财政最大的一个支出就是所谓的 Medicare 老年人的健康保险会从正面的变成负值，变成负债值，所以这也是在不断地增加他们的这个所谓的的结构性赤字。<br/>
-<br/>所以我个人认为在 3-5 年内，美国的结构性... 3 年内美国的结构性赤字就会超过 2 万亿， 5 年之后它的结构性赤字会超过 3 万亿。这是一个很大的问题。所以我认为，如果美联储够机灵的话，明年下半年就必须要停止 QT 了，然后在 2025 年可能就必须要反过来再 QE了，因为你唯一能够把长期利率压下去的手段就是 QE，当然这是一种饮鸩止渴的手段，你们要看这种饮鸩止渴的效果是什么样？就看日本，日本现在就是这样。<br/><h2><h2 id="俄罗斯无人机和火炮供应充足" onclick="scrollPage('toc')">俄罗斯无人机和火炮供应充足</h2></h2>
+<br/>所以我个人认为在 3-5 年内，美国的结构性... 3 年内美国的结构性赤字就会超过 2 万亿， 5 年之后它的结构性赤字会超过 3 万亿。这是一个很大的问题。所以我认为，如果美联储够机灵的话，明年下半年就必须要停止 QT 了，然后在 2025 年可能就必须要反过来再 QE了，因为你唯一能够把长期利率压下去的手段就是 QE，当然这是一种饮鸩止渴的手段，你们要看这种饮鸩止渴的效果是什么样？就看日本，日本现在就是这样。<br/><h2><h2 id="俄罗斯无人机和火炮供应充足" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄罗斯无人机和火炮供应充足" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄罗斯无人机和火炮供应充足</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_俄罗斯无人机和火炮供应充足">
         <span class="tag with-pills" data-md5="230721[龙行天下]_俄罗斯无人机和火炮供应充足" data-tag="俄罗斯/乌克兰/军事装备"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87">军事装备</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事装备" data-md5="230721[龙行天下]_俄罗斯无人机和火炮供应充足" onkeydown="enter(event,$(this))"></span>
@@ -373,7 +374,7 @@
 <br/><a onclick="seek(4037)">王孟源 01:07:17</a> <br/>但是真正有趣的是中国外交部没有请她吃饭。还必须要... 哈哈哈，这里真正有趣的是，照理说一个美国财政部长级的人物来的话，当天晚上应该是由至少外交部长请他吃饭，结果外交部根本就不理她，说你自己去吃吧。<br/>
 <br/><a onclick="seek(4059)">唐湘龙 01:07:39</a> <br/>她也安排了安排饭局，看起来她吃的是还蛮开心了。<br/>
 <br/><a onclick="seek(4063)">王孟源 01:07:43</a> <br/>吃的是蛮开心的，但是中国官方的态度是要比四、五年前要强硬太多了。这是一件好事。因为你事实上就是这样，人家已经准备要吃你了，你越软他们越是得寸进尺。<br/>
-<br/><h2><h2 id="黑海粮食禁运、集束炸弹" onclick="scrollPage('toc')">黑海粮食禁运、集束炸弹</h2></h2>
+<br/><h2><h2 id="黑海粮食禁运、集束炸弹" onclick="scrollPage('toc')"><a class="ANCHOR" href="#黑海粮食禁运、集束炸弹" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>黑海粮食禁运、集束炸弹</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_黑海粮食禁运、集束炸弹">
         <span class="tag with-pills" data-md5="230721[龙行天下]_黑海粮食禁运、集束炸弹" data-tag="俄罗斯/乌克兰/其他军事/军事装备"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87">军事装备</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事/军事装备" data-md5="230721[龙行天下]_黑海粮食禁运、集束炸弹" onkeydown="enter(event,$(this))"></span>
@@ -399,7 +400,7 @@
 <br/>好，因为时间的关系，今天孟源，特别是孟源今天的前面讲的那一段了，我在很专心听的时候，我觉得让我听到了非常多不一样的东西。在我们平常在理解现在的就是说国际经济跟金融问题，尤其在俄乌战争发生之后，那全球的金融货币市场是非常混乱的，各个国家都在不同的 level 上面，有的在面对通膨问题，有的在面对通缩问题，有的股市在高点，有的股市在高点，有的甚至是有破产危机。大家现在真的就是台湾的闽南话讲的，日头赤焰焰，随人顾性命，大家各自解决各自的问题，但是美国看起来从它最糟的情况之下，他从密室逃脱了。好，来，我们感谢孟源，同时也感谢一些一些观众朋友的留话。我们的几位的观众朋友来第一个。<br/>
 <br/><a onclick="seek(4560)">王孟源 01:16:00</a> <br/>先等一下，对不起，我做一个更正，就是那个几百颗集束小炸弹，那个是空投的炸弹，那个炮弹的集束弹药里面可能不到 100 个，所以应该是只有 70 个，看他的弹药的类型，所以那个未爆弹，因为我记得很清楚 6%，然后那个未爆弹每颗是4个，所以应该倒算的话应该是大约 70 个。<br/>
 <br/>但另外还有总结的就是，我并不是说美国就从此海阔天空，没有问题。这里的最大问题就是它的这个长期利率跟国债交相作用，就是它的总负债，还有赤字，财政赤字交相作用之下会在 2-3 年内开始发酵，有一个很不好的加速器。那要看美联储怎么反应，要看国际上的其他中央银行怎么落井下石。然后呢，一个最基本的建议，我是说暂时不要去买长期国债，就是现在美国那个长期国债的利率可能再降低一点，它的利率降低的时候就是价格会上升，就是会涨。但是你如果是看到三五年之后这种，因为你买长期国债就是基本上就是长期投资，所以你一年之后涨了，这个没有什么太大的意义。但是你如果买了这个国债，结果 10 年之后他这个贬的一塌糊涂，这个就没有什么意义了。所以我是不建议大家，尤其是中国的或者是台湾的中央银行去买美国的长期国债。<br/>
-<br/><h2><h2 id="提问：基辛格、科研环境、台积电、黑海协议" onclick="scrollPage('toc')">提问：基辛格、科研环境、台积电、黑海协议</h2></h2>
+<br/><h2><h2 id="提问：基辛格、科研环境、台积电、黑海协议" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：基辛格、科研环境、台积电、黑海协议" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：基辛格、科研环境、台积电、黑海协议</h2></h2>
         <div class="LI">
         <div class="USER" id="230721[龙行天下]_提问：基辛格、科研环境、台积电、黑海协议">
         <span class="tag with-pills" data-md5="230721[龙行天下]_提问：基辛格、科研环境、台积电、黑海协议" data-tag="中国/外交/学术管理/中国台湾/经济/俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="中国/外交/学术管理/中国台湾/经济/俄罗斯/乌克兰/其他军事" data-md5="230721[龙行天下]_提问：基辛格、科研环境、台积电、黑海协议" onkeydown="enter(event,$(this))"></span>
@@ -427,10 +428,10 @@
 <br/><a onclick="seek(5267)">唐湘龙 01:27:47</a> <br/>… 这个感谢我们的所有的听众朋友，因为孟源今天的准备，特别是美国的经济跟金融的现况的部分是需要可能大家要非常的专注，他有一点点的门槛，不过听完了之后你大概就会知道孟源对当下的，当下过去大家在很表面的觉得美国好像快垮的那个判读是很重要的。<br/>
 <br/><a onclick="seek(5297)">唐湘龙 01:28:17</a> <br/>好，后面俄乌的部分就孟源总是有他这自己很独特的视角跟他的资料的整理，这部分对大家理解，就是说俄乌的现在的现况的现况的发展。唐相龙讲的不是不算数，以王孟源讲的为准。好，今天星期五的时间，感谢孟源在一个地球的另外一端是时差 12 个小时的地方，那透过越洋视讯提供给大家的精彩丰富的内容，感谢孟源。<br/>
 <br/><a onclick="seek(5325)">王孟源 01:28:45</a> <br/>我知道你还有其他的事情，谢谢你破例给我一个半小时，这个讲不完。<br/>
-<br/><a onclick="seek(5332)">唐湘龙 01:28:52</a> <br/>根本讲不完。好，感谢。没关系，反正反正我们就保持了每个月，因为我也我说过我也不能够在凹孟源的时间，因为那准备是很费力的。感谢孟源，也感谢所有的观众朋友收看今天的龙行天下。周末快乐，下回见。拜拜。再见。</div>
+<br/><a onclick="seek(5332)">唐湘龙 01:28:52</a> <br/>根本讲不完。好，感谢。没关系，反正反正我们就保持了每个月，因为我也我说过我也不能够在凹孟源的时间，因为那准备是很费力的。感谢孟源，也感谢所有的观众朋友收看今天的龙行天下。周末快乐，下回见。拜拜。再见。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -558,5 +559,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('俄国开战原因')">俄国开战原因</a></div><div><a onclick="scrollPage('Butcha屠杀')">Butcha屠杀</a></div><div><a onclick="scrollPage('俄乌战场假新闻')">俄乌战场假新闻</a></div><div><a onclick="scrollPage('巴基斯坦总理下台和中国无作为')">巴基斯坦总理下台和中国无作为</a></div><div><a onclick="scrollPage('亚元')">亚元</a></div><div><a onclick="scrollPage('俄乌战事未来发展')">俄乌战事未来发展</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1AcNjMDj-N5xMFjIwivi0dfxXmXa5HlKi5IG0342uiYY/edit">《对谈王孟源》</a></h1>
-<p class="DATETIME">2022-04-11</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1AcNjMDj-N5xMFjIwivi0dfxXmXa5HlKi5IG0342uiYY/edit">《对谈王孟源》</a></h1>
+<p class="PAGE_META">2022-04-11</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="俄国开战原因" onclick="scrollPage('toc')">俄国开战原因</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="俄国开战原因" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄国开战原因" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄国开战原因</h2></h2>
         <div class="LI">
         <div class="USER" id="220411[八方论谈]_俄国开战原因">
         <span class="tag with-pills" data-md5="220411[八方论谈]_俄国开战原因" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="220411[八方论谈]_俄国开战原因" onkeydown="enter(event,$(this))"></span>
@@ -261,7 +262,7 @@
 <br/><a onclick="seek(1050)">王孟源 17:30</a> <br/>这绝对是从一开始计划里面就有的，但不是计划的全部。是计划遇到最坏状况下，你这样子部署必须只能够继续，这样继续下去，他们最理想的状态当然是经过的那些城市就不战而降，然后把基辅包围起来，然后 Zelensky 也投降了，大家都很高兴地回家。我上一次上节目的时候提到他们的 6 点，主要要求其实不止 6 点，但是其中的重点就是我讲的那 6 点，然后基本上一切顺利的话，两三个礼拜他们就可以让乌克兰修宪，然后他们就可以鸣金收兵，大家都没有什么死伤。而事后发生的事就是因为乌克兰亚速营的那个骨干非常的仇视俄国，而且事实上是不择手段，已经到了不择手段的地步。当然这种硬仗也是他们原先计划里面就考虑过的，只是只不过是 worst case scenario，就像你刚刚讲的，那我刚刚讲到是俄国国防部公布了 100 多个宣言，我没有看到一次他们是有意撒谎的，然后我看了乌克兰的宣言，我看了几十个，没有一次看到他们是有意说实话的。我觉得这个对照……<br/>
 <br/><a onclick="seek(1135)">史东 18:55</a> <br/>这个对比很明显，哈哈哈。<br/>
 <br/><a onclick="seek(1138)">王孟源 18:58</a> <br/>不论如何了，这个他们现在必须要执行这个战略，就是开战的时候出乎意料必须打硬仗，那么以 19 万打 26 万，再加上后来预备部队动员，你当然是不可能像美军那样摧枯拉朽，尤其他们不愿意用火力，全部火力这样的盲目地攻击。连水电网路都没有断，一直到现在都还没有断。我从一开打的第二天，第三天我就说这很奇怪，我在我博客上讲过。<br/>
-<br/><h2><h2 id="Butcha屠杀" onclick="scrollPage('toc')">Butcha屠杀</h2></h2>
+<br/><h2><h2 id="Butcha屠杀" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Butcha屠杀" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Butcha屠杀</h2></h2>
         <div class="LI">
         <div class="USER" id="220411[八方论谈]_Butcha屠杀">
         <span class="tag with-pills" data-md5="220411[八方论谈]_Butcha屠杀" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220411[八方论谈]_Butcha屠杀" onkeydown="enter(event,$(this))"></span>
@@ -279,7 +280,7 @@
 <br/><a onclick="seek(1557)">王孟源 25:57</a> <br/>就是 Reagan 上台的时候。<br/>
 <br/><a onclick="seek(1562)">史东 26:02</a> <br/>对他们。而且我再把这个话题再 expand 一点，你刚刚所提到了就乌克兰的教育，你讲到台湾的教育，我还想到香港的教育，这都不是没有原因的，它的剧本是很相似的，都是有一套同样或者类似的剧本在后面推动这件事情。<br/>
 <br/><a onclick="seek(1582)">王孟源 26:22</a> <br/>对，就是基础、基本教育跟媒体宣传双双管齐下。对，然后你养成一群人云亦云、宗教迷信式的相信这些这一整套说辞的，然后只要在他们成年以后继续用媒体的报道，四面八方的轰炸，就能够满足他们的cognitive resonance 就是认知的调和，就是自我感觉良好了。<br/>
-<br/><h2><h2 id="俄乌战场假新闻" onclick="scrollPage('toc')">俄乌战场假新闻</h2></h2>
+<br/><h2><h2 id="俄乌战场假新闻" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场假新闻" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场假新闻</h2></h2>
         <div class="LI">
         <div class="USER" id="220411[八方论谈]_俄乌战场假新闻">
         <span class="tag with-pills" data-md5="220411[八方论谈]_俄乌战场假新闻" data-tag="俄罗斯/乌克兰/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/宣传" data-md5="220411[八方论谈]_俄乌战场假新闻" onkeydown="enter(event,$(this))"></span>
@@ -311,7 +312,7 @@
 <br/><a onclick="seek(2482)">史东 41:22</a> <br/>对，我也听到这个这种报道，就是很多原来比较亲美国的那些职业圈，或者是那些文化圈或者那些人物圈，现在都慢慢地回过来，而且很快地转向。这个支持普丁这个评论员说这转向的原因主要的是西方，美国跟西方他们做得太过分。<br/>
 <br/><a onclick="seek(2507)">王孟源 41:47</a> <br/>我觉得是因为俄国的精英，他们所受的逻辑教育还是要比中国强。你看中国的那些所谓的公知，他们在当前的这些英美的丑陋真相公诸于世之下，他们只是暂时的忍气吞声，并不是真正的悔改。但是在俄国就有全面的悔改，他们的他们相当于公知的那些人现在是真正知道自己当年错了。同时我们在东欧有两个选举结果，就是两个亲俄的候选人都大获全胜，一个是匈牙利的Orban，另外一个是 Serbia 的 Vucic。同时美国也利用机会，因为印度跟巴基斯坦都拒绝站到欧美的那一边去，他们拿印度没有办法，那个 Modi 的印人党是一党独大，而他们一党独大的原因我也在我的博客上深刻讨论过，就是 2 年前，因为他们控制了基础教育。<br/>
 <br/>这其实跟土耳其那个 Erdogan 是一模一样，就是当地的公立学校很差劲，所以穷人子弟很少有凭自己的学识能力做 social mobility 往从往上爬的机会。所以都是宗教性的。在土耳其是伊斯兰，然后在印度是那个印度教极端分子，他们建立了一个私家学校的网路，专门以低价提供优质的教育，但是这个优质的教育是绑定着这个意识形态的，所以经过了二三十年以后，这些训练出来的新的穷人出身的知识分子就变成他们新生的力量。然后他们成为公务员，成为教师，成为警察这些中产阶级的时候也同样地将他们的这些极端意识形态渗透到整个社会里面去。经过二三十年大笔的投资，有一些 billionaire 投资，然后资助才建立出来。所以当年那个马英九，台湾的洗脑却是由公家公费来出，来对新一代洗脑。所以当初我也讨论过说这个这么明显的，让台独捡便宜的事情，马英九却不知道要扭转的，光是这一点，他就是历史罪人，因为你把一整个世代的台湾的新生代的脑子都给腐烂掉了，而且不是事先很难预见的。事前很多人都跟他讲这必须要做，但是他就是不做。<br/>
-<br/><h2><h2 id="巴基斯坦总理下台和中国无作为" onclick="scrollPage('toc')">巴基斯坦总理下台和中国无作为</h2></h2>
+<br/><h2><h2 id="巴基斯坦总理下台和中国无作为" onclick="scrollPage('toc')"><a class="ANCHOR" href="#巴基斯坦总理下台和中国无作为" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>巴基斯坦总理下台和中国无作为</h2></h2>
         <div class="LI">
         <div class="USER" id="220411[八方论谈]_巴基斯坦总理下台和中国无作为">
         <span class="tag with-pills" data-md5="220411[八方论谈]_巴基斯坦总理下台和中国无作为" data-tag="中国/外交/其他地区/巴基斯坦"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6">巴基斯坦</a></span><input type="search" class="tag-edit-input" value="中国/外交/其他地区/巴基斯坦" data-md5="220411[八方论谈]_巴基斯坦总理下台和中国无作为" onkeydown="enter(event,$(this))"></span>
@@ -338,7 +339,7 @@
 <br/><a onclick="seek(3680)">王孟源 01:01:20</a> <br/>但是至少我敢直面批评像王贻芳，或者是像潘建伟，或者中科大那一票、那一帮这些侵占国家公益的诈骗集团。中国过去这三、四十年，因为相信英美的那一套，有很多人迷失了，很多精英迷失了，他们真的相信了美国那一套自私自利，以邻为壑的那套哲学。那个是昂撒霸权殖民帝国的核心，你相信那个有什么用？人家不会让你去当那个世界霸主的幕后权力阶级的，人家只是想要把你骗来背叛你自己的国家。俄国人都能够醒悟，我觉得这个中国过去这三、四十年教育的失败非常的严重，除了像台湾、香港这种系统化的腐朽之外，他这种是被非官方管道渗透，是非常非常严重，真的是要好好地检查。<br/>
 <br/><a onclick="seek(3751)">史东 01:02:31</a> <br/>这是一个相当厉害的手段。你不得不同意，这是一个非常非常厉害、非常有效的一个手段，而在历史上也证明它是一个成功的手段。<br/>
 <br/><a onclick="seek(3763)">王孟源 01:02:43</a> <br/>你光是习近平一个人不够，他不可能面面俱到。我自己当过十几、二十年的主管，我知道我手下就是 20 个人，我都没办法全面地去盯。而且正因为我当过主管，所以我其实对行政的时候要斟酌各方各面的考虑，那个困难非常地理解。今天才又有人在我的博客问我说，这个上海的防疫的措施是不是太过分了？是不是应该放松了？我跟他说这种事情呢，除非你有明确的证据说政府的决策是错了，你应该信任他们，因为他们才有那个视角，才有那个资料，才有那个全面的考虑。但是呢，今天在巴基斯坦这件事情上，我可以证明他们渎职了，所以我才这么生气。我真的是... 我一般的哲学——喜欢在我博客看留言讨论的人应该知道——我一般的哲学就是我刚刚讲的，除非你有证据，你不能够指控政府的决策错误，但是现在这是证据确凿。<br/>
-<br/><h2><h2 id="亚元" onclick="scrollPage('toc')">亚元</h2></h2>
+<br/><h2><h2 id="亚元" onclick="scrollPage('toc')"><a class="ANCHOR" href="#亚元" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>亚元</h2></h2>
         <div class="LI">
         <div class="USER" id="220411[八方论谈]_亚元">
         <span class="tag with-pills" data-md5="220411[八方论谈]_亚元" data-tag="中国/外交/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/外交/金融/管理" data-md5="220411[八方论谈]_亚元" onkeydown="enter(event,$(this))"></span>
@@ -371,7 +372,7 @@
 <br/>美国 Biden 这一次为了要治俄国于死地，光是切断 Swift——原本以为大家说是什么核弹级的制裁，其实不是——他真正最过分的是扣押了外汇储备。不要说是外汇储备，算是所谓的 sovereign asset 主权资产，你就算是私有资产... 过去 300 年的 盎撒的 propaganda 宣传说的是什么？说的是财产权至高无上。现在都拆穿了这个骗局，拆穿了像是 Saudi Arabia 几千亿的外汇储备、瑞士将近 1 万亿的外汇储备、中国 3 万多亿，只要美国不高兴，随时可以一身制裁马上就把你通通没收。那些财主更加不用说了，俄国的那些 Oligarch，他们的那个游艇、生意、住宅说没收就没收，你这样子还有谁敢把你的资产放成美元或者欧元？<br/>
 <br/>这是天赐良机。我说天赐良机就是这个世界上所有的主权资产，还有富人资产都在急着想办法从美元跟欧元换出来，所以你赶快给他们一个通路。还有什么新的货币是比自己的货币更理想？我的货币是其中的 10%，但是 60% 是人民币，人民币是未来最坚挺的东西，然后偏偏它不能浮动。你说我要换 1000 亿美元的外汇储备，换成人民币方便吗？不方便，因为它不能浮动，不能够自由汇兑。但是做成一个合成货币，一个篮子货币，皆大欢喜。这些事情我都是已经千丝万缕考虑过了，这绝对是远远的最优解，而且当前的需要是非常急迫的，真的是犹豫不来，所以我……你要做这些事情。<br/>
 <br/>你说我今天讨论的这个巴基斯坦这件事情，这是等于是间接地对中东释放中国或者俄国可以提供的安全保障。这实际上的目的是要求他们在金融跟贸易上站到你这边来，但是你如果不提供安全保障的话，人家怎么会愿意呢？他们已经有这个动机了，因为美国主动去扣押大家的资产，私有跟公有的资产，所以没有人会安心把钱放在美国。现在去建立亚元这种 alternative currency、international currency 是最佳的时机。但是因为时间紧迫，你必须要有计划、有理解地、好好地去做，高效地去做。然后我就是没有看到他们在高效地做。所以是... 而且我那一篇文章已经出来 6 个礼拜了，真的没有想到 14 亿人所谓的精英竟然没办法看出人家已经点明的正道，还是不愿意去做，真的是让人很失望。这样子一来，所谓的学术改革，增进中国科技研发的效率，那更加是缘木求鱼，更加是不可能了，对不对？连这么简单、这么明显、这么基本的东西都做不到。因为我知道视频不是讨论这些专业一级的一个最好的通道，所以我一般都是只在我的博文上面才做解释。<br/>
-<br/><h2><h2 id="俄乌战事未来发展" onclick="scrollPage('toc')">俄乌战事未来发展</h2></h2>
+<br/><h2><h2 id="俄乌战事未来发展" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战事未来发展" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战事未来发展</h2></h2>
         <div class="LI">
         <div class="USER" id="220411[八方论谈]_俄乌战事未来发展">
         <span class="tag with-pills" data-md5="220411[八方论谈]_俄乌战事未来发展" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220411[八方论谈]_俄乌战事未来发展" onkeydown="enter(event,$(this))"></span>
@@ -389,10 +390,10 @@
 <br/><a onclick="seek(5248)">史东 01:27:28</a> <br/>但没有什么影响力。现在对不对？对，美国不想要谈和。<br/>
 <br/><a onclick="seek(5254)">王孟源 01:27:34</a> <br/>美国不想谈和。而且现在的局势就是欧洲人太笨，尤其是那些精英太笨了，美国人随英国跟美国随便造个谣，他们就热血沸腾跳到前面去自杀，是不是很可笑？<br/>
 <br/><a onclick="seek(5272)">史东 01:27:52</a> <br/>好，这个事情我们还是当然了，还是那句话，继续观察着，继续看着，继续观察下去。<br/>
-<br/><a onclick="seek(5279)">王孟源 01:27:59</a> <br/>我是。希望在这个转折点之下，中国能够争取到越多的资源出口国越好，作为盟友，至少作为朋友。再用几年好好地整顿自己内部的学术界。虽然我这一次上来抱怨的是那些，外交还有国安方面的，但是我觉得真正难搞、影响恶劣的是那些搞科技的骗子，是科技方面的最严重。因为你长期下来，接下来这个阶段，这个历史阶段我已经说过，欧洲是最衰弱的，世界分裂以后，昂撒集团没有太大的问题，就是他们的问题都只是他们自己制造的，没有什么克服不了的。他要资源有资源，要技术有技术，中国还是要必须要跟昂撒集团竞争很长的一段时间，那竞争期间这个科技发展就变成关键，所以我才会在过去这几年一直很关心中国这个学术腐败的问题。</div>
+<br/><a onclick="seek(5279)">王孟源 01:27:59</a> <br/>我是。希望在这个转折点之下，中国能够争取到越多的资源出口国越好，作为盟友，至少作为朋友。再用几年好好地整顿自己内部的学术界。虽然我这一次上来抱怨的是那些，外交还有国安方面的，但是我觉得真正难搞、影响恶劣的是那些搞科技的骗子，是科技方面的最严重。因为你长期下来，接下来这个阶段，这个历史阶段我已经说过，欧洲是最衰弱的，世界分裂以后，昂撒集团没有太大的问题，就是他们的问题都只是他们自己制造的，没有什么克服不了的。他要资源有资源，要技术有技术，中国还是要必须要跟昂撒集团竞争很长的一段时间，那竞争期间这个科技发展就变成关键，所以我才会在过去这几年一直很关心中国这个学术腐败的问题。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -520,5 +521,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

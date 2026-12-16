@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('求学经历')">求学经历</a></div><div><a onclick="scrollPage('奥数和女性')">奥数和女性</a></div><div><a onclick="scrollPage('博客的目标')">博客的目标</a></div><div><a onclick="scrollPage('智库评论炸馆事件缺乏证据')">智库评论炸馆事件缺乏证据</a></div><div><a onclick="scrollPage('张维为关于中西医文章的四个层次错误')">张维为关于中西医文章的四个层次错误</a></div><div><a onclick="scrollPage('客观评价，不能无限上纲')">客观评价，不能无限上纲</a></div><div><a onclick="scrollPage('黑神话悟空')">黑神话悟空</a></div><div><a onclick="scrollPage('提问：谈教育')">提问：谈教育</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1HzVIhznE47sFDQt8cGKU0mzYe_solIUHy8NkxS4a5j0/edit">《中國知識界的幾個嚴重問題！》</a></h1>
-<p class="DATETIME">2024-06-28</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1HzVIhznE47sFDQt8cGKU0mzYe_solIUHy8NkxS4a5j0/edit">《中國知識界的幾個嚴重問題！》</a></h1>
+<p class="PAGE_META">2024-06-28</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_开头">
         <span class="tag with-pills" data-md5="240628[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="240628[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -253,7 +254,7 @@
 <br/><a onclick="seek(258)">唐湘龙 04:18</a> <br/>哈哈哈，好，这都是我想听的。因为我坦白讲，就我不知道我们有多少朋友有在留意姜萍这个事件，在大陆的就是，不能说科研的单位，就是说在所有科学教育体系里面来讲，最近的讨论度很高，因为它的成长背景很，它真的是来自于一个江苏的，很穷困的，就说农村的家庭，父亲也没有受什么教育，那母亲基本上也没有受什么教育，所以她穷困到就是说她其实成绩可以上了普通高中，但是她仍然选的就是职业科了，等于是我们的职科一样就选择了中专。<br/>
 <br/>好，但是一般在大陆的体系里面来讲，你想这种的中专生，大家就是反正不讳言，大概就是在这整个升学体系里面精英培养当中被放弃的一群。好，但是姜萍却在参加阿里巴巴的这个，就是说数学竞赛的时候她报名，然后她参与，他拿到了比他老师更好的成绩，而且她拿到了 12 名啊。当然这个比赛是怎样的一个比赛？这比赛的客观度，然后她的测验出来鉴别度有多高？坦白讲我不了解，但是我知道它的知名度是很高的。那全世界参与的人都很多。好，那因为数学毕竟是跨时空、跨语种的语言，所以大家可以参与的情况都很踊跃。好，那她呢，初选的时候拿到了第 12 名，好，进入到了决赛。那现在决赛也比完了，我看了一下新闻，决赛的揭晓成绩，揭晓成大概会在 8 月份。<br/>
 <br/>可是这段时间因为姜萍女生、中专生...两个，第一个女生，第二个中专生、12 名、数学这几个元素摆在一起之后，舆论场有关她的讨论其实很多炸了锅，正反两面的意见都很多。就是基本上不相信有一个中专生，有一个中专的女生是有可能在数学当中表现出这么的原生地这种的数学的直觉的能力，就不相信中专生里面有天才。所以我在，我就是跟王孟源我就主动说你可不可聊一下？因为王孟源是我认识的里面的唯一的天才儿童。好，王孟源说吧。<br/>
-<br/><h2><h2 id="求学经历" onclick="scrollPage('toc')">求学经历</h2></h2>
+<br/><h2><h2 id="求学经历" onclick="scrollPage('toc')"><a class="ANCHOR" href="#求学经历" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>求学经历</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_求学经历">
         <span class="tag with-pills" data-md5="240628[龙行天下]_求学经历" data-tag="教育/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a></span><input type="search" class="tag-edit-input" value="教育/" data-md5="240628[龙行天下]_求学经历" onkeydown="enter(event,$(this))"></span>
@@ -280,7 +281,7 @@
 <br/><a onclick="seek(956)">唐湘龙 15:56</a> <br/>那时候我在生活在王孟源的阴影下面。<br/>
 <br/><a onclick="seek(959)">王孟源 15:59</a> <br/>对。你看他就是说：我坐那边看电视，然后他们把他们的这个题目在那边绞尽脑汁几个钟头或者是一个周末，然后最后终于忍不住拿来找我，然后我看了一下 10 秒钟之后说——不是给解答，我第一句话一定说这个太简单了——然后我把解答给他。我那时候没有注意到这个，我现在也不记得，但是他们是这么跟我说的。就是我那时候的第一句话一定是：这个太简单了。所以就这样子，我把清华物理系很多同一届的人才都给吓跑了。但是我听了他们的抱怨以后，我不觉得有什么不好意思。因为事实上物理已经是一个僵死的学科，我进的高能物理是已经死透的学科，所以其实我是拯救了他们生涯。就是说我有同班同学现在是在台积电当厂长，但这不是因为我的关系才拯救了他的生涯嘛？对不对？<br/>
 <br/><a onclick="seek(1027)">唐湘龙 17:07</a> <br/>让他放弃了高能物理。<br/>
-<br/><h2><h2 id="奥数和女性" onclick="scrollPage('toc')">奥数和女性</h2></h2>
+<br/><h2><h2 id="奥数和女性" onclick="scrollPage('toc')"><a class="ANCHOR" href="#奥数和女性" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>奥数和女性</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_奥数和女性">
         <span class="tag with-pills" data-md5="240628[龙行天下]_奥数和女性" data-tag="教育/生物"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a><a class="tag-pill" href="../search/?include=%E7%94%9F%E7%89%A9">生物</a></span><input type="search" class="tag-edit-input" value="教育/生物" data-md5="240628[龙行天下]_奥数和女性" onkeydown="enter(event,$(this))"></span>
@@ -302,7 +303,7 @@
 <br/><a onclick="seek(1849)">唐湘龙 30:49</a> <br/>个人关系不重要。<br/>
 <br/><a onclick="seek(1852)">王孟源 30:52</a> <br/>对，所以我一个贫苦的学生从来没有上过补习班，我一样可以一路升学 20 年。但是那个保送其实就是台湾升学管道的第一个终南捷径。所以这是很反讽的，刚好我就碰到了第一个终南捷径。姜萍现在会是中专，我觉得大陆舆论界应该反省的是，这样的一个人才为什么会落在中专？这代表过去 20 年中国的教育部所做的教育改革，其实是加强了贫富不均、阶级固化的作用。就是这些升学我刚刚提过，我对联考里面的出题并不是完全满意，像我对三民主义的题目就非常的痛恨。但是它至少是公平的，它没有更好的替代。任何其他的替代，什么推荐信都是引入社会阶级玩弄手段的一个空间、空档。所以像姜萍这样的学生应该是拿奖学金进高中，然后进清华或北大，结果没有，她上了中专。这代表中国教育系统的失败。<br/>
 <br/>当然中国的教育部我一直都说是他们国务院里面最大的毒瘤。他们甚至出的娄子大到什么地步？十几年前新疆回族的动乱，其实是因为教育部公审的教科书里面就鼓吹。你自己教育部发的教科书鼓吹，你说这有多离谱？如果是这样子，结果他去搞一大堆升学改革，然后排斥贫苦学生。加剧阶级固化，这其实就没有什么太奇怪了，对不对？所以，这件事我评论到这里。刚好时间过了一半，可以讲第二题。<br/>
-<br/><h2><h2 id="博客的目标" onclick="scrollPage('toc')">博客的目标</h2></h2>
+<br/><h2><h2 id="博客的目标" onclick="scrollPage('toc')"><a class="ANCHOR" href="#博客的目标" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>博客的目标</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_博客的目标">
         <span class="tag with-pills" data-md5="240628[龙行天下]_博客的目标" data-tag="人生态度"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BA%BA%E7%94%9F%E6%80%81%E5%BA%A6">人生态度</a></span><input type="search" class="tag-edit-input" value="人生态度" data-md5="240628[龙行天下]_博客的目标" onkeydown="enter(event,$(this))"></span>
@@ -319,7 +320,7 @@
 <br/>早年的时候我谈美国霸权的真相的时候，在华语世界是非常孤独的。后来慢慢地有人加入。我刚刚提到 4 天前我参加一个座谈会，那个座谈会以前总是会有亲美的学者来抱怨，说我们这些揭穿真相的人别有用心，但是这一次刚好一来的几个都是很痛恨美国的殖民帝国的，有的骂的比我还厉害，所以我想这件事基本上已经普及了。<br/>
 <br/>事实上也是在 2017 年之后——我从 2014 年开始谈美国的真相，前 4 年有几乎一半的文章在谈这件事情，但是到了 2017 年、 2018 年之后，其实就没有什么意义了，因为中国的决策层已经觉醒。为什么？有两个因素。第一个，王沪宁跟习近平他们早就知道这个真相。王沪宁在 1988 年到美国去访查了一段时间，回来以后写了一篇报告（注：即《美国反对美国》），说美国这个不能够抄，它有很大的问题。这个先见是非常了不起。然后你看习近平，他在上台之前，他还是副主席的时候，大概在 2010 年左右，他曾经有一个访谈，他说：我们中国人又不抢，又不骗你们美国人那边骂个什么劲儿啊？当然他不是用这些词，他写很长的一段文章，但是基本上他的意思就是这样的，所以他知道美国人这些是双标，是虚假的。但为什么他 2012 年上台之后，一直到 2017 年、 2018 年之后，中国的外交战略才慢慢的强硬起来？所以因为中高层有太多崇美的官员，所以才会有所谓的中美夫妻论。<br/>
 <br/>（编注：中国国家副主席习近平 2009 年 2 月 11 日在墨西哥会见华侨时说：“有些吃饱了没事干的外国人，对我们的事情指手画脚。中国一不输出革命，二不输出饥饿和贫困，三不去折腾你们，还有什么好说的。”）<br/>
-<br/><h2><h2 id="智库评论炸馆事件缺乏证据" onclick="scrollPage('toc')">智库评论炸馆事件缺乏证据</h2></h2>
+<br/><h2><h2 id="智库评论炸馆事件缺乏证据" onclick="scrollPage('toc')"><a class="ANCHOR" href="#智库评论炸馆事件缺乏证据" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>智库评论炸馆事件缺乏证据</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_智库评论炸馆事件缺乏证据">
         <span class="tag with-pills" data-md5="240628[龙行天下]_智库评论炸馆事件缺乏证据" data-tag="学术管理/宣传/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="学术管理/宣传/逻辑" data-md5="240628[龙行天下]_智库评论炸馆事件缺乏证据" onkeydown="enter(event,$(this))"></span>
@@ -331,7 +332,7 @@
 <br/>我觉得很可笑，你要研究这个事情的真相，做科学论证的真相，第一个是要找事实证据，对不对？炸馆事件中国纯粹是被动的受害者，所以没有什么事实证据可以记得。这件事实证据要从美方来找。我问你，你觉得美国能提供的证据，第一个最重要的是什么？美国自己的调查报告，对不对？你美国人自己的调查报告你总要读过以后你才能够写这些文章。美国人有没有写调查报告？有。25 年前，他们那时候美国还没有完全腐化，仇中还没有撕破脸，那时候他们有国会听证。<br/>
 <br/>所以这两个作者如果有看过国会听证的报告，他不可能写出这种结论来，为什么？国会听证里面有好多很有趣的细节，我只提其中一点。这一点是轰炸南斯拉夫大使馆的事情，不是美国空军决定的，也不是北约空军决定的，而是 CIA 发公文要求的。整场南斯拉夫战争中，美国轰炸了上千次，投了几千枚炸弹，CIA 做了几次要求？猜猜 CIA 做了几次要求？其中有多少次是 CIA 做的要求？有多少次是美国或者北约空军做的？你猜猜看。 CIA 只做了 1 次要求，就是这次。你说这有可能是刚好就误炸了， CIA 就只做了——整场战争几千个轰炸——只有 CIA 只发公文要求炸了一次。给了这个坐标，然后你说这可能是误炸了，对不对？<br/>
 <br/>我觉得如果是美国的高中生，我是高中老师，我给那个美国的高中生，然后叫他们写一篇论文来研究这个程度，比较稍微像样的学生都会去找国会听证来看。中国的所谓智库连国会听证的报告都不看就自说自话，然后能够登到全国性的报纸上面，观察者网上面。这个我猜是由哪一个精美的智库所长，看不下去了洗白，他就交代手底下两个年轻的学者，说你们写一篇洗白的文章，然后他打电话给观察者网的总编说，这篇文章请你们登一下，然后就这样就登出来了。又一次中国的人情社会的腐败现象。<br/>
-<br/><h2><h2 id="张维为关于中西医文章的四个层次错误" onclick="scrollPage('toc')">张维为关于中西医文章的四个层次错误</h2></h2>
+<br/><h2><h2 id="张维为关于中西医文章的四个层次错误" onclick="scrollPage('toc')"><a class="ANCHOR" href="#张维为关于中西医文章的四个层次错误" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>张维为关于中西医文章的四个层次错误</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_张维为关于中西医文章的四个层次错误">
         <span class="tag with-pills" data-md5="240628[龙行天下]_张维为关于中西医文章的四个层次错误" data-tag="宣传/中国/医学/逻辑/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="宣传/中国/医学/逻辑/" data-md5="240628[龙行天下]_张维为关于中西医文章的四个层次错误" onkeydown="enter(event,$(this))"></span>
@@ -354,7 +355,7 @@
 <br/>他这个评论的第四个错误，第四个问题就是我刚刚讲的拉低行业水平。中国的智库我刚刚给了两个例子，一个是南斯拉夫炸馆，一个是张维为。这件事情即使张维为... 我 10 年前开始讲美国的真相的时候，他懂不懂？他并不懂。后来我的博客的读者常常私下跟我联系，抱怨说看到有别人抄袭我的文章。我每次都说我写博客是为了公益，任何...我当然希望引用的人能够注明出处，但是即使不注明出处，这种抄袭也是...<br/>
 <br/><a onclick="seek(4019)">唐湘龙 01:06:59</a> <br/>帮助公益，是有帮助的。<br/>
 <br/><a onclick="seek(4021)">王孟源 01:07:01</a> <br/>传播正确的认知。所以整体来说还是正面的，所以我都不追究。这里面就包括张维为。有人——这个大概是三四年前、四年前——有人就给我看张维为抄了一整段我的博文，我私下跟他讲没关系，帮忙传播正确认知是好事。但是帮忙传播正确认知是好事，拿着这个传播这些正确认知的公信力来胡说八道就不是好事。所以我今天要批评他。<br/>
-<br/><h2><h2 id="客观评价，不能无限上纲" onclick="scrollPage('toc')">客观评价，不能无限上纲</h2></h2>
+<br/><h2><h2 id="客观评价，不能无限上纲" onclick="scrollPage('toc')"><a class="ANCHOR" href="#客观评价，不能无限上纲" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>客观评价，不能无限上纲</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_客观评价，不能无限上纲">
         <span class="tag with-pills" data-md5="240628[龙行天下]_客观评价，不能无限上纲" data-tag="教育/逻辑/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="教育/逻辑/" data-md5="240628[龙行天下]_客观评价，不能无限上纲" onkeydown="enter(event,$(this))"></span>
@@ -365,7 +366,7 @@
 <br/>第二个例子就是我刚刚提到的女权，这个我们刚刚讲姜萍的时候也提到。我刚刚提到男女是先天上就有差别，但是也有后天的惯性。这里面后天的加强惯性就是说女孩子就应该玩洋娃娃，然后女孩子就不应该做数学。这里面又分两种，一种是恶意的，另外一种是善意的。善意的就是，我并不是歧视你，我只是觉得你就应该这样子，但是也有恶意的。美国的女权运动在什么时候真正的普及？ 1980 年代。那时候刚好是我刚来美国的时候，当时的美国女性是不是有斗争的动力？有，真的有。她们一生之中有 1/4 的机会被强奸，这是一个非常男女不平的社会。尤其在职场里面的性霸凌非常的普遍。我那个时候， 80 年代、90 年代投资银行里面还有所谓的 boom boom room。Boom Boom Room 是什么意思？就是男性的主管会把年轻漂亮的女性关到一个小房间里面，然后去上下其手。<br/>
 <br/>但是你要解决这些事情能不能够，是不是就可以无限地斗争？不是，你不能够揠苗助长。MIT…像是姜萍这样子的，她既然能够考出这种分数，我们可以因为她是女生而特别关注，但是我们不能够因为女生而把她的名字往前调。她是第 12 名，但是我们不能够把她的第 12 名改成第一名，因为她是女生，对不对？但是美国在 1989 年就这样做了，这是白左的政策之一。我为什么知道？我是第一手知道的，因为我那个时候刚好在哈佛，我的室友是 MIT 大一物理的助教。然后 1989 年有一天他跑回来，他在那边面破口大骂。他骂什么？他说在那之前 MIT 是照你的分数收学生，不在乎你（的性别）...但是结果就是只有 1/10 不到的学生是女孩子。应该就很明显，在 1989 年他们一下子改成有 40% 的学生是女孩子。怎么改的？不同的分数标准，性别加分。那我这个助教朋友，他回来骂这都是白痴，连最基本的微分都不会做。这样合不合理？但是你想想看，那已经是 35 年前，接下来我的小孩在过去这四年在念大学的时候是什么样子？他去参加，要参加社团的时候，这个是学术性的社团，结果就是跟就业会有影响的。结果一进去以后，那些社团里面都是一些黑人跟一些女孩子，然后他就开始拿出他自己的履历表，然后开始说他自己有什么种成就，其中就提到奥数。然后那些面谈的人——就是整个那个社团的主管，就说你怎么能够谈数学，这是歧视女性，这也歧视黑人！<br/>
 <br/>那你想想看，当你这种可以无限上纲的事情，不合理的事情变成被正当化之后，就会有人其中牟利，对不对？像张维为他为什么会扯到中西医？因为这个话题对他的名利有关系。他现在其实是一个网红。女权这件事情是不是变成一个谋取私利的管道？<br/>
-<br/><h2><h2 id="黑神话悟空" onclick="scrollPage('toc')">黑神话悟空</h2></h2>
+<br/><h2><h2 id="黑神话悟空" onclick="scrollPage('toc')"><a class="ANCHOR" href="#黑神话悟空" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>黑神话悟空</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_黑神话悟空">
         <span class="tag with-pills" data-md5="240628[龙行天下]_黑神话悟空" data-tag="中国/艺术/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E8%89%BA%E6%9C%AF">艺术</a></span><input type="search" class="tag-edit-input" value="中国/艺术/" data-md5="240628[龙行天下]_黑神话悟空" onkeydown="enter(event,$(this))"></span>
@@ -389,7 +390,7 @@
 <br/><a onclick="seek(4775)">王孟源 01:19:35</a> <br/>我就跟你讲，我认为《黑神话：悟空》一个游戏它对中国文化外溢的跟中国形象的贡献，超过中宣部在过去 40 年。<br/>
 <br/><a onclick="seek(4787)">唐湘龙 01:19:47</a> <br/>我完全同意。所以我觉得这两件事情是这个礼拜最重要的两件事，其他什么辩论等等，老实讲，对我来讲真的没有这么的重要。好，今天时间的关系了，我因为我觉得最后的那个 ending 刚好是我这个礼拜。<br/>
 <br/><a onclick="seek(4804)">王孟源 01:20:04</a> <br/>我没有想到你也会注意。<br/>
-<br/><h2><h2 id="提问：谈教育" onclick="scrollPage('toc')">提问：谈教育</h2></h2>
+<br/><h2><h2 id="提问：谈教育" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：谈教育" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：谈教育</h2></h2>
         <div class="LI">
         <div class="USER" id="240628[龙行天下]_提问：谈教育">
         <span class="tag with-pills" data-md5="240628[龙行天下]_提问：谈教育" data-tag="教育"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a></span><input type="search" class="tag-edit-input" value="教育" data-md5="240628[龙行天下]_提问：谈教育" onkeydown="enter(event,$(this))"></span>
@@ -421,10 +422,10 @@
 <br/><a onclick="seek(5325)">唐湘龙 01:28:45</a> <br/>对，我也，我个人，我私下也常常讲，我说其实对我这一生影响最大的是我的几个高中老师，在我的关键的青春阶段的时候，我觉得他们的教育对我影响非常大...<br/>
 <br/>好，感谢今天所有的听众朋友，和王孟源...我们离开了所有的这些的新闻实事议题，回到一些文化面的观察。但是对大陆的姜萍或者是《黑神话：悟空》的这两件事情的讨论，以及在大陆现在的一般的这种的智库，或者说是媒体的讨论风气里面所存在的几个问题。不管你听了之后你认不认同，可是我们面对问题的态度是非常重要的，要保持一个科学化的精神。<br/>
 <br/>感谢今天当然大家，可能很多人在关注拜登和这个川普的辩论的时候，仍然专注聆听了王孟源讲话的，感谢。好，那我们就下个月的时候见，感谢孟源，拜拜。再见。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -552,5 +553,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

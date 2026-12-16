@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国发动对华战争的时机已过')">美国发动对华战争的时机已过</a></div><div><a onclick="scrollPage('金融管理应该避免波动，以中国股市为反例')">金融管理应该避免波动，以中国股市为反例</a></div><div><a onclick="scrollPage('比特币不是真正的货币')">比特币不是真正的货币</a></div><div><a onclick="scrollPage('区块链技术')">区块链技术</a></div><div><a onclick="scrollPage('比特币没有内建价值')">比特币没有内建价值</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1J25_dpJ8hR1l0SbyHR2dAPRSt_lCWyW8T3I_hc6Hw-U/edit">《从赌城枪击到比特币》</a></h1>
-<p class="DATETIME">2017-10-04</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1J25_dpJ8hR1l0SbyHR2dAPRSt_lCWyW8T3I_hc6Hw-U/edit">《从赌城枪击到比特币》</a></h1>
+<p class="PAGE_META">2017-10-04</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="171004[八方论谈]_开头">
         <span class="tag with-pills" data-md5="171004[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="171004[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -246,7 +247,7 @@
 <br/>今天的节目中我们这个要谈的主题是这个在十月一号刚刚发生的 Las Vegas 的枪击案的事情，另外还有一个事情，我们想跟你谈一谈的就是这个 Bitcoin 就是比特币的事情。事实上在我们的制作的过程之中，我是一直很早就跟王先生约好了，想谈谈这是个 Bitcoin 的事情。但是十月一号这天发生的这件枪击案使我们不得不花点时间来关注一下这个非常重要的事情。那么在今天节目中，再度地为您请到王孟源王先生。现在把王先生请到我们的现场之中。谢谢王先生，谢谢。<br/>
 <br/><a onclick="seek(98)">王孟源 01:38</a> <br/>非常荣幸能够再上你的节目，我先事先道歉一下，我发现我的 Internet service provider 有问题，所以要更换。但是因为连我的电话也要换，所以必须要等十天之后。今天可能这个视频仍然不是很好。那我先向你读者致歉。<br/>
 <br/><a onclick="seek(122)">史东 02:02</a> <br/>我想这个事情，我们两个都要，谢谢一位这个在 Youtube 上给我们提供了一些线索，解决的问题线索的一位先生，姓胡胡先生。他指出这个上一次我们音讯非常不理想的情况，可能是出于这个你的麦克风那边的调整事情，我们的确是朝那个他所建议的方向去找了一下，的确我们好像找到了一点问题。那么然后我们改正了问题，希望今天我们的谈话至少能够比上一次我们谈话的这个情况要好很多。虽然这我也知道 Internet 不是一个很稳定的一种平台。当然我们也都知道这件事情。<br/>
-<br/><h2><h2 id="美国发动对华战争的时机已过" onclick="scrollPage('toc')">美国发动对华战争的时机已过</h2></h2>
+<br/><h2><h2 id="美国发动对华战争的时机已过" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国发动对华战争的时机已过" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国发动对华战争的时机已过</h2></h2>
         <div class="LI">
         <div class="USER" id="171004[八方论谈]_美国发动对华战争的时机已过">
         <span class="tag with-pills" data-md5="171004[八方论谈]_美国发动对华战争的时机已过" data-tag="中国/美国/军事战略/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="中国/美国/军事战略/外交" data-md5="171004[八方论谈]_美国发动对华战争的时机已过" onkeydown="enter(event,$(this))"></span>
@@ -274,7 +275,7 @@
 <br/><a onclick="seek(1168)">史东 19:28</a> <br/>我再顺着上次的问题以及你的思路再往前走下去，我提出来的问题主要的一个背景就是：在过去有一些国家，这些国家都是中型或者比较小型的国家，他们都是卖油的国家。他们希望能够舍弃美元，用欧元或者用一个所谓的中东自己创出来的一个钱币来作为计算的单位。一个是伊拉克；一个是卡扎菲的那个国家叫利比亚。利比亚基本上这个国家被用不同的名义，都被美国灭了。所以说，我在这个前提上，我说中国要做这个事情非常明显的，他们是有备而来。所谓他们——就是北京，是有备而来，而且北京的块头实在太大，而且北京有能力，有武力去保护自己。那么让美国觉得这这个仗不是一个软柿子，就是他们不能够予取予求。可是在这个前提下，我相信美国也不会坐视说，中国有一天人民币会取代美元。<br/>
 <br/>我现在问题来了：第一点，你觉得中国有这个兴趣或者有这个野心去取代美国吗，还是说他基本上只是希望能够和美国平起平坐而已？这是第一点；第二点，美国如果——你刚刚解释了——不会用军事或者是——我不要说敢不敢的问题——就是不会用军事来解决这个问题的话，美国有没有什么其他的方法——你可以想到的可以压制中国。因为还是回到我刚刚的那句话，美国绝对不会坐视这种事情。虽然他能够控制的这个可能性越来越小，会越来越少，但是我相信他们，他们不会坐视这种事情发生的。你的答案是什么？<br/>
 <br/><a onclick="seek(1288)">王孟源 21:28</a> <br/>永远会有他们的 Neoconservative 想打起来，像那个 Bannon 他本身就是很喜欢、很想要跟他们打架。不过不是军事，而是贸易战。所以我们还是回到我以前讲过的美国的霸权三个支柱：军事、金融跟宣传。我们来看看，它基本上军事是用来打小国的、中小国家的金融。金融上次成功的是把日本搞掉了。不过那是因为日本是他们的半殖民地，所以他们自己的财政金融政策必须听美国的，美国告诉他们做傻事要做下去。宣传上次成功的机会是对苏联，这个是非常非常成功的一个案例，把一个两亿多人全世界第一大国家肢解了。但是你如果看看，美国目前除了他的内忧外患之外，他这三个方面都在衰退。中国已经有足够的力量能够打一个首次作战，或者能够吓阻美国为了小事情而挑起战争——你要么你就打全面核战，要么就不要打。那到这个局面下，中国已经算是稳定了。<br/>
-<br/><h2><h2 id="金融管理应该避免波动，以中国股市为反例" onclick="scrollPage('toc')">金融管理应该避免波动，以中国股市为反例</h2></h2>
+<br/><h2><h2 id="金融管理应该避免波动，以中国股市为反例" onclick="scrollPage('toc')"><a class="ANCHOR" href="#金融管理应该避免波动，以中国股市为反例" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>金融管理应该避免波动，以中国股市为反例</h2></h2>
         <div class="LI">
         <div class="USER" id="171004[八方论谈]_金融管理应该避免波动，以中国股市为反例">
         <span class="tag with-pills" data-md5="171004[八方论谈]_金融管理应该避免波动，以中国股市为反例" data-tag="中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理" data-md5="171004[八方论谈]_金融管理应该避免波动，以中国股市为反例" onkeydown="enter(event,$(this))"></span>
@@ -287,7 +288,7 @@
 <br/>就比如说他们以前做一个锅——举个例子好了：一个锅很简单的东西——我们现在买的锅都是大陆做的——好像是在浙江那里有一个生产基地。他们都是一个镇，然后全国 90% 的厂商都聚集在那里。那因为它有那个网络效应：就是供应商生产产业链的关系，产业链就集中起来，有自然的集中的趋势。美国用的锅都是有那个防粘的涂料——有特氟龙，现在换成其他的涂料。当然刚开始的时候，那个不只是这个特氟龙，其实锅的金属有的时候都需要进口。后来第一个就是先把金属用国内的替代。替代以后，最高端的是什么？就是那个涂料。那个涂料先是特氟龙，然后后来换成更新一代的东西，结果在过去两三年也开始变成国产。<br/>
 <br/>这时候，像这种进口替代的东西，从巨观贸易的资料来看会发生什么？就是中国的外贸反而停滞不前。你说过去这两三年外贸的数量反而没有提高很多，为什么？因为一开始的时候中国是做组装嘛，组装的话你所有那些高价值零件全都是从境外进口。90% 的价值是从国外进口，然后你 100% 组装成之后再输出，你一共有 190% 的出口贸易。现在一切进口的原件都是自己做的，那就没有所谓的进口，只有出口的那个 100%，所以你看进出口的总额没有在增加。尤其是进口的总额，在过去这几年基本上就是平稳震荡。虽然它每年还是 6%、7% 的 GDP 成长，但是它的进口额就不行。尤其是大宗原料价钱下去之后，就更是低迷不振。我看到这些资料就觉得一般的评论员说：中国的进出口没有没有动能，我就觉得他们没有把事情看得深入精准。事实上是在产业升级之后，这些表面的症状看起来好像是负面的，其实是一个正面的。<br/>
 <br/>我们这样讲的是比较远了一点，不过我们现在已经开始讲到有关这个热钱还有货币这些东西，我们可以开始谈比特币。<br/>
-<br/><h2><h2 id="比特币不是真正的货币" onclick="scrollPage('toc')">比特币不是真正的货币</h2></h2>
+<br/><h2><h2 id="比特币不是真正的货币" onclick="scrollPage('toc')"><a class="ANCHOR" href="#比特币不是真正的货币" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>比特币不是真正的货币</h2></h2>
         <div class="LI">
         <div class="USER" id="171004[八方论谈]_比特币不是真正的货币">
         <span class="tag with-pills" data-md5="171004[八方论谈]_比特币不是真正的货币" data-tag="金融/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="金融/逻辑" data-md5="171004[八方论谈]_比特币不是真正的货币" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/><a onclick="seek(2203)">王孟源 36:43</a> <br/>定价权的概念就是不是你自己的货币，两个交易方买方跟卖方都是有本身的货币，但是他还是要用第三方的货币，这个就是叫做定价权。就是美元如此的强势，虽然...比如说中国去跟沙特买，它既不是用中国的货币，也不是用沙特的货币，而是用美元来交易，这叫做定价权。当然比特币也没有定价的特性在里面，所以比特币不是货币。（比特币）它的特点我们刚刚提到好多次了，有两个很大的特点。第一个是它没有管理。它从设计出来的时候，就是用所谓的 Blockchain，这种是分布式的，没有任何一个中央机构来管理。<br/>
 <br/>我说个题外话，比特币我等会儿会说一些比较负面的，但是他对人类还是有一个很大的正面贡献，就是这个 Blockchain 的技术，将来一定会有很大的应用。这是某一个特定的词，它能够...它的特点是说一旦（资料）分布式地储存起来以后，除非所有分布的每一个人都同意，否则这个资料不可能再被更改。所以你只要分布出去有几千个、几万个节点，除非每个节点的人都花时间来跟你合作，来去改资料，否则这个资料就是定了。这是一个非常非常... 在金融上一定有很重要的作用。就是不一定用在比特币，但是在其他的...<br/>
 <br/>因为金融最大的一个问题就是...比如说上个月中国跟印度差点要开打。在我的部落格上，有人问说中国可能会怎么打，我就说，如果真的要狠起来，要把印度的损失从几百亿美元打到几千亿美元。很简单，你就要他的轰炸机轰炸印度的那些资料中心 Data center。这个人员伤亡很小，但是那个资料中心都毁掉以后，印度的经济就完蛋了，就可以很简单地把它的经济损失（扩大）。因为你在前线怎么打，不管怎么打，土地什么的，然后基建什么的，顶多就是一百亿美元。但你轻松地炸几个 Data center，就可以让它的经济损失到几千亿美元，几千甚至几万亿。所以我那个时候说，如果你真的要往狠里打，也不需要去打到新德里了，最好是派轰炸机炸几个。因为尤其印度的经济没有什么实体经济，全部都是虚拟经济，不是搞金融，就是搞那个什么... 是帮美国人做会计这些东西，或者是 IT 的这种东西。你如果把资料毁了，那资料是没有办法重建的，就算两年、三年来搞更没办法。<br/>
-<br/><h2><h2 id="区块链技术" onclick="scrollPage('toc')">区块链技术</h2></h2>
+<br/><h2><h2 id="区块链技术" onclick="scrollPage('toc')"><a class="ANCHOR" href="#区块链技术" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>区块链技术</h2></h2>
         <div class="LI">
         <div class="USER" id="171004[八方论谈]_区块链技术">
         <span class="tag with-pills" data-md5="171004[八方论谈]_区块链技术" data-tag="金融/应用技术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a></span><input type="search" class="tag-edit-input" value="金融/应用技术" data-md5="171004[八方论谈]_区块链技术" onkeydown="enter(event,$(this))"></span>
@@ -333,7 +334,7 @@
 <br/><a onclick="seek(2928)">史东 48:48</a> <br/>这个 ICO 它的 Concept，它的这个概念是跟 Bitcoin 是一样的吗？<br/>
 <br/><a onclick="seek(2935)">王孟源 48:55</a> <br/>完全一样的。 Bitcoin 是第一个，然后后来有一个Ethereum 第二个。这些可以就直接让赌人来吸金。但是现在等到你做到第三个、第四个的时候，就必须要再搞出一些新的花样。第一个，他就给你跟 Bitcoin 同样的东西，再加上一个 Option。就是他们这个公司的股票期权，就是基本上把 Bitcoin 这种虚拟货币（所谓的货币，但是它虚拟是真的，货币不是真的）跟他们公司的期权结合在一起，就叫做一个 ICO。这是一个公司吸取资金的方式。就是我的这个公司什么都没有，就是我们可以去抄 Bitcoin 的那个科技 Concept。但是我说过，随便哪一个像样的程序员是都可以搞的。基本上我们公司是资金零，人力资源就是一个程序员，一样可以跟你吸金，这就是 Bitcoin 必须面临的竞争。你说 Bitcoin 它只有两千一百万个，但是跟它类似的 ICO 现在就有六百多。我回头来说吧，这个 Bitcoin 本身就是一个人为设计的工具，你把它的... 除了这些进来炒作的人之外，它的本身的价值多少？是零。<br/>
 <br/>在三百多年前，将近四百年前，在荷兰有一个 Tulip mania。就是当时把 Tulip 荷兰的国花，炒作到一朵花、一颗种子比一栋房子还要贵。（这是什么时候的事儿？）十七世纪。是因为他们当时在海外贸易，他们当时荷兰掌控海外贸易热钱太多了。热钱太多了就开始... 你任何一个能够容纳这些热钱，而且那个价钱不稳定。你注意到有有炒作的空间——真正的经济的货币或者其他的要素都是稳定的。而且我刚刚一再强调，这些价钱越稳定越好，但是也有东西是越不稳定会越好——价钱越不稳定越好的就是投机工具，它这个比起 Tulip… Tulip 至少你还有欣赏的价值，我不晓得 Bitcoin 本身有什么价值。我并不是说这个到了 4000 美元一个它就会跌下去。我在做金融的时候，我们常常有一句老话，The market can stay irrational longer than you can stay solvant 市场疯狂的程度会比你的资本能够撑的时间要长。所以换句话说，你不管你有多少钱，你是比不过市场的风险。就是不管你有多少钱，不管你多么确定说五年、十年之后这个价钱会跌到什么地方，你千万不要下去做空。因为这种投机市场，它不管这个价钱多么的疯狂，还是可能再增倍再加四倍、八倍。这样子你的资本再怎么多，还是斗不过整个全世界的热钱。<br/>
-<br/><h2><h2 id="比特币没有内建价值" onclick="scrollPage('toc')">比特币没有内建价值</h2></h2>
+<br/><h2><h2 id="比特币没有内建价值" onclick="scrollPage('toc')"><a class="ANCHOR" href="#比特币没有内建价值" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>比特币没有内建价值</h2></h2>
         <div class="LI">
         <div class="USER" id="171004[八方论谈]_比特币没有内建价值">
         <span class="tag with-pills" data-md5="171004[八方论谈]_比特币没有内建价值" data-tag="金融/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="金融/逻辑" data-md5="171004[八方论谈]_比特币没有内建价值" onkeydown="enter(event,$(this))"></span>
@@ -363,10 +364,10 @@
 <br/><a onclick="seek(4126)">史东 01:08:46</a> <br/>换句话说，这个什么时候进，什么时候出。但是你要知道到后来的结果是什么，对不对？<br/>
 <br/><a onclick="seek(4135)">王孟源 01:08:55</a> <br/>我觉得你还是到赌场去，至少还有 Buffet 还有 Show。<br/>
 <br/><a onclick="seek(4140)">史东 01:09:00</a> <br/>我听你的意见，然后对今天节目的内容，我想对于所有看这个节目的观众，以及听这个节目的听众来讲，应该都有不小的意义了。我觉得我是... 因为我在跟你谈这个事情，节目之前就跟你谈这个事情。我觉得我们今天的节目是照着一种所谓的 Public service，就是给中文怎么翻译，就是像公众服务的这种形式来做这个节目。所以说我再一次地说一声孟源，非常谢谢，谢谢你的支持，谢谢，谢谢。<br/>
-<br/>王孟源 <br/>哪里哪里，非常荣幸</div>
+<br/>王孟源 <br/>哪里哪里，非常荣幸</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -494,5 +495,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

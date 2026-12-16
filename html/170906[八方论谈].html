@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开场')">开场</a></div><div><a onclick="scrollPage('用事实和逻辑做研究')">用事实和逻辑做研究</a></div><div><a onclick="scrollPage('世界三大问题：贫富不均、全球暖化、霸权交替')">世界三大问题：贫富不均、全球暖化、霸权交替</a></div><div><a onclick="scrollPage('台湾是中美霸权斗争中的棋子')">台湾是中美霸权斗争中的棋子</a></div><div><a onclick="scrollPage('民选体制和市场经济')">民选体制和市场经济</a></div><div><a onclick="scrollPage('武力统一台湾')">武力统一台湾</a></div><div><a onclick="scrollPage('台湾的未来')">台湾的未来</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1xYCICy678fw8ZVqunqXIuVyuTNTF6-_TKYmCO3TfoKM/edit">《当台湾被统一》</a></h1>
-<p class="DATETIME">2017-09-06</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1xYCICy678fw8ZVqunqXIuVyuTNTF6-_TKYmCO3TfoKM/edit">《当台湾被统一》</a></h1>
+<p class="PAGE_META">2017-09-06</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开场" onclick="scrollPage('toc')">开场</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开场</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_开场">
         <span class="tag with-pills" data-md5="170906[八方论谈]_开场" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="170906[八方论谈]_开场" onkeydown="enter(event,$(this))"></span>
@@ -248,7 +249,7 @@
 <br/>今天的议题我再一次地重复，就是《当台湾被统一》。我做这个节目，我一个主要的思维就是说：我希望在我们都知道，在一个不可避免的两岸关系的结局之中，能够找出一个最好的结局，或者最好的结果。当然了，这个和我自己生性比较乐观的个性有点关系。所以说在今天节目中，我们和王孟源王先生聊的事情，包括：是不是已经（准备）武统了，以及统一之后他对于台湾以后所面临的种种的政治、军事、外交、教育、还有各种文官制度方面的事情，是什么样的看法。我们想听听他的意见。<br/>
 <br/>现在我们就把王先生带进我们的画面之中。王先生，首先说一声谢谢，再说一声欢迎。<br/>
 <br/><a onclick="seek(175)">王孟源 02:55</a>
-<br/>很荣幸能够上你的节目。<br/><h2><h2 id="用事实和逻辑做研究" onclick="scrollPage('toc')">用事实和逻辑做研究</h2></h2>
+<br/>很荣幸能够上你的节目。<br/><h2><h2 id="用事实和逻辑做研究" onclick="scrollPage('toc')"><a class="ANCHOR" href="#用事实和逻辑做研究" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>用事实和逻辑做研究</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_用事实和逻辑做研究">
         <span class="tag with-pills" data-md5="170906[八方论谈]_用事实和逻辑做研究" data-tag="分析方法/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95">分析方法</a></span><input type="search" class="tag-edit-input" value="分析方法/" data-md5="170906[八方论谈]_用事实和逻辑做研究" onkeydown="enter(event,$(this))"></span>
@@ -261,7 +262,7 @@
 <br/><a onclick="seek(231)">史东 03:51</a>
 <br/>我觉得你这个点得非常的好。这也是我从一个主持人、制作人的角度，我觉得非常重要的一点，就是你所提出来的是一个客观的观察跟评论，甚至说是一种... 英文叫做 Educated Guess，一种具有常识的推理。我觉得这才是一种更重要的知识，对不对？<br/>
 <br/><a onclick="seek(259)">王孟源 04:19</a>
-<br/>因为我自己所受的训练是纯粹科学的，而且我真的相信用现实和逻辑来做推论，能够用绝对的理性来分析。所以如果习惯看我的部落格的人应该都知道，我坚持客观的、理性的态度。所以今天所谈的一切，都是客观的立场来看，最可能会发生的未来是什么样子，而不是我们自己主观认为什么是最好的。我在部落格上面也会偶尔谈到我自己主观、我希望的结局是怎么样的。但是我都会特别地声明——这是主观的期望，而不是客观的事实。<br/><h2><h2 id="世界三大问题：贫富不均、全球暖化、霸权交替" onclick="scrollPage('toc')">世界三大问题：贫富不均、全球暖化、霸权交替</h2></h2>
+<br/>因为我自己所受的训练是纯粹科学的，而且我真的相信用现实和逻辑来做推论，能够用绝对的理性来分析。所以如果习惯看我的部落格的人应该都知道，我坚持客观的、理性的态度。所以今天所谈的一切，都是客观的立场来看，最可能会发生的未来是什么样子，而不是我们自己主观认为什么是最好的。我在部落格上面也会偶尔谈到我自己主观、我希望的结局是怎么样的。但是我都会特别地声明——这是主观的期望，而不是客观的事实。<br/><h2><h2 id="世界三大问题：贫富不均、全球暖化、霸权交替" onclick="scrollPage('toc')"><a class="ANCHOR" href="#世界三大问题：贫富不均、全球暖化、霸权交替" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>世界三大问题：贫富不均、全球暖化、霸权交替</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_世界三大问题：贫富不均、全球暖化、霸权交替">
         <span class="tag with-pills" data-md5="170906[八方论谈]_世界三大问题：贫富不均、全球暖化、霸权交替" data-tag="经济/气候/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%B0%94%E5%80%99">气候</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="经济/气候/外交/战略" data-md5="170906[八方论谈]_世界三大问题：贫富不均、全球暖化、霸权交替" onkeydown="enter(event,$(this))"></span>
@@ -276,7 +277,7 @@
 <br/>二战。20 世纪刚好是全世界、全人类多灾多难的一个世纪，尤其是在前半。所以我们在 20 世纪之后，并没有贫富不均的问题。因为一战跟二战把这个问题给解决了。但是一旦长期和平以后，自然就会贫富不均。法国最近一个经济学家有一本很有名的书——就是《21 世纪资本论》。那里面提到一个很简单的逻辑：就是他去看资本报酬率（资本聚集之后成长的速度）跟 GDP 成长的速度（整个经济大小的成长速度）一相比，发现前者永远都是比后者大。就是在和平时期，都是前者比后者大。<br/>
 <br/>再重复一遍：前者是资本成长率（也就是资本累积的速率），然后后一个是全球的 GDP 成长率（也就是整个人类经济的规模）。所以这一旦确立，也就是说，在和平时期是前者比后者快。那么你用简单的逻辑就可以知道：一旦资本累积之后，资本所占世界经济的比例会越来越大，指数性地增长。我们在过去七十多年，就是目击到这个结果。然后我们现在看到很多热钱流来流去，都是这样的结果。这个跟台湾没有太大的关系，因为台湾不是国际资本运作的一个主要战场。<br/>
 <br/>第二个问题——我刚刚说 21 世纪有三大问题——第二个问题是全球暖化。这个跟台湾也没有太大的关系。当然，全球暖化的结果就是有很多比较强的风暴，未来水灾、旱灾都会更严重，但这是一个长期的问题。我们现在讲台湾，讲的是十年、二十年的未来了。真正跟台湾有最大关系的，是 21 世纪面临的第三个问题——就是全球霸主交接的问题。<br/>
-<br/><h2><h2 id="台湾是中美霸权斗争中的棋子" onclick="scrollPage('toc')">台湾是中美霸权斗争中的棋子</h2></h2>
+<br/><h2><h2 id="台湾是中美霸权斗争中的棋子" onclick="scrollPage('toc')"><a class="ANCHOR" href="#台湾是中美霸权斗争中的棋子" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>台湾是中美霸权斗争中的棋子</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_台湾是中美霸权斗争中的棋子">
         <span class="tag with-pills" data-md5="170906[八方论谈]_台湾是中美霸权斗争中的棋子" data-tag="中国/美国/中国台湾/外交/战略/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/中国台湾/外交/战略/军事战略" data-md5="170906[八方论谈]_台湾是中美霸权斗争中的棋子" onkeydown="enter(event,$(this))"></span>
@@ -290,7 +291,7 @@
 <br/>对。其实如果大家去看看中国古代历史，也是有例子的。不过我想在现代，因为这种霸权的思想更是普遍。像俄国基本上是一个区域霸权，它玩美国（全球霸主）同样的把戏。将来在霸主交接之后，对美国最好的、最有利益的是台湾不统不独。对中国最有利益的——无论是意识形态，还有对内宣传的传统——都不可能接受台湾无限地不统不独，所以这个问题必须要解决。尤其是有一个绝对的大限，就是建国 100 周年。不可能在建国 100 周年之后，台湾还不是中国的一个行政区。如果他们接受这样的话，他们的整个政权的正统性完全失去。<br/>
 <br/>所以我们一旦看到 2049 年是一个大限之后，你就会知道，它必须要在那之前解决。而且由于近来的发展，解决是越早越好。但是由于霸权交接的过程，不是马上可以发生的，所以不一定能够马上，必须要把它推迟一段时间。换句话说：中共要强行武统，其实在 10 年、15 年之前，在军事上就有底子。但是当时以它们的实力，如果强行地武统的话，在国际外交舆论上所付出的代价极为严重，基本上会完全打断它们现代化的进程。所以在两者相权之下，统一台湾跟中国本身现代化建设相比，还是一个相当次要的议题，所以就一直拖下去。拖到什么时候？必须要拖到它的实力，已经能够完全排除美国在西太平洋的干涉。<br/>
 <br/>而且最重要的是：美国即使要利用武统之后，在国际舆论上或者国际贸易规则上打击中国，也不会一呼百应。这里面最重要的，就是像澳洲跟欧洲。我们知道日本是绝对——除非政权更迭——否则一定是跟着美国来搞。所以中国最近搞一带一路，固然是有经济上产业升级，然后输出产能的这些考虑，但实际上在大战略上面也是很有意。一带一路基本上是要把中国跟欧洲连在一起，一旦欧洲跟中国的利益绑在一块之后，中国在区域上进行军事或者其他外交行动，就有很大的自由。因为美国不管说什么，欧洲都不会参与。欧洲不参与，美国的经济体量比中国还小，那么自然就没有没有什么好搞的。所以我认为：台湾必然会统一，而且这个统一的时间很容易猜，大概就是 10-20 年的未来。十年之后，中国基本上就会控制整个东亚跟西太平洋... 然后视跟欧洲贸易结合的紧密度，然后是否有导火线...<br/>
-<br/><h2><h2 id="民选体制和市场经济" onclick="scrollPage('toc')">民选体制和市场经济</h2></h2>
+<br/><h2><h2 id="民选体制和市场经济" onclick="scrollPage('toc')"><a class="ANCHOR" href="#民选体制和市场经济" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>民选体制和市场经济</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_民选体制和市场经济">
         <span class="tag with-pills" data-md5="170906[八方论谈]_民选体制和市场经济" data-tag="政治/经济/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="政治/经济/逻辑" data-md5="170906[八方论谈]_民选体制和市场经济" onkeydown="enter(event,$(this))"></span>
@@ -315,7 +316,7 @@
 <br/><a onclick="seek(1340)">王孟源 22:20</a>
 <br/>我现在讲的，事实上这都是有关系的。民主基本上就是市场经济搬到政治领域里面去。但是民主是一人一票，所以你没办法套利。所以它必然是非理性的多数会淹没理性的少数。我们现在看到，不止在欧美，更多的是在这种开发中国家，例如台湾或者是香港这种有民选制度（的地区）。但是事实上，民选制度只是把事情搞得越来越乱。<br/>
 <br/>这其实都跟我们现在讲这个统一的话题非常有关系。因为中共在过去的二十年，他们从邓小平刚刚去世的时候——1997 年，原本是认为民主民选制度，有可能成为中国未来体制的一部分。但是过去这二十年的历史，完全否定了。因为他们是以实践为主，他们是尊重现实，而不是迷信一个理念。既然民主的缺陷这么多，而且台湾这个社会已经证实了，它非常不够格搞民主。那么在统一之后，就不能够再继续搞民主——就是所谓的地方自治的民选。<br/>
-<br/><h2><h2 id="武力统一台湾" onclick="scrollPage('toc')">武力统一台湾</h2></h2>
+<br/><h2><h2 id="武力统一台湾" onclick="scrollPage('toc')"><a class="ANCHOR" href="#武力统一台湾" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>武力统一台湾</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_武力统一台湾">
         <span class="tag with-pills" data-md5="170906[八方论谈]_武力统一台湾" data-tag="中国/中国台湾/政治/战略/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="中国/中国台湾/政治/战略/军事战略" data-md5="170906[八方论谈]_武力统一台湾" onkeydown="enter(event,$(this))"></span>
@@ -342,7 +343,7 @@
 <br/><a onclick="seek(2053)">王孟源 34:13</a>
 <br/>用爱发电。这就是我在我的博客上常常遇到台湾年轻这一代来说：就是你说这些事情错的，但是人家总是有权利发言。我说发言的权利，意思是他不犯法，不犯法并不代表他是对的。你可以拿你自己的屎，往你自己的脸上抹。但是这不代表是正确的。李登辉的意思就是，把大家搞成这个态度，就是大家都拿屎、拿大便往自己的脸上涂，或者是互相丢来丢去。这个台湾，居然接受说这是合理的、应该的、正常的。<br/>
 <br/>你这样不但是愚蠢，而且是有严重的经济代价。就是企业，即使是没有意识形态的企业主，一看也知道这对他们的生意是有害的。那企业在一般的民主体制里面都会有很大的发言权，尤其像美国这样，基本上是财团垄断，他们才是幕后的权力中心。但是台湾李登辉为了要搞日系台独，必须把企业的发言权也阉割掉。那阉割掉唯一的办法就是搞这些什么民主化、多元化制度，自我麻醉的这些理念，基本上可笑到极点了，完全跟事实脱节。而且不但是他们的信仰与事实脱节，而且他们的态度就是鼓励与事实脱节，实在是很可笑的一件事情。<br/>
-<br/><h2><h2 id="台湾的未来" onclick="scrollPage('toc')">台湾的未来</h2></h2>
+<br/><h2><h2 id="台湾的未来" onclick="scrollPage('toc')"><a class="ANCHOR" href="#台湾的未来" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>台湾的未来</h2></h2>
         <div class="LI">
         <div class="USER" id="170906[八方论谈]_台湾的未来">
         <span class="tag with-pills" data-md5="170906[八方论谈]_台湾的未来" data-tag="中国/中国台湾/政治/战略/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/中国台湾/政治/战略/" data-md5="170906[八方论谈]_台湾的未来" onkeydown="enter(event,$(this))"></span>
@@ -426,10 +427,10 @@
 <br/><a onclick="seek(3766)">史东 01:02:46</a>
 <br/>很好很好，那是我们的福气。谢谢你，王先生，谢谢。<br/>
 <br/><a onclick="seek(3770)">王孟源 01:02:50</a>
-<br/>好吧，我们有空再聊。好好，拜拜。 </div>
+<br/>好吧，我们有空再聊。好好，拜拜。 </div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -557,5 +558,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

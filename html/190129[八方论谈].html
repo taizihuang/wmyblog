@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('超速陷阱')">超速陷阱</a></div><div><a onclick="scrollPage('FCPA 产业链')">FCPA 产业链</a></div><div><a onclick="scrollPage('Alstom 案和域外管辖权')">Alstom 案和域外管辖权</a></div><div><a onclick="scrollPage('如何营救华为孟晚舟')">如何营救华为孟晚舟</a></div><div><a onclick="scrollPage('中美贸易谈判时机')">中美贸易谈判时机</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1USWPxYaXBbyGPqHhx753gm0YXUhdH8ilA5CPI76hQ_o/edit">《从华为案来认识美国》</a></h1>
-<p class="DATETIME">2019-01-29</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1USWPxYaXBbyGPqHhx753gm0YXUhdH8ilA5CPI76hQ_o/edit">《从华为案来认识美国》</a></h1>
+<p class="PAGE_META">2019-01-29</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><br/>Credit: arbitrage<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><br/>Credit: arbitrage<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="190129[八方论谈]_开头">
         <span class="tag with-pills" data-md5="190129[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="190129[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -281,7 +282,7 @@
 <br/>对对，这也是一种福气嘛，我觉得对不对？是人心中的一种福气。然后我也为我自己请教一下，或者请问一下，也是为我的观众或者您的读者去。您的搬家从美国搬到台湾去，并不会影响你写部落格以及影响你出现在我们的节目之中，对不对？<br/>
 <br/><a onclick="seek(551)">王孟源 09:11</a>
 <br/>不会的不会的。好，我想台湾的 internet service 还不错吧。<br/>
-<br/><h2><h2 id="超速陷阱" onclick="scrollPage('toc')">超速陷阱</h2></h2>
+<br/><h2><h2 id="超速陷阱" onclick="scrollPage('toc')"><a class="ANCHOR" href="#超速陷阱" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>超速陷阱</h2></h2>
         <div class="LI">
         <div class="USER" id="190129[八方论谈]_超速陷阱">
         <span class="tag with-pills" data-md5="190129[八方论谈]_超速陷阱" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="190129[八方论谈]_超速陷阱" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/>其实我顺便提一下，据我了解，你住的区域还是高级区。（算是非常高级的）所以这个这个事情如果如果是这样子的话，那在特别在南方，在比较贫穷的地区，那那个事情是怎么样搞？那真的是没有人知道。<br/>
 <br/><a onclick="seek(1052)">王孟源 17:32</a>
 <br/>没有人知道，因为他们也没有管道可以抱怨，对不对？我们这边出了什么事情，说不定我有朋友或者朋友的朋友在哪一个电视台，或者是在哪一个报社，我可以讲。那些南方人都是穷人嘛，他们他们的莫名其妙被扣了两万块，是他们半年的收入。那就不见了。但是你网络上可以找得到这些消息，但是一般人不会去看，那主流媒体也不会去报道，所以大家就不知道。<br/>
-<br/><h2><h2 id="FCPA 产业链" onclick="scrollPage('toc')">FCPA 产业链</h2></h2>
+<br/><h2><h2 id="FCPA 产业链" onclick="scrollPage('toc')"><a class="ANCHOR" href="#FCPA 产业链" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>FCPA 产业链</h2></h2>
         <div class="LI">
         <div class="USER" id="190129[八方论谈]_FCPA产业链">
         <span class="tag with-pills" data-md5="190129[八方论谈]_FCPA产业链" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="190129[八方论谈]_FCPA产业链" onkeydown="enter(event,$(this))"></span>
@@ -331,7 +332,7 @@
 <br/>然后这还是二十年前，后来大概二十年前，他开始建立了一个完整的产业链，就是有中间人开始做 consulting firm。这个顾问公司他就到那个硅谷那边，反正你是一个低级的或中级的产品经理，你有什么内幕消息？比如说 Apple 的下一季卖的不好，但是我是一个低级经理。我知道我们在砍我们的采购量，那么砍采购量就代表我们的销路不好嘛，对不对？这个消息你就可以去到那个顾问公司，一次卖大概是卖十万到五十万不等。同样的也是比你的年薪还要高，这种人怎么不做白不做，因为你这个卖给那个顾问公司，顾问公司抽百分之百卖给下一个顾问公司。这个下一个顾问公司最后卖给这个对冲基金，对冲基金一次可以赚一亿，对不对？那最后大家利润均沾，然后平常自然没有人会去找他们，因为他们这个钱都分给那个律师跟法官去了，早就分的好好的。<br/>
 <br/>五年前我还写了那个部落格，也专门写了一篇文章报道这件事情。五年前当时纽约的联邦检查处有了一个新的检察官，是真的想要办这个，他就真的去办这一个案子。结果他起诉了几十个那个交易员，就是没办法把最大的那个对冲基金的老板定罪，为什么？因为他的白手套太多了。等到这个检察官追的飞得很近的时候，忽然最高法院裁定说，你这个定罪必须从泄露内幕消息的到第一个顾问，到第二个顾问，到第三个顾问，到最后卖给这个对冲基金，环环都定罪，才能够定到最后一环。你说这么一定下来，还有什么可以玩的，这个检察官根本不可能定到这个对冲基金，他也就放弃了。放弃以后，他到那个 Trump 上台之后，他就被开除了嘛。因为那个 Trump 耳朵软，倒不是说 Trump 跟他有什么仇，而是 Trump 耳朵软。所以这些对冲基金的人老是想要把它整下去，等到 Trump 上来以后他们就有办法把它整下去了。<br/>
 <br/>所以像这些事情，我是早有疑心了。但是你真的必须要有证据，有没有证据的话，我不敢公开讲。这个证据是什么？就是经济学人上详细报道，为什么？我再复述一下，经济学人的文章里面有，我的那个部落格的文章也摘要讲了一下：2012 年 Alstom 的主业有两个，一个是卖燃气轮机，这个就是用天然气来发电。<br/>
-<br/><h2><h2 id="Alstom 案和域外管辖权" onclick="scrollPage('toc')">Alstom 案和域外管辖权</h2></h2>
+<br/><h2><h2 id="Alstom 案和域外管辖权" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Alstom 案和域外管辖权" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Alstom 案和域外管辖权</h2></h2>
         <div class="LI">
         <div class="USER" id="190129[八方论谈]_Alstom案和域外管辖权">
         <span class="tag with-pills" data-md5="190129[八方论谈]_Alstom案和域外管辖权" data-tag="美国/政治/法国/经济/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E6%B3%95%E5%9B%BD">法国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="美国/政治/法国/经济/外交" data-md5="190129[八方论谈]_Alstom案和域外管辖权" onkeydown="enter(event,$(this))"></span>
@@ -394,7 +395,7 @@
 <br/><a onclick="seek(3156)">王孟源 52:36</a>
 <br/>这个不是 Trump 的 modus operandi（行为模式、作案惯例），他是商人嘛，他就是商业手段嘛，对不对？这种用司法手段去搞，他从来没有这种权利过，所以他也不会想着这样去做的。这完全是因为这批海盗为了自己赚钱，那必须要找那个钱多那又在美国没有势力的。那现在钱最多又在美国又是人人喊打的是什么？就是中国企业嘛，对不对？中国企业在海外销售靠海外销售最多的就是中兴跟华为。中兴、华为是这样被盯上的。不是因为这些人爱国，说我要帮助美国打击华为，而是因为他们要赚钱，必须要找软柿子捏。而软柿子就是指在国会那边没有人会反对的，对不对？你说美国国会有哪一个议员会反对说他们去抓华为的人了，没有了吗？对不对？政治正确是这样子。<br/>
 <br/>所以我之所以冒一点危险，把这件事情用中文讲出来，是因为觉得中国政府如果不了解幕后的真相，他处理的手段就不会正确。因为上次去年中兴那一件事情发生之后，他们处理的方法是什么？就是去找这些始作俑者，这些律师然后几千万、几亿的付给他们，希望他们能够减轻罚则。我觉得因为他们掏钱比那些法国的企业还要爽快。你如果回忆一下去年那个样子，这个很可能现在他们会这样子变本加厉去抓华为。就是因为上次中兴两次被抓，掏钱掏的太爽快了。他们觉得这个与其去找其他的法国企业，七亿他们掏的这么不快活，弄了五年才弄出来，才弄到七亿，不如抓中兴、华为，几个月九亿就很爽快的支票开来，而且还高兴的不得了，还以为自己捡到便宜了，对不对？你说如果你是司法部那一帮那一撮人，那个集团里面的人，你会觉得说你下次要找法国企业，还是要找中国企业。<br/>
-<br/><h2><h2 id="如何营救华为孟晚舟" onclick="scrollPage('toc')">如何营救华为孟晚舟</h2></h2>
+<br/><h2><h2 id="如何营救华为孟晚舟" onclick="scrollPage('toc')"><a class="ANCHOR" href="#如何营救华为孟晚舟" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>如何营救华为孟晚舟</h2></h2>
         <div class="LI">
         <div class="USER" id="190129[八方论谈]_如何营救华为孟晚舟">
         <span class="tag with-pills" data-md5="190129[八方论谈]_如何营救华为孟晚舟" data-tag="中国/美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/战略" data-md5="190129[八方论谈]_如何营救华为孟晚舟" onkeydown="enter(event,$(this))"></span>
@@ -447,7 +448,7 @@
 <br/><a onclick="seek(4156)">王孟源 1:09:16</a>
 <br/>所以我希望我这一次站出来，希望能够那弄点那个舆论的风声。也是因为三年多前，我在那个大对撞机那件事情，最后有点影响。原本开始写 blog 的时候，没有想到说我会有任何实际的影响。因为你想台湾那种状态有多少高人现在还在台湾也是埋没着，有多少人有正确的认识结果也是没有用，对不对？，但是在大对撞机的一件事情上，在中国大陆的舆论就有正面的影响。你想想看，这大陆十三亿人，比台湾要多多少倍。我一个人微言轻的外人讲的话，能够凭理性跟证据，就凭那个逻辑的力量能够有影响。这个让我对大陆的观感就好很多了，对不对？一个国家他的未来，他的那个未来的前途，其实是取决于他能不能够理性的听取合理的建议，逻辑的建议，然后采取最佳的方案。这个大陆在这一点上做的比台湾高明不知道到哪里去了。<br/>
 <br/>我希望这一次这批美国司法部跟律师这样子，为了私利来危害中美关系，来危害这些无辜的人，我是希望能够尽一点微薄的力量。然后因为我知道他们在玩什么花样。但是很奇怪的是很奇怪的，我好像是唯一一个注意到的人，所以希望能够有人听得到，刚好能有机会上你的节目。所以我赶快借这个机会也大声疾呼，希望能够有人转达到有权利执行的人。<br/>
-<br/><h2><h2 id="中美贸易谈判时机" onclick="scrollPage('toc')">中美贸易谈判时机</h2></h2>
+<br/><h2><h2 id="中美贸易谈判时机" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中美贸易谈判时机" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中美贸易谈判时机</h2></h2>
         <div class="LI">
         <div class="USER" id="190129[八方论谈]_中美贸易谈判时机">
         <span class="tag with-pills" data-md5="190129[八方论谈]_中美贸易谈判时机" data-tag="美国/中国/经济/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略" data-md5="190129[八方论谈]_中美贸易谈判时机" onkeydown="enter(event,$(this))"></span>
@@ -469,10 +470,10 @@
 <br/><a onclick="seek(4764)">史东 1:19:24</a>
 <br/>了解了解。孟源，非常谢谢，祝你一切顺利，好不好？一切顺心。然后随时我有什么要求，我会跟你联系，我希望你随时有什么想法，你跟我联系。<br/>
 <br/><a onclick="seek(4784)">王孟源 1:19:44</a>
-<br/>好，很荣幸上你的节目，谢谢。<br/></div>
+<br/>好，很荣幸上你的节目，谢谢。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -600,5 +601,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('香港的政治、文化、经济背景')">香港的政治、文化、经济背景</a></div><div><a onclick="scrollPage('私人银行')">私人银行</a></div><div><a onclick="scrollPage('CIA颠覆政权的套路')">CIA颠覆政权的套路</a></div><div><a onclick="scrollPage('汇丰银行和国泰航空')">汇丰银行和国泰航空</a></div><div><a onclick="scrollPage('宣传和载人登月')">宣传和载人登月</a></div><div><a onclick="scrollPage('香港和台湾的未来')">香港和台湾的未来</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1KB2SLafM5AAp8KYSN-Q7FkfJclIlumsCwpG86uDzvDo/edit">《观察香港动乱的端倪》</a></h1>
-<p class="DATETIME">2019-08-12</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1KB2SLafM5AAp8KYSN-Q7FkfJclIlumsCwpG86uDzvDo/edit">《观察香港动乱的端倪》</a></h1>
+<p class="PAGE_META">2019-08-12</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_开头">
         <span class="tag with-pills" data-md5="190812[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="190812[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -252,7 +253,7 @@
 <br/><a onclick="seek(102)">王孟源 01:42</a>
 <br/>很高兴你能容许一向即兴而作的我。此外在我们开始谈正题之前，我想做一个个人的宣布。就是有些读者因为我在半年多前提到，我准备回台湾找工作，所以他们一直会问说我的工作找的怎么样了。我大致解释一下，我找工作并不是因为我想要开辟一个新的生涯，而是在家里照顾我妈妈，然后每天去看望我医院里面的爸爸的时候，我希望还是能够有一些有意义的事情来充实我的生活。那这里面就有一个很大的限制，就是因为医院每天只有早上一个小时的访问时间，那我就是固定每个每天上午必须要开车带我妈妈去。这样一来，我觉得基本上只有两种工作可以做，一个就是只上下午班的那种，或者是我可以从家里工作的。后来有很多读者很热情地贡献了他们的 connection ideas那最后是我几个大学老同学把我牵线牵着过去。目前我原本我已经接受了一个offer，就是要在我家附近最近的那个国立大学开课。但是很不幸的，我儿子今年没有申请到如意的学校，所以他准备要明年重新申请。那这样一来，我就晚了一年。所以我想那个教职大概还是会等着我。所以大概明年这个时候我会回台湾，然后一方面在家里照顾双亲，另外下午就会到附近的一家国立大学当金融系的教授，这是我目前的计划。<br/>
 <br/>不过我还没有确定。就是我那还有就是另外一个朋友，我原本是希望觉得智库的工作，台湾智库的工作，我可以在家里面做。反正我现在写博客基本上就是做智库的工作嘛，对不对？只不过是没有正式的管道。那后来我去看了一下，结果发现台湾的智库还是让马英九跟龙应台那些人把持这些人的意见，跟我是... 所以后来我就有一个朋友说他可以另外开一个智库。不过他今年还要去选举，他选举上了就不会有时间搞这些事情。如果他没选举上的话，他可能会跟我合伙开一个智库，那这可能是在教职之外另外兼的。所以这个都还没有确定，就是因为还有一年嘛，所以这边提一提，让读者了解一下我目前的规划。<br/>
-<br/><h2><h2 id="香港的政治、文化、经济背景" onclick="scrollPage('toc')">香港的政治、文化、经济背景</h2></h2>
+<br/><h2><h2 id="香港的政治、文化、经济背景" onclick="scrollPage('toc')"><a class="ANCHOR" href="#香港的政治、文化、经济背景" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>香港的政治、文化、经济背景</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_香港的政治、文化、经济背景">
         <span class="tag with-pills" data-md5="190812[八方论谈]_香港的政治、文化、经济背景" data-tag="中国香港/政治/经济/文化"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF">中国香港</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%96%87%E5%8C%96">文化</a></span><input type="search" class="tag-edit-input" value="中国香港/政治/经济/文化" data-md5="190812[八方论谈]_香港的政治、文化、经济背景" onkeydown="enter(event,$(this))"></span>
@@ -262,7 +263,7 @@
 <br/>但是香港的话，我觉得他是一个比较特别的社会。因为他的文化根底很差。你如果... 比如说你看那个媒体的话... 台湾的媒体我已经是诟病已久，因为它既不专业也不中立，更不诚实。但是事实上台湾的新闻业媒体会衰落到这个样子，十几、二十年前受香港人的影响，香港人是始作俑者。我想苹果日报... 所以即使到现在，像台湾的媒体都还没有堕落到香港那样子。就是我这个所谓堕落是什么意思？就是自由时报或许是每天都需要，必须要篡改事实，或者是假造假造论点。但是我觉得中国时报还没有到那个地步。我有一篇专门的博文就讨论这些媒体他们的诚实的程度，就是可靠的程度，我也谈了这些事情。但是在香港，不管你是亲中派还是还是那个亲美派，他们的所谓的媒体就是撒谎，就是撒谎。他们的文化就是这样子。这是很不幸的。因为我之所以会想到这一点，是因为在这个访问之前，你问我有关汇丰银行，我要讲什么？我们讨论下来，你送我一篇香港的那个新闻截图那个什么，结果那个是我一看就觉得他是很明显是撒谎的，那这就让我联想起来，香港的媒体文化相当的糟糕。正因为这样子，所以他们没有一个很强的文化根基，所以特别容易受鼓动。<br/>
 <br/>另外一个最大的问题是，香港在二十多年前回归中国之后，原本第一任的特首知道在那个环节必须要产业升级，因为香港传统上在从 1949 年一直到 1997 年，它所一直发展的经济根基就是作为大陆的门户嘛，对不对？因为它跟大陆有特别的联络关系。不管在文化服务业跟制造业都是这样子，一直到现在它还是一个物流的中心，整个广东地区有很多集装箱是必须要从香港转运出口，空运的更多。但是当时的董建华就看出来，这个不能够长久依靠下去，因为大陆一定会逐渐发展嘛，发展下去很快的，他们就会到处建机场，建港口，到时候香港的这些传统的优势就不见了，所以不见了你就必须要往前走一步。其实这他也不是独家的观点，新加坡李家的那些，李家那父子两位也是早早就看到这样子。<br/>
 <br/>但是正因为香港回归中国之后，反而在往英美的民主制度上往前走了几步，这使得他的执行政效率立即大幅下降。大幅下降的结果，就是董建华的那几个计划没有一个实现了。如果你后来看到在 1990 年代末期，2000 年初期，新加坡还建了一些晶圆厂；可能新加坡也一直都是国际上船舶服务业的领头羊之一；他在海水淡化场上的技术是跟以色列并列的头两名。在这些方面，你可以看到新加坡都有高科技可以依赖，就是实体经济可以依赖。香港什么都没有。二十多年下来，你既没有以前的那些转口贸易的的利润，然后又没有自己产业升级所产生的高科技实业发展，这时候他的经济是靠什么？他的经济就变成靠中国的让利。这个让利是怎么让利？说来说去就是靠制度的不同。就是以往也是靠制度的不同，不过靠的是比较直接的那种低阶的制造业转口跟服务业的的转口。但是在最近二十年，他这些东西中国已经发展出来，赶上了他，可以直接替代了。那么香港的经济就越来越依据虚拟经济，就是金融、会计、法律服务、公证这些东西，就是比较高端，比较虚拟的服务业。<br/>
-<br/><h2><h2 id="私人银行" onclick="scrollPage('toc')">私人银行</h2></h2>
+<br/><h2><h2 id="私人银行" onclick="scrollPage('toc')"><a class="ANCHOR" href="#私人银行" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>私人银行</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_私人银行">
         <span class="tag with-pills" data-md5="190812[八方论谈]_私人银行" data-tag="金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="金融/管理" data-md5="190812[八方论谈]_私人银行" onkeydown="enter(event,$(this))"></span>
@@ -294,7 +295,7 @@
 <br/>不管怎么样，你可以看得出李焕他就比陈水扁要高明很多，他找的是全世界最好的藏钱所在。那这个我那个朋友跟我讲，负责你家账户的那个主管，就是香港人，就是从香港的支部，然后转到纽约支部来的。因为你在香港的服务，一些客户当然是可以。但是这些客户还是不太放心，他觉得太近了。他们不了解香港的法制是独立的，或者是他们就是担心现在会有这个引渡条约这种事情。所以后来他们就把这个香港人从香港调到纽约，专门负责跟台湾或者中国，或者是其他华人的客户。他的客户当然还包括一大堆台湾的富商，反正基本上都是那些那些财富都是不愿意露白的财富嘛。不愿意露白的财富，不能够露白的财富。 然后，他们也不在乎那个投资报酬率，反正就是机密为要。<br/>
 <br/>我扯了这么远，其实就是跟你讲，这个私人银行其实是香港的一大支柱。他一年几十亿美金这样进来的，一般你看不到。像我刚刚说的那个香港主管，他基本上就是负责招待这些客户嘛。像这样子一年也是几百万美金的赚。这种人他在香港生活下去，就是要靠着法治独立。你如果有了现在的这个引渡条约，就完全威胁到他们的生计。所以，这为什么这次因为引渡条约所引起的这个暴乱，它的规模和程度会超过四五年前的占中，就在于这一点。<br/>
 <br/>我刚刚说过，你有一个极端派，另一个极端派，还有一大堆中间派。上一次占中的时候，这些中间派没有参与嘛，他们只是在旁观。这一次这些中间派有的是会计师，有的是金融业者从业人员，他们有的是建筑师什么的，他们通通进去了。因为香港如果必须要尊重大陆的法律，像是藏钱，这个很简单嘛，你如果要，你如果香港去收大陆来的赃钱，然后大陆能够追溯的话，这还得了，这个行业全都跑光了，没有人会把钱拿到香港去嘛，对不对？同样的其他的生意也是一样。你为什么什么法律咨询，什么会计这些东西。如果是大陆能够问责的话，人家选择的地方太多了，不需要到你香港去，这些都是生计问题。所以这一次会闹得这么厉害，就是因为我在两个多礼拜前看到有一堆银行业的白领阶级，金融业的也上街游行。我就知道这一次会闹的比上次占中厉害很多，要更为长久。至于像是亲美派的那些暴乱分子，在香港占的比例相当大。但是他们还不是多数，他们事实上上次占中也已经闹过了，这一次是因为有中间派的支持。那这些人基本上他们没有理性的思考能力嘛，所以他们基本上是依习惯性或者是周边的回声，那这些中间派的也参与，对他们来说就是很大的鼓励。<br/>
-<br/><h2><h2 id="CIA颠覆政权的套路" onclick="scrollPage('toc')">CIA颠覆政权的套路</h2></h2>
+<br/><h2><h2 id="CIA颠覆政权的套路" onclick="scrollPage('toc')"><a class="ANCHOR" href="#CIA颠覆政权的套路" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>CIA颠覆政权的套路</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_CIA颠覆政权的套路">
         <span class="tag with-pills" data-md5="190812[八方论谈]_CIA颠覆政权的套路" data-tag="美国/政治/外交/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="美国/政治/外交/" data-md5="190812[八方论谈]_CIA颠覆政权的套路" onkeydown="enter(event,$(this))"></span>
@@ -322,7 +323,7 @@
 <br/>这个是一个这个很常见的一种，他们叫 false flag 嘛。就是制造一些假的事态来来转嫁这个罪名<br/>
 <br/><a onclick="seek(1974)">王孟源 32:54</a>
 <br/>在香港还没有发生。不过我很担心，因为也许他不是那么容易，因为这种狙击枪在乌克兰很容易弄到。但是在香港大概不是那么容易，所以我这个就绕回来了，说在处理这件事情上，我对中国政府的建议有短期跟长期，小跟大两个方面来看。短期跟小的来看，是你千万不要直接干预。从现在的这个势头来看，中国政府有这个智慧，因为目前这个暴动基本上就是地方暴动，你交给地方政府处理，你越是直接出手，越是给这些英美媒体闹大的机会。而且他们现在就是只等着你越闹越大。你如果不闹大的话，他们会栽赃。栽赃的话，比如说有武警进去的话，那一定会有人忽然就中了中那个，然后就洗不清了。即使你武警自己没有开枪，他们也会想办法栽你的赃，对不对？那所以你千万不要进去，进去了，就是帮忙他们栽赃。这有一个例外，有例外的情形就是如果他们把林郑逼下台了，那就只好直接预制管制，那这时候出手就必须要一块求稳，那直接坦克开进去了没办法。因为你这已经是颠覆了政府，那没有办法。<br/>
-<br/><h2><h2 id="汇丰银行和国泰航空" onclick="scrollPage('toc')">汇丰银行和国泰航空</h2></h2>
+<br/><h2><h2 id="汇丰银行和国泰航空" onclick="scrollPage('toc')"><a class="ANCHOR" href="#汇丰银行和国泰航空" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>汇丰银行和国泰航空</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_汇丰银行和国泰航空">
         <span class="tag with-pills" data-md5="190812[八方论谈]_汇丰银行和国泰航空" data-tag="中国/中国香港/政治/管理/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF">中国香港</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="中国/中国香港/政治/管理/金融" data-md5="190812[八方论谈]_汇丰银行和国泰航空" onkeydown="enter(event,$(this))"></span>
@@ -374,7 +375,7 @@
 <br/><a onclick="seek(3135)">王孟源 52:15</a>
 <br/>就没有名正言顺了。我去年就说你应该对等反击也是这样子。因为你他刚刚抽关税的时候，你做对等反击，有人说你不对... 那你如果拖了六个月以后才说我要对等反击，最后就没有办法，就就很奇怪了，对不对？国泰这东西很容易嘛，你说你也不需要什么新的政策，就是他现在这个交名单的政策。但是现在国泰是交的名单，就是把名单交上去，他没有还没有被要求说证明这些人没有参加示威什么的。那你如果只要把这个标准改成说，你必须要证明，最起码所有参与飞航管理的人都必须要经过测谎器的测验。而且这包括这不是飞航组员... 连他们的经理什么的，经理到后勤每一个，只要有一个人还没有通过测谎器测验，你就不能够通过中国领空。你要知道，香港虽然是在中国的海岸线上的，但是他只要离开香港海岸，大概五公里、十公里就进入中国领空，四周都是，连南边都是。你不要看南边，好像是海南边的，另外那些小岛都是中国的领土，所以它的中国领空其实把它团团围住。你如果说必须要通过测谎器测验，全公司十万个员工必须要通过测谎器测验通过了。我才让任何一个扳机通过周末领空，马上所有的国泰班机就全部没办法飞。一个月之内他就要就要破产。这很简单的事情，只看他敢不敢做。我觉得国泰已经是自己出头，准备要当出头鸟了。那你不做白不做，而且事实上你在军警政都不能够出手，只有在经济上能出手，那这个是最合适的。<br/>
 <br/>好吧，短期上的事情我已经讲的差不多了，我讲一下长期的。我想我没有详细解释为什么这个谈到香港会跟载人登月有关的。我只是把这个大纲标题送给你，你大概也在纳闷。<br/>
-<br/><h2><h2 id="宣传和载人登月" onclick="scrollPage('toc')">宣传和载人登月</h2></h2>
+<br/><h2><h2 id="宣传和载人登月" onclick="scrollPage('toc')"><a class="ANCHOR" href="#宣传和载人登月" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>宣传和载人登月</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_宣传和载人登月">
         <span class="tag with-pills" data-md5="190812[八方论谈]_宣传和载人登月" data-tag="中国/工业/宣传/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="中国/工业/宣传/" data-md5="190812[八方论谈]_宣传和载人登月" onkeydown="enter(event,$(this))"></span>
@@ -418,7 +419,7 @@
 <br/><a onclick="seek(4220)">王孟源 1:10:20</a>
 <br/>不一定是独立思考。就是能够别人教给你一套说法的时候，你能够做独立，会有足够的质疑能力来判断。高级知识分子是有能力不只是质疑，而且能够引申来推演来想到没有被直接提到的话题。<br/>
 <br/>我们要知道知识分子一定是人口中的少数，高级知识分子更是少数中的少数。这就是为什么宣传很重要。美国人为什么这么重视宣传？因为大部分的人口是没有理性质疑能力的。但是这些世界人口他们的态度还是决定你在国际上的话语权，话语权决定你的行动权。所以中国如果要保卫自己的权利，必须要做一些广告。那我认为载人登月是一个在这个阶段是一个很好很合适的广告。几百亿美元也不是太贵，因为你的收益可能是几百倍。这就是我对解决香港问题这个一个看法。因为你如果有了国际话语权，更强的国际话语权，国际行动权，这种类似香港的这件事情就不会发生，或者不会有这么广泛的支持。<br/>
-<br/><h2><h2 id="香港和台湾的未来" onclick="scrollPage('toc')">香港和台湾的未来</h2></h2>
+<br/><h2><h2 id="香港和台湾的未来" onclick="scrollPage('toc')"><a class="ANCHOR" href="#香港和台湾的未来" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>香港和台湾的未来</h2></h2>
         <div class="LI">
         <div class="USER" id="190812[八方论谈]_香港和台湾的未来">
         <span class="tag with-pills" data-md5="190812[八方论谈]_香港和台湾的未来" data-tag="中国台湾/中国香港/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF">中国香港</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国台湾/中国香港/政治" data-md5="190812[八方论谈]_香港和台湾的未来" onkeydown="enter(event,$(this))"></span>
@@ -449,10 +450,10 @@
 <br/><a onclick="seek(5065)">王孟源 1:24:25</a>
 <br/>我们只能够把国家民族的希望放在大陆上面了。这个我觉得大陆老一代有一些问题，那新一代还是有希望的。我觉得他们蛮有冲劲的，是但是需要一些智慧。大概年轻人只需要智。<br/>
 <br/><a onclick="seek(5091)">史东 1:24:51</a>
-<br/>对孟源非常谢谢，谢谢你，我们下回见。<br/></div>
+<br/>对孟源非常谢谢，谢谢你，我们下回见。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -580,5 +581,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

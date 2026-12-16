@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸')">俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸</a></div><div><a onclick="scrollPage('乌克兰春季攻势缩水、俄罗斯防线稳固')">乌克兰春季攻势缩水、俄罗斯防线稳固</a></div><div><a onclick="scrollPage('俄罗斯的军事战略是打持久战')">俄罗斯的军事战略是打持久战</a></div><div><a onclick="scrollPage('无人机广泛使用，俄乌战场像一战二战混合体')">无人机广泛使用，俄乌战场像一战二战混合体</a></div><div><a onclick="scrollPage('AI的智能是基于大数据的涌现现象，并非人类的逻辑智能')">AI的智能是基于大数据的涌现现象，并非人类的逻辑智能</a></div><div><a onclick="scrollPage('本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向')">本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向</a></div><div><a onclick="scrollPage('AI提高了文书工作的效率')">AI提高了文书工作的效率</a></div><div><a onclick="scrollPage('中国高等教育和产业发展脱节，导致年轻人高失业率')">中国高等教育和产业发展脱节，导致年轻人高失业率</a></div><div><a onclick="scrollPage('提问：金融反腐、AI投毒')">提问：金融反腐、AI投毒</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1kHxZ_ct-8YzhxnaJpuS3bddJqpLyLTk1wnsaSjfWuoI/edit">《烏克蘭大反攻是真的嗎？》</a></h1>
-<p class="DATETIME">2023-06-16</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1kHxZ_ct-8YzhxnaJpuS3bddJqpLyLTk1wnsaSjfWuoI/edit">《烏克蘭大反攻是真的嗎？》</a></h1>
+<p class="PAGE_META">2023-06-16</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 栗子<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 栗子<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_开头">
         <span class="tag with-pills" data-md5="230616[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="230616[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -249,7 +250,7 @@
 <br/>第二个跟反攻有关的，俄罗斯的内部是不是出现了窝里反？就是绍伊古这个国防部长跟实际上面在攻下巴赫穆特，甚至于他们有一个勋章就叫巴赫穆特绞肉机勋章，你知道吗？他们特别有勋章叫巴赫穆特绞肉机，这个是我订的这个瓦格纳的这个channel，他们在颁奖的时候，我觉得那个算是很血腥。好，他认为巴赫穆特几乎跟瓦格纳是画等号的，可是俄罗斯是不是发现了？发生了就是说他的军事指挥体系里面的内讧。<br/>
 <br/>第二段的部分我们会来谈AI，AI 你现在不能不谈，你光看美国的股市，基本上面就是从辉达你就知道 AI 概念是未来正夯的概念，它甚至于对于解决美国当下的经济的迟疑跟困境可能发生了一些的作用。最后如果有时间的时候，我们会再把关注在大陆的这个失业率，青年的失业率到20%，这又代表了什么？好了，先介绍来宾，透过我们的越洋的连线，人在的美东，大家非常喜欢的王孟源在线上。<br/>
 <br/><a onclick="seek(250)">王孟源 04:10</a> <br/>非常荣幸再来跟大家聊天。<br/>
-<br/><h2><h2 id="俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸" onclick="scrollPage('toc')">俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸</h2></h2>
+<br/><h2><h2 id="俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸">
         <span class="tag with-pills" data-md5="230616[龙行天下]_俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸" data-tag="俄罗斯/乌克兰/其他军事/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事/宣传" data-md5="230616[龙行天下]_俄乌战场假新闻：攻防伤亡比、水坝被炸、排雷战车、Zaluzhnyi与北溪被炸" onkeydown="enter(event,$(this))"></span>
@@ -271,7 +272,7 @@
 <br/><a onclick="seek(1039)">王孟源 17:19</a> <br/>对，最近的这些军事行动，你看他们摆拍的那些照片也都只是 Zelensky 跟其他的一些将军，Zaluzhnyi 已经不出现了，然后我认为他们在这个北溪进一步做造谣的活动，其实透露的最有用的消息是 Zaluzhnyi 可能是真的要退休了，可能是真的已经要去职了，要这样子才会被创造这个假新闻的人拿出来做替罪羔羊。<br/>
 <br/><a onclick="seek(1072)">唐湘龙 17:52</a> <br/>让他去背锅而已，就把这件事情想要送过去。<br/>
 <br/><a onclick="seek(1076)">王孟源 17:56</a> <br/>对，当背锅的。<br/>
-<br/><h2><h2 id="乌克兰春季攻势缩水、俄罗斯防线稳固" onclick="scrollPage('toc')">乌克兰春季攻势缩水、俄罗斯防线稳固</h2></h2>
+<br/><h2><h2 id="乌克兰春季攻势缩水、俄罗斯防线稳固" onclick="scrollPage('toc')"><a class="ANCHOR" href="#乌克兰春季攻势缩水、俄罗斯防线稳固" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>乌克兰春季攻势缩水、俄罗斯防线稳固</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_乌克兰春季攻势缩水、俄罗斯防线稳固">
         <span class="tag with-pills" data-md5="230616[龙行天下]_乌克兰春季攻势缩水、俄罗斯防线稳固" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="230616[龙行天下]_乌克兰春季攻势缩水、俄罗斯防线稳固" onkeydown="enter(event,$(this))"></span>
@@ -292,7 +293,7 @@
 <br/>然后这就是原本就是要让就让，反正你要碰到我们真正的防线，你必须要先越过这 17 公里，这 17 公里结果被到目前为止被乌军占领了大概四五公里左右， 1/3 左右，不到 1/3。那这不到 1/3 就是目前唯一的战果。他们那个在主攻方向连一公里都没有推进，最重要的指标是那 1000 多个要塞化的排阵地，你知道乌军打下来了几个？ 0 个，一个都没有打下来。<br/>
 <br/><a onclick="seek(1655)">唐湘龙 27:35</a> <br/>这基本上他还没真的碰到俄罗斯的阵地。<br/>
 <br/><a onclick="seek(1659)">王孟源 27:39</a> <br/>连防线，你看那个主攻方向有 5 道防线，他连第一道防线都还没有碰到。像这样子我刚刚已经解释过那个战略考虑，就是乌军这一波其实只动用了 8 个预备队的旅，就是全部 22 个预备队里面动用了 8 个旅，然后打了这一个多礼拜，其中有四个被打残了，就包括我刚刚提到的 37 跟 47 旅，这个必须要撤回去，但是你如果考虑到这样子他们还剩下 18 个旅，然后要做像样的攻势，一次至少要，至少要比这次要强一点，大概就要 12 个旅，对不对？一次进攻三四天可能有一半会被打残碎，就是他还可以再尝试两次。但是我觉得是，他们要是能够碰到第一道防线就已经很了不起了。到目前为止是根本连第一道防线都还没有碰到。<br/>
-<br/><h2><h2 id="俄罗斯的军事战略是打持久战" onclick="scrollPage('toc')">俄罗斯的军事战略是打持久战</h2></h2>
+<br/><h2><h2 id="俄罗斯的军事战略是打持久战" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄罗斯的军事战略是打持久战" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄罗斯的军事战略是打持久战</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_俄罗斯的军事战略是打持久战">
         <span class="tag with-pills" data-md5="230616[龙行天下]_俄罗斯的军事战略是打持久战" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="230616[龙行天下]_俄罗斯的军事战略是打持久战" onkeydown="enter(event,$(this))"></span>
@@ -302,7 +303,7 @@
 <br/>我刚刚提到一个礼拜前就有朋友来私下问我说，这目前的战局怎么样？我说我其实觉得很可惜，如果我来指挥的话，如果我来指挥俄军的话，我就会把前线前沿阵地的那些部队减半，为什么呢？因为我刚刚已经解释过，这个乌军投入的预备队越多，死伤就越多，消耗的就越多，而且目前的阵亡比大概可能超过 10:1，所以你必须要引诱他们深入才好。怕的就是这个乌克兰，我刚刚说的，如意算盘说打了一波两波，然后就跟美国组织说，真的打不下，我停手了，对不对？然后手底下还有还有十几个预备队旅，这样子你打了跟没打差不多，就是乌军多了一些死伤而已。所以我说如果我是俄军的指挥官，我会先诱敌深入，让他们第一周第二周就先有些战果，但现在目前这个战果是0。这样一来乌克兰到目前还没有真正承认说他们已经开始，还没有官方承认他已经开始打春季攻势，就是他们还在指望他们的美国爸爸容许他们收手，所以这个里面还有一些不确定性。<br/>
 <br/>但是我先指明一下，再提高另一个层次来解释这件事情。我的优先考虑是中国（大陆）、台湾跟全世界的利益。所以最好的事情，就是我上个月已经讲过，最好的发展方向是这一次乌克兰把他二十几个旅的预备队全部打残，然后俄军可以长驱直入，然后压迫欧洲来做政治反思。这样一来这个美国就没有在台海出手的，没有在台海挑起事端的底气。但是你如果是做决策的不是我、而是 Putin， Putin 的考虑，是俄国的利益、从俄国的利益来看，它最好的策略就是这样，温水煮青蛙，慢慢的打，为什么呢？因为我们刚刚看到，你刚刚也提到就是过去这一年多，北约的武器越给越多、越给越先进、越给越高级。下一个要给的是什么？已经确定了，是 F16，是你战斗机都给了，以后要再升级就不可能了，就不可能只靠提供武器，要再升级，现在如果俄国在未来一两月真的把乌克兰的预备队全部打光，然后在线一路的往基辅靠近。这样子平推直入的话，北约唯一的可能反应就是让波兰参战。波兰参战之后，下一步就是从波兰起飞的战斗机直接支援。这样子就是，这会分两步，第一步是波兰派军，然后波兰军在乌克兰作战，然后再下一步就是波兰军从波兰本土作战，一旦波兰军从波兰本土作战，就是北约下场了，这个战争就升级了，就真的会有核战争的可能。所以 Putin 的优先考虑就是继续占据优势，但是仍然是微弱建立优势，这个仍然容许西方的这些主流媒体撒谎遮掩的优势，然后不要一次很快的把战事结束，否则的话你一下子占据了大的优势就基本上必须要升级。<br/>
 <br/>所以我把这件事情讲清楚了，大家未来几个礼拜继续的看。当然现在美国人是不可能让乌克兰收手的，就乌克兰的如意算盘是说让跟美国爸爸回去喊疼，然后说可不可以不打了，但是美国人是一定要，一定会让他们至少再尝试一波，很可能会尝试几波。但是这都不可能打出什么结果来，因为你 8 个旅连他们的边都没碰到，你投入 12 个旅，顶多不就是在第一线那边刮刮皮而已，反而是俄军只想要做杀伤，他们并不想要把乌军的后备力量全部打残，因为真的打残了以后你这个 F16 一样，绝对也是没有用的。你看现在这个上个月的那个爱国者飞弹，被证明一点用都没有之后，Raytheon 这样的股票一下掉了，一天之内掉了百分之十几。你接下来 F16 很明显的也是准备要... 那个生产商的股票，要往下跌，对不对？<br/>
-<br/><h2><h2 id="无人机广泛使用，俄乌战场像一战二战混合体" onclick="scrollPage('toc')">无人机广泛使用，俄乌战场像一战二战混合体</h2></h2>
+<br/><h2><h2 id="无人机广泛使用，俄乌战场像一战二战混合体" onclick="scrollPage('toc')"><a class="ANCHOR" href="#无人机广泛使用，俄乌战场像一战二战混合体" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>无人机广泛使用，俄乌战场像一战二战混合体</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_无人机广泛使用，俄乌战场像一战二战混合体">
         <span class="tag with-pills" data-md5="230616[龙行天下]_无人机广泛使用，俄乌战场像一战二战混合体" data-tag="俄罗斯/乌克兰/军事装备"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87">军事装备</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事装备" data-md5="230616[龙行天下]_无人机广泛使用，俄乌战场像一战二战混合体" onkeydown="enter(event,$(this))"></span>
@@ -317,7 +318,7 @@
 <br/><a onclick="seek(2526)">王孟源 42:06</a> <br/>对，就是 Wagner 其实是所谓的 storm trooper，就是很特别的、强攻敌人工事的那种重装步兵，这在一战的时候很重要。二战的时候就全部都机械化了，对不对？这一次之所以打得很奇怪，需要这种 storm trooper，是因为信息化，我们到了信息化的时代，机械化装备在信息化环境下，UAV 无人机满天飞。你想想看，乌克兰跟俄罗斯两边都是几万、几万的小无人机，每个月这样子用，上个月有一个统计说乌克兰每个月损失 3 万架无人机，这个是为什么？大家如果要买股票可以去考虑买大疆，因为大疆是两边都用。一个月几万架他很消耗对不对？<br/>
 <br/><a onclick="seek(2584)">唐湘龙 43:04</a> <br/>就不用买买买什么军规的？他就是一般民用的去改装而已。<br/>
 <br/><a onclick="seek(2588)">王孟源 43:08</a> <br/>就是大部分的那些无人机是民用的，就是有 80% 是这种小的、这种民用的无人机。你在这种信息化、全面信息化的环境下，你机械化部队真的是没办法用凝聚成一个铁拳击穿，因为你这个铁拳一旦凝聚出来，他马上就看到，马上就是炮兵覆盖，对不对？或者没有空优的话更惨，被人家直升机的导弹覆盖，然后再加上有很多智能芯片，所以你的单兵导弹现在的效能提高非常多，比二战提高太多了。所以你现在打的，所以才会现在打的像是一个一战跟二战的很奇怪的融合体，就是你有机械化装备，甚至有空军跟直升机，但是大部分时候反而是像一战的那种战壕战，所以才必须要像 Wagner 那这样的 storm trooper 的就是强攻部队。<br/>
-<br/><h2><h2 id="AI的智能是基于大数据的涌现现象，并非人类的逻辑智能" onclick="scrollPage('toc')">AI的智能是基于大数据的涌现现象，并非人类的逻辑智能</h2></h2>
+<br/><h2><h2 id="AI的智能是基于大数据的涌现现象，并非人类的逻辑智能" onclick="scrollPage('toc')"><a class="ANCHOR" href="#AI的智能是基于大数据的涌现现象，并非人类的逻辑智能" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>AI的智能是基于大数据的涌现现象，并非人类的逻辑智能</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_AI的智能是基于大数据的涌现现象，并非人类的逻辑智能">
         <span class="tag with-pills" data-md5="230616[龙行天下]_AI的智能是基于大数据的涌现现象，并非人类的逻辑智能" data-tag="应用技术/AI技术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a></span><input type="search" class="tag-edit-input" value="应用技术/AI技术" data-md5="230616[龙行天下]_AI的智能是基于大数据的涌现现象，并非人类的逻辑智能" onkeydown="enter(event,$(this))"></span>
@@ -327,7 +328,7 @@
 <br/>我说忽然有了很多突破，要再解释一点。这个可能是技术性比较高一点，就是这一波的 AI 所用的技术是所谓的 Deep learning 深度学习。它的用法就是把 AI 做成一个黑箱。你真的并不了解深度学习它的思考能力是怎样，（深度学习）其实是训练好几层的所谓的 Neuron——这个技术细节我不谈了，我想对大部分听众来说没有什么意义。但是（ 深度学习）有几个特点，我要先讲一下：第一个特点，它需要海量的数据去训练。大家回想一下几年前，他们下西洋棋跟下围棋，AI 突破的原因是因为规则确定，所以他们可以让 AI 跟 AI 自己下——它不但可以看以前的棋谱，而且可以让 AI 跟 AI 自己下，一下就是几亿或者是几万亿场的棋。<br/>
 <br/>过去这几年非常抢眼的这个所谓 ChatGPT，这是所谓 Generative AI，它所需要的数据更是离谱。GPT 这个缩写，它其实是 Generative Pre-trained Transformer 的缩写。Transformer 是处理文字的、处理语言的一个技巧，这是 2019 年 Google 发明的。 2019 年第一代的 Transformer 出来的时候，他们训练用了 10^19 个训练数据——1亿是 10^8——10^19 就是 1000 亿亿个数据。到了 2021 年就是两年前，一个画画的 AI 程序（叫做 stable diffusion）出来的时候。Stable diffusion 用了 10^20.5 个数据点去训练，也就是 3 万亿亿个数据点。去年 ChatGPT-3.5 第一次能够写东西出来的时候，它用了 10^23 个训练点， 1千万亿亿个训练点。到今年升级到 ChatGPT-4，所需要的数据是 10^25个，10 亿亿亿。大家想想看这有多可怕？我们人体里面有几个原子？差不多就是 10^25 个，所以这个是非常惊人的，比天文数字还要惊人的。<br/>
 <br/>我再解释他第二个特点，就是为什么需要这么大的的数据来做这些运算。因为他用这种所谓的 Brute force 强力去突破 AI 智能，用深度学习去强力突破产生智能的假象。它这并不是真的智能，而是智能的一个假象，它是一个涌现的现象。我在博客里面有讨论，但我在这里再简单地介绍一次。所谓的涌现现象就是你在不同尺度之下会有好像质变的感觉。一个常用的例子就是：你如果只看水分子的话，这完全是一个量子力学的现象。是一个水分子跟另外一个水分子，然后又有另外一个水分子，对不对？但是这个水分子的数量够多，比如说 10^20 个水分子在一起的时候，它就变成一个流体——就是我们平常人想象的水的那个样子——这就是一个涌现的现象。这个水的性质你又觉得它会从高处往下流了，然后它会有波动，然后你的手指去搅它会这个样子。这些现象你如果只看水分子的时候都是想象不到的——1个水分子你想象不到，2个水分子作用你也想象不到，100 个水分子你也是想象不到，要有10^20 个的水分子在一起，它一下子就变成这样子了。同样的，我们现在在用的这个 Generative AI 也是这样子。你只送一个数据进去的时候，他就是在胡说八道，你送 1 亿个数据进去的时候，他还是在胡说八道，你送 1 亿亿个数据进去之后，他还是在胡说八道。超过一个门槛之后，它忽然就好像有智能了，讲得像模像样，所以这是一个涌现的现象。<br/>
-<br/><h2><h2 id="本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向" onclick="scrollPage('toc')">本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向</h2></h2>
+<br/><h2><h2 id="本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向" onclick="scrollPage('toc')"><a class="ANCHOR" href="#本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向">
         <span class="tag with-pills" data-md5="230616[龙行天下]_本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向" data-tag="应用技术/AI技术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a></span><input type="search" class="tag-edit-input" value="应用技术/AI技术" data-md5="230616[龙行天下]_本世代AI的局限：依赖大数据、没有逻辑思考、容易被误导，提出三个研究方向" onkeydown="enter(event,$(this))"></span>
@@ -350,7 +351,7 @@
 <br/>根据这些局限我做几个预测了。第一个预测就是接下来两三年除了继续把这个量变成质变的这个涌现现象的门槛稍微往下压一点，就是 10^25 是太离谱了，10^20 还勉勉强强，这是第一个方向。<br/>
 <br/>第二个方向就是针对我刚刚提到的两个例子：一个是它没有逻辑思考能力，数学题它没办法。这个补救的办法就是现在网络上有能够你问它说怎么样分解1007，它帮你做出来的网站，它是专门做这个，所以你可以试图让 AI 跟这些用手工把逻辑写进去的程序，小的 module 组件联合起来，这样子 AI 就可以回答这个问题。<br/>
 <br/>然后第三个发展方向就是，AI 如果继续发展下去，像现在这样子对错不分、真假不变的话，会是一个很大的限制。有些应用是需要确定、要求真的。我觉得在未来 5 年能够发展出一个新的套件，说要求必须是真的。这还是有一点可能，就是不一定能做得到100%，但是还是有一点可能。就是你将来去接 ChatGPT 的时候可以说，我要求的不是普通的ChatGPT，不是那个随便打屁的的ChatGPT，而是要精确的ChatGPT。这在 5 年内是有可能做出来的。<br/>
-<br/><h2><h2 id="AI提高了文书工作的效率" onclick="scrollPage('toc')">AI提高了文书工作的效率</h2></h2>
+<br/><h2><h2 id="AI提高了文书工作的效率" onclick="scrollPage('toc')"><a class="ANCHOR" href="#AI提高了文书工作的效率" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>AI提高了文书工作的效率</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_AI提高了文书工作的效率">
         <span class="tag with-pills" data-md5="230616[龙行天下]_AI提高了文书工作的效率" data-tag="应用技术/AI技术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a></span><input type="search" class="tag-edit-input" value="应用技术/AI技术" data-md5="230616[龙行天下]_AI提高了文书工作的效率" onkeydown="enter(event,$(this))"></span>
@@ -365,7 +366,7 @@
 <br/><a onclick="seek(3855)">唐湘龙 01:04:15</a> <br/>对了，就现在的孩子或者未来的年轻人，你可能需要具备的技能不是去研发AI，而是你要如何去 Queue  AI， 叫 AI 能够精准地回应你的问题，因此你问 AI 问题会成为一个很高深的学问，能够精准地问 AI 是重要。<br/>
 <br/><a onclick="seek(3874)">王孟源 01:04:34</a> <br/>你精准地问 AI 是一门学问，但这个是可以自己摸索训练。最大的问题是我刚刚提到的那三四个局限是，这你必须是要学理工的人才能很好地改进。<br/>
 <br/><a onclick="seek(3887)">唐湘龙 01:04:47</a> <br/>没错，就同时 AI 给你的答案，你要有能力再去 go through 的去把它去把 review 过，从你的专业去告诉，去知道里面可能有一些的错误。<br/>
-<br/><h2><h2 id="中国高等教育和产业发展脱节，导致年轻人高失业率" onclick="scrollPage('toc')">中国高等教育和产业发展脱节，导致年轻人高失业率</h2></h2>
+<br/><h2><h2 id="中国高等教育和产业发展脱节，导致年轻人高失业率" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国高等教育和产业发展脱节，导致年轻人高失业率" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国高等教育和产业发展脱节，导致年轻人高失业率</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_中国高等教育和产业发展脱节，导致年轻人高失业率">
         <span class="tag with-pills" data-md5="230616[龙行天下]_中国高等教育和产业发展脱节，导致年轻人高失业率" data-tag="中国/教育/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/教育/管理" data-md5="230616[龙行天下]_中国高等教育和产业发展脱节，导致年轻人高失业率" onkeydown="enter(event,$(this))"></span>
@@ -393,7 +394,7 @@
 <br/><a onclick="seek(4505)">唐湘龙 01:15:05</a> <br/>对了，就是跟台湾的过去，就是大家都迷恋了当一个大学生，所以把过去很多的专科，其实过去有很多很好的专科学校或者是职业学校，现在在台湾几乎都消失了，那个情况，希望大陆不会走上这一步，因为台湾在过去错误的教改政策之下，今天你回头去看，付出了非常惨痛的代价，培养的大量的无用人才。<br/>
 <br/><a onclick="seek(4532)">王孟源 01:15:32</a> <br/>这是自己打自己的脚，而且都是盲目地去学美国。美国有这个本钱啊，因为他从 80 年代就开始经济虚拟化、空心化、金融化，你这个没办法占据，他们有美元，台湾有美元吗？台湾发行的货币叫做美元吗？大陆货发行的货币是国际储备货币吗？没有那个本钱、你不想要产业空心化，你就不要搞这些胡说八道的。<br/>
 <br/><a onclick="seek(4558)">唐湘龙 01:15:58</a> <br/>孟源讲的这一点，他当然还另外一个就大陆应该去思考的公共政策问题，就是说美国相对来讲是一个对于精英移民开放而且鼓励的环境，所以许多其他国家培养的精英，美国可以收纳来作为这个使用，所以它对高端人才的培养跟增补，它低端的人才那价格压得非常非常低，所以还是有很多很低端的移民愿意的涌进美国，但是在大陆是没有这一块的，大陆所有的人才绝大部分都要靠自己培养。这个在教育政策当中必须要好好的思索的。<br/>
-<br/><h2><h2 id="提问：金融反腐、AI投毒" onclick="scrollPage('toc')">提问：金融反腐、AI投毒</h2></h2>
+<br/><h2><h2 id="提问：金融反腐、AI投毒" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：金融反腐、AI投毒" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：金融反腐、AI投毒</h2></h2>
         <div class="LI">
         <div class="USER" id="230616[龙行天下]_提问：金融反腐、AI投毒">
         <span class="tag with-pills" data-md5="230616[龙行天下]_提问：金融反腐、AI投毒" data-tag="中国/金融/管理/应用技术/AI技术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理/应用技术/AI技术" data-md5="230616[龙行天下]_提问：金融反腐、AI投毒" onkeydown="enter(event,$(this))"></span>
@@ -421,10 +422,10 @@
 <br/><a onclick="seek(5063)">王孟源 01:24:23</a> <br/>很高兴跟大家聊天。<br/>
 <br/><a onclick="seek(5065)">唐湘龙 01:24:25</a> <br/>好孟源说晚安，跟大家说说晚上，跟大家说周末快乐，跟孟源说端午节快乐，下个月见，拜拜。<br/>
 <br/><a onclick="seek(5071)">王孟源 01:24:31</a> <br/>好，端午节快乐。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -552,5 +553,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

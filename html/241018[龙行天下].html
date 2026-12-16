@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战场核危机')">俄乌战场核危机</a></div><div><a onclick="scrollPage('美国大选辩论')">美国大选辩论</a></div><div><a onclick="scrollPage('美国大选民调的误差')">美国大选民调的误差</a></div><div><a onclick="scrollPage('大选后的内政和外交政策变化')">大选后的内政和外交政策变化</a></div><div><a onclick="scrollPage('美国大选资金')">美国大选资金</a></div><div><a onclick="scrollPage('用认知架构理解世界真相')">用认知架构理解世界真相</a></div><div><a onclick="scrollPage('中国经济的三个问题，新货币刺激')">中国经济的三个问题，新货币刺激</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1AuTUaRdMU3loQp5hfsVCebmAUphA7uwSIPlCwnnQQU8/edit">《美國大選的最後預測！及選後的世界！》</a></h1>
-<p class="DATETIME">2024-10-18</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1AuTUaRdMU3loQp5hfsVCebmAUphA7uwSIPlCwnnQQU8/edit">《美國大選的最後預測！及選後的世界！》</a></h1>
+<p class="PAGE_META">2024-10-18</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_开头">
         <span class="tag with-pills" data-md5="241018[龙行天下]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="241018[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -248,7 +249,7 @@
 <br/><a onclick="seek(30)">唐湘龙 00:30</a> <br/>哈哈哈，我老婆常常提到... 你知道，我老婆常常提到你，说你看王孟源瘦那么多，哈哈哈。<br/>
 <br/>好，欢迎来到龙行天下，我是唐湘龙。今天星期五的时间。昨天的这个时间，昨天大家都在等超级月亮，今天大家在等王孟源。好，因为距离美国总统大选剩下三个星期不到，在美东的时间 11 月 5 号投票。其实以美国的政治气氛来讲，现在都已经紧锣密鼓。同时毕竟美国还是当下的 superpower 了，所以全世界美国的朋友圈子里面也都屏息以待这场选举的结果，因为它会牵动到的这个层面是非常宽广的。所以今天在我们线上的王孟源为大家做一个选前的一个总体的分析。来，在我们线上的，我们透过越洋的视讯连线的人在美东的、跟我大概相差是一个小时的王孟源，欢迎。<br/>
 <br/><a onclick="seek(106)">王孟源 01:46</a> <br/>大家好，很高兴有这个机会再跟大家聊天。<br/>
-<br/><h2><h2 id="俄乌战场核危机" onclick="scrollPage('toc')">俄乌战场核危机</h2></h2>
+<br/><h2><h2 id="俄乌战场核危机" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场核危机" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场核危机</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_俄乌战场核危机">
         <span class="tag with-pills" data-md5="241018[龙行天下]_俄乌战场核危机" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="241018[龙行天下]_俄乌战场核危机" onkeydown="enter(event,$(this))"></span>
@@ -286,7 +287,7 @@
 <br/><a onclick="seek(1639)">王孟源 27:19</a> <br/>但是现在 CDU 的主席已经不是 Merkel 了，那是一个叫做 Friedrich Merz 的人。这个 Friedrich Merz 在今天慷慨激昂地在国会演讲说，我如果上台，马上会给 Putin 发一个 24 小时的 ultimatum 最后通牒，叫他立刻从乌克兰撤军，不然我们德国就会提供导弹让乌克兰去打莫斯科。哈哈哈，你说这有多脱离现实，这种事连 Scholz 都不敢做。<br/>
 <br/><a onclick="seek(1683)">唐湘龙 28:03</a> <br/>对，就是他，我都不知道他们怎么讲，他们讲的好像莫斯科打不到柏林一样，只有他能够打到莫斯科。<br/>
 <br/><a onclick="seek(1691)">王孟源 28:11</a> <br/>对。这真的是完全脱离现实的，Putin 不是怕你的导弹打到莫斯科，而是怕无限升级下去，再两三步就是核子战，对不对？核子战发生的时候俄国人固然倒霉，你德国人是不是更倒霉？你说连这本基本的常识都没有，这就是他们的领导。我们一直在说 Scholz 有多么的无能、多么的笨，但他至少当了两三年领导之后有了点常识，所以在 Biden 退让之前，他就已经明确地说，即使美国解禁，德国也不会。结果现在德国的下一任领导... 这就是当前欧盟政治的悲哀。你如果不是特别的蠢、特别的坏、特别的要卖国来取悦美国的美国或者是这些白左的话，你根本就选不上。所以就算是为了选举，你也必须要说这些蠢话、疯话，所以真的是。好了，那欧洲讲完了，我们现在谈谈美国大选。<br/>
-<br/><h2><h2 id="美国大选辩论" onclick="scrollPage('toc')">美国大选辩论</h2></h2>
+<br/><h2><h2 id="美国大选辩论" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大选辩论" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大选辩论</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_美国大选辩论">
         <span class="tag with-pills" data-md5="241018[龙行天下]_美国大选辩论" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="241018[龙行天下]_美国大选辩论" onkeydown="enter(event,$(this))"></span>
@@ -303,7 +304,7 @@
 <br/>为什么这一次，一个多月前她在辩论的时候能够胜出呢？因为这个辩论的话题是可以事先预测的，然后她死背了，花了一个多月死背了几百条所谓的 talking point，所以过去这两个月你可以很明显的看到，只要是你问她这些 talking point 论点、预测的论点的问题，她就能够给出像样的答案，而且这些像样答案，你一个月前、两个月前问的，跟现在她所回答的一个字都不差，因为她是死背下来的。但是你只要稍微超过，不是说有侮辱性或者是刁难的问题，你只要是比较没有想到的细节，就是因为他在准备的时候是针对 Trump 可能会问的问题、会谈到的话题，所以你只要问一些比较难没有预测的问题，不太相关的问题，她就会出丑，就会当场一个字都讲不出来。她是根本就胸无点墨，这是很明显的事情。所以她虽然在上个月的辩论胜出，但是选举在那之后还有将近两个月，她要出丑时间多得很。的确出丑了，这个礼拜，她居然为了接触到男性选民——首先他们在公关里面说为了接触男性选民——所以她上了 Fox News 接受采访。这个 Fox News 的主持人很客气，但是他没有向其他主流媒体，因为其他主流媒体都是建制派的，而且是民主党建制派的，所以都是问一些你喜欢吃什么啦？你喜欢在厨房烤什么样的糕饼这种软性问题？要不然就是事先把问题先写下来，让她先去背草稿。<br/>
 <br/><a onclick="seek(2133)">唐湘龙 35:33</a> <br/>先准备，对。<br/>
 <br/><a onclick="seek(2135)">王孟源 35:35</a> <br/>但是这个 Fox News 不是这样子， Fox News 就是没有越矩，没有刁难，但是就是问一些真正的有内涵的问题，结果她就出丑了。他问了一个很简单的问题，就是就说你的竞选口号有一个是说要改变，要变好、变强，但是过去三年你不是副总统吗？你要从哪里变好、变强？结果呢，她就说你这个是太侮辱人了，知道吧？就是她就直接发飙了，因为她答不出来。其他的一些只要是有政策内涵的东西她都答不出来。<br/>
-<br/><h2><h2 id="美国大选民调的误差" onclick="scrollPage('toc')">美国大选民调的误差</h2></h2>
+<br/><h2><h2 id="美国大选民调的误差" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大选民调的误差" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大选民调的误差</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_美国大选民调的误差">
         <span class="tag with-pills" data-md5="241018[龙行天下]_美国大选民调的误差" data-tag="美国/政治/宣传"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="美国/政治/宣传" data-md5="241018[龙行天下]_美国大选民调的误差" onkeydown="enter(event,$(this))"></span>
@@ -320,7 +321,7 @@
 <br/><a onclick="seek(2427)">王孟源 40:27</a> <br/>所以 Trump 跟民主党竞选的时候，因为 Trump 的基本盘就是这些人口少稀少的农业州。所以原本就有一个 2% 的偏差，就是你民主党必须要胜出 2% 的所谓的 popular vote 就是选票你才会有机会在选举人上面拉平，这是第一。<br/>
 <br/>第二点是民调本身也有一个系统性的偏差，这个是我上个月就有的，因为支持 Trump 的选民就是对主流媒体有质疑的那些人，所以他们先天接到这些民调的时候就不喜欢回答他们的电话。所以你即使是很诚实的去做民调，也会少掉 2%。所以你再扣掉 2%。然后最后就是我在上个月也提到的，现在因为事关建制派跟民粹派的斗争，所以这些主流媒体都全部偏心加码给 Harris 做支持，这里面又扭曲了另外 2%。所以两边真正要打平，其实是这些民调必须显示 6% 的差异。4.5% 其实是 Trump 会赢 1.5%，那 1.5% 其实是在它的公差里面，因为这些民调的公差是民调的误差，是 3 ~ 4 个%，对不对？所以我上个月才会私下跟你讲说，我认为是 Trump 领先，但是领先得不大。<br/>
 <br/>过去这个月发生了什么事呢？就是两个飓风，然后再有 Harris 的这些失言，她透露了自己胸无点墨的事实，所以现在 Trump 的胜率又从 60% 升回 70%+。很可能未来三个礼拜，如果 Biden 政权不小心的话，还会落后的越来越远。这是为什么？我刚刚提到，我不到半个小时前讨论拜登最后退让的原因。因为他现在没有本钱。你现在再跟乌克兰加码，乌克兰本身已经是一个拖累选举的话题，你如果再在那边加码的话，这个 Harris 获胜的几率就会进一步的缩小。所以这是我对到目前为止大选的分析。<br/>
-<br/><h2><h2 id="大选后的内政和外交政策变化" onclick="scrollPage('toc')">大选后的内政和外交政策变化</h2></h2>
+<br/><h2><h2 id="大选后的内政和外交政策变化" onclick="scrollPage('toc')"><a class="ANCHOR" href="#大选后的内政和外交政策变化" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>大选后的内政和外交政策变化</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_大选后的内政和外交政策变化">
         <span class="tag with-pills" data-md5="241018[龙行天下]_大选后的内政和外交政策变化" data-tag="美国/政治/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/政治/外交/战略" data-md5="241018[龙行天下]_大选后的内政和外交政策变化" onkeydown="enter(event,$(this))"></span>
@@ -346,7 +347,7 @@
 <br/>现在如果 Trump 当选的话会是怎么样的呢？我觉得 Trump 跟 Biden 比起来，Trump 全心全意地支持犹太人，全心全意地支持以色列，但是他又不喜欢出兵，所以最可能的选项是他在财物跟外交上全力支持以色列，然后并不真正地派陆军出手，这其实也是目前拜登能够勉强保住的底线。就是我顶多只派反导部队，100 多人的反导部队去帮你拦截伊朗的导弹，但是你要打伊朗，我不想参加。但是当然 Netanyahu 如果出手的话，一定会搞一场大的，而且会希望能够炸死他们的元首，伊朗的元首不是总统。<br/>
 <br/><a onclick="seek(3402)">唐湘龙 56:42</a> <br/>是，他的精神领袖。<br/>
 <br/><a onclick="seek(3404)">王孟源 56:44</a> <br/>精神领袖，一定要出手。他们其实在哈马斯已经成功了，然后在 Hezbollah 成功了两次，所以他很可能会是冲着那一点来出手的。所以我觉得这就是这一次大选会影响到的事情。<br/>
-<br/><h2><h2 id="美国大选资金" onclick="scrollPage('toc')">美国大选资金</h2></h2>
+<br/><h2><h2 id="美国大选资金" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大选资金" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大选资金</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_美国大选资金">
         <span class="tag with-pills" data-md5="241018[龙行天下]_美国大选资金" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="241018[龙行天下]_美国大选资金" onkeydown="enter(event,$(this))"></span>
@@ -361,7 +362,7 @@
 <br/><a onclick="seek(3553)">王孟源 59:13</a> <br/>这么悬殊的情况，但是你如果考虑到连那个所谓的 action committee，就是那个我刚刚讲...<br/>
 <br/><a onclick="seek(3561)">唐湘龙 59:21</a> <br/>政治行动委员会。<br/>
 <br/><a onclick="seek(3562)">王孟源 59:22</a> <br/>对，政治行动委员会，那就变成 3:2 了，还是 Harris 领先。原因是因为那些超级富豪还是比较喜欢减税的，所以他们还是比较支持 Trump 的。所以我对这一个大选只能够说...<br/>
-<br/><h2><h2 id="用认知架构理解世界真相" onclick="scrollPage('toc')">用认知架构理解世界真相</h2></h2>
+<br/><h2><h2 id="用认知架构理解世界真相" onclick="scrollPage('toc')"><a class="ANCHOR" href="#用认知架构理解世界真相" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>用认知架构理解世界真相</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_用认知架构理解世界真相">
         <span class="tag with-pills" data-md5="241018[龙行天下]_用认知架构理解世界真相" data-tag="分析方法/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95">分析方法</a></span><input type="search" class="tag-edit-input" value="分析方法/" data-md5="241018[龙行天下]_用认知架构理解世界真相" onkeydown="enter(event,$(this))"></span>
@@ -372,7 +373,7 @@
 <br/>这也是为什么这些谎言帝国能够成功的原因。因为能够建立这种认知架构的人，100 万个人里面也没有一个。所以他们的大众媒体可以堂而皇之、理直气壮地撒谎。因为你（发现）撒谎以后，他也可以说，我们就错了那一次。下一次再撒谎。你能确定我是在撒谎吗？你如果独立的来看，每一个都是独立的那个的论断，对不对？那你就没有办法真正地判断他们会怎么样。就是美国人对他们国内的主流媒体的信任度，自己的民调显示出来是 9%，十个人里面都没有一个人相信，没有人相信纽约时报是可信的，但是纽约时报还是天天地刊几百篇谎言。为什么？还是有效啊！你明明知道他在撒谎的，人还是会受影响，对不对？这是心理效应。为什么我们看历史的时候总是会说那些皇帝被进谗言，我们听到都是很明显的谗言，对他们为什么...<br/>
 <br/><a onclick="seek(3732)">唐湘龙 01:02:12</a> <br/>这么容易辨认的谎话，皇帝为什么这么容易骗。<br/>
 <br/><a onclick="seek(3736)">王孟源 01:02:16</a> <br/>不是因为他们特别笨，而是因为人性就是这样子。因为没有受过严谨逻辑训练，没有完整认知架构的人没办法排除谎言。我写博客其实最终的目的之一就是帮助我的读者建立这个认知架构，很好地去理解我们所存在的这个现代国际社会。<br/>
-<br/><h2><h2 id="中国经济的三个问题，新货币刺激" onclick="scrollPage('toc')">中国经济的三个问题，新货币刺激</h2></h2>
+<br/><h2><h2 id="中国经济的三个问题，新货币刺激" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国经济的三个问题，新货币刺激" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国经济的三个问题，新货币刺激</h2></h2>
         <div class="LI">
         <div class="USER" id="241018[龙行天下]_中国经济的三个问题，新货币刺激">
         <span class="tag with-pills" data-md5="241018[龙行天下]_中国经济的三个问题，新货币刺激" data-tag="中国/经济/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/经济/管理" data-md5="241018[龙行天下]_中国经济的三个问题，新货币刺激" onkeydown="enter(event,$(this))"></span>
@@ -404,10 +405,10 @@
 <br/><a onclick="seek(4844)">王孟源 01:20:44</a> <br/>我再说一句话，我们生活的这个社会里面充满了自私跟邪恶跟愚蠢的人，大众媒体充满了谎话，跟虚伪愚昧作斗争是知识分子的基本责任。<br/>
 <br/><a onclick="seek(4868)">唐湘龙 01:21:08</a> <br/>对，所以我越来越能够感觉到孟源是一个积极的利他主义者。好，今天的这些节目就到这个地方，感谢孟源，下个月见，拜拜。好。<br/>
 <br/><a onclick="seek(4880)">王孟源 01:21:20</a> <br/>拜拜。<br/>
-<br/><br/></div>
+<br/><br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -535,5 +536,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

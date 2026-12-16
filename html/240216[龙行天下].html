@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div><div><a onclick="scrollPage('美国从中国撤出技术、市场和资金')">美国从中国撤出技术、市场和资金</a></div><div><a onclick="scrollPage('中国的政治传统：士大夫以公益为上')">中国的政治传统：士大夫以公益为上</a></div><div><a onclick="scrollPage('中国开放高等金融的危害')">中国开放高等金融的危害</a></div><div><a onclick="scrollPage('股市和经济发展没有必然联系')">股市和经济发展没有必然联系</a></div><div><a onclick="scrollPage('中国开放高等金融的危害（续）')">中国开放高等金融的危害（续）</a></div><div><a onclick="scrollPage('提问：中国金融开放')">提问：中国金融开放</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1cMXPQjr8ordPVdszFuk14Y9qLDJgD3jCqrHOWdfggfw/edit">《全資開放美國投銀，中國歷史性錯誤！》</a></h1>
-<p class="DATETIME">2024-02-16</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1cMXPQjr8ordPVdszFuk14Y9qLDJgD3jCqrHOWdfggfw/edit">《全資開放美國投銀，中國歷史性錯誤！》</a></h1>
+<p class="PAGE_META">2024-02-16</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_开头">
         <span class="tag with-pills" data-md5="240216[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="240216[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -248,7 +249,7 @@
 <br/><a onclick="seek(149)">王孟源 02:29</a> <br/>大家好，祝大家新年快乐。<br/>
 <br/><a onclick="seek(151)">唐湘龙 02:31</a> <br/>新年快乐，好，你像你这样一个人过年的时候你在干嘛？就中国人过农历年，你一个孤家寡人在美国在扮隐居的生活状态里面的时候，你会有过年的准备吗？<br/>
 <br/><a onclick="seek(162)">王孟源 02:42</a> <br/>我不过任何的节日，包括我自己的生日我都不过，这个又是很正常的阅读思考的日子。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="240216[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="240216[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -277,7 +278,7 @@
 <br/>那这个无人机为什么能出乎所有人预料的？尤其是这些商用的小型无人机为什么会有这么重要的表现呢？扭转战争态势的那个重要性，主要是因为它很难干扰。大家原本以为说一个无人机的话，你必须是要遥控它，又没有AI，所以你用电磁去干扰就可以让他们失效。结果不是，这就是我们就要回溯到无人机为什么会在这个年代忽然出现？它其实受益的就是过去这 20 多年手机的技术。第一个是因为手机，所以我们才会有现在这种高性能的电池。第二个是因为手机，所以才会有这种微型，而且 v 小，而且解析度这么高的摄影头，对不对？第三个就是数位通信，这个抗干扰能力极强的数位通信能够做到一个小小的晶片里面去，这也是靠手机做出来的，所以我们要了解这是一个革命性的背景。大家不要把乌军或者俄军的一些表现就说他们是菜或者是怎么样。并不是这样的，你事实上是换谁来都一样。就是大家原本都没有看过这样的战争，这种一边每个月3万架无人机投下去，另外一边可能一个月 10 万架投下去的，无人机投下去的战争，那这是一个全新的战争形式，所以以他们的在头两年双方的准备优化都不够好，这是很合理的。不是他的那个智商特别低或者怎样，或者是国力特别弱的原因，因为你看乌克兰其实是整个北约在负责后勤跟情报，对不对？你不能够说他这个战力不够高啊。我今天有关俄乌战争就讲到这里。<br/>
 <br/><a onclick="seek(2113)">唐湘龙 35:13</a> <br/>好，接下来我简单讲，就是说刚刚孟源提到的这一段，它显示在俄乌战场现在跟国际政治、跟欧洲政治，跟美国的国内政治是紧紧的绑定在一起的。那未来的俄乌战场的形势的推移，现在俄罗斯是有主动性的，包括这最近Tucker访问了普丁所释放出来的讯息，因为在这西方的传媒体系里面的讨论度非常高，点阅率很高，它是对于西方舆论是有影响的哈。从那塔克的访问当中的许多的回应来看，大家似乎是认为塔克尔平衡了西方媒体过去孟源，不断的在质疑的西方媒体对俄乌战场当中报喜不报忧，然后隐蔽俄罗斯本身在这一方的有力的新闻所导致的国际舆论的误判。那无人机的部分其实不只是在乌克兰战场，我们看到最近美国在红海当中为以色列为势的时候，无人机对于美国的威胁仍然是非常大的，美国的这些在红海附近维系的这些的舰队也受到无人机很大的威胁，这个对未来战场的影响都很深远。好，这个问题会留下来的，是刚刚的孟源提到的乌克兰现在遭遇到的困境，美国要援助乌克兰，预算现在是卡住的，看起来没有到总统选举之后，它没有任何改变的可能性。欧洲现在情况乱七八糟的，就是欧洲现在的农民的抗议只是其中的一个起火点而已，而是欧洲现在的总体的状况，大家自顾不暇，嘴巴上面讲是一回事情，有多少力量能够去援助很有限。<br/>
 <br/>第三个是乌克兰现在的师老兵疲，许多的年轻人躲在家里面不敢上街就可能被抓夫。好，这种都使得乌克兰现在的士气已经不是换指挥官的问题，而它总体士气低落，对于这场的战争，乌克兰已经没有人在谈能不能够战胜的问题。现在只是谁能够把这场的战争做一个让乌克兰，让西方、让拜登能够接受的收场，这个是接下去在战场以及在政治层面当中我们会持续的观察的。<br/>
-<br/><h2><h2 id="美国从中国撤出技术、市场和资金" onclick="scrollPage('toc')">美国从中国撤出技术、市场和资金</h2></h2>
+<br/><h2><h2 id="美国从中国撤出技术、市场和资金" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国从中国撤出技术、市场和资金" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国从中国撤出技术、市场和资金</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_美国从中国撤出技术、市场和资金">
         <span class="tag with-pills" data-md5="240216[龙行天下]_美国从中国撤出技术、市场和资金" data-tag="中国/美国/外交/经济/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/美国/外交/经济/战略" data-md5="240216[龙行天下]_美国从中国撤出技术、市场和资金" onkeydown="enter(event,$(this))"></span>
@@ -290,7 +291,7 @@
 <br/>第一个是资金（编注：口误，应为科技）。美国从五六年前开始搞中美脱钩之后，他的这个态势就是要把中国踢出它的国际金融殖民体系。美国的这个国际金融殖民体系我在最近的这个博文里面详细地解释过了，他是一种养猪的体系，就是在美国景气的这个环节，比如说他这个周期性有十年的经济周期的时候，在景气的那大部分时间，他向外放出科技，这个科技可能是学术交流，或者甚至是技术转移。我们台湾本身就是被养得很肥的一只小猪。所以你可以想想看，台积电就是这样子养出来的。当然当年的台积电的创始人花了很大的功夫去引进这些技术吸收，然后好好地重新再创造。但是当初如果美国不允许，美国如果用打压日本的同样手段来打压台湾的话，台湾绝对不会有机会。所以第一个，养猪的饲料有三种，第一个就是技术，还有你的那个科技交流，你看过去这五六年，他们的第一步就是先去起诉了，逮捕、起诉了好多华裔的美国学者。为什么？就是要切断这个交流。这个交流是什么？是他们养猪的那个技术的一个管道，所以要截断。<br/>
 <br/>第二个就是美国市场，我过去两个月也提过，我在美国的话就注意到美国的这个电车，电动车比中国要贵，所以它的渗透率就比中国低很多，台湾更加的严重。所以这个原因就是因为你现在只要牵到牵扯到一点中国的制造，只要他认为是重要的高科技产品，他就这个市场连 1% 都不能给你。这个都是确定的，没有办法挽回的。过去六七年美国换了两个党，还轮换过，而且变本加厉地搞出来的。<br/>
 <br/>最后一个就是资金，这个资金当然你既然市场都已经没有了，然后科技又不能够转移，当然这个投资就要逆转，从以前的外资流入变成撤资逃离。在这种大环境下，美国要负担的代价是通胀，对不对？因为他们就没有了来自中国的廉价产品，他们必须要重复投资，然后又在自己昂贵的环境、国内环境下重新的投资产能。所以然后又刚好它有美元霸权，所以它可以很方便地印钱。这样的环境下美国所面临的问题就是通胀。但是中国刚好相反，中国的产业还是实体的，所以你失去了市场之后，问题是什么？你的产能过剩，你的员工就会开始失业。所以我过去这几个月反复讲的痛苦指数是失业率加通胀率。中美脱钩是一种摧毁效率的摧毁，全球化是一种追求最高效率的一个手段，你要把它逆转过来去全球化就会牺牲效经济效率。提升经济效率以后就有痛苦指数的代价，因为美国是占领了金融的高地，而中国是有实体产业，所以美国的代价来自通胀，而中国来自失业。那在这种环境下，我觉得这些心怀不轨的中国金融主管就以要挽回这些外资为理由对投资银行所来做开放。事实上能够挽回的很少，因为真正的投资是在你这边开工厂的，对不对？你那种热钱，这种炒股炒地皮的，这个钱是它的负面效应要比正面大。中国才刚刚在房地产业整顿传统的产业搞得灰头土脸，这个恒大的收尾非常的糟糕，你要引进这金融性热钱干什么？所以他这个是纯粹的欺骗，完全经不起推销。但是他们就是欺负这个最高领导人不是这个专业。<br/>
-<br/><h2><h2 id="中国的政治传统：士大夫以公益为上" onclick="scrollPage('toc')">中国的政治传统：士大夫以公益为上</h2></h2>
+<br/><h2><h2 id="中国的政治传统：士大夫以公益为上" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国的政治传统：士大夫以公益为上" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国的政治传统：士大夫以公益为上</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_中国的政治传统：士大夫以公益为上">
         <span class="tag with-pills" data-md5="240216[龙行天下]_中国的政治传统：士大夫以公益为上" data-tag="中国/政治/逻辑/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="中国/政治/逻辑/历史" data-md5="240216[龙行天下]_中国的政治传统：士大夫以公益为上" onkeydown="enter(event,$(this))"></span>
@@ -302,7 +303,7 @@
 <br/><a onclick="seek(3048)">唐湘龙 50:48</a> <br/>没错，就没有吹哨的人。<br/>
 <br/><a onclick="seek(3051)">王孟源 50:51</a> <br/>对，就没有吹哨的人。我们八年前我作为那个吹哨人非常幸运的有杨先生。<br/>
 <br/><a onclick="seek(3059)">唐湘龙 50:59</a> <br/>哈哈哈，所以你才能活到现在。<br/>
-<br/><h2><h2 id="中国开放高等金融的危害" onclick="scrollPage('toc')">中国开放高等金融的危害</h2></h2>
+<br/><h2><h2 id="中国开放高等金融的危害" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国开放高等金融的危害" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国开放高等金融的危害</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_中国开放高等金融的危害">
         <span class="tag with-pills" data-md5="240216[龙行天下]_中国开放高等金融的危害" data-tag="中国/金融/管理/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理/逻辑" data-md5="240216[龙行天下]_中国开放高等金融的危害" onkeydown="enter(event,$(this))"></span>
@@ -324,7 +325,7 @@
 <br/>然后更糟糕的是目前俄国所挑起的反殖民斗争，俄国已经成功去美元化了。结果中国却把美国的投银放出来，这里的一个附带作用就是中国会对美国绑定，因为这些投银带进来的就是廉价的热钱。当美国不需要那些热钱的时候，这些热钱很廉价；当美国在紧缩银根在宰猪的时候，你受的、你被宰的更严重，也就是你留在美元体系里面的长期恶果。<br/>
 <br/><a onclick="seek(4069)">唐湘龙 01:07:49</a> <br/>好，因为这个，因为我，我不是这方面的专家，我纯粹在新闻工作上面的一点的，作为皮毛的观察，可是因为王孟源是在西方的金融体系里面工作过非常久的，由于尤其在瑞士银行里面，所以你娴熟于西方的金融体系的思考跟操作的方式，以及它这种就是说润物细无声的。对于这种就是说第三世界国家的所有的这种的渗透，以及渗透之后的那种无声无息当中的收割。我们在过去对于所谓的西方的投资银行，高盛、JP Morgan 这些非常有历史背景的投资银行，它通常它大概会有三个主要的影响一个：一个是就对产业资金的引导，这个是在我们念的基础经济学常提到的，就是把资金引导到最有希望获利最高的，就是说配置最好的位置上面，产业引导；第二个就是它的一个主要的获利的来源，就是努力地去创造企业购并的可能性；第三个是衍生性商品，这个就很麻烦了。<br/>
 <br/>你看的时候，你刚提到习近平在年前的讲话，对于西方的金融体系里面，尤其是衍生性商品本身所藏的那些的非常的邪恶腐败的，以及对一般人无从分辨的投资风险。中国大陆你从习近平讲话里面，你也不能说他没有警觉性。可是当你把投资银行全资开放进来的时候，这些投资银行当中主要赚钱的在一个去吸老百姓血的这些所谓的衍生性商品，它一定会进来，会泛滥成尘灾。我不知道大陆怎么想，他也许会觉得说这个事希望能够加速中国的金融的现代化跟国际化，因为这方面确实是大陆金融体系里面作为高端服务业当中来讲看起来表现比较弱势的一块。可是要如何去避免孟源刚提到的这种的西方的投资银行进来了之后，一定会同时伴随的一个是帮你做假账，那转移了资产。第二个就是除了做假账之外，逃税。这些都是中国大陆其实他强调自己社会主义的这种的经济模式当中非常重视的部分。<br/>
-<br/><h2><h2 id="股市和经济发展没有必然联系" onclick="scrollPage('toc')">股市和经济发展没有必然联系</h2></h2>
+<br/><h2><h2 id="股市和经济发展没有必然联系" onclick="scrollPage('toc')"><a class="ANCHOR" href="#股市和经济发展没有必然联系" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>股市和经济发展没有必然联系</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_股市和经济发展没有必然联系">
         <span class="tag with-pills" data-md5="240216[龙行天下]_股市和经济发展没有必然联系" data-tag="中国/金融/管理/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理/逻辑" data-md5="240216[龙行天下]_股市和经济发展没有必然联系" onkeydown="enter(event,$(this))"></span>
@@ -334,7 +335,7 @@
 <br/>那我问一个问题就是说，这种的开放跟最近大陆股市的大涨有关联吗？<br/>
 <br/><a onclick="seek(4229)">王孟源 01:10:29</a> <br/>热钱当然可以炒。股市其实最受影响的有两点：第一个是你的货币宽松，是不是有热钱？这个热钱可能来自你的中央银行，也可能来自外资，这是最主要影响；次要的影响是你是不是有好的监管？那些诈骗的集团，是不是能够把他抓起来？这些害虫。但是问题是监管... 利用加强监管来增加投资的报酬率是事倍功半。但是它是有益于实体经济的。这个钱其实只是收割韭菜，那是对实体经济有害的，但是偏偏这个热钱的影响是主导性的，监管的那个影响是很小的，所以我从来不会用股市的涨跌来判断一个经济的走向。<br/>
 <br/>一个好的国家管理得好，股市好，其实是你监管的好，但是它对股市的涨跌影响是很次要的。股市涨的时候... 这里有一个案例，就是 1990 年代，大家都知道日本现在已经是不只是失去十年了，已经失去了三十几年了。他真正出问题，一开始的时候当然是因为他被美国多方面的打爆。就是在 80 年代中后期的时候，它的货币政策被美国强制地... （日本）不明智的是在一年之内对美元升值了100%，与此同时这造成了他们国内的一个非常严重的资产泡沫；与此同时美国又系统性地打击它的外销产业，包括半导体跟汽车。汽车它的生产后来就转移到美国去了，然后它的半导体往外转移到韩国跟台湾去了。然后他的那个资产泡沫在 1990 年爆掉以后，就有非常严重的就是百年一次的那种的灾难。但是它之所以为什么这个灾难会持续了三十几年还没有恢复过来呢？不是因为那个灾难真的那么严重，而是灾难持续了三五年之后，美国人哄着日本人说你们这个灾难之（所以）来临，而且很难恢复，原因是因为你们不够开放。所以在 1995 年、1996 年那个时候，日本采纳了所谓的 big bang，就是大爆炸式的金融改革。这个 big bang 是怎么样呢？就是对美国投银完全撤防，就是刚好对中国所做的这件事情。他们被美国人忽悠了。因为美国人、美国投银在 90 年代后期... 我为什么知道？因为那个时候我已经在投银工作了，我还被派到东京去，去了几趟，就是去那边掠夺他们的资金呐，我自己参与过的事情。所以中国是莫名其妙。现在美国对中国的敌意比当年对日本还要高，你居然一点代价都没有就主动地开放，这真的是愚不可及。<br/>
-<br/><h2><h2 id="中国开放高等金融的危害（续）" onclick="scrollPage('toc')">中国开放高等金融的危害（续）</h2></h2>
+<br/><h2><h2 id="中国开放高等金融的危害（续）" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国开放高等金融的危害（续）" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国开放高等金融的危害（续）</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_中国开放高等金融的危害（续）">
         <span class="tag with-pills" data-md5="240216[龙行天下]_中国开放高等金融的危害（续）" data-tag="中国/金融/管理/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理/逻辑" data-md5="240216[龙行天下]_中国开放高等金融的危害（续）" onkeydown="enter(event,$(this))"></span>
@@ -348,7 +349,7 @@
 <br/><a onclick="seek(4977)">唐湘龙 01:22:57</a> <br/>好。孟源讲这段话很沉重。我跟孟源在沟通题目的时候，因为这个题目是孟源的专业，而且孟源是有很长时间实务经验的，他也一直在关注大陆的就是说金融体系、金融服务业这些虚拟经济在面对到西方的这些的挑衅或者勾引的时候所采取的态度。但是门打开了之后，是不是一定就是清兵入关式的这种无所不能的破坏，但它后续在监管操作上面来讲比较被动，消极的效果或许有一些。但是以这种西方的金融巨鳄，对于第三世界国家的这种破坏或者是掠夺，这个是孟源在过去节目当中一再地提醒的，所以他寄希望于中国的这种体系。中国过去的金融防火墙设的非常的高，非常的延时，表面上看起来它似乎妨碍了中国的金融业的发展，不过这种对于投资银行这个时候的开放，我比较好奇的是为什么就是这个时间开放？和去年的旧金山的习拜会有没有关系？以及在过去一年里面我看到中美之间的沟通的交流，从去年 6 月 18 号布林肯访问北京之后，重新地再回到正轨之后，其实美国方面最积极的和中国对接的是财政部长耶伦。耶伦在金融面的着力跟这些的开放有没有关联？以及在这个时候的开放是不是意味着中国对于年底的美国总统大选的某种的表态？这个是政治面当中我们会去持续观察的部分。<br/>
 <br/><a onclick="seek(5091)">王孟源 01:24:51</a> <br/>不是不是，这件事情习近平已经定调了，要以实体经济发展为主，这是正确的方向。他定了正确的大方向、大原则。结果手底下的人来一个一手遮天。<br/>
 <br/><a onclick="seek(5107)">唐湘龙 01:25:07</a> <br/>五鬼搬运，这个这可能是大陆内部可能要特别留意的部分，这也是孟源的最近的几集，我们只要谈到国际金融的时候，孟源都非常忧心忡忡的在提醒的。<br/>
-<br/><h2><h2 id="提问：中国金融开放" onclick="scrollPage('toc')">提问：中国金融开放</h2></h2>
+<br/><h2><h2 id="提问：中国金融开放" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：中国金融开放" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：中国金融开放</h2></h2>
         <div class="LI">
         <div class="USER" id="240216[龙行天下]_提问：中国金融开放">
         <span class="tag with-pills" data-md5="240216[龙行天下]_提问：中国金融开放" data-tag="中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理" data-md5="240216[龙行天下]_提问：中国金融开放" onkeydown="enter(event,$(this))"></span>
@@ -359,10 +360,10 @@
 <br/>… 听众：那他想请教孟源老师，其实中国大陆好好地利用香港来经营金融业，而中国大陆应该专注在社会主义的实体经济，会不会是更好的方法？<br/>
 <br/>孟源，你能够回答这个问题。<br/>
 <br/><a onclick="seek(5278)">王孟源 01:27:58</a> <br/>刚好两三天前有一个新闻，就是国际上最大的一家国际律师事务所，总部在伦敦的，他把香港的分部降级了，事前把它的联网断掉，就是割断了。这代表的是什么呢？就是昂萨集团，昂萨殖民帝国在扼杀中国的过程中无所不用其极，连香港他们都愿意舍弃。当然那这个是在这种环境之下，你中国自己主动开放，而且还不是香港，而是自己的内地。我真的是只有一句愚不可及。这真的是...在最高领导人已经有正确认知跟指导的背景下，他们还在偷天换月，真的是国家跟民族跟全世界人类的罪人。<br/>
-<br/><a onclick="seek(5343)">唐湘龙 01:29:03</a> <br/>好，孟源刚后面讲的这一段，虽然过去几次的我们在每个月我在访问孟源的时候，孟源只要谈到国际金融，几乎都对大陆当下的金融政策颇有微词，也恳切地提出建议。固然会有一些一些护中的网友们对于对孟源的这些质疑表现出政治上的不以为然，不过我还是呼吁大家，当我们这个公共平台当中发言跟讨论的时候，我觉得认真地聆听发言者本身的关切的重点，这是至关重要的。好，时间的关系，今天我也好好的上了一课，那感谢人在美东，尤其现在，其实在美东的时间，现在已经是深夜了，天寒地冻的时候，孟源打开了供暖，提供了一个多小时非常饱足的知识能量的课程。感谢孟源。好，下个月见，新年快乐。拜拜。谢谢，谢谢孟源，也谢谢所有的观众，下个星期的龙行天下见拜。</div>
+<br/><a onclick="seek(5343)">唐湘龙 01:29:03</a> <br/>好，孟源刚后面讲的这一段，虽然过去几次的我们在每个月我在访问孟源的时候，孟源只要谈到国际金融，几乎都对大陆当下的金融政策颇有微词，也恳切地提出建议。固然会有一些一些护中的网友们对于对孟源的这些质疑表现出政治上的不以为然，不过我还是呼吁大家，当我们这个公共平台当中发言跟讨论的时候，我觉得认真地聆听发言者本身的关切的重点，这是至关重要的。好，时间的关系，今天我也好好的上了一课，那感谢人在美东，尤其现在，其实在美东的时间，现在已经是深夜了，天寒地冻的时候，孟源打开了供暖，提供了一个多小时非常饱足的知识能量的课程。感谢孟源。好，下个月见，新年快乐。拜拜。谢谢，谢谢孟源，也谢谢所有的观众，下个星期的龙行天下见拜。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -490,5 +491,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

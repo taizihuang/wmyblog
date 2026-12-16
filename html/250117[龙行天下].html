@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('国际热钱泛滥，中国是例外')">国际热钱泛滥，中国是例外</a></div><div><a onclick="scrollPage('AI 的经济贡献')">AI 的经济贡献</a></div><div><a onclick="scrollPage('Deepseek的成本优势')">Deepseek的成本优势</a></div><div><a onclick="scrollPage('中国半导体产业升级')">中国半导体产业升级</a></div><div><a onclick="scrollPage('台湾媒体的愚化')">台湾媒体的愚化</a></div><div><a onclick="scrollPage('高等金融：以碳市场、私募基金为例')">高等金融：以碳市场、私募基金为例</a></div><div><a onclick="scrollPage('美俄谈判，乌克兰总统选举')">美俄谈判，乌克兰总统选举</a></div><div><a onclick="scrollPage('收回巴拿马运河，收购 Greenland')">收回巴拿马运河，收购 Greenland</a></div><div><a onclick="scrollPage('提问：中美大对账、中美体制')">提问：中美大对账、中美体制</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1WsJyFg3IeweXN5ZTeRW9Df1mYlqHNKTkvuJYqUUH0nk/edit">《預測中國半導體、AI及金融的未來》</a></h1>
-<p class="DATETIME">2025-01-17</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1WsJyFg3IeweXN5ZTeRW9Df1mYlqHNKTkvuJYqUUH0nk/edit">《預測中國半導體、AI及金融的未來》</a></h1>
+<p class="PAGE_META">2025-01-17</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_开头">
         <span class="tag with-pills" data-md5="250117[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="250117[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/>最后我们再来看即将要就任的川普最近疯狂地开地图炮，几乎把美洲跟美国要画上等号，要执行美国 1776 年建国以来的，第三波的大扩张的那个味道。好像格陵兰岛我要、加拿大我要，然后所有的中南美洲、巴拿马运河，要把墨西哥湾要改名美国湾。你会觉得这个人不是仁君了，讲话感觉上面就不太像是一个很有威严的这政治人物。不过这个是川普，重点是说他不断地暗示，就说不要觉得我开玩笑，我讲到我做到，所以我们姑且把它当做是它的真实而且可执行的意图，看看对这世界会有什么冲击。<br/>
 <br/>好了，今天透过连线，但是他不是在美国，他还在台湾，他在台南他就不肯上来，所以我也没办法请他来现场，但是他在台南准备要过年，王孟源欢迎。<br/>
 <br/><a onclick="seek(179)">王孟源 02:59</a> <br/>大家好，很高兴再跟大家聊一聊。<br/>
-<br/><h2><h2 id="国际热钱泛滥，中国是例外" onclick="scrollPage('toc')">国际热钱泛滥，中国是例外</h2></h2>
+<br/><h2><h2 id="国际热钱泛滥，中国是例外" onclick="scrollPage('toc')"><a class="ANCHOR" href="#国际热钱泛滥，中国是例外" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>国际热钱泛滥，中国是例外</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_国际热钱泛滥，中国是例外">
         <span class="tag with-pills" data-md5="250117[龙行天下]_国际热钱泛滥，中国是例外" data-tag="美国/中国/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="美国/中国/金融/管理" data-md5="250117[龙行天下]_国际热钱泛滥，中国是例外" onkeydown="enter(event,$(this))"></span>
@@ -266,7 +267,7 @@
 <br/>我再说一次，是从产业的观点来看，没有经济意义就是你投了 1 万亿进去，你可能回收 1%，这个要赔 99% 的，从产业的观点来看是完全的浪费，你应该是避之为恐不及的。但是因为我刚刚提到的那个资本环境，然后照理说那个只是在美国跟欧洲。我最近统计了一下，美国、欧洲光是核聚变发电就有八九十个新的上市公司、新的创业公司。这些保证在 5 年之内全部会破产。每一家公司拿个 5 亿、6 亿、 10 亿的，你可以算算一共浪费多少钱？那量子计算，浪费的更多。这是基本上 100% 不应该投入产业研发的。<br/>
 <br/>我并不是说他们完全没有价值。我再回到我刚刚讲的差别，基础科研是基础科研，产业开发是产业开发，讲的是经济效率、经济回报。这些方向是完全零经济回报，它完全就是要在股市或者在金融界去收割韭菜用的。你说如果是纯粹的扩展人类的知识，做基础科研的话，它是有意义的，是因为科研本来就不讲究经济效益，而只是纯粹扩张我们人类的知识储备库。你说如果要纯粹的扩张我们人类的知识，核聚变值不值得投研发？值得；这个量子计算值不值得研发？值得。但是这些人能不能让他跑到股市上去，一次收割几百亿？<br/>
 <br/>量子计算的公司真的一次一个公司收割几百亿的。这个就是纯粹地消耗可以真正放到实体产业的资金，然后让这些骗子累积几十亿、几百亿。到最后这些钱又到哪里去了？大陆那些骗到钱的，搞金融的这些骗徒，他们的钱最后到哪去？恒大就是一个很好例子，都跑到美国、美元体系去，对不对？你等于是进一步地压缩... 你的股市本来就没有热钱，本来就已经没有热钱，被一大堆汉奸还有骗徒拿走，现在你国内的骗徒也要把钱再吸一次。到最后是谁买单？还是国家买单，就是纳税人买单。所以我每次看到大陆现在流行说我月薪 3000，这些事与我何干？我就觉得好笑。你月薪 3000 而不是 5000 的原因，就是因为这些人把钱都给骗没了。<br/>
-<br/><h2><h2 id="AI 的经济贡献" onclick="scrollPage('toc')">AI 的经济贡献</h2></h2>
+<br/><h2><h2 id="AI 的经济贡献" onclick="scrollPage('toc')"><a class="ANCHOR" href="#AI 的经济贡献" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>AI 的经济贡献</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_AI的经济贡献">
         <span class="tag with-pills" data-md5="250117[龙行天下]_AI的经济贡献" data-tag="应用技术/AI技术/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="应用技术/AI技术/经济" data-md5="250117[龙行天下]_AI的经济贡献" onkeydown="enter(event,$(this))"></span>
@@ -281,7 +282,7 @@
 <br/><a onclick="seek(1415)">唐湘龙 23:35</a> <br/>所以因为你讲的跟车的功能，其实不用 Tesla，其实你现在如果买 Toyota，或者说是像 Lexus 这种等级的车子，到 L2 的车子跟车的功能，我车子的跟车的功能都并不需要特别的支付任何的费用。<br/>
 <br/><a onclick="seek(1434)">王孟源 23:54</a> <br/>对，所以这也是为什么我必须要强调 AI 虽然是有真正的经济贡献，但是大家不要认为它是可以无限地发展下去的，它是有很强的内建极限。其实 2 年前、两三年前，我在我的博客，然后有在你的节目上也提到，我那个时候说，这个世代的 AI 因为我刚刚讲的那个限制，所以它不可能真正的理解一个问题。这里的一个试金石是什么？我说就是奥数。奥数的题目为什么我提出来？不是因为它难，而是因为奥数的题目都是新的。你在互联网上找不到大数据可以说累积经验，而我刚刚强调的就是这个世代的 AI 其实是不懂装懂，它并不会自己重新地去解，他必须要看别人是怎么解类似的问题，然后它类比过来，假装是自己也能够从头的解出来，其实它是抄的。<br/>
 <br/>但是不管怎么样，有两个方向是非常适合这个世代的 AI 来做：一个是文字，另外一个是图片跟视频。这两个都刚好其实是有很大的经济价值的。你光是看现在大学体系里面教育出来的文科生有多少，这些文科生干什么？他们就是写文章的，这些都是可以用 AI 辅助或者替代的。同样的，创造视频的这个也是一个娱乐事业，这种服务业它也是非常的依赖人工，传统上是非常的依赖人工，这个都是可以用 AI 来辅助跟替代。你要再进一步说，要真正用到实体产业里面去，真正比较有可能的就是写程式，或者大陆叫做写程序。这个写程序的话，因为我刚刚讲到的 AI 并不是真懂，它只是类比，所以它事实上能帮助的就是在小规模的一页两页的那种很小的程序的，能够帮你做出一个草稿来。所以我预计 AI 在这方面也是会有贡献。它的贡献是什么呢？就是让写程序的效率提高。因为现在这个程序是不需要画出一个大纲，然后那个骨架就可以由 AI 来帮你添的那些添肉、添皮，然后人工再回去 debug 去把那个虫子拔掉。这样一来你的写程序的效率就会大幅提高，这个对经济是有很大的帮助的，就是整个软体业都会受帮助。但是你如果不小心的话，会因为这个滥用 AI 而造成品质的下降，所以这个是一个 Tradeoff 交换。<br/>
-<br/><h2><h2 id="Deepseek的成本优势" onclick="scrollPage('toc')">Deepseek的成本优势</h2></h2>
+<br/><h2><h2 id="Deepseek的成本优势" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Deepseek的成本优势" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Deepseek的成本优势</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_Deepseek的成本优势">
         <span class="tag with-pills" data-md5="250117[龙行天下]_Deepseek的成本优势" data-tag="应用技术/AI技术/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BA%94%E7%94%A8%E6%8A%80%E6%9C%AF">应用技术</a><a class="tag-pill" href="../search/?include=AI%E6%8A%80%E6%9C%AF">AI技术</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="应用技术/AI技术/经济" data-md5="250117[龙行天下]_Deepseek的成本优势" onkeydown="enter(event,$(this))"></span>
@@ -294,7 +295,7 @@
 <br/>你必须要有这种巨观上的、数学上的、算法上的优化才能够搞出新的进步。因为这个世代的 AI 有一个类似摩尔定律的... 就是他发现 AI 有一个 compute efficiency frontier 进步的前沿，是受限制的，对不对？每一个世代里面，这个世代已经 13 年了，每一个 13 年里面又有十几个不同的小世代，就是有一点点的技术的新的想法、新的算法，包括我刚刚讲那些。你把这十几个小世代，它研究到终极的效率，把它再连起来刚好是一条直线。这个直线对应着什么呢？对应着你的精确度是计算量的 0.05 次方。这是什么意思？你的精确度要增加两倍，就是我刚刚讲它是用几率去猜的，对不对？所以他你猜错的那个几率如果要缩减 1/2 的话，计算量要增加 2 的 20 次方，是多少？ 100 万倍。这是为什么英伟达的股票会这么热？因为这个世代的 AI 它出错的比例要缩减一半的时候，你的算力要增加 10 的 6 次方。过去 13 年、14 年十几二十个小的进步，结果完全都服从这条曲线，就是这个 20 次方的曲线，所以你可以看到，你不可能无限地继续堆下去，你即使把英伟达的股票再吹上 10 倍，也不可能让 AI 的精确度大幅提升。<br/>
 <br/>我刚刚讲到，Deepseek V3 已经把我几年前看出来可以优化的下一步做出来了。它稍微扭曲了我刚刚讲的那条曲线，就是稍微... 你不需要增加 100 万倍，你只需要增加 1 万倍。就是平常的话，你的精确度要增加 50% 的话，你的算力要多投入 100 万倍，结果因为 Deepseek 技术，它只需要多投入 1 万倍。但是这个能不能够重复，我现在看不出有什么新的主意。就算你将来有哪一个很厉害的行内人看出发明出新的 idea，它也是可遇不可求的。它所造成的贡献也是非常小的。这个算力节省 100 倍，照刚刚那样子翻过来的话，你只是把你的误差减少了不到 20%，这个在 AI 的实用性上面并没有太大的帮助。<br/>
 <br/>所以我要讲的就是，第一个这个 AI 泡沫里面至少有一半多，甚至我可以说 90% 是资本吹起来的，就是这个货币宽松的环境吹起来的；第二个 AI 的经济效益是有的，但是它不一定会创造出一个像 Microsoft 或 Intel 30 年前那样子一个独霸性的公司；第三个，不管这个公司会不会存在，它如果存在的话，会是在中国。而且即使它不存在，全世界从现在开始， AI 的前沿也是会由中国来盈利，因为已经赶上了，赶上了以后就看你的效费比，就是要看成本，现在 Deepseek 已经有两个数量级的成本优势，基本上美国是不可能赶上的。所以这整体来说是好消息。<br/>
-<br/><h2><h2 id="中国半导体产业升级" onclick="scrollPage('toc')">中国半导体产业升级</h2></h2>
+<br/><h2><h2 id="中国半导体产业升级" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国半导体产业升级" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国半导体产业升级</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_中国半导体产业升级">
         <span class="tag with-pills" data-md5="250117[龙行天下]_中国半导体产业升级" data-tag="中国/工业/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/工业/管理" data-md5="250117[龙行天下]_中国半导体产业升级" onkeydown="enter(event,$(this))"></span>
@@ -316,7 +317,7 @@
 <br/>这并不代表他们没有从上游着手。因为中国其实是一个全世界唯一一个洲极的工业国，美国只是一个半洲级的工业国，欧洲也是一个半洲级的工业国。他们都这个... 美国的人口不够，欧洲的整合度不够，所以他们都跟中国还差了那么半截。所以你如果去看现在的中国的工业产值其实已经超过欧美日韩的总和（之后），还有很多的剩余。<br/>
 <br/>他们在从下游往上溯的时候，只不过是因为下游比较容易，所以我们现在先看到下游的那个进步。其实他们连那个 EUV 就是极紫外线光刻机，他们也在同步地研发。有人跟我讲内部的资料说，很可能在两年后就是 2027 年初，他们会有实用化的、产业化的 EUV。但是我们现在的概念就是，台积电的 EUV 是从 7nm 开始。7nm 以下开始换成 EUV。中芯国际已经用上一个世代的 DUV 做到 7nm，但是再往下可能就没有经济效益。大陆其实它的发展策略是先把 EUV 做出来，即使这个 EUV 比人家最低端的 EUV 性能还要差，一开始可能只能做 12nm 或者是 10nm 的东西，但是至少先做出来，然后再慢慢地改进、追赶。 我听到的消息是，大约两年之后就会有第一台产业化的 EUV 出来，而且预计会拿来做中国的所谓的 HBM（高带宽存储），HBM 是所谓 High Bandwidth Memory DRAM。现在做 AI 或者是做绘图的电路，他们需要最高速的、最高端的记忆体，这个 HBM3 是两年前新出的标准。到 2027 年韩国人可能会出 HBM4，但是也可能做不出来。也就是说，如果能够真的在两年后中国做出 HBM3 的话，它就追上了世界最先进。... HBM 记忆体这方面领先世界的，还是韩国的企业。不管怎么样，我对中国发展 AI 跟半导体的前景非常的看好。<br/>
 <br/><a onclick="seek(3052)">唐湘龙 50:52</a> <br/>因为这段话其实是我跟孟源谈那么多，是谈技术面谈的最深入的，而且我相信会让许多的观众朋友们... 观众朋友当然的一知半解了，跟我一样，因此大家对于对现在全球的美国，尤其对中国的半导体以及半导体对 AI 的打压是全面性，所以对中国本身的竞争力跟是不是能够跟上队伍这件事情就开始出现了说资讯不够的情况下的怀疑。孟源兄的这一番的分析，如果听懂了，我相信对中国大陆在这个最前端的，就是说前沿的高科技领域的竞争来讲，大概能信心百倍。<br/>
-<br/><h2><h2 id="台湾媒体的愚化" onclick="scrollPage('toc')">台湾媒体的愚化</h2></h2>
+<br/><h2><h2 id="台湾媒体的愚化" onclick="scrollPage('toc')"><a class="ANCHOR" href="#台湾媒体的愚化" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>台湾媒体的愚化</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_台湾媒体的愚化">
         <span class="tag with-pills" data-md5="250117[龙行天下]_台湾媒体的愚化" data-tag="中国台湾/宣传/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a></span><input type="search" class="tag-edit-input" value="中国台湾/宣传/" data-md5="250117[龙行天下]_台湾媒体的愚化" onkeydown="enter(event,$(this))"></span>
@@ -331,7 +332,7 @@
 <br/><a onclick="seek(3401)">唐湘龙 56:41</a> <br/>好，没关系，没关系。好，因为我们还有最后还有川普即将要就任。<br/>
 <br/><a onclick="seek(3408)">王孟源 56:48</a> <br/>已经讲的太多。<br/>
 <br/><a onclick="seek(3410)">唐湘龙 56:50</a> <br/>没关系。<br/>
-<br/><h2><h2 id="高等金融：以碳市场、私募基金为例" onclick="scrollPage('toc')">高等金融：以碳市场、私募基金为例</h2></h2>
+<br/><h2><h2 id="高等金融：以碳市场、私募基金为例" onclick="scrollPage('toc')"><a class="ANCHOR" href="#高等金融：以碳市场、私募基金为例" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>高等金融：以碳市场、私募基金为例</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_高等金融：以碳市场、私募基金为例">
         <span class="tag with-pills" data-md5="250117[龙行天下]_高等金融：以碳市场、私募基金为例" data-tag="金融/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="金融/逻辑" data-md5="250117[龙行天下]_高等金融：以碳市场、私募基金为例" onkeydown="enter(event,$(this))"></span>
@@ -344,7 +345,7 @@
 <br/>另外一个就是所谓的私募基金是加速英美他们的产业虚拟化、空洞化的主要的推手。在过去的 20 年它成长了 100 倍，两个数量级，因为今天时间所限，我只是做出总结，不给详细的例子，有兴趣的可以到我的博客来讨论。就是它其实是结合了现代美国商业界、金融界最恶劣的三个项目，把它结合在一起就叫做私募基金。第一个就是那种 MBA 以利润为导向管理的这些私募基金，他拿了他们的基金去买下一家公司，然后把这家公司的现金全部抽光发债券，然后把现金抽光，这家公司就等着倒闭。这是第一点。这基本上就是搞垮波音、搞垮 GE，搞垮 Intel 的那些 MBA 的管理同学。第二点它是利用金融衍生品，就是发那种特殊的债券，能够造出 100 倍的杠杆，这是金融界的杠杆，就是靠着我刚刚讲过货币超发所造成的资本泛滥，然后他再用高杠杆来增大它的影响力，增加了 100 倍，这是美国过去 20 年、 30 年经济的第二个很恶劣的项目。第三个就是会计造假。这些私募资金把公司买下来之后就变成他们私有的，就不需要再发表严格的财报，所以他们有很多那个盈亏都是他们自己说了算。你可以想象美国的那个像是 Enron 这种公司，美国的那个 Enron 会计审查原本就是问题很大，都是诈骗的辅助项目，都是进去分一杯羹的，这种你连外面的审查都不需要的，他这个报出来的盈亏你能够信任吗？所以他基本上是把美国的企业管理、金融跟会计上面的作弊的骗局，三个集合变成私募公司。中国的私募公司也是做的风生水起，其中一个很大的来源就是中科大。中科大毕业的人去搞私募资金，所以我一直怀疑中科大会这样深入地参与，并且事实上主导了量子计算的骗局，就有这些校友的帮助。<br/>
 <br/><a onclick="seek(3887)">唐湘龙 01:04:47</a> <br/>哈哈哈哈哈哈，也太狠了吧真是。好，再来。<br/>
 <br/><a onclick="seek(3894)">王孟源 01:04:54</a> <br/>我跟蔡正元在这方面的差异就是，他是传统的金融业的出身，所以他认为金融是好的，当然绝大多数的金融从业者都不会承认我是一个吸血鬼，我是危害国家、社会、人类跟经济的一个害虫，所以他认为整体经济，整体的金融来说是好的，只是出了易纲这种败类。我说的不是，我说的是易纲这只是一个比较极端的案例。其实金融整体就是一个人类自我毁灭的通道，你必须要仔细的审查，这是我想要讲的第二点。<br/>
-<br/><h2><h2 id="美俄谈判，乌克兰总统选举" onclick="scrollPage('toc')">美俄谈判，乌克兰总统选举</h2></h2>
+<br/><h2><h2 id="美俄谈判，乌克兰总统选举" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美俄谈判，乌克兰总统选举" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美俄谈判，乌克兰总统选举</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_美俄谈判，乌克兰总统选举">
         <span class="tag with-pills" data-md5="250117[龙行天下]_美俄谈判，乌克兰总统选举" data-tag="俄罗斯/乌克兰/美国/外交/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/外交/政治" data-md5="250117[龙行天下]_美俄谈判，乌克兰总统选举" onkeydown="enter(event,$(this))"></span>
@@ -360,7 +361,7 @@
 <br/><a onclick="seek(4132)">唐湘龙 01:08:52</a> <br/>连 Odesa 那边的话都要拿下来，接下去乌克兰就纯粹是个内陆国了。<br/>
 <br/><a onclick="seek(4140)">王孟源 01:09:00</a> <br/>就是一个小小的内陆国，基本上就是像瑞士那样子，但是他们的贫富当然是刚好相反，对不对？<br/>
 <br/>所以你今年的还是有看点的。看点是什么？就是 Trump 上台，会更进一步要求乌克兰把征兵年龄降到 18 岁以后，下一步就是要求他们总统选举，就代表 Zelensky 要换人，这个都是有因果顺序的啊。Zelensky 被西方媒体捧了这三年，但是他现在一直抗拒要把那个征兵年龄降到 18 岁。为什么？因为降下去以后，国内的上中产阶级还有官僚阶级，他们有很多子弟就被就会被征兵。他们一旦被征兵了，到国内就会民怨沸腾。Zelensky 现在这个总统，在一年前他没有进行总统选举，没有按期选总统，其实就已经违宪了。乌克兰的宪法是说你戒严的时候，国会可以不必重选，但是里面从来没有说总统不用重选，可以不选总统，对不对？所以他现在这个总统本来就名不正言不顺。欧方跟美方现在要求他们把征兵年龄降下去，其实一个很大的考虑就是要压榨 Zelensky 下台之前的剩余价值。因为哪一个总统下令把征兵年龄大幅下调，他就要背锅，他就会变成乌克兰国内的众矢之的。与其换一个新总统上来让他背锅，还不如把 Zelensky 他任期最后的那一点价值榨出来，变成千夫所指的罪人，然后才把他搞下去。所以你今年的看点基本上就这些，但是事实上这不影响胜负，对不对？乌克兰谁来做总统能够扭转局势吗？不可能。对不对？那所以这是有关俄乌的。<br/>
-<br/><h2><h2 id="收回巴拿马运河，收购 Greenland" onclick="scrollPage('toc')">收回巴拿马运河，收购 Greenland</h2></h2>
+<br/><h2><h2 id="收回巴拿马运河，收购 Greenland" onclick="scrollPage('toc')"><a class="ANCHOR" href="#收回巴拿马运河，收购 Greenland" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>收回巴拿马运河，收购 Greenland</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_收回巴拿马运河，收购Greenland">
         <span class="tag with-pills" data-md5="250117[龙行天下]_收回巴拿马运河，收购Greenland" data-tag="美国/政治/外交/其他地区/巴拿马/丹麦"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%B7%B4%E6%8B%BF%E9%A9%AC">巴拿马</a><a class="tag-pill" href="../search/?include=%E4%B8%B9%E9%BA%A6">丹麦</a></span><input type="search" class="tag-edit-input" value="美国/政治/外交/其他地区/巴拿马/丹麦" data-md5="250117[龙行天下]_收回巴拿马运河，收购Greenland" onkeydown="enter(event,$(this))"></span>
@@ -383,7 +384,7 @@
 <br/><a onclick="seek(4587)">王孟源 01:16:27</a> <br/>对，进来以后，美国的共和党都不用选了。你说 Trump 个人也许不管，但是他总是还是有内阁，还是有国会，这些人绝对不会让他这样搞。这纯粹就只是勒索。而且 Trump 本来就很喜欢漫天要价。<br/>
 <br/>真正能够搞出东西来就是 Greenland。因为在原本就是美欧之间的战略要点。然后有很多的矿产没有开发。现在因为全球暖化在 30 年、40 年之后，它的战略价值会进一步的提高。美国的产业，虽然它的第二产业就是制造业，已经非常的低效，基本上不可能复苏了。但是 Greenland 贡献的是第一产业，就是矿业，美国在这方面还是很强的，所以这一点是真正能够让美国做到。而且欧盟这些都是没有脊椎骨的，我以前说过，无脊椎动物，所以它真的很可能会屈从。就算丹麦不屈从的话，原本 Greenland 的那几万人本来就想要独立，美国很简单，就让他独立以后再加入。所以没有困难，然后有很大的利益，所以我觉得是有点搞头。<br/>
 <br/>但是问题是搞出来以后它的这个利益也不是马上实现。美国这个帝国已经是日落西山了，你在这个时候搞开疆扩土就有点不太适应这个大局。不过中国在清末的时候也是收复了新疆，对不对？左宗棠收复了新疆。收复 Greenland 当然主要的好处是在美国。但这主要的损失不是中国，而是欧盟，对不对？而且它会容许美国在未来北极圈开发，就是三五十年之后北极圈开发，美国现在是凭借阿拉斯加来参与北极圈。有了Greenland以后，他的话语权增加一倍。所以真正要头痛的是俄国。因为在北极圈跟欧美竞争的人是俄国，俄国在北极圈竞争对手是希望是加拿大呢？还是欧盟呢？还是美国？当然是最不希望跟美国去硬着干，对不对？所以，这件事是有点搞头的，但是输家不是中国，而是俄国跟欧盟。<br/>
-<br/><h2><h2 id="提问：中美大对账、中美体制" onclick="scrollPage('toc')">提问：中美大对账、中美体制</h2></h2>
+<br/><h2><h2 id="提问：中美大对账、中美体制" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：中美大对账、中美体制" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：中美大对账、中美体制</h2></h2>
         <div class="LI">
         <div class="USER" id="250117[龙行天下]_提问：中美大对账、中美体制">
         <span class="tag with-pills" data-md5="250117[龙行天下]_提问：中美大对账、中美体制" data-tag="中国/美国/宣传/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国/美国/宣传/政治" data-md5="250117[龙行天下]_提问：中美大对账、中美体制" onkeydown="enter(event,$(this))"></span>
@@ -408,10 +409,10 @@
 <br/><a onclick="seek(5394)">王孟源 01:29:54</a> <br/>对。你看一下，中国的跟美国的最大差别就是它是可以从上到下做根本的改革。我刚刚在这一期的节目讲的就是半导体的改革，是两年半前开始的，现在就已经是完全不同的新面目出来，对不对？他只要有那个认知，他的领导人能够下那个决心，改革就能做得到。现在的问题是你在金融跟基础科研的改革上面，因为学术界的腐败跟不作为，最高领导人并不知道问题有多严重，所以他就没有下改革的决心。但是你看像产业这个半导体的这个问题，一旦最高领导人下定决心以后，就是一条平坦的大道，很快就赶上了，解决了问题。所以半导体产业这个问题其实要比其他的什么都要难得多。你说这种东西人家发展了五六十年，你落后了六七代，结果要在五年、十年之内赶上来，这有多难？非常难，不可思议的。但是他就是能够做到。但是问题是能做到的前提是你的那些学术界还有官僚体系什么智囊，能够给领导人做出正确的分析。我提供的就是分析，我从来就不是偏颇。因为你不要说什么以偏概全，真跟假就是不一样的。你不要说为了全面，所以我真话听一听，假话也听一听，这是乡愿的态度。真跟假就是针锋相对的。怎么样分辨真跟假呢？逻辑、事实根据。<br/>
 <br/><a onclick="seek(5502)">唐湘龙 01:31:42</a> <br/>… 过完年之后，然后再来听王孟源的分析跟解读，在这地方，我也代表了龙行天下的所有的观众朋友们，跟王孟源说新年快乐，孟源新年快乐。<br/>
 <br/><a onclick="seek(5596)">王孟源 01:33:16</a> <br/>大家新年快乐，感谢。<br/>
-<br/><a onclick="seek(5597)">唐湘龙 01:33:17</a> <br/>感谢过去一年为龙行天下的观众朋友们所做的服务，精心的解读，也收获了非常多的粉丝。也跟大家先说新年快乐，周末快乐，下回见，拜拜。<br/></div>
+<br/><a onclick="seek(5597)">唐湘龙 01:33:17</a> <br/>感谢过去一年为龙行天下的观众朋友们所做的服务，精心的解读，也收获了非常多的粉丝。也跟大家先说新年快乐，周末快乐，下回见，拜拜。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -539,5 +540,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

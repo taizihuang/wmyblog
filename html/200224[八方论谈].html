@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('现状')">现状</a></div><div><a onclick="scrollPage('起因')">起因</a></div><div><a onclick="scrollPage('未来政策')">未来政策</a></div><div><a onclick="scrollPage('经济影响')">经济影响</a></div><div><a onclick="scrollPage('总结')">总结</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1pw5-7Vf41sksKmZxpkyDE7xwrcTQJtDRCDg1i9bOi4Q/edit">《观察2020新冠肺炎》</a></h1>
-<p class="DATETIME">2020-02-24</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1pw5-7Vf41sksKmZxpkyDE7xwrcTQJtDRCDg1i9bOi4Q/edit">《观察2020新冠肺炎》</a></h1>
+<p class="PAGE_META">2020-02-24</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="200224[八方论谈]_开头">
         <span class="tag with-pills" data-md5="200224[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="200224[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -245,7 +246,7 @@
 <br/><a onclick="seek(14)">史东 00:14</a> <br/>观众朋友你好，我是史东，从今天开始连续几次节目，我们想为您做一个系列，这个系列是和 2020 年的新冠肺炎有关，我们这个系列定的名称叫做：《观察 2020 年新冠肺炎》。这件事情... 因为我们都知道这个事情发生到现在，我们也意识到了，这个世界以后会不一样了，这个事情以后对我们有什么样的各种方面的影响？从国际关系、从医药的治疗以及从卫生的防疫，或者就是叫公共卫生体系上的防疫、还有从生活习惯、从人际关系、从社会的互动、以及各种经济的行为和商业的这种模式、国际之间的贸易。更有人谈到军事上的这种影响，譬如说生化武器这些，还有很多我都没想到的事情。不过有一件事情我觉得你也会同意，我们都知道今后我们在这个地球上的生活以后会不一样了。我们这个系列的这个做法是请一些我们非常尊敬的这个所谓的 opinion leader 就是意见领导者在节目中和我们分享他们对这件事情各种角度、各方各面的观察，我们可以从他的观察之中能够学习到一件事情。今天我们在节目中为您请到的是您非常欢迎、非常喜爱的一位评论员，就是王孟源王先生来跟我们谈这个事情。那么节目中我们会谈的事情，我在节目前和王先生稍微沟通了一下，他说他希望能够从这个医药治疗、还有疫情的防治、还有这个对经济上的影响这三个大方向来着手和我们谈谈这件事情，首先我们把王先生请入我们的画面之中，谢谢，欢迎。<br/>
 <br/><a onclick="seek(131)">王孟源 02:11</a> <br/>史东，很荣幸再上你的节目。<br/>
 <br/><a onclick="seek(135)">史东 02:15</a> <br/>有关于这个事情的这个观察点，您就开始和我们谈的，因为我不想把这个话题设定得太小或者太严谨，这样的话反而失去了你的这个观察的尺度。<br/>
-<br/><h2><h2 id="现状" onclick="scrollPage('toc')">现状</h2></h2>
+<br/><h2><h2 id="现状" onclick="scrollPage('toc')"><a class="ANCHOR" href="#现状" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>现状</h2></h2>
         <div class="LI">
         <div class="USER" id="200224[八方论谈]_现状">
         <span class="tag with-pills" data-md5="200224[八方论谈]_现状" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="200224[八方论谈]_现状" onkeydown="enter(event,$(this))"></span>
@@ -260,7 +261,7 @@
 <br/>像这种呼吸道传染的疾病就像流感一样，它有季节的，就是在冬天从 11 月到 2 月之间是最流行。这是因为冬天的它的空气比较干燥，比较寒冷，这时候我们的呼吸就到的粘膜保护作用会下降，所以就特别容易传染到。所以这是为什么流感会有季节，它这个从北半球到南半球，然后再从南半球回来。因为我们现在已经到 2 月底了，下个月就是春风。我自己还是抱着谨慎的乐观态度，就是希望虽然有像伊朗这样的国家，他们的治理能力是有点可疑的，但是毕竟也是在还是 100 多个病例，这个还不算太困难。<br/>
 <br/>中国是有 8 万个病例，事实上一定是少算，不是故意少算，而是因为这个新冠肺炎很麻烦，我待会解释它的特点，所以并不是说一定会就变成 Pandemic，但是有这个危险了。其实我在一个月前开始就开始评论说，如果不是中国，如果是发生在任何一个其他国家的话，就像就会像 2009 年美国那个猪流感一样，就是两手一摊，让它自然发展。但是因为它的传染性不但很高，而且致死率是大概 2% 左右，那这个是比流感高一个数量级还多，流感的致死率是 0.5‰，不过流感的致死率会低，像是致死率这种东西，它不是光看病毒本能生的能力，也看我们医疗方面的准备。如果每个人都有打疫苗的话，当然感染力就下降，然后致死率也会下降，这是因为一个全新的病毒，所以当然没有这些东西。事实上刚开始的时候我在我的博客上也提过一定有战争迷雾，就是刚开始没我们，现在事后诸葛亮可以看得很清楚这些有什么特性，我可以在这边开怀的谈，但是一个月前我就没有这些消息，对不对？这大部分这些信息都是过去这个月出来的。<br/>
 <br/>我也注意到有一个很特点，就是即使是英美这种平常找到中国的尾巴就要狠狠咬一口的时候，这个他们上层社会的媒体这次都很有节制，因为他们知道这是一个自然界的反击，中国其实是在替人类挡第一线，所以你看像是像是经济学人，像是外交政策这种都是半专业性的期刊，很程度很高的期刊，他们就不会说什么中国出力不当。什么这个所谓中国处理不当，这些都是在网络上或者是那种所谓的八卦新闻，他们才会这样讲。我看到这些新闻我就觉得很好笑，因为我自己在读世界历史的时候，看到那个拿破仑的战争史，这就是所谓的事后诸葛亮。你说拿破仑不是军事天才吗？他是几百年一出的军事天才，但是事实上你没有那个消息，你没有那个资讯，你就没有办法、不可能做出正确的决策。所以我觉得这一次中国政府被很多事后诸葛亮在批评，是很不公平的事情。<br/>
-<br/><h2><h2 id="起因" onclick="scrollPage('toc')">起因</h2></h2>
+<br/><h2><h2 id="起因" onclick="scrollPage('toc')"><a class="ANCHOR" href="#起因" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>起因</h2></h2>
         <div class="LI">
         <div class="USER" id="200224[八方论谈]_起因">
         <span class="tag with-pills" data-md5="200224[八方论谈]_起因" data-tag="医学"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学" data-md5="200224[八方论谈]_起因" onkeydown="enter(event,$(this))"></span>
@@ -297,7 +298,7 @@
 <br/><a onclick="seek(1940)">王孟源 32:20</a> <br/>对策，我正是要说这个，哈哈哈，所以我必须要在这里强调。真的就是因为蝙蝠，所以病毒... 原本那些 spike glycoprotein 是针对蝙蝠的细胞来做的、来传染的，然后它先传给其他的哺乳动物可能是猪，那然后下一步更接近就可以跳到人。每次突变都是 1/1000000 的机会，但是你如果让它有几百只动物放在那边，有几千几万个人天天经过的话，你等于是在帮助命运女神要给你厄运。<br/>
 <br/>中国本身我刚刚已经讲过，就是蝙蝠本身是一个很大的问题，这次在中东那个 MERS… 事实上 Ebola 目前也怀疑是从蝙蝠来的，从非洲的蝙蝠来的，所以蝙蝠是一个很大问题，你要解决蝙蝠的问题就要禁止野生动物的市场。第二个，另外中国还有一些弱点，就是我刚刚讲过另一个所谓的病毒的 Reservoir 蓄水库，就是鸭子。中国当然是世界上最大的养鸭国家，而且中国的养鸭不是像美国这种工业化的，这样不太好，因为你会打很多抗生素什么的，这用很多药；但是这种小农式的放任就代表这些鸭子会跟野鸟接触。这些野鸟是飞来飞去的，所以即使原本这一池塘的鸭子没有什么流感，它也会因为跟野鸟的接触而得到流感。所以中国也是特别容易得到禽流感的，因为你那些养鸭人家也必须要跟鸭子有密切接触。<br/>
 <br/>另外一个常常会跨越物种的来源是猪。因为猪的生理其实跟人很接近，他跟人的血缘是很接近的。除了灵长类动物之外，猪算是最接近人类的一种哺乳动物了。所以很多虽然猪不是原始寄主，比如说原始寄主是蝙蝠，它可能就经过猪而跳到人的身上，或者甚至是从鸭跳到猪，先跳到猪，然后从猪再跳到人，所以我们有所谓的猪流感。当然中国也是世界上最大的养猪国家。<br/>
-<br/><h2><h2 id="未来政策" onclick="scrollPage('toc')">未来政策</h2></h2>
+<br/><h2><h2 id="未来政策" onclick="scrollPage('toc')"><a class="ANCHOR" href="#未来政策" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>未来政策</h2></h2>
         <div class="LI">
         <div class="USER" id="200224[八方论谈]_未来政策">
         <span class="tag with-pills" data-md5="200224[八方论谈]_未来政策" data-tag="医学/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="医学/管理" data-md5="200224[八方论谈]_未来政策" onkeydown="enter(event,$(this))"></span>
@@ -338,7 +339,7 @@
 <br/><a onclick="seek(3240)">王孟源 54:00</a> <br/>对，教育的过程，要不然大家阳奉阴违没有什么意思。然后这个体系你光是给他权力不够，他必须要常常演习，然后有完整的预案才行，对不对？每年必须要找一个省来做完整的演习。因为事实上我们现在看到是不到十年就有一次，SARS 是 2003 年，MERS 是 2012 年，现在这个是2019/2020，不到十年就有一次。而且你这个全世界，中国已经是一个现代化的国家了，每天飞进飞出的那个几十万人、几百万人你没办法说，保证说能够把它堵在国门外。如果是从国内养猪养鸭弄出来的，你更是必须要当机立断地好好地隔离处理。我觉得禽流感跟猪流感你如果有好的体系的话，是有可能能够挡在乡下的。<br/>
 <br/>事实上中国现在有经济衰退的问题，然后又有整个2月都是停工，这个对经济的影响很大，它一个很好的弥补方法就是你投资在医疗体系上面。因为事实上过去的 20 年来他们基建做了很多，但是主要是在交通，还有能源上面。他没有做到... 医疗上面真的投资过低。正常的医疗花费在一个现代化国家应该是大概 9%、10% 左右，美国是 18%，那是太浪费了，因为他们那个保险系统太可笑了，叠床架屋。但是正常是应该 9%，我想中国好像是 4%、5% 左右，就是他可以可以加倍投资，加倍投资以后你有了高素质，然后就是第一个你就是先给医生跟护士加薪，给他们一个比较好的薪水，因为他们事实上是工作非常辛苦而且又危险。然后你扩大规模，增加像急诊室的呼吸器这种东西，你如果数目多一点，就不会有一开始这种手忙脚乱、忙不过来的情形。然后最好是能够普及。<br/>
 <br/>现在我对中国的内地的情况不是很熟，但是感觉上好像你有大病还是得要到省会的医院才比较可靠，这样是不太好的。最好是每个县、每个镇都有一个可靠的医院，能够处理流行病。这样另外一个好处就是这些医院能够在当地就看到新的传染病的苗头，可以更早上报的时候他还局促，在乡下就就很容易隔离，因为这也是跟时间赛跑的事情。你要跟把病毒隔离起来，是越早越好。<br/>
-<br/><h2><h2 id="经济影响" onclick="scrollPage('toc')">经济影响</h2></h2>
+<br/><h2><h2 id="经济影响" onclick="scrollPage('toc')"><a class="ANCHOR" href="#经济影响" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>经济影响</h2></h2>
         <div class="LI">
         <div class="USER" id="200224[八方论谈]_经济影响">
         <span class="tag with-pills" data-md5="200224[八方论谈]_经济影响" data-tag="医学/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="医学/经济" data-md5="200224[八方论谈]_经济影响" onkeydown="enter(event,$(this))"></span>
@@ -358,7 +359,7 @@
 <br/><a onclick="seek(4041)">史东 01:07:21</a> <br/>会造成一个什么样子的情况？大萧条吗？<br/>
 <br/><a onclick="seek(4046)">王孟源 01:07:26</a> <br/>我刚刚讲说个时机是很糟糕的。因为事实上去年的后半年就应该是全球萧条的开始阶段，因为中美打了贸易战，然后中国原本就已经经济周期到了，然后欧洲也是，欧洲、法国因为社会动乱一直一直有街头示威，已经一年多了。德国它的汽车出口一直下降的，主要是因为电动车兴起，而德国的车系在电动车上面是落后的，所以德国是全世界对出口依赖最高的、远远最高的的大型工业国家，它的这个顺差达到 GDP 的 6%、7% 左右（中国是 2% 点多，根本不算什么），所以他们这个出口最大宗的就是机械跟汽车，尤其是汽车。所以它汽车一旦是停下来以后，它的经济就有问题，所以德国其实在去年后半年已经是在衰退的边缘，就是成长 0.1%、0.2%。英国在脱欧，我们已经讨论过了，这个英国会死得很惨。日本去年的最后一个季度，年率化就是 annualize 的速度，是降低了 6.3%，衰退了 6.3%，它原本就很衰弱，然后它又把那个消费税 8% 提到10%。<br/>
 <br/>全世界有三大三小，六个经济板块。三大是中美欧，三小是后进国家、资源国家跟日本。日本已经完了。资源国家我刚刚讲过，现在因为欧洲跟中国的经济都趋缓，所以现在价钱正在崩盘，崩得最快的是天然气。我想你如果注意商业新闻的话，你会注意到很多中型的天然气厂商在美国正在破产的过程中。我刚刚讲过中国跟欧洲的经济都很衰弱，其实美国也很衰弱。我去年跟你上节目也说过，我预期说很快会有经济萧条，结果是美联储出来放水了 5000 亿美元。 5000 亿美元是什么意思？是他们年度 GDP 的 2.5%，他是一个季就放出来，第四季放出来，他占一个季产总产出、全国总产出的 10%，那你说这种程度的放水，如果经济不马上复苏的话反而是奇怪了，如果凭空忽然多出了 10% 的财富，对不对？问题是现在全世界都在萧条，只剩下美国。连那个后进国家都不是一致的。就是你看印度，因为我讲过它的金融系统出了问题，过去两年出了问题，所以印度也经济也不行。现在目前经济还可以的（原因）是在中美贸易战捡了便宜。像越南跟印尼，他们因为订单被转到那边去了，但是他们的经济规模太小了，对世界基本上没有什么什么影响，所以现在基本上就是美国一个撑着，这个撑着... 美国原本就是虚胖，原本就是在继续把泡沫往上吹。基本上美国现在的大银行跟大金主都已经是作壁上观了，他们觉得太危险了。我半年前跟你讨论 Repo 回购市场的问题的时候，我跟你说他（指美国银行）之所以会（作壁上观）当然有很多原因，但是实际上的导火线是因为这些大银行都认为很危险的，他们不愿意在再把资金拿出去冒险。还是我们上一次聊天的时候我举的那个例子，你知道它一定会雪崩，但是你不晓得是哪一片雪花把它引起了。现在世界经济基本上就是美国一家撑着，而美国撑着的原因是因为它有美元霸权，所以美联储可以放水继续买时间，但是能买到什么时候很难说。<br/>
-<br/><h2><h2 id="总结" onclick="scrollPage('toc')">总结</h2></h2>
+<br/><h2><h2 id="总结" onclick="scrollPage('toc')"><a class="ANCHOR" href="#总结" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>总结</h2></h2>
         <div class="LI">
         <div class="USER" id="200224[八方论谈]_总结">
         <span class="tag with-pills" data-md5="200224[八方论谈]_总结" data-tag="医学"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学" data-md5="200224[八方论谈]_总结" onkeydown="enter(event,$(this))"></span>
@@ -403,10 +404,10 @@
 <br/><a onclick="seek(5033)">王孟源 01:23:53</a> <br/>我觉得我刚刚讲了一大堆预防必须要怎么做，事实上什么样的官僚体系，他们都会有这个趋势，就是都是事后反应，而不是是想怎么样事先预防。没办法，人性天生就是这样子。<br/>
 <br/>史东：<br/>对，好，谢谢孟源。<br/>
 <br/>王孟源：<br/>哪里哪里，我很荣幸。好，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -534,5 +535,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('欧美通胀源于MMT超发货币和全球供应链受阻')">欧美通胀源于MMT超发货币和全球供应链受阻</a></div><div><a onclick="scrollPage('中国国运')">中国国运</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1UOH5B9UiHXeTWy1n-ywgYXSoORXOTSh7ZQ6KSN4WeF0/edit">《中国能否渡过全球经济危机？》</a></h1>
-<p class="DATETIME">2022-05-20</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1UOH5B9UiHXeTWy1n-ywgYXSoORXOTSh7ZQ6KSN4WeF0/edit">《中国能否渡过全球经济危机？》</a></h1>
+<p class="PAGE_META">2022-05-20</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220520[龙行天下]_开头">
         <span class="tag with-pills" data-md5="220520[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220520[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -250,7 +251,7 @@
 <br/>最后如果有时间的时候我们再来谈，就是说在俄乌战场上面，那今天的清晨的时间，美国的参谋首长联席会议的主席 Milley 那跟这个俄罗斯的这个参谋首长通了电话。继三天之前 Shoigu 就俄罗斯的国防部长Shoigu 和这个美国的国防部长奥斯汀通电话之后，那现在参谋首长也通了电话，那马里乌波尔似乎战事结束了，不过今天最新的消息是说里面仍然有亚速营不愿意投降的。那俄乌的情势的最新的进展如何？这场的战争是不是快结束了？开始出现降温讯号了？<br/>
 <br/>好，这几个问题待会请教王孟源，来，先介绍我们的来宾，透过视讯的连线，在我们线上的那人，在美国的王孟源王博士。欢迎孟源。<br/>
 <br/><a onclick="seek(409)">王孟源 06:49</a> <br/>很高兴再上节目跟大家聊天，谢谢你的夸赞。一辈子就是专心做学问，因为为了自己的兴趣，也为了国家、世界、人类的抱负。<br/>
-<br/><h2><h2 id="欧美通胀源于MMT超发货币和全球供应链受阻" onclick="scrollPage('toc')">欧美通胀源于MMT超发货币和全球供应链受阻</h2></h2>
+<br/><h2><h2 id="欧美通胀源于MMT超发货币和全球供应链受阻" onclick="scrollPage('toc')"><a class="ANCHOR" href="#欧美通胀源于MMT超发货币和全球供应链受阻" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>欧美通胀源于MMT超发货币和全球供应链受阻</h2></h2>
         <div class="LI">
         <div class="USER" id="220520[龙行天下]_欧美通胀源于MMT超发货币和全球供应链受阻">
         <span class="tag with-pills" data-md5="220520[龙行天下]_欧美通胀源于MMT超发货币和全球供应链受阻" data-tag="美国/欧洲/经济/金融/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="美国/欧洲/经济/金融/逻辑" data-md5="220520[龙行天下]_欧美通胀源于MMT超发货币和全球供应链受阻" onkeydown="enter(event,$(this))"></span>
@@ -279,7 +280,7 @@
 <br/>当初冷战的这个美苏对立，其实是罗斯福看得很清楚。因为西欧不管怎么样子永远都比东欧要先进、要富庶，所以美国跟西欧联盟一定不会输给苏联的东欧联盟。而且真正威胁美国霸权，在二战之后威胁美国霸权的不是苏联，而是西欧。因为这些传统的国家才有那些科技，才有那些人才来可能挑战美国的工业实力。所以你故意把它分裂成两块之后，这个西欧永远都是你的小弟。因为你一不小心打起来以后他们就会被打烂了，而且他们对二战把欧洲战场打烂的那个记忆犹新。现在他也是这样，基本上他们的战略思想就是我们冷战占了那么大的便宜。占的便宜是谁呢？占了西欧的便宜，而且他们还感谢得不得了，还要付钱；然后占了苏联的便宜。所以他就是想要复制这个。<br/>
 <br/>而这一次是要把中俄统统关到一起去，然后重新拉拢北约，然后日本、韩国跟澳洲来搞一次新的冷战。你一旦为了这个来搞脱钩、来分裂、来切割的话，这个全球化就搞不下去了。你看现在这个全球供应链到处出问题，其实长期的原因就在于这里。过去十几年美国有意的跟中国作对，很多事情该合作的不合作，而且国际组织变成他们的白手套就是完全偏颇的。你看 WTO 的那个诉讼，有哪一个是合理的？对不对？ WTO 事实上也瘫痪了，其实他是偏颇欧美，美国还是受不了。就是你只要是还要假装是客观的，对美国来说就是不够好，然后再加上他们这个货币超发其实对供给链也有影响，因为你的货币的汇率，美国这样子，每次每隔几年就到外面吸血一次。这个对进出口贸易都是有抑制作用的。<br/>
 <br/>最近这几年白左的思潮兴起，他们一天到晚就是讲这个环保的议题：反核，台湾也有这个东西，这个对供给链影响也很大，因为你的能源不安全。你这个能源的替换到新能源不是一个理性、长期尊重客观环境的一个过程的话，而是由老太婆在街上拉横条来抵制的时候，这时候这个供给链就不可能运转的很顺利。<br/>
-<br/><h2><h2 id="中国国运" onclick="scrollPage('toc')">中国国运</h2></h2>
+<br/><h2><h2 id="中国国运" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国国运" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国国运</h2></h2>
         <div class="LI">
         <div class="USER" id="220520[龙行天下]_中国国运">
         <span class="tag with-pills" data-md5="220520[龙行天下]_中国国运" data-tag="中国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="中国/外交/战略" data-md5="220520[龙行天下]_中国国运" onkeydown="enter(event,$(this))"></span>
@@ -295,7 +296,7 @@
 <br/><a onclick="seek(1883)">唐湘龙 31:23</a> <br/>他们准备提早 20 年对大陆动手。<br/>
 <br/><a onclick="seek(1888)">王孟源 31:28</a> <br/>对，挑动陈水扁去搞台独，然后故意创造一场台海战争。在 2004 年的时候，美国海空军要打赢一场台海战争是办得到的，大陆是不可能打赢的。但是现在已经时过境迁了，这个已经太晚了。所以 911 救了中国，然后后来 2008 年他们美国人又自己把自己的金融泡沫搞太大，搞成次贷危机。然后现在他们又去找俄国的麻烦，结果实际上已经是碰了一个钉了。<br/>
 <br/>我原本做访谈的话通常都是跟史东的《八方论谈》做讨论，所以他原本也是希望这个周末让我访问，我跟他说如果我们要谈俄乌战争的话，多等一个礼拜好了。因为我觉得俄国的这个军事已经快要开始滚雪球了。就是多等一个礼拜的话，这个局面可能就明朗化。就是他在过去的这两个月基本上都是用大炮兵去消灭乌方的人力，所以他的有生战力消耗的差不多了。在过去这两个月，你基本上每一天平均俄方是占领一个小村庄，但是在过去的这三四天，他平均一天占领五六个，你可以看出这个是乌方已经后继无力了，就是他的这个职业军人已经打的差不多了，那个洞已经补不上了、填不上，所以我的感觉是，你如果即使中方都不干，只是继续的搞内部的反腐跟改革，然后确定它的经济不崩溃，因为事实上它这个在上海，被上海地方官僚搞了一个大娄子，过去这两个月也是很惨，封的也是很惨，很影响国内的经济发展，所以它必须要降利率。那他即使只专心的处理内政的话，我觉得也有相当大的机率会再次的靠运气熬过美国的这次打击。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="220520[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="220520[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220520[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -353,10 +354,10 @@
 <br/>好，感谢我们的听众朋友收看了这一个小时。那我通过的这个视讯连线，那越洋专访仍在美国的王孟源博士。孟源长时间的这些的知识准备，新闻的准备是让我个人非常惊艳的，所以我在访问他的时候我几乎是不需要讲话，我们自己讲就好了。好，今天的时间的关系，感谢孟源，非常的感谢。<br/>
 <br/><a onclick="seek(3650)">王孟源 01:00:50</a> <br/>好，谢谢你给我这个机会。<br/>
 <br/><a onclick="seek(3652)">唐湘龙 01:00:52</a> <br/>你看到我很高兴跟大家聊，你看到王孟源的就是说他在录音的装备都提升了，哈哈哈，就买了很多的新装备，好让大家在访谈的时候可以达到更好的效果，这点非常的感谢慕岩。好，那时间到了，感谢今天不管是孟源也好，或者我们所有的观众收看今天的龙行天下，跟大家说周末快乐，大家平安，感谢，拜拜。<br/>
-<br/><br/></div>
+<br/><br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -484,5 +485,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

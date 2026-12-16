@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('战略主动权：以俄乌战场为例')">战略主动权：以俄乌战场为例</a></div><div><a onclick="scrollPage('对张又侠践踏军委主席负责制的猜测')">对张又侠践踏军委主席负责制的猜测</a></div><div><a onclick="scrollPage('解放军现代化改革是习近平的执政优先')">解放军现代化改革是习近平的执政优先</a></div><div><a onclick="scrollPage('解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权')">解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权</a></div><div><a onclick="scrollPage('当前态势：美日财政危机、核武力量对比、星链')">当前态势：美日财政危机、核武力量对比、星链</a></div><div><a onclick="scrollPage('卡尼使美加关系转折，中国的应对')">卡尼使美加关系转折，中国的应对</a></div><div><a onclick="scrollPage('中国传统政治哲学：以天下为己任')">中国传统政治哲学：以天下为己任</a></div><div><a onclick="scrollPage('提问：可控核聚变、美加军事冲突')">提问：可控核聚变、美加军事冲突</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/11Kbw87vQ_3y0MTIq_8RsU075yIsfQEjJugIQbnu6Vyo/edit">《未來10年東亞戰略變局：2026的幾條線索》</a></h1>
-<p class="DATETIME">2026-02-13</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/11Kbw87vQ_3y0MTIq_8RsU075yIsfQEjJugIQbnu6Vyo/edit">《未來10年東亞戰略變局：2026的幾條線索》</a></h1>
+<p class="PAGE_META">2026-02-13</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_开头">
         <span class="tag with-pills" data-md5="260213[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="260213[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -255,7 +256,7 @@
 <br/>也就是过去这三年才是这样的。以前我是夏天回来，那是因为小孩子小的时候，要利用暑假带他回来。现在他开始工作了，就不在乎什么暑假寒假。<br/>
 <br/><a onclick="seek(192)">唐湘龙 03:12</a>
 <br/>好，今天我们从哪开始？<br/>
-<br/><h2><h2 id="战略主动权：以俄乌战场为例" onclick="scrollPage('toc')">战略主动权：以俄乌战场为例</h2></h2>
+<br/><h2><h2 id="战略主动权：以俄乌战场为例" onclick="scrollPage('toc')"><a class="ANCHOR" href="#战略主动权：以俄乌战场为例" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>战略主动权：以俄乌战场为例</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_战略主动权：以俄乌战场为例">
         <span class="tag with-pills" data-md5="260213[龙行天下]_战略主动权：以俄乌战场为例" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="260213[龙行天下]_战略主动权：以俄乌战场为例" onkeydown="enter(event,$(this))"></span>
@@ -278,7 +279,7 @@
 <br/>俄国这个战略主动权一直到现在才开始掌握了一点点。你现在看到开战四年之后，俄方才开始全面的摧毁乌方的电力供应系统。为什么？因为他不怕升级了，不怕挑起北约的升级了。这是为什么？因为过去四年他把北约的战争潜力消耗得差不多了。<br/>
 <br/>因为听众大部分都不是战略专家，所以战术主动权、战略主动权这些事情大部分没有概念。我先特别解释一下，因为待会我推导的时候都会用得到。这个战略主动权跟战术主动权的概念应用在东亚，就是十几年前，共军就在台海就有战术主动权，但是没有战略主动权。因为你升级的话，经贸制裁会让他得不偿失。所以他必须要小心翼翼地来处理这件事情。这就是为什么我们到现在还可以维持现状，和平到现在。<br/>
 <br/>我刚刚说过，到了2025年的秋天，美国的制裁用完了。那现在到底是什么来绑住中方的手段？我们可以说，是因为拿破仑那一句名言：“当你的敌人在犯错的时候，你不要去打断他”。Trump 现在正在把他的殖民帝国体系搞得鸡飞狗跳，所以中方最理性、最高效的行为就是不要去打断他。但这只是短期的一年两年的事情。那是不是我们可以预期，到了一两年之后，中方就有这个自由了？道理说是这样子，但是就像我刚刚讲的，最近的一些新闻让我重新地思考这个问题，所以要更新我以前十几年所做的预测。<br/>
-<br/><h2><h2 id="对张又侠践踏军委主席负责制的猜测" onclick="scrollPage('toc')">对张又侠践踏军委主席负责制的猜测</h2></h2>
+<br/><h2><h2 id="对张又侠践踏军委主席负责制的猜测" onclick="scrollPage('toc')"><a class="ANCHOR" href="#对张又侠践踏军委主席负责制的猜测" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>对张又侠践踏军委主席负责制的猜测</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_对张又侠践踏军委主席负责制的猜测">
         <span class="tag with-pills" data-md5="260213[龙行天下]_对张又侠践踏军委主席负责制的猜测" data-tag="中国/政治/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="中国/政治/其他军事" data-md5="260213[龙行天下]_对张又侠践踏军委主席负责制的猜测" onkeydown="enter(event,$(this))"></span>
@@ -302,7 +303,7 @@
 <br/><a onclick="seek(1521)">唐湘龙 25:21</a>
 <br/>对，因为他用践踏这个。<br/>
 <br/><a onclick="seek(1524)">王孟源 25:24</a>
-<br/>践踏，史无前例。<br/><h2><h2 id="解放军现代化改革是习近平的执政优先" onclick="scrollPage('toc')">解放军现代化改革是习近平的执政优先</h2></h2>
+<br/>践踏，史无前例。<br/><h2><h2 id="解放军现代化改革是习近平的执政优先" onclick="scrollPage('toc')"><a class="ANCHOR" href="#解放军现代化改革是习近平的执政优先" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>解放军现代化改革是习近平的执政优先</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_解放军现代化改革是习近平的执政优先">
         <span class="tag with-pills" data-md5="260213[龙行天下]_解放军现代化改革是习近平的执政优先" data-tag="中国/军事战略/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国/军事战略/政治" data-md5="260213[龙行天下]_解放军现代化改革是习近平的执政优先" onkeydown="enter(event,$(this))"></span>
@@ -354,7 +355,7 @@
 <br/>他也只是念一念，你也是只抓贪腐。为什么只抓贪腐，因为贪腐是有明确证据的，对不对？渎职这件事情是有主观性的，你说到最后就是要看我的专业意见，认为你这个专业的决定是错的。<br/>
 <br/>我也说过，习近平是一个非常严谨的人。所以在所有的其他的改革的项目，他都没有去抓渎职，他只是抓贪腐。但是我们现在刚刚解释的军队的提拔的标准上面，他要排除那些论资排辈的山头，是不是要等他们有贪腐的现象才抓？不是，而是根本就不提拔他们。这同样也是在习近平的改革行政的这13年历史上，史无前例的、独一无二的。 <br/>
 <br/>你从这两点就可以看出，第一：习近平对军队的建设无比重视；而且第二个，他希望要把这个军队提拔到一个史无前例的高度，就是战力、真正的战力。<br/>
-<br/><h2><h2 id="解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权" onclick="scrollPage('toc')">解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权</h2></h2>
+<br/><h2><h2 id="解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权" onclick="scrollPage('toc')"><a class="ANCHOR" href="#解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权">
         <span class="tag with-pills" data-md5="260213[龙行天下]_解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权" data-tag="中国/美国/军事战略/日本"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E6%97%A5%E6%9C%AC">日本</a></span><input type="search" class="tag-edit-input" value="中国/美国/军事战略/日本" data-md5="260213[龙行天下]_解放军积极备战，以日本为预设战场，在西太平洋对美争取战略主动权" onkeydown="enter(event,$(this))"></span>
@@ -389,7 +390,7 @@
 <br/><a onclick="seek(2627)">王孟源 43:47</a>
 <br/>所以你不要把这种考虑说成是习近平建军的原因。他建军完全就是一个大框架来看，说我们真正要完全完成中国的崛起、重新崛起，你必须要正面击溃美国。他不知道他在二十大，也就是三年前，他不知道将来会不会有这个机会。但是万一在十年内有这个机会，他希望确定自己把能做的准备都准备好了。这是我的断言，也就是说没有详细跟确定的计划，但是他仍然全力地在准备。<br/>
 <br/>这就是又回到我刚刚讲过，他是一个非常严谨的人，他觉得该做的事情他绝对不会说什么差不多就好，对不对？这一件事对他来说是中国兴起的最重要的事情，事实上也是，所以他就全力地去做。包括把他们家的世交张又侠逼得偷偷地在搞花样，这代表张又侠已经觉得无法忍受，也就是说他整改军队的详细度跟强力度，到达我们这些外人无法想象的程度。<br/>
-<br/><h2><h2 id="当前态势：美日财政危机、核武力量对比、星链" onclick="scrollPage('toc')">当前态势：美日财政危机、核武力量对比、星链</h2></h2>
+<br/><h2><h2 id="当前态势：美日财政危机、核武力量对比、星链" onclick="scrollPage('toc')"><a class="ANCHOR" href="#当前态势：美日财政危机、核武力量对比、星链" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>当前态势：美日财政危机、核武力量对比、星链</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_当前态势：美日财政危机、核武力量对比、星链">
         <span class="tag with-pills" data-md5="260213[龙行天下]_当前态势：美日财政危机、核武力量对比、星链" data-tag="美国/日本/经济/中国/军事装备/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%97%A5%E6%9C%AC">日本</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87">军事装备</a></span><input type="search" class="tag-edit-input" value="美国/日本/经济/中国/军事装备/" data-md5="260213[龙行天下]_当前态势：美日财政危机、核武力量对比、星链" onkeydown="enter(event,$(this))"></span>
@@ -445,7 +446,7 @@
 <br/>真正日本的... 高市早苗会对日本带来的立即灾难是财政纪律上面。这个我在过去两个月已经解释过了。这个财政纪律也不是立即马上。我刚刚也说过，大约 2-3 年会兑现。<br/>
 <br/>大家注意一下好了。她现在飞得越高，财政上面的胡搞会越严重，会越放飞自我。反正她真正在军事战略上面的那些手段，比如说要修宪这种东西，大约要三年或者三年以上。对不对？两年多后，如果日本整个财政崩溃的话，我想甚至有可能会不了了之。所以我们这件事情大家不用太着急。<br/>
 <br/>我今天讲了一整个小时，重点就在于习近平的眼光志向已经超越了每一个人，华语世界的每一个人，我们不需要在这边再拱这些事情，他自己已经全力以赴，我真的没办法想象能够再多做什么。就是你要推动中国的崛起，他已经是在能力上、意愿上跟投入上面都已经是百分之百。<br/>
-<br/><h2><h2 id="卡尼使美加关系转折，中国的应对" onclick="scrollPage('toc')">卡尼使美加关系转折，中国的应对</h2></h2>
+<br/><h2><h2 id="卡尼使美加关系转折，中国的应对" onclick="scrollPage('toc')"><a class="ANCHOR" href="#卡尼使美加关系转折，中国的应对" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>卡尼使美加关系转折，中国的应对</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_卡尼使美加关系转折，中国的应对">
         <span class="tag with-pills" data-md5="260213[龙行天下]_卡尼使美加关系转折，中国的应对" data-tag="美国/其他地区/加拿大/外交/中国"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%8A%A0%E6%8B%BF%E5%A4%A7">加拿大</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a></span><input type="search" class="tag-edit-input" value="美国/其他地区/加拿大/外交/中国" data-md5="260213[龙行天下]_卡尼使美加关系转折，中国的应对" onkeydown="enter(event,$(this))"></span>
@@ -494,7 +495,7 @@
 <br/>当前的选情目前还言之过早，因为现在才二月。但是基本可以确定参议院是没有什么危险，就是共和党一定会再继续拿下参议院。现在的问题在于众议院。两个月前我在你的节目上说我预期是五五开，现在最新的选情预测居然是 Trump 又上去了。现在 Trump 胜，就是共和党控制众议院的几率已经上升到大约 60%。<br/>
 <br/>你说他搞的这些花招有没有效？（唐：有点效）他即便是跟美国、跟加拿大、跟墨西哥断绝贸易关系，其实那个所造成的经贸的 disruption 破坏，也大概也就是去年 4 月的那个级别。去年 4 月那个关税的级别对他来说完全是可以接受的，反正事后再想办法弥补，所以我没办法排除这个可能性。<br/>
 <br/>而且最奇妙的是，你引发通胀，还有民生品的供应短缺，还有失业，我也不预期会影响他的选情，因为他的选民... 他自己都说他最喜欢那种教育程度低，没有思维能力的选民。当代欧美的政坛的一个特征，你越是专注在骗那些愚蠢的选民，越是容易胜选，而且当选之后的行为自由度更高。所以所有的政客都有都有这个意图，要进一步地通过教育跟媒体来愚化你的民众。经过四五十年，结果就是我现在讲的这<br/>
-<br/><h2><h2 id="中国传统政治哲学：以天下为己任" onclick="scrollPage('toc')">中国传统政治哲学：以天下为己任</h2></h2>
+<br/><h2><h2 id="中国传统政治哲学：以天下为己任" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国传统政治哲学：以天下为己任" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国传统政治哲学：以天下为己任</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_中国传统政治哲学：以天下为己任">
         <span class="tag with-pills" data-md5="260213[龙行天下]_中国传统政治哲学：以天下为己任" data-tag="中国/政治/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/政治/逻辑" data-md5="260213[龙行天下]_中国传统政治哲学：以天下为己任" onkeydown="enter(event,$(this))"></span>
@@ -535,7 +536,7 @@
 <br/>我也不可能了解。因为你连我自己的儿子，他因为不懂中文，他没有读过四书五经。你说这些道理我怎么跟他解释，只能够用现代经济学解释，那就只是一点皮毛而已。<br/>
 <br/><a onclick="seek(5375)">唐湘龙 01:29:35</a>
 <br/>对，真的不要说你，我儿子小孩也一样，这些是世代... 他们真的，他们从小受教育的环境里面没有。有时我们想想，我们我们读的那些传统上面叫我们背的那些东西，到我们这年纪在发酵的时候，我们才会意识到，就是说，不是叫我们背是对的，而是那个内容其实是我们应该的深度推崇跟认同的。<br/>
-<br/><h2><h2 id="提问：可控核聚变、美加军事冲突" onclick="scrollPage('toc')">提问：可控核聚变、美加军事冲突</h2></h2>
+<br/><h2><h2 id="提问：可控核聚变、美加军事冲突" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：可控核聚变、美加军事冲突" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：可控核聚变、美加军事冲突</h2></h2>
         <div class="LI">
         <div class="USER" id="260213[龙行天下]_提问：可控核聚变、美加军事冲突">
         <span class="tag with-pills" data-md5="260213[龙行天下]_提问：可控核聚变、美加军事冲突" data-tag="基础科研/核聚变/美国/其他地区/加拿大/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%8A%A0%E6%8B%BF%E5%A4%A7">加拿大</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变/美国/其他地区/加拿大/其他军事" data-md5="260213[龙行天下]_提问：可控核聚变、美加军事冲突" onkeydown="enter(event,$(this))"></span>
@@ -581,10 +582,10 @@
 <br/>可以多年前就已经撤了。<br/>
 <br/><a onclick="seek(5665)">唐湘龙 01:34:25</a>
 <br/>他已经撤了。对，因为他之前确实买了很多日本商社，但是巴菲特的投资你可以留意，他不会吃甘蔗头跟甘蔗尾，他中间的那段吃完之后他就走了。<br/>
-<br/>… 好，跟孟源说新年快乐，下次再跟孟源连线的时候，孟源应该已经回到了美国的家里面了。明天见，拜拜，新年快乐，拜拜。<br/></div>
+<br/>… 好，跟孟源说新年快乐，下次再跟孟源连线的时候，孟源应该已经回到了美国的家里面了。明天见，拜拜，新年快乐，拜拜。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -712,5 +713,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

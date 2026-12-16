@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div><div><a onclick="scrollPage('MBS')">MBS</a></div><div><a onclick="scrollPage('美国期中选举')">美国期中选举</a></div><div><a onclick="scrollPage('提问')">提问</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1g79c0GznLzRFpvBsIBMS25OeIxm5ZReYBFtXGo1PbH0/edit">《在乌克兰战场，留給美國的時間不多了！》</a></h1>
-<p class="DATETIME">2022-11-25</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1g79c0GznLzRFpvBsIBMS25OeIxm5ZReYBFtXGo1PbH0/edit">《在乌克兰战场，留給美國的時間不多了！》</a></h1>
+<p class="PAGE_META">2022-11-25</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: 栗子<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: 栗子<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="221125[龙行天下]_开头">
         <span class="tag with-pills" data-md5="221125[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="221125[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/><a onclick="seek(53)">王孟源 00:53</a> <br/>大家好，很高兴再来跟大家聊聊。<br/>
 <br/><a onclick="seek(55)">唐湘龙 00:55</a> <br/>今天很棒，今天声音也很棒。好，因为我为什么邀王孟源？就如果之前没有听过特别说明的朋友再简单说明一下，因为我长时间我会去关注王孟源的谈论、一些访谈，实事的谈论跟他的分析。我觉得孟源对很多实事的分析是兼有新闻跟学术观点的，这个是很特别的。好，我觉得因此在听孟源在分析一些实事的时候，许多人会觉得干货很多，收获很多，是因为它里面的带着很强烈的这种的学术的观点跟学术的论证能力。<br/>
 <br/>今天我们的观众朋友们来准备呢？听孟源的，我开给孟源的菜单，我坦白讲是我开的，开了之后就王孟源去做菜好了，今天我们还是从俄乌开始，不只是俄乌，我每个月跟孟源连线，我都在关注俄乌，因为这件事情对世界局势影响太大。可是到了最近这个月，从上次的访谈到这次的访谈，俄乌战场上面发生了非常大的变化，一个是在南部的赫尔松，第二个是俄罗斯对于对乌克兰的，就是说战争的处理的方式，虽然像这两天的时间在乌东的这个这顿巴斯地区来讲，看起来俄罗斯颇有斩获，他对一些的乌军部署了 8 年的防线，制造了几个破口？第三个就是波兰事件。<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="221125[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="221125[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="221125[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -298,7 +299,7 @@
 <br/>至于对他还有另外一个影响，就是 Putin 当然也看出，也就安心了，因为他不管对北约放话多少次，不管你的那个核反击的威胁讲提出多少字，你都不能够百分百确定对方能够听得下去，尤其对方是 Neocon 嘛，对不对？Neocon 就是最疯狂的，但是，这下经过这次波兰导弹的事件，它就可以确定这个冬季攻势可以去放手的打，而不会继续升级，所以基本上这一次这个导弹落在波兰这个事件的实际的影响是上个月预期的那些路线它的几率又提高了一些，更加的稳定了。就是现在俄国能够更放心的更放手的去打，而 Zelensky 的地位则更加的危险，就是更可能被拿来当替罪羔羊。当你的战事失利的时候被推出来说是你的错，然后弄下台。然后怎样呢？反正美国对失败的时候总是找盟友的领导人来开刀。<br/>
 <br/><a onclick="seek(2766)">唐湘龙 46:06</a> <br/>没错，所以现在就 Zelensky，现在是可能是全欧洲跟这场战争有关的人，现在风险最高的，他的每一步的风险都很高。现在西方国家... 美国现在刚刚孟源的分析大概很清楚了，我也都同意。就是美国这一波希望乌克兰谈判看起来不是一个缓兵之计，不是一个假动作，而是真的认为继续这样子打下去，你乌克兰会受伤惨重，而且美国曾经帮助你的，北约帮助你的都讨不到便宜。这个接下去就看泽伦斯基如何找台阶下，避免自己敬酒不吃吃罚酒，一旦北约或者美国真的跟你翻脸的时候，泽伦斯基最后被抛弃的机会还是非常大的。<br/>
 <br/>好，我们转一个视角，刚刚提到就是说俄罗斯的这场的战争，因为它还没有到最后，要等到这场的冬季战事结束之后，我大概来做一个总结，可能比较适合。可是整体看下来，俄罗斯我认为他在三个地方大概都稳固。一个是在它的金融面，刚刚孟源提到他一开始的时候，它的金融面，它把卢布跟能源跟黄金绑在一起，这个是非常高明的，所以它的经济几乎不受影响，它的收入几乎是不受影响，比过去还要来得更好。第二个在军事上面来讲，它对乌克兰的这些所谓的能源设施的供给，看起来是一波非常成功的战术性的攻击。在这场的冬季战争里面，俄罗斯站立于不败之地，所以他在乌东的这个防线，乌克兰的军队准备了 8 年，所以说布置的乌东的防线可攻可守，但是最近陆陆续续被攻破了几个缺口，冬天在乌东地区，乌克兰可能会非常非常的惨。<br/>
-<br/><h2><h2 id="MBS" onclick="scrollPage('toc')">MBS</h2></h2>
+<br/><h2><h2 id="MBS" onclick="scrollPage('toc')"><a class="ANCHOR" href="#MBS" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>MBS</h2></h2>
         <div class="LI">
         <div class="USER" id="221125[龙行天下]_MBS">
         <span class="tag with-pills" data-md5="221125[龙行天下]_MBS" data-tag="其他地区/沙特/政治/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%B2%99%E7%89%B9">沙特</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="其他地区/沙特/政治/" data-md5="221125[龙行天下]_MBS" onkeydown="enter(event,$(this))"></span>
@@ -321,7 +322,7 @@
 <br/><a onclick="seek(3306)">唐湘龙 55:06</a> <br/>比想象中聪明的人。<br/>
 <br/><a onclick="seek(3308)">王孟源 55:08</a> <br/>很聪明的人。就是当前世界上有几个很年轻但是很惊人的老练成熟、老练的政治玩家。一个是金正恩。这个他上台的时候才二十几岁，但是没有人想到他会手段那么的那么的厉害，但另外一个是 MBS。我觉得 MBS 真的难怪他的爸爸对他这么宠，这么看重他。所以就正如你所说的，我也预期习近平很快的会去访问沙特，不是 12 月的话就是 1 月。现在可能是在确认签订合约的细节，还有确认这个安全保障，这些事情基本上就是未来这两个月了。然后这当然是最重要的墙角。因为我从半年多前刚开始上的节目，我就提过这一次的转折，如果要在棺材板上钉钉确认美国霸权的衰亡的话，是真正是必须要搞出一个替代美元的货币，现在已经发展出来，我当时是希望能够发展一个合成货币，现在的确是要合成货币，不过那个名字我没有猜对名字。他们现在可能是要用金砖货币，然后这个金砖货币的最重要成员就是沙特，因为沙特加入以后就真正把石油美元给推翻了。沙特跟这一次习近平访问沙特，除了要签很多双边协议之外，我想最重要的是要确定沙特加入金砖，而沙特加入金砖最重要的意义是沙特加入金砖货币，就是我预期他在访问的时候，跟中方做能源贸易的时候会用人民币，然后等到明年沙特加入金砖，然后金砖发行，金砖集团发行货币之后全面改用金砖货币就是暂时的半年多的一年。<br/>
 <br/>只有跟中国做生意的时候用人民币，跟其他国家做生意仍然继续采用美元，中国采购沙特的原油出口占的比率大概就是 20% 不到。没错，这个本身只有象征性的意义，还没有真正的触到它的市值，但是一旦全面改用金砖货币的时候，就宣告美元的死亡，那时候刚好也是美国的消费者跟企业界的，他们的储蓄用的差不多的时候，就是 2024 年初的时候，他们那个时候如果经济衰退的那些毛病没有解除的话，然后美元又忽然被抛弃，被国际抛弃，然后他的会崩溃的话。这有可能在英国跟欧盟之后，美国承受同样级别的经济危机。不过在目前为止，目前就是在过去这半年多，然后再加上明年这一年，美国是不会有太大的问题，因为基本上英国跟欧盟的企业跟资金都是往美元转移的，对不对？所以他就靠着这个来控制它的通货膨胀，你可以看在半年前的时候，通货膨胀是美国先上去的。对，美国先到 8 点几的，然后那时候德国还只有 6 点几，7点几，然后现在已经是很明显的英国跟欧盟的通货膨胀已经无法控制了。美国的通货膨胀反而是稍微缓和进来，这个原因就是这个汇率的运动。这些都是我事先就解释过的。半年多前解释过的，不过我想提醒大家再回去复习一下，这样可以了解金融战这个现况。<br/>
-<br/><h2><h2 id="美国期中选举" onclick="scrollPage('toc')">美国期中选举</h2></h2>
+<br/><h2><h2 id="美国期中选举" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国期中选举" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国期中选举</h2></h2>
         <div class="LI">
         <div class="USER" id="221125[龙行天下]_美国期中选举">
         <span class="tag with-pills" data-md5="221125[龙行天下]_美国期中选举" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="221125[龙行天下]_美国期中选举" onkeydown="enter(event,$(this))"></span>
@@ -345,7 +346,7 @@
 <br/><a onclick="seek(4386)">王孟源 01:13:06</a> <br/>有一件事情我忘了提。<br/>
 <br/><a onclick="seek(4387)">唐湘龙 01:13:07</a> <br/>你说，就是。<br/>
 <br/><a onclick="seek(4389)">王孟源 01:13:09</a> <br/>这次冬季攻势还有一个必然的结局。，是可以事先预期的，就是因为俄国必须要摧毁他们的乌方的基础设施，然后再加上他的军队会推进几百公里。你可以预期会有另一波的难民潮。<br/>
-<br/><h2><h2 id="提问" onclick="scrollPage('toc')">提问</h2></h2>
+<br/><h2><h2 id="提问" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问</h2></h2>
         <div class="LI">
         <div class="USER" id="221125[龙行天下]_提问">
         <span class="tag with-pills" data-md5="221125[龙行天下]_提问" data-tag="欧洲/政治/中国/医学/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="欧洲/政治/中国/医学/管理" data-md5="221125[龙行天下]_提问" onkeydown="enter(event,$(this))"></span>
@@ -369,10 +370,10 @@
 <br/><a onclick="seek(4830)">王孟源 01:20:30</a> <br/>当然你可以说都是七八十岁的老人了。但是我想中国的治理哲学跟西方的纯粹从经济观点来看，把人命，尤其是一般老百姓的人命当成价值为 0 的东西，这是不太一样的，因为儒家的思想是不太一样。<br/>
 <br/><a onclick="seek(4850)">唐湘龙 01:20:50</a> <br/>好，今天非常感谢我们所有的观众朋友，因为听孟源上课大部分都是很专注，粘稠度非常高的，而且在对知识的饥渴症非常明显的。你也听到了孟源当他要连线，因为我们是时差是相反的，对我来讲是很方便，早上的时间对孟源来讲大概已经昏昏欲睡了，又要花很长时间准备，所以非常感谢那人在美东，透过我们的越洋的视讯连线，提供了龙行天下的观众朋友好节目的王孟源。谢谢。<br/>
 <br/><a onclick="seek(4905)">王孟源 01:21:45</a> <br/>很高兴跟大家聊天，下个月见，拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -500,5 +501,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

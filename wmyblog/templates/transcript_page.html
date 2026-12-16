@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport">
@@ -20,21 +21,15 @@
     </script>
     <!-- <script src="jquery-1.11.3.min.js"></script> -->
     <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
     <nav class="SITE_NAV" aria-label="站点导航">
     <a href="../index.html">首页</a>
     <a href="./new_comment.html">最新回复</a>
-    <a href="./transcript.html">最新访谈</a>
+    <a href="./transcript.html" aria-current="page">最新访谈</a>
     <a href="../search/">博客搜索</a>
     </nav>
     <button type="button" id="toc-toggle" class="TOC_TOGGLE" aria-controls="toc-panel" aria-expanded="false">目录</button>
@@ -231,11 +231,13 @@
         <div id="toc"></div>
     </div>
     <div class="BODY">
-        <h1><a href="${url}">${title}</a></h1>
-        <p class="DATETIME">${date}</p>
+        <header class="PAGE_HEADER">
+        <h1 class="PAGE_TITLE"><a href="${url}">${title}</a></h1>
+        <p class="PAGE_META">${date}</p>
+        </header>
         <div id="selection-popup">搜索博客</div>
         <div id="player"></div>
-        <div class="POST"><div id="article_show_content"><br><br>${body}</div>
+        <div class="POST"><div id="article_show_content">${body}</div></div>
     </div>
     <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
 </body>
@@ -366,5 +368,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

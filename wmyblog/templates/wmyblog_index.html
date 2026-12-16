@@ -10,47 +10,11 @@
         gtag('config', 'G-1F5ZFPC2V2');
     </script>
     <style>
-    .LI li{
-    list-style-type: disc;
-    }
-    .LI li{
-    margin-bottom:8px;
-    }
-    a {
-    text-decoration: none;
-    }
-    .LI .title{
-    color:#000;
-    }
-    .LI .title:hover{
-    color:#f40;
-    }
-    .LI .TIME{
-    float:right;
-    width:96px;
-    box-sizing:border-box;
-    padding:2px 8px;
-    border:1px solid transparent;
-    border-radius:8px;
-    background:transparent;
-    font-size:12px;
-    color:#999;
-    line-height:1.5;
-    text-align:center;
-    }
-    #article-list li[data-article="1"]{
-    list-style-type:none;
-    }
-    #home-title,
-    #home-title a{
-    font-weight:bold;
-    color:rgb(58, 153, 227);
-    }
     .FILTER_BAR{
     display:flex;
     flex-direction:column;
     gap:10px;
-    margin:8px 0 16px;
+    margin:0 0 16px;
     }
     .FILTER_SEARCH{
     display:flex;
@@ -71,7 +35,7 @@
     }
     #title-search:focus{
     outline:none;
-    border-color:#f40;
+    border-color:#3a99e3;
     }
     .FILTER_COUNT{
     flex-shrink:0;
@@ -125,20 +89,6 @@
     .ARTICLE_TITLE_ROW .title{
     display:inline;
     }
-    .ARTICLE_TITLE_ROW .title::before{
-    content:"•";
-    position:absolute;
-    left:-16px;
-    top:0;
-    color:#000;
-    font-size:16px;
-    line-height:1.4;
-    }
-    .ARTICLE_TITLE_ROW .TIME{
-    float:right;
-    width:96px;
-    margin:0 0 4px 12px;
-    }
     .ARTICLE_TAGS{
     display:inline-flex;
     flex-wrap:wrap;
@@ -154,19 +104,20 @@
     }
     .ARTICLE_TAG{
     width:auto;
-    border:1px solid #ddd;
+    border:0;
     border-radius:999px;
-    background:transparent;
-    color:#666;
-    padding:1px 7px;
-    font-size:11px;
-    line-height:1.5;
+    background:#eef2f6;
+    color:#2c3e4c;
+    padding:1px 8px;
+    font-size:12px;
+    line-height:1.6;
     font-weight:400;
     cursor:pointer;
     }
-    .ARTICLE_TAG:hover{
-    border-color:rgb(58, 153, 227);
-    color:rgb(58, 153, 227);
+    .ARTICLE_TAG:hover,
+    .ARTICLE_TAG.active{
+    background:rgb(58, 153, 227);
+    color:#fff;
     }
     @media (max-width: 600px) {
     .ARTICLE_ROW{
@@ -178,13 +129,15 @@
     </head>
     <body>
     <nav class="SITE_NAV" aria-label="站点导航">
-    <a href="./index.html">首页</a>
+    <a href="./index.html" aria-current="page">首页</a>
     <a href="./html/new_comment.html">最新回复</a>
     <a href="./html/transcript.html">最新访谈</a>
     <a href="./search/">博客搜索</a>
     </nav>
     <div class="BODY">
-    <h1 id="home-title"><a href="https://blog.udn.com/MengyuanWang/article">王孟源的博客镜像</a></h1>
+    <header class="PAGE_HEADER">
+    <h1 id="home-title" class="PAGE_TITLE"><a href="https://blog.udn.com/MengyuanWang/article">王孟源的博客镜像</a></h1>
+    </header>
     <div class="FILTER_BAR">
     <div class="FILTER_SEARCH">
     <input type="search" id="title-search" placeholder="金融 / 戰略 / 2023" aria-label="按标题或日期搜索">
@@ -192,7 +145,7 @@
     </div>
     <div class="SELECTED_TAGS" id="selected-tags" aria-live="polite" hidden></div>
     </div>
-    <ul class="LI" id="article-list">
+    <ul class="ARCHIVE_LIST" id="article-list">
     <li data-hide-on-tag-filter="1"><a class="title" href="./html/guestbook.html">访客簿</a></li>
     <li data-hide-on-tag-filter="1"><a class="title" href="./html/guancha.html">观网留言</a></li>
     <li data-hide-on-tag-filter="1"><a class="title" href="https://book.wmyblog.site">《文集》与《访谈》v0.4.0</a><div class="TIME">2026-12-16</div></li>

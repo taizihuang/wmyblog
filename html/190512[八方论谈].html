@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国企图用贸易战遏制中国崛起')">美国企图用贸易战遏制中国崛起</a></div><div><a onclick="scrollPage('中国选择了下策：口头对等，私下让步')">中国选择了下策：口头对等，私下让步</a></div><div><a onclick="scrollPage('选择下策是因为智库失职')">选择下策是因为智库失职</a></div><div><a onclick="scrollPage('评价金灿荣的三个主张：稀土、美债、美企')">评价金灿荣的三个主张：稀土、美债、美企</a></div><div><a onclick="scrollPage('选择下策是因为智库失职（续）')">选择下策是因为智库失职（续）</a></div><div><a onclick="scrollPage('美国企图用贸易战遏制中国崛起（续）')">美国企图用贸易战遏制中国崛起（续）</a></div><div><a onclick="scrollPage('中美开战几率很低')">中美开战几率很低</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1Hv7riKWjbTYUqXqOnvAHqyfe3FfLQs4ovQ33c282n8o/edit">《重新洗牌？论中美贸易谈判》</a></h1>
-<p class="DATETIME">2019-05-12</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1Hv7riKWjbTYUqXqOnvAHqyfe3FfLQs4ovQ33c282n8o/edit">《重新洗牌？论中美贸易谈判》</a></h1>
+<p class="PAGE_META">2019-05-12</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_开头">
         <span class="tag with-pills" data-md5="190512[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="190512[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -247,7 +248,7 @@
 <br/>当然这个事情也是最近几天以来大家都关心的。那么这件事情发生之后，我收到很多的信息，很多的朋友都不断地告诉我，希望听听——今天我们为您请到的来宾就是王孟源——王先生他对这个事情的看法。我跟王先生联系了，王先生就非常大方地答应了，问我什么时候方便，我说你说什么时候方便我就什么时候方便。于是我就造成了今天我们为您做的这个访问。<br/>
 <br/>首先把王先生带进我们的画面之中，谢谢您能参加，谢谢您的参与。<br/>
 <br/><a onclick="seek(87)">王孟源 01:27</a> <br/>非常荣幸再上你的节目。<br/>
-<br/><h2><h2 id="美国企图用贸易战遏制中国崛起" onclick="scrollPage('toc')">美国企图用贸易战遏制中国崛起</h2></h2>
+<br/><h2><h2 id="美国企图用贸易战遏制中国崛起" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国企图用贸易战遏制中国崛起" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国企图用贸易战遏制中国崛起</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_美国企图用贸易战遏制中国崛起">
         <span class="tag with-pills" data-md5="190512[八方论谈]_美国企图用贸易战遏制中国崛起" data-tag="美国/中国/经济/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略" data-md5="190512[八方论谈]_美国企图用贸易战遏制中国崛起" onkeydown="enter(event,$(this))"></span>
@@ -271,7 +272,7 @@
 <br/>首先是美国的任务不是——像我刚刚一开始讲的——要做一个理性的谈判，达成双赢：美国要赢多一点，让中国赢少一点，这不是。美国的任务是要把中国的崛起扼杀掉。我刚刚提到 Nye 有这一套 Soft Power 软实力的策略，Trump 一上台就把它全部砍掉了。现在 TPP 变成日本搞了，没有美国的加入，然后 TTIP 现在已经是无限期地冻结，因为它跟欧盟闹翻了，他根本就不让 WTO 任命新的法官，所以现在 WTO 根本没办法做任何的裁判。但并不是 Trump 认为 Joseph Nye 的那一套策略是错误的方向，他只是认为他的作用太慢。Trump 这些人，他的 advisor 是 Navarro、 Bolton 还有 Banner，这些人都是极右派的，这些人都是很直接而且很不耐心的。他们觉得不需要经过国际组织来搞中国，可以直接跟中国来对抗，就是直接压迫中国来吞这些穿肠毒药。<br/>
 <br/><a onclick="seek(829)">史东 13:49</a> <br/>我再插一句话，美国这么做是为了美国的利益，还是为了美国后面的财团的利益？还是两者之间是 intertwined，是没有办法分割的？<br/>
 <br/><a onclick="seek(843)">王孟源 14:03</a> <br/>对，都有。所以现在美国打击中国的这个势力是左右两党、财团精英、政商精英以及蓝领阶级的老百姓有志一同。你在美国，这个内斗非常的严重，它基本上找不到像这样子全国一致的，有一致共识的东西，但是打击中国是唯一的例外。因为我刚刚提到，它在 80 年代打击日本跟苏联的时候，还是为了国家整体的利益，现在已经变成国家利益刚好跟政商精英的利益是同一个方向，一致的，所以它做起来更加的不择手段。这些背景我们必须要先搞清楚。<br/>
-<br/><h2><h2 id="中国选择了下策：口头对等，私下让步" onclick="scrollPage('toc')">中国选择了下策：口头对等，私下让步</h2></h2>
+<br/><h2><h2 id="中国选择了下策：口头对等，私下让步" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国选择了下策：口头对等，私下让步" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国选择了下策：口头对等，私下让步</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_中国选择了下策：口头对等，私下让步">
         <span class="tag with-pills" data-md5="190512[八方论谈]_中国选择了下策：口头对等，私下让步" data-tag="美国/中国/经济/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略" data-md5="190512[八方论谈]_中国选择了下策：口头对等，私下让步" onkeydown="enter(event,$(this))"></span>
@@ -308,7 +309,7 @@
 <br/><a onclick="seek(2005)">史东 33:25</a> <br/>而且你刚刚也讲到这个事情，就是不是说这个事情的严重性，跟它的巨大性已经超出了 Trump 这个总统任期对不对？所以说下任期来也不会有什么……<br/>
 <br/><a onclick="seek(2024)">王孟源 33:44</a> <br/>你现在跟他签约，只能够解决到 2021/2022，对不对？<br/>
 <br/><a onclick="seek(2027)">史东 33:47</a> <br/>对对对，我就是这意思。<br/>
-<br/><h2><h2 id="选择下策是因为智库失职" onclick="scrollPage('toc')">选择下策是因为智库失职</h2></h2>
+<br/><h2><h2 id="选择下策是因为智库失职" onclick="scrollPage('toc')"><a class="ANCHOR" href="#选择下策是因为智库失职" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>选择下策是因为智库失职</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_选择下策是因为智库失职">
         <span class="tag with-pills" data-md5="190512[八方论谈]_选择下策是因为智库失职" data-tag="美国/中国/经济/外交/战略/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略/学术管理" data-md5="190512[八方论谈]_选择下策是因为智库失职" onkeydown="enter(event,$(this))"></span>
@@ -325,7 +326,7 @@
 <br/><a onclick="seek(2280)">史东 38:00</a> <br/>所以说今天我们从开始谈论这个事情到现在，最重要的一句话就是要把美国打痛。<br/>
 <br/><a onclick="seek(2288)">王孟源 38:08</a> <br/>而且事实上是去年 8 月的时候，我在上一次上你的节目之后，我就已经讲过了。那个时候他从 1000 多亿加到 2000 多亿，就是基本上有一半对中国的进口都加了关税，然后这已经是中国能加关税的 2 倍了，这个时候你没有利用那个好机会去把它打痛。因为名正言顺的，你对等 2000 多亿，那我也 2000 多亿。这一次，现在，也就是前天，前天 10 号 Trump 这次是再加倍， 加到 5000 亿，所以基本上是全部都加关税了，基本上 90% 以上都加了关税了。你这个时候再做已经晚了，浪费了从去年 8 月到现在 5 月， 9 个月的时间，而且这期间让美国人赚了便宜，因为他加的关税比你高，而且他在谈判的时候趾高气扬的，这基本上最重要的是浪费了这 9 个月的时间，而且这个是可以预见的。<br/>
 <br/><a onclick="seek(2354)">史东 39:14</a> <br/>就是说他们在做这个工作，作为一个智库的参与者、研究者他们的任务就是要提出一个很客观的、很现实的、真正的所谓的 一个 picture、 一个图画，对不对？今天你讲的就是他没有提出这个非常真正的、真实的、而且残酷的这个图画。<br/>
-<br/><a onclick="seek(2380)">王孟源 39:40</a> <br/>刘鹤从来没有在美国长期住过，习近平从来没有在美国长期住过。你不可能要求他们对美国有这么深刻的了解。但是你中国有 13 多亿人，你总是要有一些智库，里面总是要有些人能够懂美国内部的结构，它的那个作用，各方作用的那个机制跟方向。没有！很明显的，从这个结果来看，是没有人出来说我们必须要对等，必须要在他们已经超过我们能够加关税的范围之后，我们就必须要打击 GM 跟宝洁这些公司。<br/><h2><h2 id="评价金灿荣的三个主张：稀土、美债、美企" onclick="scrollPage('toc')">评价金灿荣的三个主张：稀土、美债、美企</h2></h2>
+<br/><a onclick="seek(2380)">王孟源 39:40</a> <br/>刘鹤从来没有在美国长期住过，习近平从来没有在美国长期住过。你不可能要求他们对美国有这么深刻的了解。但是你中国有 13 多亿人，你总是要有一些智库，里面总是要有些人能够懂美国内部的结构，它的那个作用，各方作用的那个机制跟方向。没有！很明显的，从这个结果来看，是没有人出来说我们必须要对等，必须要在他们已经超过我们能够加关税的范围之后，我们就必须要打击 GM 跟宝洁这些公司。<br/><h2><h2 id="评价金灿荣的三个主张：稀土、美债、美企" onclick="scrollPage('toc')"><a class="ANCHOR" href="#评价金灿荣的三个主张：稀土、美债、美企" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>评价金灿荣的三个主张：稀土、美债、美企</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_评价金灿荣的三个主张：稀土、美债、美企">
         <span class="tag with-pills" data-md5="190512[八方论谈]_评价金灿荣的三个主张：稀土、美债、美企" data-tag="美国/中国/经济/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略" data-md5="190512[八方论谈]_评价金灿荣的三个主张：稀土、美债、美企" onkeydown="enter(event,$(this))"></span>
@@ -345,7 +346,7 @@
 <br/><a onclick="seek(2846)">史东 47:26</a> <br/>换句话就是说，农民并不一进来是美国的痛处，美国企业在中国的盈利才是最大的痛，才是真正的痛处。<br/>
 <br/><a onclick="seek(2854)">王孟源 47:34</a> <br/>对，因为这些农民，他们在政治上选影响选举的能力还是比不上那些大企业。<br/>
 <br/><a onclick="seek(2863)">史东 47:43</a> <br/>微乎其微。可以这么说吗？哈哈哈，和这些大公司来讲是微乎其微的对不对？来相较的话。<br/>
-<br/><a onclick="seek(2871)">王孟源 47:51</a> <br/>如果宝洁一下子损失了全世界 1/3 的市场，你想它这个股票会怎么样，对不对？<br/><h2><h2 id="选择下策是因为智库失职（续）" onclick="scrollPage('toc')">选择下策是因为智库失职（续）</h2></h2>
+<br/><a onclick="seek(2871)">王孟源 47:51</a> <br/>如果宝洁一下子损失了全世界 1/3 的市场，你想它这个股票会怎么样，对不对？<br/><h2><h2 id="选择下策是因为智库失职（续）" onclick="scrollPage('toc')"><a class="ANCHOR" href="#选择下策是因为智库失职（续）" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>选择下策是因为智库失职（续）</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_选择下策是因为智库失职（续）">
         <span class="tag with-pills" data-md5="190512[八方论谈]_选择下策是因为智库失职（续）" data-tag="美国/中国/经济/外交/战略/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略/学术管理" data-md5="190512[八方论谈]_选择下策是因为智库失职（续）" onkeydown="enter(event,$(this))"></span>
@@ -369,7 +370,7 @@
 <br/><a onclick="seek(3290)">王孟源 54:50</a> <br/>哈哈哈，这还不是心理问题，这是真正的真金白银呐。因为你那些美国的政经权贵到全世界搜刮，靠的就是美国的治理权，世界治理权。那这个中国兴起以后，已经很明显地在侵蚀美国的世界治理。<br/>
 <br/><a onclick="seek(3313)">史东 55:13</a> <br/>所以这也是我觉得他们误判，所谓他们对北京误判，是他们低估了自己对美国造成的威胁性，对不对？<br/>
 <br/><a onclick="seek(3320)">王孟源 55:20</a> <br/>对，然后他们先想的，我们只不过是要自己富起来，不威胁你，因为你也可以跟着富，大家都可以跟着富。但是这是经济，就是我刚才一直讲的，经济上不是零和的，是可以合作创造新财富的。但是在政治权力上，国际政治权力上是零和的，绝对是零和的。<br/>
-<br/><h2><h2 id="美国企图用贸易战遏制中国崛起（续）" onclick="scrollPage('toc')">美国企图用贸易战遏制中国崛起（续）</h2></h2>
+<br/><h2><h2 id="美国企图用贸易战遏制中国崛起（续）" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国企图用贸易战遏制中国崛起（续）" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国企图用贸易战遏制中国崛起（续）</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_美国企图用贸易战遏制中国崛起（续）">
         <span class="tag with-pills" data-md5="190512[八方论谈]_美国企图用贸易战遏制中国崛起（续）" data-tag="美国/中国/经济/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/中国/经济/外交/战略" data-md5="190512[八方论谈]_美国企图用贸易战遏制中国崛起（续）" onkeydown="enter(event,$(this))"></span>
@@ -382,7 +383,7 @@
 <br/><a onclick="seek(3494)">史东 58:14</a> <br/>对，这个比喻很好，哈哈。<br/>
 <br/><a onclick="seek(3497)">王孟源 58:17</a> <br/>他必须要能够把他打痛。<br/>
 <br/><a onclick="seek(3498)">史东 58:18</a> <br/>他的最终目的并不是在谋财，而是在害命，对不对？所以说你要从害命这个角度去看他，去解释这件事情来做出反应。我想对我来讲，孟源，最大的一个收获。今天我们的谈话就是我们在观念上不能再有双赢的观念，这是一个你死我活的一些情况，对不对？这个双赢的观念。<br/>
-<br/><a onclick="seek(3530)">王孟源 58:50</a> <br/>你跟欧洲可以谈，你跟日本都可以谈，你跟澳洲都可以谈，日本跟澳洲已经是美国最忠实的。但是你跟他们都还可以谈双赢，但是跟美国不能谈。为什么呢？现任霸主的红利是美国独家专有的，他之所以要打你，就是为了保障这个零和的那个红利。<br/><h2><h2 id="中美开战几率很低" onclick="scrollPage('toc')">中美开战几率很低</h2></h2>
+<br/><a onclick="seek(3530)">王孟源 58:50</a> <br/>你跟欧洲可以谈，你跟日本都可以谈，你跟澳洲都可以谈，日本跟澳洲已经是美国最忠实的。但是你跟他们都还可以谈双赢，但是跟美国不能谈。为什么呢？现任霸主的红利是美国独家专有的，他之所以要打你，就是为了保障这个零和的那个红利。<br/><h2><h2 id="中美开战几率很低" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中美开战几率很低" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中美开战几率很低</h2></h2>
         <div class="LI">
         <div class="USER" id="190512[八方论谈]_中美开战几率很低">
         <span class="tag with-pills" data-md5="190512[八方论谈]_中美开战几率很低" data-tag="美国/中国/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="美国/中国/军事战略" data-md5="190512[八方论谈]_中美开战几率很低" onkeydown="enter(event,$(this))"></span>
@@ -408,10 +409,10 @@
 <br/><a onclick="seek(4021)">史东 01:07:01</a> <br/>顺便在这儿跟您也跟所有的观众打声招呼，就是孟源他在今天节目之中所提到的几个在之前写的一些文章，我们会把这些 link 全部在这个节目之下会贴上，这样的话观众就可以很快的很自然地走到孟源的文章之中去，我想。<br/>
 <br/><a onclick="seek(4046)">王孟源 01:07:26</a> <br/>我想 8 月的那份文章叫做<a href="114356703.html" style="color:blue">《再谈中美贸易战》</a>，然后 4 月份的那篇文章是<a href="111444506.html" style="color:blue">《再谈Trump的执政理念》</a>。基本上在我那个联合报的博客上面可以找得到。<br/>
 <br/><a onclick="seek(4064)">史东 01:07:44</a> <br/>这样这也是一种方法。另一种方法也可以直接到我们这个这 video 的下面的这个链接，就可以直接连上了，就直接到你的部落格去了。非常感谢孟源，然后我们当然是保持联系，联系。同时我在这里祝你这个一切顺利，一切顺心，好不好？谢谢，谢谢，好，谢谢，好。<br/>
-<br/><a onclick="seek(4086)">王孟源 01:08:06</a> <br/>再见。再见。</div>
+<br/><a onclick="seek(4086)">王孟源 01:08:06</a> <br/>再见。再见。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -539,5 +540,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

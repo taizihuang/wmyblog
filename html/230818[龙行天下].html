@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('俄罗斯卢布贬值的主要原因是对华贸易平衡')">俄罗斯卢布贬值的主要原因是对华贸易平衡</a></div><div><a onclick="scrollPage('俄乌战场：步兵突击、奇迹武器、中国货柜船')">俄乌战场：步兵突击、奇迹武器、中国货柜船</a></div><div><a onclick="scrollPage('美国社会全面腐化，中国不能盲目模仿')">美国社会全面腐化，中国不能盲目模仿</a></div><div><a onclick="scrollPage('俄罗斯掌握战略主动权，沙特站队第三世界')">俄罗斯掌握战略主动权，沙特站队第三世界</a></div><div><a onclick="scrollPage('Niger反殖民革命')">Niger反殖民革命</a></div><div><a onclick="scrollPage('金砖组织扩员可以削弱印度的分量')">金砖组织扩员可以削弱印度的分量</a></div><div><a onclick="scrollPage('提问：一则台湾选举趣闻')">提问：一则台湾选举趣闻</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1vJKtxqURydiXZtcg4r6uJdxhJRO0hRluQMzSeFK-KYk/edit">《俄烏戰爭接近尾聲 國際戰略新階段》</a></h1>
-<p class="DATETIME">2023-08-18</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1vJKtxqURydiXZtcg4r6uJdxhJRO0hRluQMzSeFK-KYk/edit">《俄烏戰爭接近尾聲 國際戰略新階段》</a></h1>
+<p class="PAGE_META">2023-08-18</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_开头">
         <span class="tag with-pills" data-md5="230818[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="230818[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -252,7 +253,7 @@
 <br/>接下去我们再谈，最近我一直很想谈，但是找不到 qualified 的人可以谈。就是西非，非洲的这个大的动荡似乎开始了，美国似乎摩拳擦掌，准备借着这个机会伸手进入非洲。就是大陆翻译作尼日，台湾翻译作尼日尔。尼日现在周围的... 就是说西共体现在已经组成了联合部队待机而动。到底尼日尔背后的就是说这一次的政变，政变有这么严重吗？在非洲国家来讲，政变的司空见惯了，为什么尼日感觉上面特别让法国、让美国，让这些这些西方国家觉得特别揪心的感觉？为什么？<br/>
 <br/>好，最后如果有时间，我们再来先来预览一下金砖。今天已经是 8月 18 号了，下个礼拜就是金砖在南非召开的日子，这次的金砖孟源已经提示非常久了，这次金砖是非常值得关注的，包括就金砖币的形成有没有可能，对这个世界会有什么影响？<br/>
 <br/>来，先介绍我们的来宾，人在线上的王孟源。<br/>
-<br/><h2><h2 id="俄罗斯卢布贬值的主要原因是对华贸易平衡" onclick="scrollPage('toc')">俄罗斯卢布贬值的主要原因是对华贸易平衡</h2></h2>
+<br/><h2><h2 id="俄罗斯卢布贬值的主要原因是对华贸易平衡" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄罗斯卢布贬值的主要原因是对华贸易平衡" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄罗斯卢布贬值的主要原因是对华贸易平衡</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_俄罗斯卢布贬值的主要原因是对华贸易平衡">
         <span class="tag with-pills" data-md5="230818[龙行天下]_俄罗斯卢布贬值的主要原因是对华贸易平衡" data-tag="俄罗斯/乌克兰/金融/经济/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/金融/经济/" data-md5="230818[龙行天下]_俄罗斯卢布贬值的主要原因是对华贸易平衡" onkeydown="enter(event,$(this))"></span>
@@ -274,7 +275,7 @@
 <br/>过去是这样子，在过去这十几年，俄国所累积的外债，不是国家的外债而是他们公司的外债，大部分都是美元跟欧元的，这些美元跟欧元的外债现在快要到期、要还了。但是他们借这些外债的时候，他们的收入都是美元跟欧元，所以会平衡，他们的外汇收入，但是因为去美元化，所以他现在没有美元跟欧元了，哈哈，所以就会有一些这些外币持续流失的问题。但是这是一个过渡性的短暂的现象，而且压力并不大。<br/>
 <br/>但是真正造成卢布现在下跌的最重要原因是一个看未来的那个角度，就是既然俄国在过去 18 个月成功地将他们面向欧美的经济跟贸易转向为面对中国，对不对？那么他们现在外贸平衡考虑的竞争对象是谁？是中国。他们这个外汇平衡针对的对象是谁？不是美元，是人民币。所以你虽然看卢布兑美元贬值，但是其实是没有意义的，是你硬拿一个不合适的尺来测量这个事情，实际上卢布贬值的对象是人民币，原因就是因为它的工业不全面、有些地方不健全，所以对中国在工业产品上面有先天的逆差，那么为了弥补这件事情，而且再加上它的总体进出口是顺差的，这个顺差是来自于石油油气的输出，但是这个油气输出有很大一部分是直接进政府的口袋，也是替代税收的。这个替代税收也同样是卢布贬值，它越有效，因为政府的开销是卢布的，但是这个卖出去是外币，所以就是以上的这几个原因造成 Nabiullina 决定让卢布下滑，但是他是对人民币下滑，不是对美元下滑，只是新闻记者报道的时候硬是拿美元的来当汇兑的对象，这样看起来……<br/>
 <br/><a onclick="seek(737)">唐湘龙 12:17</a> <br/>因为大家都会觉得现在全世界的货币兑美元几乎都在下滑，所以就觉得卢布也是兑美元下滑，但是因为它已经到 100，所以觉得不合理。所以孟源刚才跟大家讲说，其实重点不是卢布跟美元的关系，而是卢布跟人民币的关系。<br/>
-<br/><a onclick="seek(754)">王孟源 12:34</a> <br/>事实上正是因为卢布跟美元没有关系了，所以它的竞争对象变成中国的工业跟货币，所以它必须要下滑。<br/><h2><h2 id="俄乌战场：步兵突击、奇迹武器、中国货柜船" onclick="scrollPage('toc')">俄乌战场：步兵突击、奇迹武器、中国货柜船</h2></h2>
+<br/><a onclick="seek(754)">王孟源 12:34</a> <br/>事实上正是因为卢布跟美元没有关系了，所以它的竞争对象变成中国的工业跟货币，所以它必须要下滑。<br/><h2><h2 id="俄乌战场：步兵突击、奇迹武器、中国货柜船" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场：步兵突击、奇迹武器、中国货柜船" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场：步兵突击、奇迹武器、中国货柜船</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_俄乌战场：步兵突击、奇迹武器、中国货柜船">
         <span class="tag with-pills" data-md5="230818[龙行天下]_俄乌战场：步兵突击、奇迹武器、中国货柜船" data-tag="俄罗斯/乌克兰/美国/其他军事/军事装备/中国/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87">军事装备</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/其他军事/军事装备/中国/外交" data-md5="230818[龙行天下]_俄乌战场：步兵突击、奇迹武器、中国货柜船" onkeydown="enter(event,$(this))"></span>
@@ -312,7 +313,7 @@
 <br/><a onclick="seek(1720)">王孟源 28:40</a> <br/>还好有自媒体，但是问题是自媒体上也是 99% 是谎言，谎言造假。自媒体的好处是实话存在，事实可以找得到，但是它的坏处是非常难找到，所以大家一起努力了。哈哈。<br/>
 <br/><a onclick="seek(1743)">唐湘龙 29:03</a> <br/>我们再来看战略上面，就说现在俄乌战争是不是已经接近尾声了？如果接近尾声的话，因为最近的一些的国际的氛围，不管是这个 Stoltenberg 的办公室的主任的讲话，在北约的在内部会议的讲话，或者是我们看到Jeddah 召开的俄乌的和谈的会议，或者是我们最近看到的，包括刚我在私下跟孟源提到的美国的这个资深的自媒体人所释放出来的讯息，似乎美方的情报机构也都已经认清了这一点，就是有关乌克兰战场上面的所谓的反攻是虚构的，是没有任何机会的，因此只有一个选择，就是在现状，然后寻求和解。是这样吗？这样是不意味着乌克兰战争就要结束了？<br/>
 <br/><a onclick="seek(1793)">王孟源 29:53</a> <br/>正确的观点其实我在过去几个月也已经谈过几次了，就是美国的...美国跟欧洲当然有明眼人，知道乌克兰打不赢，但是他们已经被排斥到第二梯队。就是政治正确要求你说什么，这些人必须要闭嘴，只有在事实无法否认的时候，他们才会慢慢的一个一个跑出来。<br/>
-<br/><h2><h2 id="美国社会全面腐化，中国不能盲目模仿" onclick="scrollPage('toc')">美国社会全面腐化，中国不能盲目模仿</h2></h2>
+<br/><h2><h2 id="美国社会全面腐化，中国不能盲目模仿" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国社会全面腐化，中国不能盲目模仿" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国社会全面腐化，中国不能盲目模仿</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_美国社会全面腐化，中国不能盲目模仿">
         <span class="tag with-pills" data-md5="230818[龙行天下]_美国社会全面腐化，中国不能盲目模仿" data-tag="美国/中国/政治/教育"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a></span><input type="search" class="tag-edit-input" value="美国/中国/政治/教育" data-md5="230818[龙行天下]_美国社会全面腐化，中国不能盲目模仿" onkeydown="enter(event,$(this))"></span>
@@ -324,7 +325,7 @@
 <br/><a onclick="seek(1938)">王孟源 32:18</a> <br/>但是我儿子是男的，他不能去变性，他又不愿意假装是同性恋，他也不能够把皮肤染色成黑色的。所以你说他除了讲自己多聪明多能干之外，还能够讲什么，对不对？但是美国的社会现在就是这样子。你看他的总统发言人，白宫发言人是什么德性，对不对？哈哈，就知道。你想想看，这就是他们的主流，这些主流嗓门最大，就是我刚刚讲的，为什么他们连在国家最高层政策的决策圈子里面都必须要讲政治正确。一旦是说我们要支持乌克兰，乌克兰就是完美的。Zelensky 就是圣人，他们俄军一定是不堪一击，你绝对不能够讲相反的话，不管是不是事实，所以这就是欧美的现状、欧美精英的现状。<br/>
 <br/>我顺便再讲的远一点，照理说现在这个 golden billion 就是昂萨的这个殖民帝国集团在跟其他的人类做撕裂，他们当然是想要直接跟中国做撕裂，然后全球来包围中国，但是问题是剩下的那些第三世界愿意站中国那边呀，所以你撕裂之后就变成反而是 golden billion 从人类的几十亿人中自己撕裂出来了，（自我孤立），OK？，自我孤立。这样看来好像他们自我孤立，然后他们自己又腐败的这么厉害，选一些最蠢、最烂、最不尊重事实的人来做高层的精英。你是不是在大多数人类的这边就有必胜的把握？不是。你还是有一个办法可以保证会输。这个保证的办法就是你继续地崇拜欧美的制度跟政策，然后想尽办法去抄他们。<br/>
 <br/>照理说这是非常非常可笑的，他们已经腐烂到这个地步了，把 500 年的霸权都已经快要挥霍光了。你还在那边崇拜他们，把他们的政策跟理论、学术理论还有思想什么的当做，放在神堂上一样膜拜。但是这在中国就是金融、教育、学术界的现况。他们什么事情都是，连国家中央政府的政策都是从美国、欧洲的理论框架来看的，他们的经验都是去看美国跟欧洲所采纳的政策。你看他们的教育政策是不是这样子？高等教育 4 年就增收了 40% 的学生，这不是从美国，先美国然后台湾，所以换句话说这些政策侵扰了欧美、然后腐朽了日本、然后腐化了台湾，然后已经到了 2023 年了中国还在想要模仿，我真的是想不到世界上有这么蠢的人。但是这就是事实，我也没有办法，哈哈哈哈。明明之所以欧美拖了三四十年的腐化到现在还没有完全垮，靠的是那 500 年的累积。明明就是这样子。但是你就是不愿意把眼睛擦亮去看他们的这些恶劣的后果，我真的是，唉，我自己谈起这些事情来就只有不断地苦笑。（说得真好），这个事情非常荒谬。<br/>
-<br/><h2><h2 id="俄罗斯掌握战略主动权，沙特站队第三世界" onclick="scrollPage('toc')">俄罗斯掌握战略主动权，沙特站队第三世界</h2></h2>
+<br/><h2><h2 id="俄罗斯掌握战略主动权，沙特站队第三世界" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄罗斯掌握战略主动权，沙特站队第三世界" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄罗斯掌握战略主动权，沙特站队第三世界</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_俄罗斯掌握战略主动权，沙特站队第三世界">
         <span class="tag with-pills" data-md5="230818[龙行天下]_俄罗斯掌握战略主动权，沙特站队第三世界" data-tag="俄罗斯/乌克兰/军事战略/其他地区/沙特/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%B2%99%E7%89%B9">沙特</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略/其他地区/沙特/外交" data-md5="230818[龙行天下]_俄罗斯掌握战略主动权，沙特站队第三世界" onkeydown="enter(event,$(this))"></span>
@@ -354,7 +355,7 @@
 <br/><a onclick="seek(2749)">王孟源 45:49</a> <br/>对，他们原本以为会已经到达大胜的局面，已经打到克里米亚了，所以要有一个正式的国际会议来收场。因为俄国人知道根本不是这回事，中国人也知道不是这么回事，Saudi 也知道不是这么回事，所以他们就，“好，你们要搞就搞，反正到时候丢脸的是你们”。事实上也是这样，他们在那边搞了一个会自说自话，有谁管，你的战场上打成那个鬼样子，有谁会理你，对不对？所以我们，就是我刚刚讲的，我们活在这个 2023 年，真的是一个诡异的世界，这个主流媒体所讲的、所描述的真的是好莱坞的产品，就是这主流媒体跟我们画了一个完全虚幻的世界，你如果不仔细去看的话，就完全脱离现实。<br/>
 <br/><a onclick="seek(2809)">唐湘龙 46:49</a> <br/>好，您请说。<br/>
 <br/><a onclick="seek(2813)">王孟源 46:53</a> <br/>哇，讲着讲着已经又到了...<br/>
-<br/><h2><h2 id="Niger反殖民革命" onclick="scrollPage('toc')">Niger反殖民革命</h2></h2>
+<br/><h2><h2 id="Niger反殖民革命" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Niger反殖民革命" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Niger反殖民革命</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_Niger反殖民革命">
         <span class="tag with-pills" data-md5="230818[龙行天下]_Niger反殖民革命" data-tag="其他地区/尼日尔/法国/外交/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%B0%BC%E6%97%A5%E5%B0%94">尼日尔</a><a class="tag-pill" href="../search/?include=%E6%B3%95%E5%9B%BD">法国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="其他地区/尼日尔/法国/外交/政治" data-md5="230818[龙行天下]_Niger反殖民革命" onkeydown="enter(event,$(this))"></span>
@@ -386,7 +387,7 @@
 <br/><a onclick="seek(3690)">唐湘龙 01:01:30</a> <br/>对，没有错。<br/>
 <br/><a onclick="seek(3694)">王孟源 01:01:34</a> <br/>但是问题是那只是Nigeria的高层精英，就是被法国跟 Golden Billion 所收买的那些代理人、代理的精英，他们的民众大部分还是支持 Niger 的、还是支持这个反殖民革命。所以要出兵的话，其实这个 ECOWAS 只是借口，真正出兵的是 Nigeria。而 Nigeria 之所以会想要出兵有两个原因，一个是法国跟美国叫他出兵，另外一个是他们的高层有一些代理人，有殖民梦想，就是他想要把 Niger 变成他的附属国。在这种环境之下，Nigeria 有没有在俄乌战争中为西方战队？没有，他因为态势太明显，他们不敢这样站，所以他们的站队其实还是站在第三世界这边。<br/>
 <br/>中俄是不是应该私下告诉 Nigeria 收敛一点？不要被殖民帝国为虎作猖。我认为是应该的。就是不要去干涉人家的内政。Niger 这个政变是内政，但是外来的殖民干预、殖民侵入、侵略跟颠覆，你是有名正言顺的理由去设法阻止的，尤其 Nigeria 对中国非常的依赖，对俄国也有依赖，而且在大局势上面已经站到这边了。你是有私下的影响力的，这个私下的影响力应该要运用。我们在等未来这一两礼拜看看是不是有运用，运用是不是成功，看他有没有。<br/>
-<br/><h2><h2 id="金砖组织扩员可以削弱印度的分量" onclick="scrollPage('toc')">金砖组织扩员可以削弱印度的分量</h2></h2>
+<br/><h2><h2 id="金砖组织扩员可以削弱印度的分量" onclick="scrollPage('toc')"><a class="ANCHOR" href="#金砖组织扩员可以削弱印度的分量" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>金砖组织扩员可以削弱印度的分量</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_金砖组织扩员可以削弱印度的分量">
         <span class="tag with-pills" data-md5="230818[龙行天下]_金砖组织扩员可以削弱印度的分量" data-tag="中国/其他地区/印度/沙特/外交/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%8D%B0%E5%BA%A6">印度</a><a class="tag-pill" href="../search/?include=%E6%B2%99%E7%89%B9">沙特</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="中国/其他地区/印度/沙特/外交/金融" data-md5="230818[龙行天下]_金砖组织扩员可以削弱印度的分量" onkeydown="enter(event,$(this))"></span>
@@ -408,7 +409,7 @@
 <br/><a onclick="seek(4222)">唐湘龙 01:10:22</a> <br/>就是印度。<br/>
 <br/><a onclick="seek(4222)">王孟源 01:10:22</a> <br/>所以他在经济上拼命的去捧印度，就是在媒体里面，财经媒体里面。刚刚我半个多小时里面讲过中国的这些所谓金融、教育跟学术精英，他们基本上是昂萨媒体上面讲什么他们就信什么。所以他们就认为非要... 印度已经不可战胜，所以必须要跟着昂萨体系到那边去帮助他们发展经济，这真的是愚不可及，其实是应该有国家政策来遏制他们的，印度人非常的邪恶，他们是天生的诈骗犯。<br/>
 <br/><a onclick="seek(4263)">唐湘龙 01:11:03</a> <br/>哈哈哈。好，这最后讲了这段话跟我想的一样，包括最近共和党的那个印度裔的总统候选人，那个叫啥名字的，我每次听他讲话的时候我都，噢，俨然就是美国的苏纳克的味道。好，这个时间又耽误了孟源，孟源是时间又 over 了...<br/>
-<br/><h2><h2 id="提问：一则台湾选举趣闻" onclick="scrollPage('toc')">提问：一则台湾选举趣闻</h2></h2>
+<br/><h2><h2 id="提问：一则台湾选举趣闻" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：一则台湾选举趣闻" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：一则台湾选举趣闻</h2></h2>
         <div class="LI">
         <div class="USER" id="230818[龙行天下]_提问：一则台湾选举趣闻">
         <span class="tag with-pills" data-md5="230818[龙行天下]_提问：一则台湾选举趣闻" data-tag="中国台湾/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国台湾/政治" data-md5="230818[龙行天下]_提问：一则台湾选举趣闻" onkeydown="enter(event,$(this))"></span>
@@ -430,10 +431,10 @@
 <br/><a onclick="seek(4586)">唐湘龙 01:16:26</a> <br/>问：各国仍然持续抛售美债，你仍然坚持上次美国经济软着陆的观点吗？这个你可以回答一下吗？就是因为最近美国的经济的变数很多。因为上个月你都认为美国经济的危机已经过了，它是软着陆，你现在仍然持相同的立场吗？<br/>
 <br/><a onclick="seek(4633)">王孟源 01:17:13</a> <br/>当然，这些预言都是我一旦做出来，都是持续有效的，无限期有效。要不然我的博客怎么会鼓励读者去读旧文了，对不对？你一般的新闻评论员都是像那个卫生纸一样用完就可以丢掉的。我写的东西可不是。<br/>
 <br/><a onclick="seek(4652)">唐湘龙 01:17:32</a> <br/>… 好，感谢今天星期五的时间，在美东的时间现在都已经是深夜了。感谢孟源透过连线跟大家分享你的知识跟你的分析，感谢孟源，下个再见。好，拜拜。周末快乐。拜拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -561,5 +562,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

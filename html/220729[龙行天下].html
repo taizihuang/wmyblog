@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,13 +231,14 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国对俄战略')">美国对俄战略</a></div><div><a onclick="scrollPage('NBER暂未宣布美国经济衰退')">NBER暂未宣布美国经济衰退</a></div><div><a onclick="scrollPage('Pelosi访台')">Pelosi访台</a></div><div><a onclick="scrollPage('俄乌战场')">俄乌战场</a></div><div><a onclick="scrollPage('中国芯片产业')">中国芯片产业</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1Lkhc_L2NDg_9upcP5YLmVhyTwiWt4GcywS-SMR5GD58/edit">《「习拜会」后的大国政治！》</a></h1>
-<p class="DATETIME">2022-07-29</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1Lkhc_L2NDg_9upcP5YLmVhyTwiWt4GcywS-SMR5GD58/edit">《「习拜会」后的大国政治！》</a></h1>
+<p class="PAGE_META">2022-07-29</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/>Credit: Aaron<br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content">Credit: Aaron<br/>
+<br/><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220729[龙行天下]_开头">
         <span class="tag with-pills" data-md5="220729[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="220729[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -252,7 +253,7 @@
 <br/>另外芯片战争以及俄乌。俄乌战场其实是有些变化的，这个变化我称之为俄乌战争 3.0，就是因为乌克兰开始集结了比较多的西方所供应的装备，开始酝酿战争以来一波比较大的反攻，它的反攻的重点从奥德萨往外头推，他现在把重点摆在了克尔松的这个地方，这个大概跟黑海的控制权是有关系的，同时要去切断就是克里米亚的补给线。<br/>
 <br/>最后如果有时间的时候，我们再来看欧洲如何准备要过冬，这个冬天对欧洲来讲，天然气的问题是无解的。我所有欧洲的朋友，不管在意大利的、在德国的，在英国的，每个都叫苦连天。好，不过我们先回到呢，在我们的就是说节目的连线，来介绍在我们线上的，那今天的龙行天下的来宾也是这个小时的主讲人，接下去我就尽量不讲话了。王孟源，欢迎。<br/>
 <br/><a onclick="seek(247)">王孟源 04:07</a> <br/>大家好，非常高兴再跟大家聊一聊。<br/>
-<br/><h2><h2 id="美国对俄战略" onclick="scrollPage('toc')">美国对俄战略</h2></h2>
+<br/><h2><h2 id="美国对俄战略" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国对俄战略" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国对俄战略</h2></h2>
         <div class="LI">
         <div class="USER" id="220729[龙行天下]_美国对俄战略">
         <span class="tag with-pills" data-md5="220729[龙行天下]_美国对俄战略" data-tag="俄罗斯/乌克兰/美国/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/美国/外交/战略" data-md5="220729[龙行天下]_美国对俄战略" onkeydown="enter(event,$(this))"></span>
@@ -266,7 +267,7 @@
 <br/>就是他们的中央银行又有了八年来做准备，这一次是反过来，他们那个卢布从 70:1 升到 50:1，现在是 Nabiullina 反过来想方设法要把卢布再压回 70: 1，现在它连 60 都做不到。就是现在俄国的经济情势跟贸易情势是如此的好，财政情势是如此的好。虽然 Nabiullina 拼命地想要压低货币，它现在利率已经降到 8% 了，在开战前利率是10%。即使这样子，但是因为做国际金融贸易的人都可以看得出来这个卢布才是硬货币，所以他说什么就是压不回去，压不回去的话，俄国现在其实是在经历通缩。你如果去看的话，全世界都在通胀，只有俄国在通缩。<br/>
 <br/>在这种情况下的话很奇怪，为什么他们还把原本计划好的下一步挑衅？就是你原本如果是把俄国打垮了以后，你又整合了欧盟进入北约。这个时候在台海搞事就很有道理。因为这时候欧盟已经上了你的轿子了，对不对？跑掉不了。这个时候就变成美欧澳日英这些西方的所有同盟、一个广义的北约，合起来要围攻中国。所以我相信这些事情，其实 Pelosi 的访问原本几个月前就谈过了，后来她因为有新冠所以没来。其实是在俄乌开战之前就已经计划好的，就是下一步，就是用这个做引子来挑起台海战争。现在很奇怪的是你俄乌战争打输了，而且输得很明显、很难看，现在欧盟基本上是要自救而不可得了。你如果看到他的第七轮的制裁是什么意思？他们现在制裁了7 轮，对不对？到第七轮的时候，你去看他第七轮的制裁的条文的话，唯一的信息、实际信息，新加的制裁是不得从俄国进口黄金。俄国已经都没有办法用欧元跟美元了，他把黄金卖给你，换成欧元跟美元干什么，对不对？原本俄国就没有，就完全停止再继续对外输送黄金了，你去制裁那个。所以现在基本上欧美，就是欧盟本身跟美国，现在他们所做的这些制裁还有进一步的所谓的新政策，其实都是为了广告，就是宣传洗脑用的。一个对内，一个对外。这个对内是什么意思？欧盟是纯粹对内的，就是他要忽悠自己的百姓，说我们还在继续着制加码制裁俄国，我们还有希望能够把俄国打败，就是只要坚持到冬天，俄国人的经济就会崩溃，他的那个卢布就会崩溃。<br/>
 <br/>美国人的忽悠除了对自己的百姓，做出这样的假象，维持这样假象，因为他们毕竟是过去几个月，过去 5 个多月，就是这一套主流宣传，众口一声的这样讲。但是他还有另外一个对象，其实就是欧盟，因为他也需要忽悠欧盟的政客，欧盟的政客之所以一开始会制裁的那么高兴，这不是推测喔，这个照理说以往...，到过去这个礼拜为止都还只是逻辑推测，但是刚刚有那个有英文的媒体就是泄露出来说的确是那个 CIA 跟 MI6 向欧盟的领导人在俄乌战争开始的那个时候做了简报。保证、拍胸脯保证说你只要做制裁，那个俄国的经济就会垮，是这样子他们才上轿的，上了轿以后当然现在是下不来了，被骗了、现在下不来了。下不来的话，这个变成我上个礼拜已经谈过，现在的局面看起来就是欧盟要自己变成人家刀俎上的鱼肉，而这个人家就是美国，对不对？因为现在美国正从军工、能源跟金融三个方面去吸欧元、欧盟的血。那么我说过这对美国的经济是很有帮助的，因为第一个你这样子美元坚挺的话，至少它进口的货品的那个价格就不会上去。<br/>
-<br/><h2><h2 id="NBER暂未宣布美国经济衰退" onclick="scrollPage('toc')">NBER暂未宣布美国经济衰退</h2></h2>
+<br/><h2><h2 id="NBER暂未宣布美国经济衰退" onclick="scrollPage('toc')"><a class="ANCHOR" href="#NBER暂未宣布美国经济衰退" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>NBER暂未宣布美国经济衰退</h2></h2>
         <div class="LI">
         <div class="USER" id="220729[龙行天下]_NBER暂未宣布美国经济衰退">
         <span class="tag with-pills" data-md5="220729[龙行天下]_NBER暂未宣布美国经济衰退" data-tag="美国/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/经济" data-md5="220729[龙行天下]_NBER暂未宣布美国经济衰退" onkeydown="enter(event,$(this))"></span>
@@ -285,7 +286,7 @@
 <br/>所以你看，事实上拜登还是他的高官，还是 Yellen 在几天前也出来说。对，我想起来了，大概三四天前 Yellen 也出来说两个季度的负成长并不代表有衰退。她的意思就说——因为我上个礼拜也提过这个——你除了这种消费之外，另外还有就是失业率。那现在你还有劳工短缺的问题嘛，那些高收入的白领工作，像我上个礼拜谈的，银行跟高科技他们也都还在雇佣之中，就是雇人的速度减低了，但是还是在雇人，而不是在裁员。<br/>
 <br/><a onclick="seek(1223)">唐湘龙 20:23</a> <br/>裁员的时候。<br/>
 <br/><a onclick="seek(1225)">王孟源 20:25</a> <br/>所以的确是很可能他们不会把这次算作一个衰退，要等到... 所以你可以想着现在美国的经济所面临的问题是什么呢？它有一个很温和的衰退现象。这个温和的衰退现象为什么会这么温和呢？一个是因为欧盟让他吸血，第二个是因为这是一个通胀性的衰退，所以过去这几年累积的这么多现金，民间的现金还在拼命的花，就是怕这个通货的那个实际购买力继续的下降。像我真的明天就要签约了，我明天不签约的话，哈哈哈，下个月就要涨 15%。<br/>
-<br/><h2><h2 id="Pelosi访台" onclick="scrollPage('toc')">Pelosi访台</h2></h2>
+<br/><h2><h2 id="Pelosi访台" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Pelosi访台" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Pelosi访台</h2></h2>
         <div class="LI">
         <div class="USER" id="220729[龙行天下]_Pelosi访台">
         <span class="tag with-pills" data-md5="220729[龙行天下]_Pelosi访台" data-tag="中国/中国台湾/美国/政治/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="中国/中国台湾/美国/政治/外交" data-md5="220729[龙行天下]_Pelosi访台" onkeydown="enter(event,$(this))"></span>
@@ -326,7 +327,7 @@
 <br/><a onclick="seek(2177)">唐湘龙 36:17</a> <br/>当过国务卿。<br/>
 <br/><a onclick="seek(2179)">王孟源 36:19</a> <br/>连认真的搞政治的这个的水准都到不了，他们玩的就是美国高中里面最流行的那种所谓的霸凌的把戏。就是我看你不爽，我就搞一些花样来霸凌你。他们现在把高中霸凌同学的花样拿来做外交战略的斗争，这个是非常非常可笑的。没有时间不能够再多讲。这其实也跟，你如果去看哈佛的那个入学的标准越来越偏向就是会耍花招的，然后还有他们的学费在过去 40 年涨了十几倍。这些事情统统是连在一块的，就是它的整个社会腐化掉了，所以他的精英阶层的那个智商也就下降。因为你不再是挑选聪明的贫家子弟来做精英，而是纵容富贵阶级的子弟，那这些都是脑中空空的，只会在学校里面玩霸凌花样的人。<br/>
 <br/><a onclick="seek(2254)">唐湘龙 37:34</a> <br/>我称之为现在美国的大学的教育，现在招进来的都是有钱的纨绔子弟，他甚至于在接下来从政之后，像是Sullivan 这些人，他们就是政治上的纨绔子弟。他的重点是他是纨绔子弟，政治对他来讲这只是一种 game 的部分而已，他没有什么的高贵性跟崇高性跟严肃性在里面。好，那我们来，我们约时间来聊，<br/>
-<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')">俄乌战场</h2></h2>
+<br/><h2><h2 id="俄乌战场" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄乌战场" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄乌战场</h2></h2>
         <div class="LI">
         <div class="USER" id="220729[龙行天下]_俄乌战场">
         <span class="tag with-pills" data-md5="220729[龙行天下]_俄乌战场" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="220729[龙行天下]_俄乌战场" onkeydown="enter(event,$(this))"></span>
@@ -352,7 +353,7 @@
 <br/><a onclick="seek(3211)">王孟源 53:31</a> <br/>证实俄罗斯的说辞是正确的，但是西方老百姓在乎吗？台湾老百姓在乎吗？不在乎嘛。这些东西、这些谎言被揭穿，你如果是在乎自媒体、主流媒体之外的消息的话，你可以证实俄国人从来没有有意的撒谎过，就是这些战场的细节没错，但是乌克兰方已经撒谎了 1000 多次。<br/>
 <br/><a onclick="seek(3240)">王孟源 54:00</a> <br/>你即使只看主流媒体，偶尔也有揭露的，揭露的也已经超过 100 次了。但是这些愚民他们就是不管，第一个就是不看、不听、不想。那这是没有办法的。为什么英美创造出这种民选体制？就是要靠你群众愚蠢、选民愚蠢的这个天性嘛，对不对？然后再扭转教育跟媒体、大众媒体来让这些群众更加的愚蠢，比天性还要更加的愚蠢，这样子他们资本的掠夺才方便，这资本主义的一个自然现象。<br/>
 <br/><a onclick="seek(3286)">唐湘龙 54:46</a> <br/>这个战争可能最后是到冬天由有老天爷来收场。<br/>
-<br/><h2><h2 id="中国芯片产业" onclick="scrollPage('toc')">中国芯片产业</h2></h2>
+<br/><h2><h2 id="中国芯片产业" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国芯片产业" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国芯片产业</h2></h2>
         <div class="LI">
         <div class="USER" id="220729[龙行天下]_中国芯片产业">
         <span class="tag with-pills" data-md5="220729[龙行天下]_中国芯片产业" data-tag="中国/工业/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/工业/管理" data-md5="220729[龙行天下]_中国芯片产业" onkeydown="enter(event,$(this))"></span>
@@ -374,10 +375,10 @@
 <br/><a onclick="seek(3873)">唐湘龙 01:04:33</a> <br/>好，今天跟孟源从我们一开始讲的习拜会，然后谈到了就是说俄乌战争的情势当中的判断，这个判断是非常重要的，就是我觉得美国还在打烟雾弹，还在意图尽可能拖延，因为对于美国来讲，我个人认为了可以参考，我觉得拜登会很难很难去说服美国的国内舆论。去年的 8 月我们丢掉了阿富汗，而今年的 8 月我们丢掉了乌克兰。如果说在每一年我们都丢掉一个重要的战场，那拜登真的就不用混了，而美国人那些信心恐怕会受到非常严重的打击，这可能才是现在美国对乌克兰战争当中不知道怎么收场的真正的原因。<br/>
 <br/>… 感谢我们的所有的观众来收看今天的龙行天下的王孟源的时间。孟源提供的观点那希望大家心领神会之后对大家理解国际的政经时事有所帮助。当然也特别谢谢孟源，在美国跟我的时间是相反的，但是能够配合龙行天下的时间提供的非常精彩的内容，感谢孟源。<br/>
 <br/><a onclick="seek(4181)">王孟源 01:09:41</a> <br/>很谢谢你让我有机会接触更多的听众，我希望心怀国家跟人类福祉的人都能够接触到事实真相，然后为传播真相，然后选择正确的政策做出一点点贡献。每一个人都开始传播真相以后，我们才有可能打破昂萨现在主导的谎言体系，因为他们真的是一个谎言帝国。<br/>
-<br/><a onclick="seek(4215)">唐湘龙 01:10:15</a> <br/>… 感谢收看今天的龙行天下，周末快乐，下回见。拜拜。<br/></div>
+<br/><a onclick="seek(4215)">唐湘龙 01:10:15</a> <br/>… 感谢收看今天的龙行天下，周末快乐，下回见。拜拜。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -505,5 +506,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

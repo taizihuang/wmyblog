@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('中国聚变能源公司准备上市圈钱')">中国聚变能源公司准备上市圈钱</a></div><div><a onclick="scrollPage('可控核聚变在工程上不可实现，比如氚有剧毒')">可控核聚变在工程上不可实现，比如氚有剧毒</a></div><div><a onclick="scrollPage('文章被习李批示，引发半导体大基金地震')">文章被习李批示，引发半导体大基金地震</a></div><div><a onclick="scrollPage('学术反腐十分困难')">学术反腐十分困难</a></div><div><a onclick="scrollPage('从演化论谈政治哲学：公益为上、坚持求真')">从演化论谈政治哲学：公益为上、坚持求真</a></div><div><a onclick="scrollPage('房地产、量子计算、核聚变在资本市场诈骗')">房地产、量子计算、核聚变在资本市场诈骗</a></div><div><a onclick="scrollPage('提问：氚的毒性')">提问：氚的毒性</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1eGyITnOpiN91Kny6WTviwKklNG0HqCuMeHkIFQoEjuQ/edit">《為中國科研抓蛀蟲》</a></h1>
-<p class="DATETIME">2025-08-29</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1eGyITnOpiN91Kny6WTviwKklNG0HqCuMeHkIFQoEjuQ/edit">《為中國科研抓蛀蟲》</a></h1>
+<p class="PAGE_META">2025-08-29</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_开头">
         <span class="tag with-pills" data-md5="250829[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="250829[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -260,7 +261,7 @@
 <br/><a onclick="seek(418)">唐湘龙 06:58</a> <br/>从你的从中的讲话的语气里面来讲，似乎给他很高的评价。<br/>
 <br/><a onclick="seek(423)">王孟源 07:03</a> <br/>我对他的评价相当的高，但是我今天想要讲的这个故事跟他也有很大的关系。所以他的成就跟他的局限性我都会仔细地讨论。<br/>
 <br/><a onclick="seek(434)">唐湘龙 07:14</a> <br/>好，那我们就开始。<br/>
-<br/><br/><h2><h2 id="中国聚变能源公司准备上市圈钱" onclick="scrollPage('toc')">中国聚变能源公司准备上市圈钱</h2></h2>
+<br/><br/><h2><h2 id="中国聚变能源公司准备上市圈钱" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国聚变能源公司准备上市圈钱" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国聚变能源公司准备上市圈钱</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_中国聚变能源公司准备上市圈钱">
         <span class="tag with-pills" data-md5="250829[龙行天下]_中国聚变能源公司准备上市圈钱" data-tag="中国/金融/基础科研/核聚变/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/金融/基础科研/核聚变/管理" data-md5="250829[龙行天下]_中国聚变能源公司准备上市圈钱" onkeydown="enter(event,$(this))"></span>
@@ -275,7 +276,7 @@
 <br/>这一次为什么我说会小人得志，君子道消呢。就是 7 月底的时候在上海成立了一个中国聚变能源公司，是由中核集团主导，上海市政府协办。我以前合作过的观察者网，他跟上海市政府关系甚密，所以果不其然，他们就出现了一篇为这个创投上市洗地的文章。其实这在这背后还有好几个有背景的所谓的聚变创业股，我自己找到的就有好几个，新奥集团、什么新环聚能、能量奇点、瀚海聚能，这些都是到股票一次圈几百亿的。<br/>
 <br/>我看的那个洗地文我在我的博客也刚刚评论过... 我评论核聚变已经评论了十几年了，它真的是一无是处，所有的东西都没有。作一个比方，他们现在报道的一些进步，就是他说我的火苗越做越大，但是你有火苗跟能够建一个煤电站... 你要能够建一个轮机，能不能他们连做锅炉的技术都没有，做锅炉的计划都没有，材料都没有，更不要说什么轮机。就是原始人也有一个火苗。这就好像原始人拿出一个火苗来说，我们有火苗了，我们可以建一个煤电站。<br/>
 <br/>即便这样子还是工程跟经济的问题。偏偏核聚变这个东西是历史最长久的假未来科技。从 80 年前、 1950 年代就骗到现在，基本上是每 25 年到 30 年来一波新的诈骗。就是当你的记忆淡掉了以后，他们就重新来一波。但是正因为它历史这么悠久，所以它这个能不能做得到早就被详细论证了。<br/>
-<br/><h2><h2 id="可控核聚变在工程上不可实现，比如氚有剧毒" onclick="scrollPage('toc')">可控核聚变在工程上不可实现，比如氚有剧毒</h2></h2>
+<br/><h2><h2 id="可控核聚变在工程上不可实现，比如氚有剧毒" onclick="scrollPage('toc')"><a class="ANCHOR" href="#可控核聚变在工程上不可实现，比如氚有剧毒" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>可控核聚变在工程上不可实现，比如氚有剧毒</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_可控核聚变在工程上不可实现，比如氚有剧毒">
         <span class="tag with-pills" data-md5="250829[龙行天下]_可控核聚变在工程上不可实现，比如氚有剧毒" data-tag="基础科研/核聚变/工业/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变/工业/逻辑" data-md5="250829[龙行天下]_可控核聚变在工程上不可实现，比如氚有剧毒" onkeydown="enter(event,$(this))"></span>
@@ -290,7 +291,7 @@
 <br/><a onclick="seek(1029)">王孟源 17:09</a> <br/>然后欧盟在上个月刚刚有一个报告说，氢经济因为氢分子太小，所以氢的生产、储存、运输过程中必然会泄露 20% 到 30%。氚是什么？氚就是氢的同位素。所以氢分子会被泄露，氚也会被泄露。我们不要说泄露 20%，我们就算泄露 1%。<br/>
 <br/><a onclick="seek(1060)">唐湘龙 17:40</a> <br/>那都是致命的。<br/>
 <br/><a onclick="seek(1061)">王孟源 17:41</a> <br/>1%，100 吨，是 60 年前让美苏都吓了一跳，急急忙忙停止核子试爆的十万倍，就是开始会毒死人的十万倍。一年要释放这么多到大气里面，你说这是不是准备要一年就把全世界的人都毒死的节奏？ 10 年前，加拿大有一个核裂变电站，泄漏了几个毫克的氚到地下水，整个社区就全部都清空了。一个毫克，1/1000 克。你说中核集团还这么高兴地搞这个，他们不知道这个案例吗？你说等离子所的人高高兴兴地创业去签几百亿，他们不知道氚的毒性有多大吗？他们自己在实验室里面要弄氚，他如果不知道氚有多毒的话，整个等离子所全部都死光了。他们敢出来骗钱就是因为他们知道，根本不可能做出什么东西来，所以这件事情就是这么离谱。<br/>
-<br/><h2><h2 id="文章被习李批示，引发半导体大基金地震" onclick="scrollPage('toc')">文章被习李批示，引发半导体大基金地震</h2></h2>
+<br/><h2><h2 id="文章被习李批示，引发半导体大基金地震" onclick="scrollPage('toc')"><a class="ANCHOR" href="#文章被习李批示，引发半导体大基金地震" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>文章被习李批示，引发半导体大基金地震</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_文章被习李批示，引发半导体大基金地震">
         <span class="tag with-pills" data-md5="250829[龙行天下]_文章被习李批示，引发半导体大基金地震" data-tag="中国/工业/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/工业/管理" data-md5="250829[龙行天下]_文章被习李批示，引发半导体大基金地震" onkeydown="enter(event,$(this))"></span>
@@ -324,7 +325,7 @@
 <br/><a onclick="seek(2517)">唐湘龙 41:57</a> <br/>去审查这些东西。<br/>
 <br/><a onclick="seek(2520)">王孟源 42:00</a> <br/>对。所以这些钱几百亿、几千亿全都凭同样的一批人来决定。只要两三个院士腐化掉了，全国的几十个项目就全部都烂掉。所以我就跟他讲，你就不能够由各省招商，必须要全国统一。你如果是全国一盘棋... 我那时候心里想的是，你如果全国一盘棋，那么至少这些院士就有人盯得比较紧一点，至少有全国的统协合作的管理的那个人就会有政治责任，对不对？<br/>
 <br/>所以我本来是想要遏制一下这个乱象，结果你知道，我一个月之后下巴都快要惊掉了，就是我刚刚很高兴地听说我的建议被采纳之后，然后又被吓了一跳。你知道为什么吗？从 6 月下旬开始，大基金开始被抓，然后到 7 月的时候新闻报道说，有 16 个人被抓。到年底的时候我又跟我的那个朋友联络，他说根本不是那么回事，一次就抓了 100 多个。而且证据是那么容易的找，他们那些检察官还有纪委、监委忙不过来，100 多个人。所以他们初步过滤，如果判断你拿的钱不到 5000 万，就把你放回去了。我就吓了一跳，糟糕了，是不是我不小心捅了娄子了？我根本真的没有准备要什么实名举报这种事情。<br/>
-<br/><h2><h2 id="学术反腐十分困难" onclick="scrollPage('toc')">学术反腐十分困难</h2></h2>
+<br/><h2><h2 id="学术反腐十分困难" onclick="scrollPage('toc')"><a class="ANCHOR" href="#学术反腐十分困难" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>学术反腐十分困难</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_学术反腐十分困难">
         <span class="tag with-pills" data-md5="250829[龙行天下]_学术反腐十分困难" data-tag="中国/学术管理/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="中国/学术管理/逻辑" data-md5="250829[龙行天下]_学术反腐十分困难" onkeydown="enter(event,$(this))"></span>
@@ -343,7 +344,7 @@
 <br/><a onclick="seek(3302)">王孟源 55:02</a> <br/>就跟永动机一样啊。<br/>
 <br/><a onclick="seek(3305)">唐湘龙 55:05</a> <br/>永动机。以前监狱里面关犯人的时候，让他们有事情做，就让他们去研究永动机。<br/>
 <br/><a onclick="seek(3313)">王孟源 55:13</a> <br/>所以有些人说一次骗几百亿，一个行业顶多几千亿，有什么了不起，对不对？你看光恒大一家就亏了 25000 亿。我想请问你，核聚变这个这么离谱，可以简单论证是骗局的东西，你都放任他们去骗。下一次再有半导体这样子万亿级别的，而且是关系国运、中美斗争立即的结果胜负的，这个核聚变的案例是去鼓励他们还是去吓阻他们，会觉得我已经用核聚变骗了几百亿、几千亿了，所以我不需要在半导体这样的东西多骗，还是会说，连那么离谱的东西都可以骗，半导体这种真正有用的东西我当然是要更拿得更多，反正有几百倍的钱可以拿，所以这个账要这样算。<br/>
-<br/>这个账要第一个要算：学术文化不能腐朽。我刚刚讲过，中国是人类史上第一个十亿级别的一流工业国。上一波的工业革命，一级工业国都是一亿人口级别的。你看像美国跟德国， 100 年前的美国跟德国有没有那些产业奇迹？有，也有很多产业奇迹，只不过规模没有中国这么大。但是你看当时他们的学术界有没有像中国这么腐败？没有。我真的没有看到一个。过去 300 年有很多工业国，英国、法国、德国、美国、日本没有一个在上升期，他的学术界是这么腐败的。<br/><h2><h2 id="从演化论谈政治哲学：公益为上、坚持求真" onclick="scrollPage('toc')">从演化论谈政治哲学：公益为上、坚持求真</h2></h2>
+<br/>这个账要第一个要算：学术文化不能腐朽。我刚刚讲过，中国是人类史上第一个十亿级别的一流工业国。上一波的工业革命，一级工业国都是一亿人口级别的。你看像美国跟德国， 100 年前的美国跟德国有没有那些产业奇迹？有，也有很多产业奇迹，只不过规模没有中国这么大。但是你看当时他们的学术界有没有像中国这么腐败？没有。我真的没有看到一个。过去 300 年有很多工业国，英国、法国、德国、美国、日本没有一个在上升期，他的学术界是这么腐败的。<br/><h2><h2 id="从演化论谈政治哲学：公益为上、坚持求真" onclick="scrollPage('toc')"><a class="ANCHOR" href="#从演化论谈政治哲学：公益为上、坚持求真" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>从演化论谈政治哲学：公益为上、坚持求真</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_从演化论谈政治哲学：公益为上、坚持求真">
         <span class="tag with-pills" data-md5="250829[龙行天下]_从演化论谈政治哲学：公益为上、坚持求真" data-tag="政治/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="政治/逻辑" data-md5="250829[龙行天下]_从演化论谈政治哲学：公益为上、坚持求真" onkeydown="enter(event,$(this))"></span>
@@ -366,7 +367,7 @@
 <br/>中国的现在的成就不是坐在那边天掉下来的，而是很多代的人民在正确的领导下努力出来的。我再举一个案例，1980 年代初，中国的治安是全世界最糟糕的之一，到处都有拦路抢钱的帮派，连邓小平都曾经被拦下来，他的专车都被拦下来抢劫过，在天津。现在中国是全世界治安最好的国家之一，夜不闭户的程度至少不输给台湾，对不对？这个是上面治理跟下面同样的努力，当初那个治安的问题也是文革武斗的遗产，对不对？但是你认识到的问题愿意去解决，邓小平被拦下来之后，他就用心地去解决这个问题，现在就解决掉了。<br/>
 <br/>现在他们的这个人生哲学的问题，也开始有人认识了，年轻的这一代就不一样，新的一代就比较有公共利益的思维，所以你会看到他们有想要替文革翻案的那个企图。但是我认为他们还是错的。为什么？文革虽然是他的用意是好的，但是他的做法是非常的错误，所以它的确是一个大灾难。<br/>
 <br/>我刚刚讲一个好的政治文化有两个前提，第一个是要心怀公益。毛泽东当时的确是为了公益出发而搞文革。第二个却是要坚持求真，实事求是，这个就是邓小平的原则。邓小平为什么事后会坚持这个原则？除了文革之外，他在大跃进之后也惨痛地检讨了一次，然后他还说过什么，我们当时没有及时反对。因为在开始之前，毛泽东征求了每个人的同意，每个人都同意以后才开始的。所以一旦开始出问题以后大家都你看我，我看你，不想要负责任。<br/> <br/>从那之后，你想想看大跃进的最大的问题是什么？地方虚报，对不对？欺上瞒下。文革最大的问题是什么？一样，忽略、忽视科学专业，忽视现实。你现在，我刚刚讲了半天，像半导体的那些诈骗，现在量子计算跟核聚变这些诈骗是不是都是从美国那边照搬过来的？对不对？量子计算跟核聚变都是美国人发明的诈骗术，你把它照搬来的就是五十几岁、六十几岁的这一票崇美的人。但是我觉得最反讽的就是，现在在底下最激情、被鼓动的最热情的支持者，“我们的科技第一，未来科技，我们的前征途是星辰大海，我们要建歼星舰什么的”，这些傻蛋就是小粉红。很不幸的是，这些小粉红就是那些开始注重公益的人，但是他们落在什么圈套里面，就是他们还是不懂得求真一切的公共事务。第一个问题是分辨真假，对不对？你是真的才值得再进一步讨论，假的直接排除他们。我觉得这个是非常反讽的。<br/>
-<br/>老一个世代学美国是什么？第一个，不在乎公益，第二个他们白左兴起之后， 80 年代之后也是虚伪当道，也不在于在乎求真。你看他们最近衰退得这么厉害，不只是因为产业外移，也是因为他们的社会腐化，他不再坚持求真了。不再坚持求真凸显出来最明显的是什么？就是那些什么女权运动，什么动物环保这些白左，根本就不跟你讲道理，他们就是宗教狂热，宗教式的极端主义者，这样的人拿着美国提炼出来的骗局，去把中国的新生代、已经心怀公益的新生代忽悠得团团转，我觉得这是最大的不幸。<br/><h2><h2 id="房地产、量子计算、核聚变在资本市场诈骗" onclick="scrollPage('toc')">房地产、量子计算、核聚变在资本市场诈骗</h2></h2>
+<br/>老一个世代学美国是什么？第一个，不在乎公益，第二个他们白左兴起之后， 80 年代之后也是虚伪当道，也不在于在乎求真。你看他们最近衰退得这么厉害，不只是因为产业外移，也是因为他们的社会腐化，他不再坚持求真了。不再坚持求真凸显出来最明显的是什么？就是那些什么女权运动，什么动物环保这些白左，根本就不跟你讲道理，他们就是宗教狂热，宗教式的极端主义者，这样的人拿着美国提炼出来的骗局，去把中国的新生代、已经心怀公益的新生代忽悠得团团转，我觉得这是最大的不幸。<br/><h2><h2 id="房地产、量子计算、核聚变在资本市场诈骗" onclick="scrollPage('toc')"><a class="ANCHOR" href="#房地产、量子计算、核聚变在资本市场诈骗" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>房地产、量子计算、核聚变在资本市场诈骗</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_房地产、量子计算、核聚变在资本市场诈骗">
         <span class="tag with-pills" data-md5="250829[龙行天下]_房地产、量子计算、核聚变在资本市场诈骗" data-tag="中国/金融/管理/基础科研/量子技术/核聚变"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E9%87%8F%E5%AD%90%E6%8A%80%E6%9C%AF">量子技术</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a></span><input type="search" class="tag-edit-input" value="中国/金融/管理/基础科研/量子技术/核聚变" data-md5="250829[龙行天下]_房地产、量子计算、核聚变在资本市场诈骗" onkeydown="enter(event,$(this))"></span>
@@ -388,7 +389,7 @@
 <br/><a onclick="seek(4782)">王孟源 01:19:42</a> <br/>我知道我敢出来讲是因为，第一个，我已经不写内参了，那个智库的所长已经离职了，所以我不写，因而我也计划这一辈子永远不再踏足大陆。因为我的关系，让这么多的高管跟巨富在坐牢饭，你想我敢去吗？<br/>
 <br/><a onclick="seek(4812)">唐湘龙 01:20:12</a> <br/>哈哈哈，我说其实今天还留下很多问题，这个的有关稳定币还是小事情，本来我还想要让王孟源聊一聊，就说下礼拜的九三大阅兵。因为预演都结束了，一些装备也都露脸了。除了很漂亮的方阵以外，本来想说王孟源在这阅兵里面你看到了什么是会让你觉得很 exciting 的。你对阅兵的看法是什么，下个月再讲。<br/>
 <br/>好，在这个地方，反正因为王孟源的 60 岁的生日刚刚过，他的人生感触很多，他是在做他的人生的沉淀跟反省，在为下个阶段做准备。好，我们先感谢一些我们的观众朋友的聆听，因为孟源刚刚讲的很多的是他自己的这些年的对大陆的观察，以及他自己亲身涉入的一些经验故事。忠言逆耳，我知道可能很多人听的时候会有很本能的这种的反应，但是我觉得兼听则明，每个人都可以听出来王孟源对当下的中国他有高度的期待，也有高度的骄傲，那个是有一种更好的企图的时候在背后所抱持的批评。我觉得批评的逻辑只要是可以检验的，批评的态度只要是善意的批评就是好的。<br/>
-<br/><h2><h2 id="提问：氚的毒性" onclick="scrollPage('toc')">提问：氚的毒性</h2></h2>
+<br/><h2><h2 id="提问：氚的毒性" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：氚的毒性" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：氚的毒性</h2></h2>
         <div class="LI">
         <div class="USER" id="250829[龙行天下]_提问：氚的毒性">
         <span class="tag with-pills" data-md5="250829[龙行天下]_提问：氚的毒性" data-tag="基础科研/核聚变"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变" data-md5="250829[龙行天下]_提问：氚的毒性" onkeydown="enter(event,$(this))"></span>
@@ -409,10 +410,10 @@
 <br/><a onclick="seek(5365)">王孟源 01:29:25</a> <br/>我很抱歉，今天讲的比较激动一点，因为我真的是对这件事很痛心。我说过了，我写博客的这十一年，我其实是一个很情绪化的人，我如果投入的话，就会反胃或者是痛心这种很不舒服的。但是为了范仲淹的那句话，我强迫做这件事情。<br/>
 <br/><a onclick="seek(5388)">唐湘龙 01:29:48</a> <br/>你光是范仲淹的“先天下之忧而忧，后天下之乐而乐”。光是这样，就是“居庙堂之上则忧其民，处江湖之远则忧其君”。我们都牢牢地记着这些的话语，就是那个是范仲淹的那文章里面其实就是中国知识分子的使命感，大概就在那里头，所以我们的大我训练会决定我们的行为模式，以及面对到公共议题的时候我们该有的道德勇气。<br/>
 <br/>好，所以孟源在讲的是这一部分。不管怎么说，虽然这些问题孟源在过去我们在上节目的时候有稍微的点到过他对一些科研体系的问题他很担心、很不满，不过今天在他 60 岁的时候，他终于一股脑把他很完整地讲完，我估计他以后大概大陆真的就不敢去了。好，但是还在跟孟源说生日快乐。好，那我们就下个月的时候我们再来好好地聊一下稳定币，感谢孟源。更感谢所有的观众朋友的聆听，下个月见，拜。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -540,5 +541,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

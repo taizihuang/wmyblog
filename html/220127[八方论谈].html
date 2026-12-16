@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('美国炒作乌克兰')">美国炒作乌克兰</a></div><div><a onclick="scrollPage('英国炒作乌克兰')">英国炒作乌克兰</a></div><div><a onclick="scrollPage('德国和法国的应对')">德国和法国的应对</a></div><div><a onclick="scrollPage('俄国的战略目的')">俄国的战略目的</a></div><div><a onclick="scrollPage('对台湾的启示')">对台湾的启示</a></div><div><a onclick="scrollPage('AUKUS和北约的前途')">AUKUS和北约的前途</a></div><div><a onclick="scrollPage('美国全面的腐朽')">美国全面的腐朽</a></div><div><a onclick="scrollPage('美国通胀')">美国通胀</a></div><div><a onclick="scrollPage('中国的学术管理')">中国的学术管理</a></div><div><a onclick="scrollPage('总结')">总结</a></div><div><a onclick="scrollPage('人生态度')">人生态度</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/17wte12PTOTFuay6ZSTuGRQV-19bxMJdRzfcghw8ptSg/edit">《对谈王孟源》</a></h1>
-<p class="DATETIME">2022-01-27</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/17wte12PTOTFuay6ZSTuGRQV-19bxMJdRzfcghw8ptSg/edit">《对谈王孟源》</a></h1>
+<p class="PAGE_META">2022-01-27</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_开头">
         <span class="tag with-pills" data-md5="220127[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="220127[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -244,7 +245,7 @@
         <br/>
 <br/><a onclick="seek(0)">史东 00:00</a> <br/>你好，我是史东，昨天晚上我和很久没有联系的王孟源先生有一段相当长时间的谈话，我们谈话的内容包括了乌克兰，包括了北约，包括了美国现在的财政、货币和金融的情况。另外我们也有一些相当分量的一些即兴式的、推心置腹的谈话，我个人觉得非常精彩，值得为您介绍，我们整理之后马上就会为您推出。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="美国炒作乌克兰" onclick="scrollPage('toc')">美国炒作乌克兰</h2></h2>
+<br/><h2><h2 id="美国炒作乌克兰" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国炒作乌克兰" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国炒作乌克兰</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_美国炒作乌克兰">
         <span class="tag with-pills" data-md5="220127[八方论谈]_美国炒作乌克兰" data-tag="美国/宣传/俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="美国/宣传/俄罗斯/乌克兰/军事战略" data-md5="220127[八方论谈]_美国炒作乌克兰" onkeydown="enter(event,$(this))"></span>
@@ -259,7 +260,7 @@
 <br/>所以这么一来，因为乌克兰对天然气是从苏联时代留下来的那个病就是非常的依赖，那原本在那个北溪 2 号建成之前，俄国的天然气往中欧就是像德国那样提供的话，主要是两条管道，一条管道是走Belarus，然后经波兰到德国，另外一个就是走乌克兰。那么乌克兰的天然气它就是在这个过境的时候，不但要收过境费，而且还顺便抽成，就是自己要用的，就把它抽下来。<br/>
 <br/>问题是刚好到 10 月底，大约就是去年三个多月前，就是乌克兰有天然气问题，然后后来就爆出真相，就是在其后的几个礼拜里面，那个管道其实不是从东往西输，而是反过来从西往东输了，就是德国把他自己的储备拿出来送给乌克兰，因为乌克兰真的是见底了。OK，然后那个俄国的供应又因为长期合约已经满足了他，就把它那个开关给关掉，以后乌克兰没办法抽成，那只好去求德国，德国就说好，那我把这个管道逆向的从西往东送。<br/>
 <br/>所以我个人认为当时是因为 Zelensky 就是乌克兰那个总统，它的经济还有能源供应有问题，所以他准备要闹事，先跟美国照会了一下。那美国人是这个——中国人是兵马未动，粮草先行——美国人是兵马未动，宣传假新闻先行，所以就先造了那个假新闻。那这个假新闻从 10 月底开始炒作，然后炒到 11 月，但是是到了 12 月中以后，他一下升级搞到这个我们现在看到的这个洪水般的消息，什么俄国即将入侵了，怎么样？然后这个其实是 12 月下半才开始的，而且鼓吹的不是美国就是美国，一开始还只是说可能有这个危险，然后大家要小心，愿意捐款给乌克兰的，请大家赶快捐款要。当然捐款美国人自己是很吝啬的，捐款是从欧盟跟德国要，哈哈哈，慷他人之慨，你说要美国人拿出 10 亿、20 亿美元，他不愿意当那个凯子，那你造一个假新闻让德国人去当凯子多么方便，对不对？<br/>
-<br/><h2><h2 id="英国炒作乌克兰" onclick="scrollPage('toc')">英国炒作乌克兰</h2></h2>
+<br/><h2><h2 id="英国炒作乌克兰" onclick="scrollPage('toc')"><a class="ANCHOR" href="#英国炒作乌克兰" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>英国炒作乌克兰</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_英国炒作乌克兰">
         <span class="tag with-pills" data-md5="220127[八方论谈]_英国炒作乌克兰" data-tag="英国/宣传/俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="英国/宣传/俄罗斯/乌克兰/军事战略" data-md5="220127[八方论谈]_英国炒作乌克兰" onkeydown="enter(event,$(this))"></span>
@@ -283,7 +284,7 @@
 <br/><a onclick="seek(1179)">王孟源 19:39</a> <br/>啊，真的是邪恶到极点了。不论如何，你看的话，基本上现在过去这个月在造谣的都是英国的外交官，人家有人质问说，那你已经说俄国要打乌克兰，从去年3月打到现在，怎么到现在还没打？他就说在北京的一个英国外交官居然回答说，诶，是因为要冬奥，你们的这个一石两鸟啊。<br/>
 <br/><a onclick="seek(1208)">史东 20:08</a> <br/>要等冬奥结束。<br/>
 <br/><a onclick="seek(1210)">王孟源 20:10</a> <br/>这好像你说。然后我接着他们就去问那个中国外交部的发言人赵立坚，说是不是你们是不是因为习近平叫普京等到 2 月底再开的打。<br/>
-<br/><h2><h2 id="德国和法国的应对" onclick="scrollPage('toc')">德国和法国的应对</h2></h2>
+<br/><h2><h2 id="德国和法国的应对" onclick="scrollPage('toc')"><a class="ANCHOR" href="#德国和法国的应对" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>德国和法国的应对</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_德国和法国的应对">
         <span class="tag with-pills" data-md5="220127[八方论谈]_德国和法国的应对" data-tag="法国/德国/外交"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%B3%95%E5%9B%BD">法国</a><a class="tag-pill" href="../search/?include=%E5%BE%B7%E5%9B%BD">德国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="法国/德国/外交" data-md5="220127[八方论谈]_德国和法国的应对" onkeydown="enter(event,$(this))"></span>
@@ -306,7 +307,7 @@
 <br/><a onclick="seek(1866)">王孟源 31:06</a> <br/>就是我上一次已经说过这其实 Putin 也不急就是，德国人也不急，因为它是备用的东西，对不对？只要是在那边备用，你现在用不用都不要紧，但是乌克兰要是被打烂的话，你绝对是有正当的理由马上就把它打开，对不对？所以它的意义在于存在，而不在于被使用。<br/>
 <br/><a onclick="seek(1896)">史东 31:36</a> <br/>这句话说的很有意思，哈哈哈，存在的意义大于使用的意义。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="俄国的战略目的" onclick="scrollPage('toc')">俄国的战略目的</h2></h2>
+<br/><h2><h2 id="俄国的战略目的" onclick="scrollPage('toc')"><a class="ANCHOR" href="#俄国的战略目的" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>俄国的战略目的</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_俄国的战略目的">
         <span class="tag with-pills" data-md5="220127[八方论谈]_俄国的战略目的" data-tag="俄罗斯/乌克兰/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/军事战略" data-md5="220127[八方论谈]_俄国的战略目的" onkeydown="enter(event,$(this))"></span>
@@ -322,7 +323,7 @@
 <br/><a onclick="seek(2241)">史东 37:21</a> <br/>他这个就是，至少你不要让事情更加的恶化。。<br/>
 <br/><a onclick="seek(2246)">王孟源 37:26</a> <br/>对，就是你这个乌克兰又来闹事，每次闹事的话就是改变现状的一个机会。嗯，那他怕的是这个美国又利用这个机会，美国跟北约又利用这个机会往前推，所以他现在这个要求是画下红线，止损，立刻止损，你这个乌克兰跟 Georgia不能够再加入北约，不能够再跟西方有军事合作，但是这不是长期的目的。然后长期目的他也讲了，但是我相信他并不要求那个北约立刻满足，他的长期目的是要北约把设在东欧的——就是原本华约国家——的那些战略武器，尤其是在波兰跟罗马尼亚有两套反导系统，这个必须要撤走。嗯，我相信这是他最终的战略目的。当然一个次要的战略目的是引发美欧之间的隔阂，而且他也的确很成功。<br/>
 <br/>对，嗯，就是他知道为什么可以这样做，因为这又回到那个北溪，因为北溪建成，北溪建成以后德国可以有本钱，可以跟美国说不了对不对？所以虽然 Merkel 退休，我想不仅也知道 Scholz 跟 Merkel 有默契，所以他知道如果他跟美国现在做这个有限的摊牌的话，就可以引发美国跟德国的决裂。就是现在即使已经实质决裂，只是表面上都还在粉饰太平。<br/>
-<br/><h2><h2 id="对台湾的启示" onclick="scrollPage('toc')">对台湾的启示</h2></h2>
+<br/><h2><h2 id="对台湾的启示" onclick="scrollPage('toc')"><a class="ANCHOR" href="#对台湾的启示" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>对台湾的启示</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_对台湾的启示">
         <span class="tag with-pills" data-md5="220127[八方论谈]_对台湾的启示" data-tag="中国台湾/中国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE">中国台湾</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国台湾/中国/政治" data-md5="220127[八方论谈]_对台湾的启示" onkeydown="enter(event,$(this))"></span>
@@ -335,7 +336,7 @@
 <br/>我不晓得……日本是没有什么智慧的，日本没有战略智慧，从来都没有。我觉得中方对Lithuania 的制裁不够，太客气了，直接公开讲说你这个违反国安，直接断交就可以了。德国必须要找借口，见死不救；但是他们的问题你不必要，不要担心他们会找什么借口，民主国家的政客找借口是他们的专业。<br/>
 <br/><a onclick="seek(2578)">史东 42:58</a> <br/>你不用担，不用替他们担心。哈哈，对，OK，谈一谈美国，谈谈美国的财政，谈谈美国的货币金融。<br/>
 <br/><a onclick="seek(2589)">王孟源 43:09</a> <br/>对，其实这个乌克兰这件事情我想讲到这里已经很明白了，对不对？就是 95%- 99% 的几率是无疾而终，就是乌克兰再要到十几亿、 20 亿的援助，然后那个俄国跟德国、法国的和解，然后就慢慢地沉积下去，那背后吵闹的还是只有英国，对不对？美国人也没有什么兴趣……<br/>
-<br/><h2><h2 id="AUKUS和北约的前途" onclick="scrollPage('toc')">AUKUS和北约的前途</h2></h2>
+<br/><h2><h2 id="AUKUS和北约的前途" onclick="scrollPage('toc')"><a class="ANCHOR" href="#AUKUS和北约的前途" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>AUKUS和北约的前途</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_AUKUS和北约的前途">
         <span class="tag with-pills" data-md5="220127[八方论谈]_AUKUS和北约的前途" data-tag="美国/英国/欧洲/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="美国/英国/欧洲/军事战略" data-md5="220127[八方论谈]_AUKUS和北约的前途" onkeydown="enter(event,$(this))"></span>
@@ -374,7 +375,7 @@
 <br/><a onclick="seek(3236)">王孟源 53:56</a> <br/>我倒是不在乎被关了这个。说实话被关，为了说实话而被关，其实是一种光荣的事。<br/>
 <br/><a onclick="seek(3245)">史东 54:05</a> <br/>对，哇塞，你也了不起。<br/>
 <br/><a onclick="seek(3247)">王孟源 54:07</a> <br/>但是我回台湾的目的是照顾我的年迈的妈妈，如果在她过世之前我就先被关起来，反而影响她的心情。这个就违反……<br/>
-<br/><h2><h2 id="美国全面的腐朽" onclick="scrollPage('toc')">美国全面的腐朽</h2></h2>
+<br/><h2><h2 id="美国全面的腐朽" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国全面的腐朽" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国全面的腐朽</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_美国全面的腐朽">
         <span class="tag with-pills" data-md5="220127[八方论谈]_美国全面的腐朽" data-tag="美国/政治/金融/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/政治/金融/经济" data-md5="220127[八方论谈]_美国全面的腐朽" onkeydown="enter(event,$(this))"></span>
@@ -389,7 +390,7 @@
 <br/><a onclick="seek(3533)">王孟源 58:53</a> <br/>流通的关系，对。就是你这个钱应出来交给银行，借给地产商，建了 1 万亿的房子，卖出去以后，地产商又拿回这 1 万亿，他拿去豪车买游艇，那这些卖豪车，卖游艇扽拿到这 1 万亿又转过头来去买地产，OK？又或者是去买 Bitcoin 这个东西，这叫做 velocity of money。我不是开玩笑，真的是钱的速度。这个钱的速度就是说你这 5 万多亿照理说应该对经济有大概 3 倍左右的刺激，一年之内你说美国的经济这样欣欣向荣，跟德国比起来是多产出了多少？没有多少，绝对没有 15 万亿，没，绝对没有超多产出。 15 万亿就是……德国的，德国刚刚在 2021 年的第四季度基本上恢复到新冠疫情开始之前的经济产出能力。美国是早了 2 个还是 3 个季度？这早这两三个季度是怎么来的？是靠着印了 5 万多亿。 5 万多亿是多少？是它的 GDP 的 1/4，它的 GDP 是 20 万亿，你多印了 GDP 的 25%，结果你的 GDP 成长只比人家要高 2%、3%，你说这个经济的底子好吗？可以告诉你，实际上是摧毁了很多的价值，所谓的 value destroying。<br/>
 <br/>不懂经济或者是金融的人常常会说这个国债，其实国债根本就不是问题所在，美国根本就不可能还不出国债，因为他们的国债是用美元定价的，反正你到时候还不出来就再印。所谓的财政赤字跟贸易赤字的问题是，你现在印了 5 万多亿，为什么好像都是只有好处没有坏处？因为美国这个美元还是国际储备货币，他在国际上占的额份，国际货币上占的额份是大约 60%。实际上美国在国际贸易上占的比率只有 10% 左右。就是他是有一个 6:1 的杠杆。他每印 6 块钱，只有一块钱是真正在他的国内流通的，其他 5 块钱是被国际其他国家吸收。换句话说，他每产生 6 块钱的通货膨胀压力，只有 1 块钱是他自己承受，其他 5 块钱是中国、俄国、土耳其、南非、巴西、印度来承受。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="美国通胀" onclick="scrollPage('toc')">美国通胀</h2></h2>
+<br/><h2><h2 id="美国通胀" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国通胀" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国通胀</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_美国通胀">
         <span class="tag with-pills" data-md5="220127[八方论谈]_美国通胀" data-tag="美国/经济"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a></span><input type="search" class="tag-edit-input" value="美国/经济" data-md5="220127[八方论谈]_美国通胀" onkeydown="enter(event,$(this))"></span>
@@ -423,7 +424,7 @@
 <br/><a onclick="seek(4773)">史东 01:19:33</a> <br/>因为不但您有原则有品德，而且您有能力重新创业，对不对？那些反而是那些没有本领的人不敢走。很多事情都是类似的。比如说在一个公司里或者邦无道，或者公司无道的话，你先走的都是最有能力的人先走。<br/>
 <br/><a onclick="seek(4783)">王孟源 01:19:43</a> <br/>对对，但是那个公司不见得马上的倒，就是，他就是那边慢慢地浮现。<br/>
 <br/><a onclick="seek(4790)">史东 01:19:50</a> <br/>转过头来，你观察一个公司的盛衰，或者一个国家的，你就看他的人才往哪边走。人才走的方向已经看出来了。<br/>
-<br/><h2><h2 id="中国的学术管理" onclick="scrollPage('toc')">中国的学术管理</h2></h2>
+<br/><h2><h2 id="中国的学术管理" onclick="scrollPage('toc')"><a class="ANCHOR" href="#中国的学术管理" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>中国的学术管理</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_中国的学术管理">
         <span class="tag with-pills" data-md5="220127[八方论谈]_中国的学术管理" data-tag="中国/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="中国/学术管理" data-md5="220127[八方论谈]_中国的学术管理" onkeydown="enter(event,$(this))"></span>
@@ -437,7 +438,7 @@
 <br/><a onclick="seek(5043)">王孟源 01:24:03</a> <br/>对，这是中国现在制度，这个学术之所以会这样的腐败是因为他不但对专业权威——就是不是正确的专业认知，而是权威——学阀有绝对的崇拜，有宗教性的崇拜，而且更胜一步，赋予这些学阀政治权力。那你这样一来，连从政治上、体制上都不可能去挑战这些学阀。就是即使他们只是造靠造假夸大做出来的东西，你都没办法在科学专业上去挑战他们。他如果是省部级的大官，你怎么能够去挑战他所说的那些造假出来的科学论文？不可能的，你连登都不登不出来。应该也是，所以这个中共现在学术界的腐烂是自己创造出来的，是必然的结果。体制必然结果。这个东西如果不改的话，你的这个科学研发的速率会比美国当霸主之下的世界还要慢。我一直是支持中国的兴起，我一直是希望能够有霸权的兴起，但是如果中国的中国的崛起代表着全世界人类科技研发的速度要减慢的话，那这反而是一件坏事。而中国的这个学术管理体系体制如果不改革的话，这就是长期的结果，必然的结果。因为别的东西，别的有关人类的事情或许是随机而变的，但是人性永远都是自私，会腐化的，这是绝对的，就是没有怀疑的。你只要这个体制保护这些腐化的既得利益者，那么这些腐化既得利益者就只会越来越做大。这是我认为中国当前的头号危机。<br/>
 <br/><a onclick="seek(5185)">史东 01:26:25</a> <br/>我希望重要的人物和人士能够听到你的呼吁。<br/>
 <br/>片花略...<br/>
-<br/><h2><h2 id="总结" onclick="scrollPage('toc')">总结</h2></h2>
+<br/><h2><h2 id="总结" onclick="scrollPage('toc')"><a class="ANCHOR" href="#总结" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>总结</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_总结">
         <span class="tag with-pills" data-md5="220127[八方论谈]_总结" data-tag="美国/政治/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治/" data-md5="220127[八方论谈]_总结" onkeydown="enter(event,$(this))"></span>
@@ -464,7 +465,7 @@
 <br/><a onclick="seek(5854)">王孟源 01:37:34</a> <br/>绝对是骗资源的，而且不只是浪费资源，而且是负面的。这继续... 长期来说也是腐化整个整体的学术风气。嗯，因为你这个吃香喝辣的人在中国学术界、科研学术界并不多，结果你吃香喝辣的都是骗子出身，对不对？你记不记得十几年前他们有一个做芯片的叫汉芯，那个 家伙他就买了一些 Texas instrument 的芯片，然后把它上面的标签抹掉，然后重新印上自己的标签，然后假装是自己创新的芯片。那个账户被抓了以后被曝光之后什么事都没有，他骗到的那个公费还是他的，他还是开着豪车上班，还是当所长。中国对学术骗子就是这样的鼓励。那你如果鼓励奖励学术骗子，结果你的学术人头能变成骗子不是理所当然的吗？<br/>
 <br/><a onclick="seek(5917)">史东 01:38:37</a> <br/>这个真的是一件大事，非常重要的事情。<br/>
 <br/><a onclick="seek(5920)">王孟源 01:38:40</a> <br/>对，所以现在中国最吃香喝辣，十四五计划里面排名最前面的投资最大的重点都是骗子计划。那你说这不是问题，这是非常大的问题，只不过是他不是一个紧迫的问题。嗯，你这个长期的影响非常非常的恶劣，就是我死之后，全世界的几百亿人可能都还会承受这些恶劣影响。所以我现在给人家怎么骂怎么恨，我也是要讲这一件事情，只要我还活着，我就会每天的，每天有机会就要讲。那你要不要把它登出来？是你的自由。我知道，我刚刚已经讲过了，他们的有些人是官至中央委员，你这个如果做出来的话，对你在大陆的那个的传播是很不利的，我是已经准备要让他们禁了，所以。<br/>
-<br/><h2><h2 id="人生态度" onclick="scrollPage('toc')">人生态度</h2></h2>
+<br/><h2><h2 id="人生态度" onclick="scrollPage('toc')"><a class="ANCHOR" href="#人生态度" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>人生态度</h2></h2>
         <div class="LI">
         <div class="USER" id="220127[八方论谈]_人生态度">
         <span class="tag with-pills" data-md5="220127[八方论谈]_人生态度" data-tag="人生态度"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BA%BA%E7%94%9F%E6%80%81%E5%BA%A6">人生态度</a></span><input type="search" class="tag-edit-input" value="人生态度" data-md5="220127[八方论谈]_人生态度" onkeydown="enter(event,$(this))"></span>
@@ -492,10 +493,10 @@
 <br/><a onclick="seek(6731)">王孟源 01:52:11</a> <br/>其实勇气我不知道，我自己还在挑战自己。就是我小时候我家出生，其实没有什么钱，就是贫贱不能移，我已经试过了。富贵不能淫，我也试过了，就是我在华尔街干了快 20 年，但是 威武不能屈，我还没有试过，所以我想试试看。<br/>
 <br/><a onclick="seek(6755)">史东 01:52:35</a> <br/>非常非常好。我们今天就在威武不能屈的这个词句之下结束今天的访问。我希望以后我也带我们的观众来跟您请求，希望您三不五时地上节目和我们聊聊，和我们谈谈。<br/>
 <br/><a onclick="seek(6773)">王孟源 01:52:53</a> <br/>那是很大的荣幸。我很高兴。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -623,5 +624,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

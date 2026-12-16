@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('美国内政')">美国内政</a></div><div><a onclick="scrollPage('欧盟选举')">欧盟选举</a></div><div><a onclick="scrollPage('欧洲军')">欧洲军</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1Awzql_bA6Yz1LdKwr3AfoMAf-ifP8bWtL5b2ok7Zi0s/edit">《欧洲在美国大选年的战略选择》</a></h1>
-<p class="DATETIME">2024-03-23</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1Awzql_bA6Yz1LdKwr3AfoMAf-ifP8bWtL5b2ok7Zi0s/edit">《欧洲在美国大选年的战略选择》</a></h1>
+<p class="PAGE_META">2024-03-23</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="美国内政" onclick="scrollPage('toc')">美国内政</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="美国内政" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国内政" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国内政</h2></h2>
         <div class="LI">
         <div class="USER" id="240323[其他讲座]_美国内政">
         <span class="tag with-pills" data-md5="240323[其他讲座]_美国内政" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="240323[其他讲座]_美国内政" onkeydown="enter(event,$(this))"></span>
@@ -249,7 +250,7 @@
 <br/>这两项被拦下来以后就有很多的余波荡漾。首先是美国负责挑起俄乌战争，专门对俄国做颠覆的新保守主义者，她原本是助理国务卿，在两个月前才刚刚升到副国务卿的 Victoria Nulan 在刚刚升职之后很急剧地、很意外地宣布去职，然后在几天前她宣布会加入 Hillary Clinton，在 Columbia 当教授。这基本上确定她是永远的退休了。为什么会这样子？很明显的是，即便第一个是他们这些 Neocon 主要是为军工集团打工的，你现在钱要不到的话，留下来没有什么意思，反正再过 9 个月也是一样要离职。<br/>
 <br/>其实这个要不到钱倒不是板上钉钉的事，为什么呢？因为美国的众议院的共和党的它的多数是很少的。在过去两个月一年有两个共和党的众议员提前辞职。这是很奇怪的，大选都已经到了你的任期的最后一年了，他们提前辞职（很奇怪）。这个就是（因为）他们是属于白左派的，跟掌控共和党的 Trump 民粹派不和，所以在也就是白左派或者建制派的怂恿之下，主动辞职来消弱共和党在众议院的多数。昨天刚刚有最后一个人宣布辞职，这个人是 Mike Gallagher。他跟中国还很有缘，因为他是众议院反中共委员会的主席，但是他因为在移民的问题，德州移民的问题上与共和党的党部不和，所以提前辞职。他辞职之后，共和党的多数只剩下一票。乌克兰倒是并没有说绝望，他还是有希望拿到那 610 亿的。只要共和党的众议员再辞职一两个，问题就解决了。<br/>
 <br/>不论如何，那 610 亿之后一定是没有下文，因为 Trump 上台已经摆明了不会再投钱。因为这样子，所以乌克兰在战场上不但换了总司令，而且把它的战略预备队，而且一些很珍贵的资源，包括他的俄奸的突击队，统统送出去。他们这些俄奸突击队的数量大概是三个营，刚好是三个分别的单位。三个营的话大约就是两三千人，他们在边境上的正规作战没有什么成功。今天消息传来，他们恐袭倒是成功了，不过这个是他们珍藏了两年多才舍得用出来的。此外，他们还有一大堆珍藏了两年多的防空导弹，还有远程炮兵，统统都推到前线去了。这不但方便俄国人消灭这些单位，而且俄军也在昨天发动了一年来最大的导弹袭击战，攻击了乌克兰的政府机关以及供电设施，这是一年来最大的一次袭击。为什么会这样子呢？因为你的防空导弹都已经不在基辅或者是其他的腹地方位了，所以就很方便你这样去打。所以你可以看出这也是间接对 Trump 即将上台的一个应对。<br/>
-<br/><h2><h2 id="欧盟选举" onclick="scrollPage('toc')">欧盟选举</h2></h2>
+<br/><h2><h2 id="欧盟选举" onclick="scrollPage('toc')"><a class="ANCHOR" href="#欧盟选举" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>欧盟选举</h2></h2>
         <div class="LI">
         <div class="USER" id="240323[其他讲座]_欧盟选举">
         <span class="tag with-pills" data-md5="240323[其他讲座]_欧盟选举" data-tag="欧洲/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="欧洲/政治" data-md5="240323[其他讲座]_欧盟选举" onkeydown="enter(event,$(this))"></span>
@@ -262,7 +263,7 @@
 <br/>明明我刚刚描述了他们的议会的选举是怎么样的一个过程，基本上还是各国的政党出来选自己的，结果他们硬是把 von der Leyen 挂名在最有优势的联盟头上做一个虚衔，这也是都是新的，都是新发明的。新发明的目标就是一定要把 von der Leyen 再捧上台，我们可以预期目前并没有任何其他强势的竞争对手，也就是因为美国跟白左这些与民众利益脱节的所谓的知识精英，他们已经掌控了宣传智库。就是那些地方财团像德国的工业财团是敢怒而不敢言。但是因为这些议员还有他们的文化人全部都是所谓的 Atlantist 大西洋主义者，所以没有人敢出来跟 von der Leyen 竞选。<br/>
 <br/>我们可以基本上可以预期 6 月他们的欧盟议会选举之后，von der Leyen 会顺利地连任。原本赵往例接任理事会主席的那个虚位总统应该是匈牙利的总统，刚好是 Orban，刚好是欧盟唯一一个坚决反对这些昂萨利益集团的国家领袖，所以目前他们正在讨论要怎样破例来选另外选一个人。<br/>目前没有一个强力的人选，但是基本上不可能由 Orban 来担任，如果必要的话，可很可能会临时推出西班牙的 Sánchez，就是他目前的总理，或者是甚至德国的总理 Scholz。然后欧盟还有另外一个很重要的人选，就是他们的外交部长，目前是 Borrell。但是 Borrell 虽然还算是有点职业品德，有些专业性，就是讲话比较圆融，但是目前呼声最高的是几个东欧来的极端白左分子。在今年 6 月欧盟议会选举确定人选之后，然后在 7 月初确定新的领导班子之后，中国面对的很可能是一个更加仇中的欧盟，他们虽然脱离了美国的直接掌控，但是仍然是由美国建制派做精神领导。<br/>
 <br/>我在这边顺便讲一下美国对欧盟的，对他手下的这些小弟。他的这个殖民帝国底下，除了昂萨的那五眼是比较内圈的，再外圈就是欧盟，然后最外面是日韩，一共有四层。他控制欧盟主要通过控制德国，所以欧盟最强大的国家刚好就是被美国用来操控整个欧盟的一个通道。它的手段其实也很简单，就是鼓动教育新的一代去恨他们自己的国家，去为他们自己国家的历史跟文化感到羞辱。这是他们利用二次大战希特勒的历史... 同样的伎俩也用在东欧。对苏联也是这样子，对日韩他们的，他们让这些精英分子心甘情愿当他们走狗，这是另外一种心理，是利用他们的种族自卑，是利用 19 世纪跟 20 世纪初的时候西方殖民力量的军事跟科技优势所累积下来的一个种族成见。很不幸的，他们对中国的时候刚好两者都可以用，所以中国有很多公知。中国的这些公知是承受这两个不同的意识洗脑。我们要知道这些其实是人造的，我们对这些历史事件还有文化的习惯，必须要用理性的态度去重新审视。<br/>
-<br/><h2><h2 id="欧洲军" onclick="scrollPage('toc')">欧洲军</h2></h2>
+<br/><h2><h2 id="欧洲军" onclick="scrollPage('toc')"><a class="ANCHOR" href="#欧洲军" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>欧洲军</h2></h2>
         <div class="LI">
         <div class="USER" id="240323[其他讲座]_欧洲军">
         <span class="tag with-pills" data-md5="240323[其他讲座]_欧洲军" data-tag="欧洲/军事战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%AC%A7%E6%B4%B2">欧洲</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E7%95%A5">军事战略</a></span><input type="search" class="tag-edit-input" value="欧洲/军事战略" data-md5="240323[其他讲座]_欧洲军" onkeydown="enter(event,$(this))"></span>
@@ -275,10 +276,10 @@
 <br/>中国跟欧洲目前的冲突在 von der Leyen 的私下的想法是因为她的美国组织叫她这样做，主要的借口是意识形态。第一个是意识形态，第二个是他们的贸易利益冲突。尤其是中国的光伏跟电动车跟风电的出口，现在都继续在侵蚀欧洲厂商的市场份额。我们如果要谈中欧关系在未来几年的发展，未来一两年的发展关键也是在这个贸易。 3 年前，我曾经在 2021 年中的时候，我那时候曾经在我的博客建议国家尽快地完成中欧自由贸易协定的签署，即便是大幅地让利，包括让欧洲的投银、投行进入中国，都是值得考虑的事情。结果当时斤斤计较，没有把这件事情搞成，结果半年前反而是把投行对美国跟欧洲都开放了，而且没有任何的条件，没有获得任何的代价，所以这其实是一个很失败的事情啊。我觉得这不是外交主管的错误，而是金融主管的错误。<br/>
 <br/>不论如何，你现在要弥补这件事情，不能够说我们如果那时候签了这个自贸协定，因为当时不管你怎么让利，那个条件仍然会比你未来这两年能够跟欧洲谈出来的东西要好。只要 von der Leyen 还在任，就不可能谈出比三年前更好的条件来。有一个转机可能会让中国在贸易冲突以及外交事务上跟欧洲的关系会有所改善。但是不是在今年，von der Leyen 原本想要去年就转任北约理事长，原因是你管欧盟其实是很累的事情， 27 个国家声音很嘈杂，但是北约的话就是一个军事组织，所以很轻松，而且地位是相同的。结果因为被欧盟的领导人否决了。现在看来北约理事长是必须由荷兰的总理 Rutte 去接任，von der Leyen 就刚好因为 Trump 要上台，刚好可以留任欧盟的主席。但是从这一个历史你可以看出来，她其实是会被掣肘的，她其实自己干的也不是非常的开心。<br/>
 <br/>你如果要真正地对 von der Leyen 掣肘的话，必须要来自德国。如果要能够硬起脊梁骨，来做这种为自己利益而违反美国指令的事情。刚好德国的大选是明年 10 月，就是还有一年半。目前我看了，我刚刚去看了一下他们的民调，那个他们的这个交通灯、红绿灯的那个联盟，它目前的民调支持率分别是 15%、14% 跟 5%，比起三年前当选的时候都要低很多，然后加起来还不到 1/3，刚刚过 1/3。他们在三年前当选的时候加起来他们的投得票率是将近 60%。中国对欧盟的态度是不要有太高的期望，但是转机很可能是在一年半之后的德国大选，但是如果是 CDU 强势主导的话，在 Merkel 退休之后， CDU 的现任领导也被昂萨的那些精英组织将他们给渗透而替换掉了,所以我们必须要希望能够有像 AFD 在选举中表现好，能够参与一个联合政府，这是我认为未来两年之内中欧的唯一转机。<br/>
-<br/></div>
+<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -406,5 +407,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

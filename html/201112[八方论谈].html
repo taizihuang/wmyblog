@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('科研和艺术的腐化：数理理论、金融经济、政治学、歌剧')">科研和艺术的腐化：数理理论、金融经济、政治学、歌剧</a></div><div><a onclick="scrollPage('基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖')">基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖</a></div><div><a onclick="scrollPage('资本利用信息不对称牟利')">资本利用信息不对称牟利</a></div><div><a onclick="scrollPage('美国生医界腐化，论文造假没有后果')">美国生医界腐化，论文造假没有后果</a></div><div><a onclick="scrollPage('在网络上编造历史没有后果，实际危害很大')">在网络上编造历史没有后果，实际危害很大</a></div><div><a onclick="scrollPage('高等教育和阶级')">高等教育和阶级</a></div><div><a onclick="scrollPage('社科研究是求真，文学是求美')">社科研究是求真，文学是求美</a></div><div><a onclick="scrollPage('英国脱欧')">英国脱欧</a></div><div><a onclick="scrollPage('美国大选回顾')">美国大选回顾</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1eR6tf5TZMpMQVhrdfhTk2ifmsNOYqJVqSLVgqQs2td0/edit">《孟源漫谈》</a></h1>
-<p class="DATETIME">2020-11-12</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1eR6tf5TZMpMQVhrdfhTk2ifmsNOYqJVqSLVgqQs2td0/edit">《孟源漫谈》</a></h1>
+<p class="PAGE_META">2020-11-12</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_开头">
         <span class="tag with-pills" data-md5="201112[八方论谈]_开头" data-tag="其他"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他" data-md5="201112[八方论谈]_开头" onkeydown="enter(event,$(this))"></span>
@@ -258,7 +259,7 @@
 <br/><a onclick="seek(206)">史东 03:26</a> <br/>对，因为我有一个好朋友就是姓翟，所以我知道这个事。但是翟教授，我们叫翟教授，他自我我以为是在他在一个录像上他自己解释，他说我们家叫 Di，我们家自称这个姓念翟。<br/>
 <br/><a onclick="seek(224)">王孟源 03:44</a> <br/>我们当然是尊重他自己的选择。<br/>
 <br/>当然我上一次提到翟教授的时候，我还说他是唯一一个能早先就看出中美的关系必须决裂，而且不是中国的选择，而是美国必然会选择的。这也是我过去十几年一直在强调的事情。但是因为我对中国的学术界没有追踪得很熟悉，所以我一直到最近才听到、才看到一些翟教授的文章。我也没有看过他的视频，所以我不晓得怎么发音。然后上次的视频发表之后，也有读者跟我联络说还有其他的教授，比如说温铁军教授。这只能怪我自己孤陋寡闻，不是他们的错。<br/>
-<br/>不过我上次要谈的那个主轴是：他们的看法在两年之前在大陆还是绝对少数的，这个是没有错。那是一个人，两个人还是三个人，这样说其实无伤大雅。就是基本上他们是少数。一直到过去两年，因为受 Trump 所赐，我们大众才能够看清真相，拨乱反正，认清了美国的真面目。<br/><h2><h2 id="科研和艺术的腐化：数理理论、金融经济、政治学、歌剧" onclick="scrollPage('toc')">科研和艺术的腐化：数理理论、金融经济、政治学、歌剧</h2></h2>
+<br/>不过我上次要谈的那个主轴是：他们的看法在两年之前在大陆还是绝对少数的，这个是没有错。那是一个人，两个人还是三个人，这样说其实无伤大雅。就是基本上他们是少数。一直到过去两年，因为受 Trump 所赐，我们大众才能够看清真相，拨乱反正，认清了美国的真面目。<br/><h2><h2 id="科研和艺术的腐化：数理理论、金融经济、政治学、歌剧" onclick="scrollPage('toc')"><a class="ANCHOR" href="#科研和艺术的腐化：数理理论、金融经济、政治学、歌剧" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>科研和艺术的腐化：数理理论、金融经济、政治学、歌剧</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_科研和艺术的腐化：数理理论、金融经济、政治学、歌剧">
         <span class="tag with-pills" data-md5="201112[八方论谈]_科研和艺术的腐化：数理理论、金融经济、政治学、歌剧" data-tag="基础科研/艺术/金融/经济/历史/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E8%89%BA%E6%9C%AF">艺术</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="基础科研/艺术/金融/经济/历史/逻辑" data-md5="201112[八方论谈]_科研和艺术的腐化：数理理论、金融经济、政治学、歌剧" onkeydown="enter(event,$(this))"></span>
@@ -291,7 +292,7 @@
 <br/><a onclick="seek(1157)">史东 19:17</a> <br/>顺便再插一句话，我想你一定有一套非常好的音响。<br/>
 <br/><a onclick="seek(1166)">王孟源 19:26</a> <br/>我想一般 30 多岁的男人都会经过一段阶段（哈哈！），花钱买很贵的音响。我已经早已过了，所以到了 40 岁的时候是在听现场的。现在会去听那些很旧很旧的录音，反而就是 YouTube， 反而不在乎这个。<br/>
 <br/>不过这个现象其实在很多学术界都是这样，比如说物理界，在 19 世纪末 20 世纪初，基本上很多做理论的也可以做实验，很多做实验的也懂理论，到 20世纪中期之后，理论跟实验就完全分开，不再有任何的交集。<br/>
-<br/><h2><h2 id="基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖" onclick="scrollPage('toc')">基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖</h2></h2>
+<br/><h2><h2 id="基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖" onclick="scrollPage('toc')"><a class="ANCHOR" href="#基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖">
         <span class="tag with-pills" data-md5="201112[八方论谈]_基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="201112[八方论谈]_基于广泛阅读和交叉领域研究，推荐服用维生素D和戒果糖" onkeydown="enter(event,$(this))"></span>
@@ -303,7 +304,7 @@
 <br/>比如说今年年初新冠刚开始的时候，有人讨论这有没有可能是生物战武器，那生医这个我懂一些，我只要花个几天的时间去读论文，我就可以把自己的知识提升到我刚刚说的，能够跟上主流的那个地步。然后我这几年对战略也很有兴趣，对军事研究现况也很有兴趣，所以我能够把它合起来讨论。然后很快地下一个结论说这是不可能的，因为它是一个 RNA 病毒，它的突变速度太快，非常不适合做生物战的武器。我想这个今年年初，我上你节目的时候曾经提到过，做这些研究的好处是，比如说像生医界，我虽然不是我自己原本的本行，那我刚开始看，因为新冠开始之后，我开始去看这方面的论文，刚开始的时候当然是比较辛苦一点，但是我有那个能力，因为我毕竟受过博士的教育，所以我现在有关新冠的论文大概看了两三百篇。这大概比医学界从业人员就是医生大概 99% 的医生都还要多，所以我很简单的一句说，“维他命 D 是目前一般人在疫苗出来之前，一般人能够服用最有效的防治新冠” 的事情，背后是两三百篇多所依据出来的那个结论。<br/>
 <br/>我在 3 月的时候上你的节目好像就谈过了。然后，Anthony Fauci 到了夏天，6 月到 7 月的时候，人家问他说你推荐美国人怎么样防治新冠，他当然就说戴口罩，然后隔离。然后他也是完全一样的，他开始在六七月的时候才开始讲 Vitamin D，他推荐所服用的东西就是一个 Vitamin D。刚好上个月一个月前有一个最新的研究看出来这个是在西班牙做的。这篇论文是西班牙人写的，他们到西班牙因为西班牙疫情因此很严重，在4月、5月的时候非常严重，他们去看看那些统计所有的重症病人，看看他们是不是有维他命D欠缺症，结果发现 80% 的重症病人有维他命 D（欠缺）。换句话说，如果这些人有听劝告，早先就吃了维他命D，他大几率就不会进重症病房。这个 80% 是什么意思？这个刚好上个礼拜美国的一个疫苗通过了第三期的实验。它的有效率是多少？90%。然后两天前俄国也说他们有一个疫苗已经可以公开发售，他的那个号称的有效率是多少？是 92%。那你想想看，大家花了九牛二虎之力，几十万个专家花了一年的时间，那么多国家花了几十亿美元投入，大家抢破了头发新疫苗，它的有效率是 90%。然后你有一个维他命 D，就坐在那边，一瓶 10 块美元，大家从 1 月开始就可以简单地买来吃，它的有效率是 80%。那我是不是应该，特别把它提出来强调？<br/>
 <br/>这就是为什么你可以看到。我 99% 我讨论的话题都是政策性的建议。我几乎不讨论这些私人的建议。我讨论过的个人的建议只有：第一个，你不要吃糖，因为吃糖是糖尿病跟肥胖症之源；第二个是你必须要，你如果担心新冠的话，你应该吃维他命 D。他们在政策性的... 他们不但是政策性的建议，就是我去谈他们其实是政策性的观点，但是我去特别把它拿出来跟读者说，你们应该要考虑参考这个，来做你的生活中决定的参照，是因为他们真的是对人命关天。<br/>
-<br/>我把它当做一个例外。我一般不是那种以前报纸里面那种写生活问答的那种人，我讨论的事情都是政策性的东西，学术性的东西。但是会谈到这种私人生活上的东西，我特别把它做了一个例外。例外的原因就是——这个少吃糖跟多吃维他命D这两件事情——那这个当做例外是原因是：第一，他们原本就是政策性的建议；第二，人命关天。你如果有 1 万个人听我建议少吃糖，可能就有 5000 人少糖尿病；如果有 1 万人听了我的话，去吃维生素 D，他们如果感染了新冠病毒，那么他们重症的几率就减少了 80%，对我来说是一个很大的功德，所以我才会特别破例。<br/><h2><h2 id="资本利用信息不对称牟利" onclick="scrollPage('toc')">资本利用信息不对称牟利</h2></h2>
+<br/>我把它当做一个例外。我一般不是那种以前报纸里面那种写生活问答的那种人，我讨论的事情都是政策性的东西，学术性的东西。但是会谈到这种私人生活上的东西，我特别把它做了一个例外。例外的原因就是——这个少吃糖跟多吃维他命D这两件事情——那这个当做例外是原因是：第一，他们原本就是政策性的建议；第二，人命关天。你如果有 1 万个人听我建议少吃糖，可能就有 5000 人少糖尿病；如果有 1 万人听了我的话，去吃维生素 D，他们如果感染了新冠病毒，那么他们重症的几率就减少了 80%，对我来说是一个很大的功德，所以我才会特别破例。<br/><h2><h2 id="资本利用信息不对称牟利" onclick="scrollPage('toc')"><a class="ANCHOR" href="#资本利用信息不对称牟利" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>资本利用信息不对称牟利</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_资本利用信息不对称牟利">
         <span class="tag with-pills" data-md5="201112[八方论谈]_资本利用信息不对称牟利" data-tag="金融/逻辑"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a></span><input type="search" class="tag-edit-input" value="金融/逻辑" data-md5="201112[八方论谈]_资本利用信息不对称牟利" onkeydown="enter(event,$(this))"></span>
@@ -313,7 +314,7 @@
 <br/>其实为什么现在的读者对这一类的建议、生活建议会这样的排斥反感？就是因为现代社会骗子太多，对不对？没错，你不觉得吗？我跟你提过好几次那个 Piketty 的《21 世纪资本论》里面谈到自由市场经济有一个先天的趋势，会造成贫富不均，财富集中、贫富不均。其实有一个类似的现象，就是自由市场经济也会加强信息量的不平均。在英文里面叫做 information asymmetry，为什么呢？因为information asymmetry 是超额利润的根本。所有的企业要赚额外的利润只有两个简单的方法：一个是 monopoly 独霸、独占性；另外一个就是信息不对称。我刚刚加入金融的时候，20 多年前，快 30 年前我加入金融的时候，我的老板，当时的老板，第一个老板跟我讲说，进了金融——我看你好像一个老实人，什么事情都是讲究脚踏实地——但是我要跟你讲，我的一个信条是以前的 Citi Bank 花旗银行的董事长讲的，他说信息就是金钱。<br/>
 <br/>所以我刚刚讲了半天，说我的知识是学术界的主流。照理说这个主流的知识应该是全社会都知道的，其实不是，往往是这些主流的正确知识是隐瞒在一大堆假讯息之下。这是因为商人他们为了自己的利益，不但会遮掩这些真实的讯息，而且会不断地创造假讯息来欺骗群众。我刚刚谈的戒糖是减肥的的捷径，而且是对健康有益无损。美国的减肥工业，减肥业 Diet Industry，你知道他们一年的收入多少吗？ 72 个 Billion， 720 亿美元。如果我们大家就是公布说，少吃糖你一年就可以掉 25 磅，这样能够赚多少钱？你去看什么 Jenny Creig 或者什么的 Zoom，美国现在最流行的就是他们帮你计划，你每天吃什么。那个所谓的有效，其实不是他们有什么神奇的秘方，他们的神奇的秘方就在于他们的食谱里面没有糖，但是他不跟你讲。有 720 亿，大家分着赚不是很好？<br/>
 <br/><a onclick="seek(1870)">史东 31:10</a> <br/>所以一个既得利益集团的形成，形成之后是很不容易被打破的。<br/>
-<br/><a onclick="seek(1877)">王孟源 31:17</a> <br/>所以我们要了解，自由市场固然是促进经济发展的一个必须要的体制，它本身内涵的很多的缺陷，除了财富集中这个现象，就是 Piketty 一再讨论的也是，为什么人类贫富不均会是 21 世纪一大问题之外，这个信息的不对称也是一个很自然的结果。我的使命就是，因为我说我强调事实，跟着事实与逻辑，所以我出来讲这些主流的消息，像我刚刚讲那个糖或者是那个维他命 D 这些事情，这是主流的意见，不是我的意见。我王孟源一分钱都没有办法赚，而且我自己也没有做过什么实验，我完全就是看论文，我追寻的只是主流。至于这些主流的知识，为什么在社会没有人谈，这个背后的动力跟机制是自由市场哪些商人逐利的结果。因为卖维他命 D 赚的钱远远比不上卖其他什么莲花清瘟。<br/><h2><h2 id="美国生医界腐化，论文造假没有后果" onclick="scrollPage('toc')">美国生医界腐化，论文造假没有后果</h2></h2>
+<br/><a onclick="seek(1877)">王孟源 31:17</a> <br/>所以我们要了解，自由市场固然是促进经济发展的一个必须要的体制，它本身内涵的很多的缺陷，除了财富集中这个现象，就是 Piketty 一再讨论的也是，为什么人类贫富不均会是 21 世纪一大问题之外，这个信息的不对称也是一个很自然的结果。我的使命就是，因为我说我强调事实，跟着事实与逻辑，所以我出来讲这些主流的消息，像我刚刚讲那个糖或者是那个维他命 D 这些事情，这是主流的意见，不是我的意见。我王孟源一分钱都没有办法赚，而且我自己也没有做过什么实验，我完全就是看论文，我追寻的只是主流。至于这些主流的知识，为什么在社会没有人谈，这个背后的动力跟机制是自由市场哪些商人逐利的结果。因为卖维他命 D 赚的钱远远比不上卖其他什么莲花清瘟。<br/><h2><h2 id="美国生医界腐化，论文造假没有后果" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国生医界腐化，论文造假没有后果" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国生医界腐化，论文造假没有后果</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_美国生医界腐化，论文造假没有后果">
         <span class="tag with-pills" data-md5="201112[八方论谈]_美国生医界腐化，论文造假没有后果" data-tag="美国/基础科研/生物/学术管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E7%94%9F%E7%89%A9">生物</a><a class="tag-pill" href="../search/?include=%E5%AD%A6%E6%9C%AF%E7%AE%A1%E7%90%86">学术管理</a></span><input type="search" class="tag-edit-input" value="美国/基础科研/生物/学术管理" data-md5="201112[八方论谈]_美国生医界腐化，论文造假没有后果" onkeydown="enter(event,$(this))"></span>
@@ -321,7 +322,7 @@
         <br/><a onclick="seek(1954)">王孟源 32:34</a>
 <br/>但是我觉得很糟糕的是，为了私利撒谎的现象在最近这几年也传到了学术界。而且我现在先不谈中国，先谈美国。美国照理说是学术界要比中国先进成熟，而且廉洁很多。在 40 年前，如果有人被抓到论文造假，他会马上被开除，而且一辈子整个行业的人不会跟他谈话；30 年前，如果有人被检举论文造假，而且证据确凿，他很可能会被停职调查很长这段时间，然后没办法晋升，有可能被开除；20 年前如果他被检举的话，他所属的大学会出来调查，但是这个最后的结果会怎么样就很难说了……他可能会拖个一年两年，看看公众是否淡忘了，是否有必要再真正采取真的措施，但是他绝对不会敢继续搞这种东西；10 年前，如果有人被抓个正着，大学还会装模作样地说，我们要调查，但是不一定会真的调查。他们只会开个记者会说我们会调查，我们听到了，我们会调查；现在 2020 年，如果你在美国出了这种事情，那个大学根本就假装没听到。<br/>
 <br/>比如说我举一个例子，这个是上个月被揭穿的，去年的诺贝尔奖得主 Johns Hopkins 的名教授，一个他自己研究所的所长，名字叫什么？叫 Gregg Semanza，被人刨出来几十篇论文，过去 20 年的几十篇论文，那个资料都有造假的，而且是很明显的造假。你只要仔细去看就可以看出他的那些照片，都是被 PS 过的，就是 photoshop 过的。结果闹了半年到现在，Johns Hopkins 还是假装没有听到，没有任何动作。他真正开始大批量造假是他已经功成名就。到了 2007 年，一下子批量了十几篇那个造假的论文出来。你知道在生医界，他们的那个发论文的惯例是指导教授是最后一个，就是所谓的 senior author，真正做动手去做的那个是 first author，排名第一个。我注意到这些 2007 年的那些造假论文的 first author 是谁？第一个叫做张华凤的中国女研究员，而且基本上每一篇她所做的论文跟 Semanza 做的论文都有问题。她现在是科大的教授，合肥科大的教授，中国有反应吗？没有，一点反应都没有。Samana 这件事情闹出来以后，张华凤一点问题都没有，连那种学术界的正义之士，好像美国这样子学术界的正义之士，在网站上口诛笔伐都没有。<br/>
-<br/>我觉得这是很严重的问题，因为美国是一个衰颓中的帝国，它现在的这个腐化的，我们看到的是它已经严重腐化的后果。中国是一个新兴的工业国家，它应该一切都是朝气蓬勃的，一切都是更加理性、更加合理，更加高效的。但是你看他在学术诚实、诚信上的表现，比一个衰退中的老帝国还不如。你说这是不是一个很严重的问题？我在我的博客上口诛笔伐了好几次。<br/><h2><h2 id="在网络上编造历史没有后果，实际危害很大" onclick="scrollPage('toc')">在网络上编造历史没有后果，实际危害很大</h2></h2>
+<br/>我觉得这是很严重的问题，因为美国是一个衰颓中的帝国，它现在的这个腐化的，我们看到的是它已经严重腐化的后果。中国是一个新兴的工业国家，它应该一切都是朝气蓬勃的，一切都是更加理性、更加合理，更加高效的。但是你看他在学术诚实、诚信上的表现，比一个衰退中的老帝国还不如。你说这是不是一个很严重的问题？我在我的博客上口诛笔伐了好几次。<br/><h2><h2 id="在网络上编造历史没有后果，实际危害很大" onclick="scrollPage('toc')"><a class="ANCHOR" href="#在网络上编造历史没有后果，实际危害很大" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>在网络上编造历史没有后果，实际危害很大</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_在网络上编造历史没有后果，实际危害很大">
         <span class="tag with-pills" data-md5="201112[八方论谈]_在网络上编造历史没有后果，实际危害很大" data-tag="中国/宣传/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/宣传/管理" data-md5="201112[八方论谈]_在网络上编造历史没有后果，实际危害很大" onkeydown="enter(event,$(this))"></span>
@@ -354,7 +355,7 @@
 <br/><a onclick="seek(3246)">王孟源 54:06</a> <br/>整个是，我觉得是整个社会的腐化，就是超越贫富不均或者是商业文化本身。因为你撒谎除了原本的宗教性狂热、商业性利益跟政治需要之外，互联网也使得有了为了骗人而骗人的那种变态快感——我还是觉得核心或者是那位，那位拿罗马的 Antonio constitution 来说事的那位作者是变态。你拿你编造事实来骗人的，对你有什么好处？那他真的是社会……损失这么大，你自己又没有多大的利益干嘛？真的是一种病态。刚好上个月我也看到...<br/>
 <br/>我每天大概看 200 篇文章，有论文，也有新闻报道。不过我要提醒大家，我不是单打独斗，我的读者之中有很多世界一流的专家，像几年前我想要讨论激光物理的时候，我拿自己所读的心得写下来，结果我的读者就跟我讲你自己的错了，他曾经是世界激光记录的保持人，哈哈哈。我讲我说我要求自己科普的时候达到世界学术主流的一流水准，这个是基本上是没有问题的，因为我如果我个人搞错了，我自然会有读者来跟我要发私信。<br/>
 <br/><a onclick="seek(3353)">史东 55:53</a> <br/>对，藏龙卧虎，哈哈哈。<br/>
-<br/><h2><h2 id="高等教育和阶级" onclick="scrollPage('toc')">高等教育和阶级</h2></h2>
+<br/><h2><h2 id="高等教育和阶级" onclick="scrollPage('toc')"><a class="ANCHOR" href="#高等教育和阶级" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>高等教育和阶级</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_高等教育和阶级">
         <span class="tag with-pills" data-md5="201112[八方论谈]_高等教育和阶级" data-tag="教育/政治/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%95%99%E8%82%B2">教育</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="教育/政治/" data-md5="201112[八方论谈]_高等教育和阶级" onkeydown="enter(event,$(this))"></span>
@@ -365,7 +366,7 @@
 <br/><a onclick="seek(3588)">史东 59:48</a> <br/>你说因为阶级而造成的贫富差别，还是阶级差别？<br/>
 <br/><a onclick="seek(3592)">王孟源 59:52</a> <br/>对，就是阶级的贫富差别。你说 Trump 所造成的不满，那些不满的人并不是受到大学教育的支持，Trump 的人刚好就是那些没有大学教育的底层阶级，他们是全球化的受害者，所以他们才会起来挑战主流建制派。所以你说你仔细看这个细节，你就觉得他说的那一套道理或许在历史上有些可以应用的地方，但是对当前的美国还没有直接重要的贡献。这是我的第一个评论。<br/>
 <br/>第二个评论是说，他的这个所谓的 over education 太过的广泛，就是没有不够精确。我认为理工的人才再多，教育的再多都不是问题，为什么呢？因为尤其是像中国，它是工业建国。那你要以工业建国的话，真正重要的不是你生产线上的所花的费用，因为你那个可以自动化；真正让中国的工业能够跟先进国家竞争，就是先进国家当然有先来者的 advantage，First Mover Advantage，你要跟他们竞争，你必须要以更高的效率、更低的费用来跟他们竞争。这个过程中你需要两件事：一个是高度的组织，第二个是廉价的劳工。而这里指的廉价劳工是工程师，所以你如果要有廉价的工程师的话，你就必须要过度生产，过度教育这些理工科的人。所以你再看看这个 Peter Terching 他所谈的例子，那些他所说的 over education 的那些负面的例子都不是理工科的，哈哈，而是文人。所以他所说的这个现象，应该所谓的 over education 应该只限于文科。<br/>
-<br/><h2><h2 id="社科研究是求真，文学是求美" onclick="scrollPage('toc')">社科研究是求真，文学是求美</h2></h2>
+<br/><h2><h2 id="社科研究是求真，文学是求美" onclick="scrollPage('toc')"><a class="ANCHOR" href="#社科研究是求真，文学是求美" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>社科研究是求真，文学是求美</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_社科研究是求真，文学是求美">
         <span class="tag with-pills" data-md5="201112[八方论谈]_社科研究是求真，文学是求美" data-tag="其他社科/逻辑/艺术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E7%A4%BE%E7%A7%91">其他社科</a><a class="tag-pill" href="../search/?include=%E9%80%BB%E8%BE%91">逻辑</a><a class="tag-pill" href="../search/?include=%E8%89%BA%E6%9C%AF">艺术</a></span><input type="search" class="tag-edit-input" value="其他社科/逻辑/艺术" data-md5="201112[八方论谈]_社科研究是求真，文学是求美" onkeydown="enter(event,$(this))"></span>
@@ -393,7 +394,7 @@
 <br/><a onclick="seek(4404)">王孟源 01:13:24</a> <br/>不能够忽略事实，不能够假造事实。<br/>
 <br/><a onclick="seek(4407)">史东 01:13:27</a> <br/>其实这是不是也是我们生活在 21 世纪之中的一个问，面临的问题？每个人都有一个手机，每个人前面都一个麦克风，每个人前面都一个摄像头，对不对？ <br/>
 <br/><a onclick="seek(4420)">王孟源 01:13:40</a> <br/>20 多年前刚互联网刚刚开始的时候，那美国人还在说互联网会推广民主，让我们的这个现代自由民主社会提升到上一个层次。我说你在胡说八道，哈哈哈，它推广的是愚蠢跟谎话，我从一开始写博客开始，我就强调事实与逻辑，然后跟那相反的就是谎言跟愚昧对不对？事实的相反是谎言，逻辑的相反是愚昧。我遇到这些谎言跟愚昧真的是，这样公开奋战了 6 年，实在是有点累。最近到那个观察者网上遇到这些公然撒谎的事……<br/>
-<br/>片花略...<br/><h2><h2 id="英国脱欧" onclick="scrollPage('toc')">英国脱欧</h2></h2>
+<br/>片花略...<br/><h2><h2 id="英国脱欧" onclick="scrollPage('toc')"><a class="ANCHOR" href="#英国脱欧" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>英国脱欧</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_英国脱欧">
         <span class="tag with-pills" data-md5="201112[八方论谈]_英国脱欧" data-tag="英国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E8%8B%B1%E5%9B%BD">英国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="英国/政治" data-md5="201112[八方论谈]_英国脱欧" onkeydown="enter(event,$(this))"></span>
@@ -415,7 +416,7 @@
 <br/><a onclick="seek(5505)">王孟源 01:31:45</a> <br/>在两个月之后，就是 1 月的时候，英国经济会受到什么样的打击，你现在已经可以预见，就是基本上是全方位的垮掉，就是他的那个服务业。因为那个是金融，是必须被监管的，你如果不接受对方的法律，你的金融业就不能够互通。对。然后你的制造业因为这个关税，还有那个所谓的 certification 就是规格标准。这个你也没办法，没办法流通，连那个零售业都没办法流通。至于那个农渔业，那更不用提的，那个先天就是层层保护的。所以英国会死得很惨，1 月真的会死得很惨。<br/>
 <br/>那些被质疑的不是我个人——我说我独创的那种，有多个， multiple discipline，很多个领域综合起来所做的判断——而是既有的学术主流的意见，我只是转述而已。这个都要出来讲出来被人家质疑，我就是这莫名其妙，这个社会有病到这个样子。这种现象出现在美国和英国我还可以理解，因为毕竟是衰败的老帝国。你一个新兴国家怎么会是这个样子？这很难理解。<br/>
 <br/><a onclick="seek(5627)">史东 01:33:47</a> <br/>有老习惯的新兴国家。<br/>
-<br/><h2><h2 id="美国大选回顾" onclick="scrollPage('toc')">美国大选回顾</h2></h2>
+<br/><h2><h2 id="美国大选回顾" onclick="scrollPage('toc')"><a class="ANCHOR" href="#美国大选回顾" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>美国大选回顾</h2></h2>
         <div class="LI">
         <div class="USER" id="201112[八方论谈]_美国大选回顾">
         <span class="tag with-pills" data-md5="201112[八方论谈]_美国大选回顾" data-tag="美国/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="美国/政治" data-md5="201112[八方论谈]_美国大选回顾" onkeydown="enter(event,$(this))"></span>
@@ -439,10 +440,10 @@
 <br/><a onclick="seek(7007)">王孟源 01:56:47</a> <br/>所以我给你几个数据，你应该就知道这个事态的严重性。 2008 年的比率是共和党 14，民主党 27，到了 2010 年变成共和党 25。民主党 16，然后到 2018 年共和党 20 民主党15，到 2020 年今年出来结果我刚刚出是共和党23，民主党 16。过去这十年民主党吃了大亏，一直到 2018 年才拿回众议院。首先人口普查因为新冠的关系，必须也草草了事，上个月刚刚草草了事，所以数字很可能是会低估新移民，这些新移民大部分都是 Hispanic。我刚刚也讲过 Hispanic，虽然他的男性还是有出人意料的共和党力量，但是整体来说还是有 60% 多，就是男性女性一起算，还是有 60% 多的选票是民主党的，而且越年轻的选票越偏信民主党，所以你那些新的人口增长其实是对民主党有利。那这些人口普查草草了事，低估了这些新增的人口对民主党就不利。这还是州与州之间分配的问题，你在这个州内部分配。我刚刚谈的是所有 50 个州来算。其实这个影响对深红跟深蓝的周影响不大，真正的影响还是那我刚刚提过那 12 个战场州。那我去看了一下，12 个战场州里面只有两个州是民主党控制了州议院，另外 10 个州是共和党控制的，所以这 10 个州共和党还是一样可以为所欲为地做 Gerrymandering。所以民主党过去这 10 年在众议院的选举战争中所吃的亏还是要再继续下去。另外就是这次选举光是公开报告的投入的资金就是140亿，14 个billion。你这个钱拿来做基建或者发给那个 unemployment 多好。这还是直接投入的钱，不是大家间接浪费的工作时间。anyway。<br/>
 <br/>在外交上我上一次讨论的就是 Trump 是直接出手谩骂，然后用各种贸易限制来打击中国。Biden 会改为用于用人权来为借口来联合欧洲。我觉得这个判断没有修订的必要。但是在内政上，上次我说他们有可能会扩大联邦大法院的规模，从 9 个人到 15 个人来避免那个压倒性的多数，这个可能就困难很多了，尤其是参议院要看到…… 我们要等到1月初的 Georgia 的那两个席位的第二轮选举，才能够确定是不是可行。不过也可能因为取消堕胎和 obamacare 兹事体大，这些大法官说不定会良知发现，不真正动手。比起我三个礼拜前所说的 Biden 会全面执政，我觉得这其实是对中国来说是一个更加好的结果，就是他们双方的内耗会继续下去。就是 Biden 所能寄望最好的结果，就是在回归奥巴马的第二个任期，就基本上是仍然是被参议院掐着脖子，然后没办法任命他的自己的官员跟法官，然后对外的话他可以得到日本跟澳洲的合作，但是欧洲我觉得很就很困难。<br/>
 <br/>要判断欧洲…… Biden当然会试出橄榄枝，希望重新联合欧洲来对中国做斗争。但是我觉得这不是一件很直接确定的结果。你从 EU 的观点来看，美国目前国内的分裂跟英国很像，就是我上次去年来这边聊 Brexit 的时候，英国脱欧的时候。我说。英国基本上是五五分，就是有一半的人想要脱欧，有一半想要留在欧洲。欧洲在这一次的大选，虽然 Biden 胜选，他也清楚地看到有超过 47% 的选民坚持地支持 Trump，而且支持共和党的国会议员的更多达到 48%、49%。一个这么彻底分裂的国家。他的政策随时有可能会 180 度转弯，就是两年后或者是四年后，随时你说要让他在长期的战略上就因为 Biden 这次胜选而全新的投入他的怀抱，我觉得是非常不智的。我认为他们这个美国跟欧洲联合对付中国，真正的危险还是在我上一次所提的在人权上面着手，如果白左的势力被忽悠了，就可能有些危险。否则的话，光从实际战略的利益来考虑，欧洲人，欧洲的那些所谓的 Realist 现实主义者会知道。不能够跟美国走得太近。<br/>
-<br/>然后。大家都很好奇说这个 Biden 上台以后会不会追杀Trump。这个我也可以很放心地做出一个预测，就是不会。不会是因为什么呢？因为Biden 已经讲得很清楚了，他说 he wants to be the president for all American。就是所有美国人的总统。那这个意思就是说那 47% 的美国选民他也必须要讨好？其实 Trump 在闹这些，看到这些邮寄选票或者什么作弊之类的这样下来以后，他至少有那些选民的坚定支持， 47% 的民意在他的背后，这样子你 Biden 政权就很难对它做追杀，因为政治后果太严重，会造成很大的动乱。但是 Biden 只能管联邦层次的。我相信在州级别有一大堆民主党人不吃这套，他们会继续要清算 Trump，尤其是他的那个逃税的事情。这个就是纽约州的逃税的事情，所以我认为这个会很有意思。好了，这个美国大选就讲到这里。</div>
+<br/>然后。大家都很好奇说这个 Biden 上台以后会不会追杀Trump。这个我也可以很放心地做出一个预测，就是不会。不会是因为什么呢？因为Biden 已经讲得很清楚了，他说 he wants to be the president for all American。就是所有美国人的总统。那这个意思就是说那 47% 的美国选民他也必须要讨好？其实 Trump 在闹这些，看到这些邮寄选票或者什么作弊之类的这样下来以后，他至少有那些选民的坚定支持， 47% 的民意在他的背后，这样子你 Biden 政权就很难对它做追杀，因为政治后果太严重，会造成很大的动乱。但是 Biden 只能管联邦层次的。我相信在州级别有一大堆民主党人不吃这套，他们会继续要清算 Trump，尤其是他的那个逃税的事情。这个就是纽约州的逃税的事情，所以我认为这个会很有意思。好了，这个美国大选就讲到这里。</div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -570,5 +571,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>

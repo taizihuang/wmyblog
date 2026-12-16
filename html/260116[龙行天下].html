@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport"/>
@@ -20,21 +21,15 @@
     </script>
 <!-- <script src="jquery-1.11.3.min.js"></script> -->
 <style>
-        a {
-            text-decoration: none;
-            color:#000;
-            }
-        h1, .DATETIME {
-            text-align: center;
-            }
-        a:hover{
-            color:#f40;
-        }
         #player {
             position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+            z-index: 110;
             max-width: 650px;
             width: 80%;
-            bottom: 10;
+            margin: 0 auto;
         }
         .BACK_TOP {
             bottom: 96px;
@@ -66,8 +61,9 @@
             line-height: 1;
         }
         .TOC_TOGGLE:hover {
-            color: #f40;
-            border-color: #f40;
+            color: #3a99e3;
+            border-color: #9cc9ec;
+            background: #f2f8fd;
         }
         .TOC_BACKDROP {
             display: none;
@@ -121,12 +117,16 @@
             cursor: pointer;
         }
         .TOC_CLOSE:hover {
-            color: #f40;
+            color: #3a99e3;
+            background: #f2f8fd;
         }
         #toc {
             text-align: left !important;
             line-height: 1.6;
             font-size: 13px;
+        }
+        .TRANSCRIPT_PAGE #article_show_content h2 {
+            text-align: left;
         }
         #toc div {
             margin: 2px 0;
@@ -140,13 +140,13 @@
             word-break: break-word;
         }
         #toc a:hover {
-            color: #f40;
-            background: #f7f7f7;
+            color: #3a99e3;
+            background: #f7fbff;
         }
         #toc a.active {
-            color: #ed6b2a;
-            background: #fff3eb;
-            box-shadow: inset 3px 0 0 #f2853d;
+            color: #2c6e9e;
+            background: #f2f8fd;
+            box-shadow: inset 3px 0 0 #9cc9ec;
         }
         body.toc-open .TOC_PANEL {
             visibility: visible;
@@ -218,7 +218,7 @@
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
-<a href="./transcript.html">最新访谈</a>
+<a aria-current="page" href="./transcript.html">最新访谈</a>
 <a href="../search/">博客搜索</a>
 </nav>
 <button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
@@ -231,12 +231,13 @@
 <div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('基建事故：塞尔维亚、泰国、中国红旗桥')">基建事故：塞尔维亚、泰国、中国红旗桥</a></div><div><a onclick="scrollPage('公共事故信息应公开：东航飞机失事')">公共事故信息应公开：东航飞机失事</a></div><div><a onclick="scrollPage('核电站发展简史')">核电站发展简史</a></div><div><a onclick="scrollPage('钍基熔盐堆工程开发不诚实')">钍基熔盐堆工程开发不诚实</a></div><div><a onclick="scrollPage('委内瑞拉军方出卖马杜罗')">委内瑞拉军方出卖马杜罗</a></div><div><a onclick="scrollPage('伊朗和格陵兰的前景')">伊朗和格陵兰的前景</a></div><div><a onclick="scrollPage('Trump对外用兵是为了中期选举')">Trump对外用兵是为了中期选举</a></div><div><a onclick="scrollPage('日本新财政刺激会引发恶性通胀')">日本新财政刺激会引发恶性通胀</a></div><div><a onclick="scrollPage('提问：牢A回国、私募基金监管')">提问：牢A回国、私募基金监管</a></div></div>
 </div>
 <div class="BODY">
-<h1><a href="https://docs.google.com/document/d/1ySG4nCle_IclO8at2ti2YVbZrHpwLOQ6ZefcQW3DJAs/edit">《給這個亂世的備忘錄》</a></h1>
-<p class="DATETIME">2026-01-16</p>
+<header class="PAGE_HEADER">
+<h1 class="PAGE_TITLE"><a href="https://docs.google.com/document/d/1ySG4nCle_IclO8at2ti2YVbZrHpwLOQ6ZefcQW3DJAs/edit">《給這個亂世的備忘錄》</a></h1>
+<p class="PAGE_META">2026-01-16</p>
+</header>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<div class="POST"><div id="article_show_content"><br/>
-<br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
+<div class="POST"><div id="article_show_content"><h2><h2 id="开头" onclick="scrollPage('toc')"><a class="ANCHOR" href="#开头" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>开头</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_开头">
         <span class="tag with-pills" data-md5="260116[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="260116[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
@@ -256,7 +257,7 @@
 <br/>如果是大陆的听众没有办法翻墙的话，有志愿者已经把我的博客做成镜像，每天都会复制一个最新的版本，不需要翻墙就可以看到。我已经拜托技术人员把这个网站的网址打在屏幕上。如果你还是看不清楚的话，你可以用百度去搜索王孟源的博客镜像。<br/>
 <br/><a onclick="seek(232)">唐湘龙 03:52</a>
 <br/>我们已经在这讨论区里面，我们小编已经把目前的大陆的部落格的网址已经打在上面。因为我经常会遇到我们的听众朋友在反映，王孟源的部落格怎么看，好，我们现在把网址打在上头，你就可以直接来看孟源的这些文字。<br/>
-<br/><h2><h2 id="基建事故：塞尔维亚、泰国、中国红旗桥" onclick="scrollPage('toc')">基建事故：塞尔维亚、泰国、中国红旗桥</h2></h2>
+<br/><h2><h2 id="基建事故：塞尔维亚、泰国、中国红旗桥" onclick="scrollPage('toc')"><a class="ANCHOR" href="#基建事故：塞尔维亚、泰国、中国红旗桥" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>基建事故：塞尔维亚、泰国、中国红旗桥</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_基建事故：塞尔维亚、泰国、中国红旗桥">
         <span class="tag with-pills" data-md5="260116[龙行天下]_基建事故：塞尔维亚、泰国、中国红旗桥" data-tag="其他地区/塞尔维亚/泰国/中国/工业/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A">塞尔维亚</a><a class="tag-pill" href="../search/?include=%E6%B3%B0%E5%9B%BD">泰国</a><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="其他地区/塞尔维亚/泰国/中国/工业/管理" data-md5="260116[龙行天下]_基建事故：塞尔维亚、泰国、中国红旗桥" onkeydown="enter(event,$(this))"></span>
@@ -299,7 +300,7 @@
 <br/><a onclick="seek(890)">王孟源 14:50</a>
 <br/>他没有去做地质调查，打的桩不够深，所以用了不到一年以后，底下的 bedrock 岩层支持不住重量，所以开始打滑，然后整个就塌下去。这个是真正的执行方的错误，也就是甲方没有雇合格的地质调查人员，或者地质调查人员被调查以后渎职。要么是甲方渎职，要么是雇来的那个，我没有查到是哪一个大学的地质系负责的，一定有人渎职。<br/>
 <br/>这个我要跟它对比一下，上一次国际上有这样规模的大桥坍塌是 2018 年意大利的 morandi bridge 坍塌，那个就完全不一样。那个 morandi bridge 是因为原本设计就有问题，又年久失修，它那个是比较像塞尔维亚的那个火车站坍塌的事故。这里也不是豆腐渣工程，红旗桥不是豆腐渣工程，红旗桥是工程开始之前的地质探勘没有做对。<br/>
-<br/><h2><h2 id="公共事故信息应公开：东航飞机失事" onclick="scrollPage('toc')">公共事故信息应公开：东航飞机失事</h2></h2>
+<br/><h2><h2 id="公共事故信息应公开：东航飞机失事" onclick="scrollPage('toc')"><a class="ANCHOR" href="#公共事故信息应公开：东航飞机失事" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>公共事故信息应公开：东航飞机失事</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_公共事故信息应公开：东航飞机失事">
         <span class="tag with-pills" data-md5="260116[龙行天下]_公共事故信息应公开：东航飞机失事" data-tag="中国/工业/管理/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="中国/工业/管理/政治" data-md5="260116[龙行天下]_公共事故信息应公开：东航飞机失事" onkeydown="enter(event,$(this))"></span>
@@ -313,7 +314,7 @@
 <br/>我并不是说所有的政府运作的内情都应该公开。很多政治博弈跟协商必须要在私下的情况是做的。我举一个反例，在马英九执政的最后一年，民进党攻击他的借口之一就是黑箱运作。就是因为他不让民进党放一个摄影机，跟着他进厕所、开会什么的。民进党不能跟着进去监听，这就是无理取闹，玩弄语义学的歧义。<br/>
 <br/>我们说开明、公开的体制指的是在技术方面执行上出了问题，尤其是与公共安全出了问题的时候，你必须要公开诚实地讨论。像这种事情，桥梁事故算不算？算！基建事故算不算？算！民航事故？绝对是算。所以我刚刚提了两个中方无辜获罪的案例，然后又提了红旗桥，这个是刚刚发生，我们还不晓得会怎么处理的。但是为什么政府没有公信力？为什么这么容易被人家抹黑？就是因为有民航局这种公器私用，为了几个副部级官员的脸面，公然违背自己的国内法，还有国际法，这是以国家的政府的信誉当擦屁股纸。<br/>
 <br/>这种事情习近平如果注意到了，绝对不会容许他们钻的空子。就是他现在在忙，国内国外忙得不可开交。所以你再考虑到这一点，就知道这些人真的可以担得上国贼两个字。<br/>
-<br/><h2><h2 id="核电站发展简史" onclick="scrollPage('toc')">核电站发展简史</h2></h2>
+<br/><h2><h2 id="核电站发展简史" onclick="scrollPage('toc')"><a class="ANCHOR" href="#核电站发展简史" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>核电站发展简史</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_核电站发展简史">
         <span class="tag with-pills" data-md5="260116[龙行天下]_核电站发展简史" data-tag="基础科研/核聚变/工业/能源/历史"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%9F%BA%E7%A1%80%E7%A7%91%E7%A0%94">基础科研</a><a class="tag-pill" href="../search/?include=%E6%A0%B8%E8%81%9A%E5%8F%98">核聚变</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E8%83%BD%E6%BA%90">能源</a><a class="tag-pill" href="../search/?include=%E5%8E%86%E5%8F%B2">历史</a></span><input type="search" class="tag-edit-input" value="基础科研/核聚变/工业/能源/历史" data-md5="260116[龙行天下]_核电站发展简史" onkeydown="enter(event,$(this))"></span>
@@ -338,7 +339,7 @@
 <br/>为什么？核能发电真的很危险。因为核污染真的很要命，而且很难解决，很难清理。到了 20 世纪末，当时主要是第二代。然后到了我们的核1、核2、核3，基本上都是早期的第二代的设计。现在到了21世纪才有了第三代，这个算是相对的很安全了。现在大陆正在批量建造的都是第三代，全世界的第三代的核电站有超过一半是在大陆。<br/>
 <br/>第四代。第四代并不是指你从铀基换成钍基就是第四代，或者你把它的设计从燃料棒换成燃料球就是第四代。第四代是一个理想，它的意思比第三代还要安全。所以他们常常讲的第四代，其实指的是第四代的候选。可能设计你要做出来的才是第四代，做不出来你什么都不是。<br/>
 <br/>现在全世界唯一商用的第四代也是大陆做的，也是铀基。但是它那个不是燃料棒，而是换成燃料球。这一个所谓的高温气冷堆也是几年前才开始的，但是它的经济性还是一个很大的问题。它的安全性的确是达到了第四代的标准，但是它的经济性问题很大，所以目前没有续建的计划，建了一个示范堆之后就没有计划。<br/>
-<br/>我跟大家提醒一下，这个高温气冷堆的技术原本是德国做了二十几年，将近 30 年。从第一代做到第二代的水准，期间大大小小的事故几百个。然后到了 Chenobyl 之后，1986年之后，德国把这个计划完全关闭。当时参与那个计划的清华的学者就说服了中国政府，把他的专利跟设计图纸全部买下来，带回了清华。又经过三十几年才把它从二代升级到现在四代的水准。就这样子，它的经济性还没有竞争力，还没有跟第三代有竞争力。我先跟大家提醒一下，你如果说德国人的70年代、80年代的德国人工作效率不够，我现在的这个基准是清华的团队。而且做了三十几年，提升了两代。<br/><h2><h2 id="钍基熔盐堆工程开发不诚实" onclick="scrollPage('toc')">钍基熔盐堆工程开发不诚实</h2></h2>
+<br/>我跟大家提醒一下，这个高温气冷堆的技术原本是德国做了二十几年，将近 30 年。从第一代做到第二代的水准，期间大大小小的事故几百个。然后到了 Chenobyl 之后，1986年之后，德国把这个计划完全关闭。当时参与那个计划的清华的学者就说服了中国政府，把他的专利跟设计图纸全部买下来，带回了清华。又经过三十几年才把它从二代升级到现在四代的水准。就这样子，它的经济性还没有竞争力，还没有跟第三代有竞争力。我先跟大家提醒一下，你如果说德国人的70年代、80年代的德国人工作效率不够，我现在的这个基准是清华的团队。而且做了三十几年，提升了两代。<br/><h2><h2 id="钍基熔盐堆工程开发不诚实" onclick="scrollPage('toc')"><a class="ANCHOR" href="#钍基熔盐堆工程开发不诚实" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>钍基熔盐堆工程开发不诚实</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_钍基熔盐堆工程开发不诚实">
         <span class="tag with-pills" data-md5="260116[龙行天下]_钍基熔盐堆工程开发不诚实" data-tag="中国/工业/能源/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E8%83%BD%E6%BA%90">能源</a></span><input type="search" class="tag-edit-input" value="中国/工业/能源/" data-md5="260116[龙行天下]_钍基熔盐堆工程开发不诚实" onkeydown="enter(event,$(this))"></span>
@@ -358,7 +359,7 @@
 <br/>正确的道路是，你诚实地说，你不要去跟核聚变比，你要以诚实严谨的态度拿这个跟高温气冷堆来比，对不对？高温气冷堆中国在 80 年代、90 年代极度落后、极度缺钱的情况下，还是咬着牙支持了三十几年。我相信你如果诚实地跟政府解释这些科技背景，以中国现在的财富跟科技实力，很简单的就可以支持钍基反应堆继续发展 50 年。我说过，它目前的世代是负一世代的，还要往前进四个世代、五个世代，从-1进到 0，就是开始发电，然后从 0 到 1 开始能够发 100 MW 左右的电，然后从1、2、3、4安全性一步一步地提上去。这个50年是非常乐观的的估算了。<br/>
 <br/>但是因为 100 年之后，人类有可能把铀用完，所以我相信你把这件事情解释清楚，中国政府会投资。所以这一件事情你拿去给那些普罗大众，他们就会说，王孟源在批评钍基反应堆，他就是不让你投资，他这个就是负面的。这就是我刚刚讲他们只管胜负，支持或反对，他们只管辩论的胜负，他们不管逻辑辩证的前提跟细节，对不对？<br/>
 <br/>所以我今天利用这个机会，刚刚批评了一下他的工程的管理，顺便去批评一下他的科研。中国的科研管理跟学术管理并列为两大毒瘤，国务院的两大毒瘤。细节大家有兴趣去看我博客。<br/>
-<br/><h2><h2 id="委内瑞拉军方出卖马杜罗" onclick="scrollPage('toc')">委内瑞拉军方出卖马杜罗</h2></h2>
+<br/><h2><h2 id="委内瑞拉军方出卖马杜罗" onclick="scrollPage('toc')"><a class="ANCHOR" href="#委内瑞拉军方出卖马杜罗" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>委内瑞拉军方出卖马杜罗</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_委内瑞拉军方出卖马杜罗">
         <span class="tag with-pills" data-md5="260116[龙行天下]_委内瑞拉军方出卖马杜罗" data-tag="其他地区/委内瑞拉/美国/外交/其他军事/政治"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89">委内瑞拉</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a></span><input type="search" class="tag-edit-input" value="其他地区/委内瑞拉/美国/外交/其他军事/政治" data-md5="260116[龙行天下]_委内瑞拉军方出卖马杜罗" onkeydown="enter(event,$(this))"></span>
@@ -380,7 +381,7 @@
 <br/><a onclick="seek(3028)">王孟源 50:28</a>
 <br/>而且还可以保证你富贵不死，还给你一大笔现金。所以大家现在网络上有一些人，一些精美的崇美的人，还在说美国横扫国内外。哪有什么横扫？特种部队进去，那是一场表演，为了遮掩这一场收买。你仔细地去看一下：第一点，委内瑞拉的主要防空导弹在出事的时候全部都在仓库里面，而且在仓库里面被炸了。美军不但知道，不但能够把这些防空导弹车送进仓库，而且还知道他在哪里。你说这没有军方将领彻底合作，我不相信。另外，真正抵抗的有多少人？就是 32 个古巴轻步兵。你如果看美国的公关战报，他会讲的好像是那个三角洲突击队，经过惨烈的枪战，以32:0 的胜率出来。但是你仔细地去读的话，他们是说，三角洲遇到一个枪战，32 个古巴人丧命。这是两句话，他没有说这个丧命是因为那个枪战。然后你去仔细看他们其他的战报的细节就会发现，他们还用一个重磅炸弹把这个古巴人的基地给炸了。所以这 32 个人里面顶多有两三个是跟着 Maduro，其他的人是在他们的军营里面被炸死。请不要跟我讲说美军有多强。<br/>
 <br/>其实这件事反映的是美军美国有多么的外强中干，是如何的虚张声势。他这次搞的完全依靠的就是委内瑞拉本身军方的腐败跟不可靠。全世界还有哪一个国家会有高级将领这样出卖之后可以继续待在位置上面。这种事情是半公开的。整个委内瑞拉的高层全都心知肚明是谁出卖了 Maduro。但是大家都装作不知道。全世界还有哪一个国家，除了中南美洲的那些殖民地之外，还有哪一个国家会这样子？不可能。<br/>
-<br/><h2><h2 id="伊朗和格陵兰的前景" onclick="scrollPage('toc')">伊朗和格陵兰的前景</h2></h2>
+<br/><h2><h2 id="伊朗和格陵兰的前景" onclick="scrollPage('toc')"><a class="ANCHOR" href="#伊朗和格陵兰的前景" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>伊朗和格陵兰的前景</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_伊朗和格陵兰的前景">
         <span class="tag with-pills" data-md5="260116[龙行天下]_伊朗和格陵兰的前景" data-tag="其他地区/伊朗/丹麦/美国/外交/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E4%BC%8A%E6%9C%97">伊朗</a><a class="tag-pill" href="../search/?include=%E4%B8%B9%E9%BA%A6">丹麦</a><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a></span><input type="search" class="tag-edit-input" value="其他地区/伊朗/丹麦/美国/外交/" data-md5="260116[龙行天下]_伊朗和格陵兰的前景" onkeydown="enter(event,$(this))"></span>
@@ -400,7 +401,7 @@
 <br/>你继续。<br/>
 <br/><a onclick="seek(3478)">王孟源 57:58</a>
 <br/>这里面就包括 von der Leyen 跟 Kallas。von der Leyen 上台之后的最近这几年，也就是在 Merkel 退休之后的这五年，她已经打出明牌了。就是你只要不听我的话，我就用反腐机构去整你，已经用了五六次了。丹麦的总理虽然怕他的国会，但是如果 von der Leyen 拿反腐机构来整他。你说他是不是有可能会会退缩？你不要说国会在那里，你没办法绕过这种民主体制。它的所谓的法规都是装出来骗人的。实际上要怎么搞，都真正权力在手的要怎么搞，擦屁股用的法规到处都可以。你只要看一看荷兰的安世就知道了。连自己的企业、那种私企都可以明抢，对不对？这种想办法绕过国会，然后把格陵兰卖出去完全可能的。我不是说这一定会发生，这个几率还是小于一半，但是并不是很小。<br/>
-<br/><h2><h2 id="Trump对外用兵是为了中期选举" onclick="scrollPage('toc')">Trump对外用兵是为了中期选举</h2></h2>
+<br/><h2><h2 id="Trump对外用兵是为了中期选举" onclick="scrollPage('toc')"><a class="ANCHOR" href="#Trump对外用兵是为了中期选举" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>Trump对外用兵是为了中期选举</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_Trump对外用兵是为了中期选举">
         <span class="tag with-pills" data-md5="260116[龙行天下]_Trump对外用兵是为了中期选举" data-tag="美国/政治/外交/战略"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E7%BE%8E%E5%9B%BD">美国</a><a class="tag-pill" href="../search/?include=%E6%94%BF%E6%B2%BB">政治</a><a class="tag-pill" href="../search/?include=%E5%A4%96%E4%BA%A4">外交</a><a class="tag-pill" href="../search/?include=%E6%88%98%E7%95%A5">战略</a></span><input type="search" class="tag-edit-input" value="美国/政治/外交/战略" data-md5="260116[龙行天下]_Trump对外用兵是为了中期选举" onkeydown="enter(event,$(this))"></span>
@@ -440,7 +441,7 @@
 <br/><a onclick="seek(4423)">王孟源 01:13:43</a>
 <br/>对，Cui bono 远远的排名第一、第二、第三都是paul singer。<br/>
 <br/>结论大家自己去自己去做好。我们时间真的不够。我要讲日本的的这个事情可能是讲不完。<br/>
-<br/><h2><h2 id="日本新财政刺激会引发恶性通胀" onclick="scrollPage('toc')">日本新财政刺激会引发恶性通胀</h2></h2>
+<br/><h2><h2 id="日本新财政刺激会引发恶性通胀" onclick="scrollPage('toc')"><a class="ANCHOR" href="#日本新财政刺激会引发恶性通胀" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>日本新财政刺激会引发恶性通胀</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_日本新财政刺激会引发恶性通胀">
         <span class="tag with-pills" data-md5="260116[龙行天下]_日本新财政刺激会引发恶性通胀" data-tag="日本/经济/金融"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E6%97%A5%E6%9C%AC">日本</a><a class="tag-pill" href="../search/?include=%E7%BB%8F%E6%B5%8E">经济</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a></span><input type="search" class="tag-edit-input" value="日本/经济/金融" data-md5="260116[龙行天下]_日本新财政刺激会引发恶性通胀" onkeydown="enter(event,$(this))"></span>
@@ -498,7 +499,7 @@
 <br/>所以反腐... 这些所谓的民主政府、民主体制下的反腐机构，都是政治打手，台湾自己还不知道吗？<br/>
 <br/><a onclick="seek(5295)">唐湘龙 01:28:15</a>
 <br/>对，都是包装而已。不过倒过来讲，刚刚讲到就是说军中的腐败。我再次提醒大家，看到不管是伊朗也好，不管是委内瑞拉也许多的军中的腐败，基本上最后往往是国家尤其是中型国家的瓦解的关键。他在说明说，为什么习近平在在三个月前，十月份的时候，一口气拔掉九个上将？对于对军中的反腐的力道之重，拔掉九个，在任何国家里面几乎都不可能，那就是表示说，一定要把军中的军纪跟着清廉要巩固起来。<br/>
-<br/><h2><h2 id="提问：牢A回国、私募基金监管" onclick="scrollPage('toc')">提问：牢A回国、私募基金监管</h2></h2>
+<br/><h2><h2 id="提问：牢A回国、私募基金监管" onclick="scrollPage('toc')"><a class="ANCHOR" href="#提问：牢A回国、私募基金监管" onclick="event.stopPropagation()" aria-label="复制章节链接" title="复制章节链接">#</a>提问：牢A回国、私募基金监管</h2></h2>
         <div class="LI">
         <div class="USER" id="260116[龙行天下]_提问：牢A回国、私募基金监管">
         <span class="tag with-pills" data-md5="260116[龙行天下]_提问：牢A回国、私募基金监管" data-tag="中国/宣传/金融/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%B8%AD%E5%9B%BD">中国</a><a class="tag-pill" href="../search/?include=%E5%AE%A3%E4%BC%A0">宣传</a><a class="tag-pill" href="../search/?include=%E9%87%91%E8%9E%8D">金融</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="中国/宣传/金融/管理" data-md5="260116[龙行天下]_提问：牢A回国、私募基金监管" onkeydown="enter(event,$(this))"></span>
@@ -535,10 +536,10 @@
 <br/>刚刚孟源提到了，就是说从 20 世纪之后，几个重要的在当时的大国的崩溃都是从金融开始的。只有金融会让大国出现了瞬间崩溃，同时进入到百年弱化的情况。<br/>
 <br/>… 今天时间的关系，每次其实王孟源会说，你给我一小时的时间，但是我们几乎都一定会用到一个半小时给大家，讲不完。今天孟源虽然把速度加快了一些，但是每一段其实都是非常清楚的。对于一段时间，如果你看不懂的这些的看不懂时局，那一段一段把它补回去之后，你大概就懂了。好，非常感谢。虽然人在台南，但是我们透过连线的方式来在龙行天下分享他的智慧。感谢孟源。好，我们下个月聊，而且下个月的时候，已经是马年了。好，先跟孟源说新年快乐，马年见。<br/>
 <br/><a onclick="seek(5713)">王孟源 01:35:13</a>
-<br/>拜拜，再见。<br/></div>
+<br/>拜拜，再见。<br/></div></div>
 </div>
 <a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
-</div></body>
+</body>
 <script>
     var ap = new APlayer
         ({
@@ -666,5 +667,6 @@
     updateActive();
 })();
 </script>
+<script src="anchor.js"></script>
 <script src="popup.js"></script>
 </html>
