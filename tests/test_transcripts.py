@@ -15,6 +15,7 @@ from wmyblog.storage import write_json, write_pickle
 from wmyblog.transcripts import (
     TranscriptRenderer,
     add_timestamps,
+    extract_chapters,
     extract_script,
     select_latest_keys,
 )
@@ -38,6 +39,21 @@ class TranscriptExtractionTests(unittest.TestCase):
         info = {"a": {}, "b": {}, "c": {}}
         self.assertEqual(select_latest_keys(info, 2), ["b", "c"])
         self.assertEqual(select_latest_keys(info, 0), ["a", "b", "c"])
+
+    def test_extract_chapters_uses_first_timestamp_and_reports_missing(self) -> None:
+        content = (
+            "<h2>Intro</h2>\n史东 00:38\nBody\n"
+            "<h2>Later</h2>\n王孟源 1:02:03\nMore\n"
+            "<h2>No timestamp</h2>\nBody"
+        )
+        with self.assertLogs("wmyblog.transcripts", level="WARNING") as logs:
+            chapters = extract_chapters(content, key="200101[test]")
+        self.assertEqual(
+            [(chapter.title, chapter.start_time) for chapter in chapters],
+            [("Intro", 38), ("Later", 3723)],
+        )
+        self.assertIn("No timestamp", logs.output[0])
+        self.assertIn("200101[test]", logs.output[0])
 
 
 class TranscriptRenderTests(unittest.TestCase):
@@ -65,7 +81,8 @@ class TranscriptRenderTests(unittest.TestCase):
                     {
                         "url": self.url,
                         "response": (
-                            '"commands":[{"s":"\\n<h2>Intro</h2>\\nBody"}]'
+                            '"commands":[{"s":"\\n<h2>Intro</h2>'
+                            '\\n史东 00:38\\nBody"}]'
                         ).encode(),
                         "status": 200,
                     }
@@ -104,6 +121,9 @@ class TranscriptRenderTests(unittest.TestCase):
             page,
         )
         self.assertIn('<a onclick="scrollPage(\'Intro\')">Intro</a>', page)
+        self.assertIn(
+            "pic: '../podcast/wmy-podcast-icon.png'", page
+        )
         self.assertTrue((self.paths.html_dir / "transcript.html").exists())
         index = BeautifulSoup(
             (self.paths.html_dir / "transcript.html").read_text(
@@ -115,6 +135,11 @@ class TranscriptRenderTests(unittest.TestCase):
             index.select_one("header.PAGE_HEADER .PAGE_TITLE")
         )
         self.assertIsNotNone(index.select_one(".RSS_BTN"))
+        rss_icon = index.select_one(".RSS_BTN.PODCAST_BTN img")
+        self.assertIsNotNone(rss_icon)
+        self.assertEqual(
+            rss_icon.get("src"), "../podcast/wmy-podcast-icon.svg"
+        )
         self.assertIsNotNone(index.select_one("ul.ARCHIVE_LIST"))
 
         soup = BeautifulSoup(page, "lxml")
@@ -162,6 +187,74 @@ class TranscriptRenderTests(unittest.TestCase):
         )
         self.assertIn("https://example.com/audio.mp3", podcast)
         self.assertIn("《Title》", podcast)
+        self.assertIn(
+            "https://wmyblog.site/podcast/wmy-podcast-icon.png", podcast
+        )
+        self.assertIn(
+            '<itunes:image '
+            'href="https://wmyblog.site/podcast/wmy-podcast-icon.png"/>',
+            podcast,
+        )
+        for name in ("wmy-podcast-icon.svg", "wmy-podcast-icon.png"):
+            self.assertTrue(
+                (
+                    Path(__file__).resolve().parent.parent / "podcast" / name
+                ).is_file()
+            )
+        icon = (
+            Path(__file__).resolve().parent.parent
+            / "podcast"
+            / "wmy-podcast-icon.svg"
+        ).read_text(encoding="utf-8")
+        self.assertIn('aria-label="访谈合集"', icon)
+        self.assertNotIn('aria-label="龙行天下"', icon)
+        self.assertIn(
+            '<podcast:chapters '
+            'url="https://wmyblog.site/podcast/chapters/'
+            '200101[test].json" type="application/json+chapters" />',
+            podcast,
+        )
+        self.assertIn(
+            '<podcast:transcript '
+            'url="https://wmyblog.site/html/200101[test].html" '
+            'type="text/html" />',
+            podcast,
+        )
+        chapters = json.loads(
+            (
+                self.paths.podcast_dir
+                / "chapters"
+                / "200101[test].json"
+            ).read_text(encoding="utf-8")
+        )
+        self.assertEqual(chapters["version"], "1.2.0")
+        self.assertEqual(
+            chapters["chapters"],
+            [{"startTime": 38, "title": "Intro"}],
+        )
+
+    def test_podcast_feed_reports_missing_chapter_timestamp(self) -> None:
+        write_pickle(
+            pd.DataFrame(
+                [
+                    {
+                        "url": self.url,
+                        "response": (
+                            '"commands":[{"s":"\\n<h2>Intro</h2>\\nBody"}]'
+                        ).encode(),
+                        "status": 200,
+                    }
+                ]
+            ),
+            self.paths.transcript_file,
+        )
+        with self.assertLogs(level="WARNING") as logs:
+            render_podcast(self.paths)
+        self.assertIn("missing timestamp", "\n".join(logs.output))
+        self.assertIn("Intro", "\n".join(logs.output))
+        self.assertFalse(
+            (self.paths.podcast_dir / "chapters" / "200101[test].json").exists()
+        )
 
 
 if __name__ == "__main__":

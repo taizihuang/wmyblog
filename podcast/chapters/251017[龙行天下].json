@@ -1,0 +1,33 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 28,
+            "title": "开头"
+        },
+        {
+            "startTime": 152,
+            "title": "批评周小川谈稳定币的文章"
+        },
+        {
+            "startTime": 1664,
+            "title": "Trump发稳定币的原因"
+        },
+        {
+            "startTime": 2652,
+            "title": "美国AI基建的泡沫"
+        },
+        {
+            "startTime": 3230,
+            "title": "中美稀土战"
+        },
+        {
+            "startTime": 3730,
+            "title": "中澳、中加的贸易谈判"
+        },
+        {
+            "startTime": 4271,
+            "title": "提问：CPI、政策选择、AGI和AI编程、汇率"
+        }
+    ]
+}

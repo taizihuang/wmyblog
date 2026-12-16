@@ -1,0 +1,33 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "开头"
+        },
+        {
+            "startTime": 120,
+            "title": "香港动乱和宣传颠覆"
+        },
+        {
+            "startTime": 807,
+            "title": "英国脱欧"
+        },
+        {
+            "startTime": 1996,
+            "title": "美国量化宽松强行刺激经济"
+        },
+        {
+            "startTime": 2543,
+            "title": "金砖货币"
+        },
+        {
+            "startTime": 2978,
+            "title": "中美贸易协议"
+        },
+        {
+            "startTime": 3350,
+            "title": "Trump 弹劾"
+        }
+    ]
+}

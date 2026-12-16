@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 12,
+            "title": "开头"
+        },
+        {
+            "startTime": 96,
+            "title": "Repo 回顾"
+        },
+        {
+            "startTime": 248,
+            "title": "逻辑框架，以巴拿马为例"
+        },
+        {
+            "startTime": 837,
+            "title": "脱欧的背景"
+        },
+        {
+            "startTime": 2245,
+            "title": "脱欧的政治博弈"
+        },
+        {
+            "startTime": 4079,
+            "title": "英国的未来"
+        }
+    ]
+}

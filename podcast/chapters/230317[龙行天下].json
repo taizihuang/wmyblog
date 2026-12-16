@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "开头"
+        },
+        {
+            "startTime": 161,
+            "title": "北溪调查"
+        },
+        {
+            "startTime": 735,
+            "title": "昂撒宣传"
+        },
+        {
+            "startTime": 1369,
+            "title": "硅谷银行"
+        },
+        {
+            "startTime": 2825,
+            "title": "葡萄与宗教"
+        },
+        {
+            "startTime": 4132,
+            "title": "巴赫穆特"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 55,
+            "title": "开头"
+        },
+        {
+            "startTime": 331,
+            "title": "新冠病毒"
+        },
+        {
+            "startTime": 1377,
+            "title": "大陆解封"
+        },
+        {
+            "startTime": 1871,
+            "title": "中国汇率市场无作为"
+        },
+        {
+            "startTime": 2743,
+            "title": "Westphalia 体系和现状"
+        },
+        {
+            "startTime": 3642,
+            "title": "核聚变和高能物理"
+        },
+        {
+            "startTime": 4513,
+            "title": "Pattberg"
+        }
+    ]
+}

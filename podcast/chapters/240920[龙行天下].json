@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 16,
+            "title": "开头"
+        },
+        {
+            "startTime": 77,
+            "title": "戒糖与医疗"
+        },
+        {
+            "startTime": 1510,
+            "title": "俄乌战场核危机"
+        },
+        {
+            "startTime": 2273,
+            "title": "BB机爆炸"
+        },
+        {
+            "startTime": 3513,
+            "title": "西方工业退步"
+        },
+        {
+            "startTime": 4605,
+            "title": "提问：果糖和蔗糖"
+        }
+    ]
+}

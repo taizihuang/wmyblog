@@ -8,6 +8,9 @@ from typing import Any
 
 import pandas as pd
 
+# Keep generated JSON pretty-printed so changes produce readable git diffs.
+JSON_INDENT = 4
+
 
 def read_pickle(path: Path) -> pd.DataFrame:
     return pd.read_pickle(path)
@@ -23,7 +26,9 @@ def read_json(path: Path) -> Any:
         return json.load(handle)
 
 
-def write_json(path: Path, data: Any, *, indent: int | None = None) -> None:
+def write_json(
+    path: Path, data: Any, *, indent: int | None = JSON_INDENT
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(data, indent=indent, ensure_ascii=False)
     write_text(path, text)

@@ -1,0 +1,37 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "开头"
+        },
+        {
+            "startTime": 142,
+            "title": "博客的目标和潜在风险"
+        },
+        {
+            "startTime": 1289,
+            "title": "中国的学术管理"
+        },
+        {
+            "startTime": 2273,
+            "title": "国会动乱和大选交接"
+        },
+        {
+            "startTime": 2883,
+            "title": "中国外交战略"
+        },
+        {
+            "startTime": 4038,
+            "title": "新冠疫苗"
+        },
+        {
+            "startTime": 4674,
+            "title": "新冠的经济影响"
+        },
+        {
+            "startTime": 5350,
+            "title": "英国脱欧的经济损失"
+        }
+    ]
+}

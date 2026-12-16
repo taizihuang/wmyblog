@@ -137,7 +137,7 @@ def update_comment_records(
         .reset_index()
     )
     combined = combined.sort_values(
-        by=["comment_date", "nickname", "comment"]
+        by=["comment_date", "md5"]
     ).reset_index(drop=True)
     return combined
 

@@ -1,0 +1,41 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 13,
+            "title": "开头"
+        },
+        {
+            "startTime": 375,
+            "title": "十月惊奇"
+        },
+        {
+            "startTime": 1895,
+            "title": "美国大法官"
+        },
+        {
+            "startTime": 2474,
+            "title": "医疗私有化和政治改革"
+        },
+        {
+            "startTime": 3182,
+            "title": "十月惊奇总结"
+        },
+        {
+            "startTime": 3449,
+            "title": "新冠肺炎"
+        },
+        {
+            "startTime": 3856,
+            "title": "美国内政和财政"
+        },
+        {
+            "startTime": 5382,
+            "title": "美国外交和宣传战"
+        },
+        {
+            "startTime": 5815,
+            "title": "白左教"
+        }
+    ]
+}

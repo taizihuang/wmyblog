@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 14,
+            "title": "开头"
+        },
+        {
+            "startTime": 149,
+            "title": "现状"
+        },
+        {
+            "startTime": 667,
+            "title": "起因"
+        },
+        {
+            "startTime": 2091,
+            "title": "未来政策"
+        },
+        {
+            "startTime": 3425,
+            "title": "经济影响"
+        },
+        {
+            "startTime": 4306,
+            "title": "总结"
+        }
+    ]
+}

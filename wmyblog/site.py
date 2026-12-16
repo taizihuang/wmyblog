@@ -120,17 +120,15 @@ class SiteBuilder:
         df_note = df_note.sort_values("date").reset_index(drop=True)
 
         df_comment = pd.DataFrame(comments, columns=COMMENT_COLUMNS)
-        df_comment = df_comment.sort_values("date").reset_index(drop=True)
+        df_comment = df_comment.sort_values(["date", "md5"]).reset_index(drop=True)
 
         write_json(
             paths.search_dir / "article.json",
             {"article": df_post.to_dict("records")},
-            indent=4,
         )
         write_json(
             paths.search_dir / "annotation.json",
             {"annotation": df_note.to_dict("records")},
-            indent=4,
         )
         write_json(
             paths.search_dir / "comment.json",

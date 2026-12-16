@@ -1,0 +1,17 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 55,
+            "title": "开头"
+        },
+        {
+            "startTime": 143,
+            "title": "俄乌战争现状"
+        },
+        {
+            "startTime": 3474,
+            "title": "美国大选"
+        }
+    ]
+}

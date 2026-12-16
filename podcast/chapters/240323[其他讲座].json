@@ -1,0 +1,17 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "美国内政"
+        },
+        {
+            "startTime": 425,
+            "title": "欧盟选举"
+        },
+        {
+            "startTime": 954,
+            "title": "欧洲军"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "开头"
+        },
+        {
+            "startTime": 268,
+            "title": "俄国战略"
+        },
+        {
+            "startTime": 1797,
+            "title": "巴赫穆特"
+        },
+        {
+            "startTime": 2290,
+            "title": "中法会晤"
+        },
+        {
+            "startTime": 3049,
+            "title": "美国金融风险"
+        },
+        {
+            "startTime": 3769,
+            "title": "金砖货币"
+        }
+    ]
+}

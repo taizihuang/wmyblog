@@ -6,6 +6,7 @@ import html as _html
 import json
 import logging
 import re
+from dataclasses import dataclass
 from typing import Any
 
 import pandas as pd
@@ -100,6 +101,68 @@ def add_timestamps(content: str) -> str:
             timestamp, f'<a onclick="seek({seconds})">{author} {time_text}</a>'
         )
     return content
+
+
+@dataclass(frozen=True)
+class Chapter:
+    """A transcript chapter and its position in the episode audio."""
+
+    title: str
+    start_time: int
+
+
+# A timestamp line consists of a speaker name and an ``mm:ss`` (or ``hh:mm:ss``)
+# value.  Match the whole line so prose containing a clock-like value is not
+# mistaken for the start of a chapter.
+_CHAPTER_TIMESTAMP_RE = re.compile(
+    r"^\s*[^<>]{1,20}?\s+(\d{1,2}:\d{2}(?::\d{2})?)\s*$"
+)
+
+
+def timestamp_to_seconds(value: str) -> int:
+    """Convert an ``mm:ss`` or ``hh:mm:ss`` timestamp to seconds."""
+
+    parts = [int(part) for part in value.split(":")]
+    if len(parts) == 3:
+        return 3600 * parts[0] + 60 * parts[1] + parts[2]
+    if len(parts) == 2:
+        return 60 * parts[0] + parts[1]
+    raise ValueError(f"invalid timestamp: {value!r}")
+
+
+def extract_chapters(content: str, *, key: str = "") -> list[Chapter]:
+    """Extract chapters and their starting timestamps from a transcript.
+
+    Each ``<h2>`` heading opens a chapter, and the first speaker timestamp in
+    that section is its start time.  Chapters without a timestamp are skipped
+    and reported so the transcript can be corrected.
+    """
+
+    chapters: list[Chapter] = []
+    sections = re.split(r"<h2>(.*?)</h2>", content, flags=re.DOTALL)
+    for index in range(1, len(sections), 2):
+        title = _html.unescape(re.sub(r"<[^>]+>", "", sections[index])).strip()
+        body = sections[index + 1] if index + 1 < len(sections) else ""
+        lines = re.split(r"<br\s*/?>|\r?\n", body)
+        match = next(
+            (match for match in map(_CHAPTER_TIMESTAMP_RE.match, lines) if match),
+            None,
+        )
+        if match is None:
+            LOGGER.warning(
+                "missing timestamp for chapter %r in transcript %s; "
+                "skipping chapter",
+                title,
+                key or "<unknown>",
+            )
+            continue
+        chapters.append(
+            Chapter(
+                title=title,
+                start_time=timestamp_to_seconds(match.group(1)),
+            )
+        )
+    return chapters
 
 
 def _script_tag_map(df_tag: pd.DataFrame) -> dict[str, str]:
@@ -272,7 +335,6 @@ class TranscriptRenderer:
         write_json(
             self.paths.search_dir / "transcript.json",
             {"transcript": records},
-            indent=4,
         )
         LOGGER.info("transcript search data written")
 

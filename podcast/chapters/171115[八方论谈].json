@@ -1,0 +1,33 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 30,
+            "title": "哥本哈根诠释不符合逻辑"
+        },
+        {
+            "startTime": 656,
+            "title": "量子相干性"
+        },
+        {
+            "startTime": 1267,
+            "title": "物理尺度"
+        },
+        {
+            "startTime": 1760,
+            "title": "量子的含义"
+        },
+        {
+            "startTime": 2041,
+            "title": "非定域性和贝尔实验"
+        },
+        {
+            "startTime": 2650,
+            "title": "密码学和量子通讯"
+        },
+        {
+            "startTime": 4120,
+            "title": "知识分子的品格"
+        }
+    ]
+}

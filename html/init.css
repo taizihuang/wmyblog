@@ -150,6 +150,19 @@ h1, h2, h3, h4, h5 {
     color:#fff;
     transform:translateY(-1px);
 }
+.RSS_BTN.PODCAST_BTN{
+    overflow:hidden;
+    background:#efe3af;
+}
+.RSS_BTN.PODCAST_BTN img{
+    display:block;
+    width:100%;
+    height:100%;
+    border-radius:inherit;
+}
+.RSS_BTN.PODCAST_BTN:hover{
+    background:#efe3af;
+}
 .ARCHIVE_LIST{
     margin:16px 0 0;
     padding:0;

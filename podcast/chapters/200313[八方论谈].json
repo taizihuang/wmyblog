@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 28,
+            "title": "开头"
+        },
+        {
+            "startTime": 109,
+            "title": "新冠死亡率"
+        },
+        {
+            "startTime": 1221,
+            "title": "新冠的经济影响"
+        },
+        {
+            "startTime": 1752,
+            "title": "波音衰败之源"
+        },
+        {
+            "startTime": 2229,
+            "title": "737 Max 事故原因和后续"
+        },
+        {
+            "startTime": 4343,
+            "title": "资本管理"
+        }
+    ]
+}

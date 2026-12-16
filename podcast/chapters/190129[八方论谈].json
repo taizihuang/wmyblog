@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 15,
+            "title": "开头"
+        },
+        {
+            "startTime": 556,
+            "title": "超速陷阱"
+        },
+        {
+            "startTime": 1095,
+            "title": "FCPA 产业链"
+        },
+        {
+            "startTime": 1856,
+            "title": "Alstom 案和域外管辖权"
+        },
+        {
+            "startTime": 3327,
+            "title": "如何营救华为孟晚舟"
+        },
+        {
+            "startTime": 4283,
+            "title": "中美贸易谈判时机"
+        }
+    ]
+}

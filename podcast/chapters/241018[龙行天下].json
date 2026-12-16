@@ -1,0 +1,37 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "开头"
+        },
+        {
+            "startTime": 109,
+            "title": "俄乌战场核危机"
+        },
+        {
+            "startTime": 1772,
+            "title": "美国大选辩论"
+        },
+        {
+            "startTime": 2189,
+            "title": "美国大选民调的误差"
+        },
+        {
+            "startTime": 2600,
+            "title": "大选后的内政和外交政策变化"
+        },
+        {
+            "startTime": 3418,
+            "title": "美国大选资金"
+        },
+        {
+            "startTime": 3591,
+            "title": "用认知架构理解世界真相"
+        },
+        {
+            "startTime": 3770,
+            "title": "中国经济的三个问题，新货币刺激"
+        }
+    ]
+}

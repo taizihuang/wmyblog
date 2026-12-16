@@ -121,6 +121,18 @@ class UpdateCommentTests(unittest.TestCase):
         self.assertFalse(bool(by_md5.loc["m5", "deleted"]))
         self.assertEqual(len(updated), 5)
 
+    def test_sorts_same_date_comments_by_md5(self) -> None:
+        old = pd.DataFrame(
+            [
+                comment_row("b", 1, "second"),
+                comment_row("a", 1, "first"),
+            ],
+            columns=COMMENT_COLUMNS,
+        )
+        fresh = pd.DataFrame(columns=COMMENT_COLUMNS)
+        updated = update_comment_records(old, fresh, ["1"])
+        self.assertEqual(list(updated["md5"]), ["a", "b"])
+
     def test_all_comments_disappearing_marks_article_deleted(self) -> None:
         old = pd.DataFrame(
             [comment_row("m1", 1, "one")], columns=COMMENT_COLUMNS

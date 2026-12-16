@@ -277,5 +277,48 @@ class ArticleNavigationTests(unittest.TestCase):
             ).find_parent("li")
             self.assertEqual(item.get("data-hide-on-tag-filter"), "1")
 
+    def test_search_comments_sorted_by_date_and_md5(self) -> None:
+        texts = ["Z comment", "A comment", "M comment"]
+        comments = pd.DataFrame(
+            [
+                {
+                    "md5": comment2md(text),
+                    "comment_date": pd.Timestamp("2020-01-03 04:05"),
+                    "id": "1",
+                    "comment": text,
+                    "reply": "",
+                    "nickname": "reader",
+                    "first_reply_date": pd.NaT,
+                    "latest_reply_date": pd.NaT,
+                    "deleted": False,
+                }
+                for text in texts
+            ]
+        )
+        write_pickle(comments, self.paths.comment_file)
+        SiteBuilder(self.paths).render_article_pages()
+
+        payload = json.loads(
+            (self.paths.search_dir / "comment.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        self.assertEqual(
+            [record["md5"] for record in payload["comment"]],
+            sorted(comment2md(text) for text in texts),
+        )
+
+    def test_search_json_files_are_git_diff_friendly(self) -> None:
+        SiteBuilder(self.paths).render_article_pages()
+
+        for name in ("article", "annotation", "comment"):
+            with self.subTest(name=name):
+                text = (
+                    self.paths.search_dir / f"{name}.json"
+                ).read_text(encoding="utf-8")
+                self.assertTrue(text.startswith("{\n"))
+                self.assertIn('\n    "', text)
+                self.assertGreater(text.count("\n"), 1)
+
 if __name__ == "__main__":
     unittest.main()

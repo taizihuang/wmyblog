@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 0,
+            "title": "开头"
+        },
+        {
+            "startTime": 250,
+            "title": "美国对俄战略"
+        },
+        {
+            "startTime": 862,
+            "title": "NBER暂未宣布美国经济衰退"
+        },
+        {
+            "startTime": 1271,
+            "title": "Pelosi访台"
+        },
+        {
+            "startTime": 2284,
+            "title": "俄乌战场"
+        },
+        {
+            "startTime": 3293,
+            "title": "中国芯片产业"
+        }
+    ]
+}

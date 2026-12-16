@@ -1,0 +1,37 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 60,
+            "title": "开头"
+        },
+        {
+            "startTime": 267,
+            "title": "通胀模型"
+        },
+        {
+            "startTime": 1475,
+            "title": "美国金融现状"
+        },
+        {
+            "startTime": 2348,
+            "title": "中国外交转向"
+        },
+        {
+            "startTime": 2879,
+            "title": "金砖会议"
+        },
+        {
+            "startTime": 3050,
+            "title": "俄乌战场现状"
+        },
+        {
+            "startTime": 3352,
+            "title": "苏格兰独立"
+        },
+        {
+            "startTime": 4491,
+            "title": "提问"
+        }
+    ]
+}

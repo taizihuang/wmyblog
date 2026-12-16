@@ -1,0 +1,33 @@
+{
+    "version": "1.2.0",
+    "chapters": [
+        {
+            "startTime": 45,
+            "title": "开头"
+        },
+        {
+            "startTime": 138,
+            "title": "俄乌战场"
+        },
+        {
+            "startTime": 1165,
+            "title": "席亚洲"
+        },
+        {
+            "startTime": 1581,
+            "title": "俄军战术"
+        },
+        {
+            "startTime": 2465,
+            "title": "期中选举后民主党的派系斗争"
+        },
+        {
+            "startTime": 2730,
+            "title": "中俄合作"
+        },
+        {
+            "startTime": 3172,
+            "title": "美国通胀"
+        }
+    ]
+}
