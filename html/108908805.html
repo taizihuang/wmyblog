@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】回答丘成桐教授</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】回答丘成桐教授</h1>
     <p class="DATE">2016-08-30 10:10:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,6 +42,7 @@
 <p>其實大多數的成名物理學家在1980年代選擇了第二條路，一直到2000年，高能物理界在Copenhagen開會，大家決定打賭LHC是否會發現超對稱粒子，結果還是16：7，有近七成的人賭不會！（這個賭注在上周被判賠了，但是賭輸的Arkani-Hamed居然有臉說“令人吃驚的是我們考慮了這些事情30年，卻沒有做出一項正確的預測讓人能看到。”其實是大家早就知道他們在騙人，只是Arkani-Hamed把戲被拆穿了還是要裝B。）但是這些明白人平常是沉默的多數，在論文數量至上的標準下，早已被排擠到二三綫，少有敢吭聲的。敢吭聲的Glashow則早就被迫離開哈佛，轉到波士頓大學教書，像我這樣不識相的後進，自然更是成百成千地被清洗出高能物理界。不過那和丘教授批評的出身沒有關係：超弦界趕走成名大佬的時候，可完全是不在乎他們的出身的，所用的唯一藉口就是他們出不了那麽多論文。</p>
 <p>丘教授的文章除了嘲笑我的出身和論文數量，并且强調楊振寧沒有公開批評超對稱之外，在有關是否該建秦皇島對撞機這事上，仍然只是避重就輕地去提歷史上對撞機對高能物理的貢獻，以及基礎科學的重要性。可是這裏的問題重點正是如何保護并發展中國的基礎科學。以中國GDP的1%來建秦皇島對撞機，不但必然會影響真科學的資金來源，更糟糕得多的是會吸收至少幾萬名年輕的學霸進入僞科學界，中國或許不在乎浪費1000多億美元來爲超弦邪教建個神壇（有讀者把秦皇島對撞機和鄭國渠相比，真正是顛倒是非；鄭國渠明顯是有益國計民生的，秦皇島對撞機則剛好相反），但是人才腦力卻是21世紀經濟的最重要資源，幾萬名絕對頂尖的學生就這樣被糟蹋了，中國能承擔得起嗎？</p>
 <p>至於對撞機在歷史上的發現，我必須强調秦皇島對撞機并不是第一個設計來找超對稱粒子的對撞機，連第二個都不是。1995年之後的Tevatron升級和2000年代的LHC都有尋找超對稱粒子的這個主要任務。Tevatron升級我是絕對支持的，它的費用相對地低，而且可以爲超對稱蓋棺論定。後來找不到，丘教授和他的超弦夥伴耍賴，硬要再建貴超過10倍的LHC，我就覺得應該仔細斟酌單爲Higgs那個附帶任務花那麽多錢是否合適了。現在LHC也找不到，超對稱不但死透，尸體都爛光了，丘教授居然還要爲了把超對稱造成神，再建更貴10多倍的秦皇島對撞機，不但不再有任何如Higgs那樣的真粒子可以當安慰獎，而且還有臉說是爲中國着想，我真不知道這邏輯是天外何處飛來的。丘教授的物理造詣，我就不做評論，這裏只談談經濟上的後果。我在前文《政府的第一要務》裏解釋過，根據白宮管理預算辦公室的估算，美國的一條人命相當於人均GDP的150倍，假設中國的人命價值也相當，那麽浪費全國GDP的1%就相當於殘殺全國人口的1%/150=大約九萬個中國人，如果把人才腦力的浪費也算進去，長期的損失應該在10倍以上，那麽爲了一個僞科學計劃，要冒著犧牲中國未來國運的危險，等同近百萬人民的生命，值得嗎？</p>
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908805_note1>
     <span class="tag"><input type="search" value=基础科研/高能物理 data-md5=108908805_note1 onkeydown="enter(event,$(this))"></span>
@@ -55,7 +61,8 @@
     </div>
     </div>
     </div>
-    <h2>110 条留言</h2>
+    </div>
+    <h2 id="comments">110 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=61c656e81705ec421c3cc0d398c87dcf>1957</span>
@@ -835,6 +842,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(110)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

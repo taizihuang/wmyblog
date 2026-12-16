@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】回答張首晟教授</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】回答張首晟教授</h1>
     <p class="DATE">2017-08-07 23:18:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -40,6 +45,7 @@
 <p>用物理術語來説，是不是激發態并不是重點，只要是粒子就可以看作是激發態。但是雖然基本粒子和准粒子都是激發態，並不代表兩者是一樣的東西，因爲前者是空間本身的激發態，而後者只是特定樣本的激發態。空間彌漫整個宇宙，凝態樣本自然不能相比。這其實不是正與准之間的差別，而是真實與虛擬的差異，所以別的作者用“准粒子”一詞，我卻寧可說“虛擬粒子”。</p>
 <p>熟悉這個部落格的讀者應該知道，我的座右銘之一，是做人第一，專業其次。在學物理的時候，我寧可做一個誠實的失業者，也不願意發超弦這樣的假論文來開展自己的學術生涯。後來改行專心做投資銀行的事業，仍然寧可不賺錢，也不欺負客戶。張教授在學術上的成就已經很可觀了，但是在“100%地做物理，也同時100%地做風投”之餘，不知還有多少百分比留下來做人？</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908821_note1>
     <span class="tag"><input type="search" value=基础科研/其他理工/ data-md5=108908821_note1 onkeydown="enter(event,$(this))"></span>
@@ -49,7 +55,8 @@
     </div>
     </div>
     </div>
-    <h2>16 条留言</h2>
+    </div>
+    <h2 id="comments">16 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=37ae703ecaf945a6c06aa9433b7ba77e>Kylin</span>
@@ -163,6 +170,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(16)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

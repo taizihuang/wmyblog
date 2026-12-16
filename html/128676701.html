@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【人生態度】知識份子的基本修養</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【人生態度】知識份子的基本修養</h1>
     <p class="DATE">2019-08-22 03:55:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -44,6 +49,7 @@
 <p>至於女俠獨孤雯想要批評的那篇席亞洲文章（參見<a href="http://user.guancha.cn/main/content?id=160892">http://user.guancha.cn/main/content?id=160892</a>），其實最大的問題還不在獨孤雯所提的有關戰略空軍的事，而在於席亞洲假設美國只能用打敘利亞的同樣辦法來攻擊中國。80發導彈打一個機場，是因爲當時美軍有遠超過80發導彈，而總統所要求的目標只有一個。如果中美發生全面戰爭，美軍可以打擊的高價值目標太多了，自然不可能把那麽許多導彈浪費在一個機場上。</p>
 <p>把眼光放得更大一點，席亞洲也假設美軍會用中方第一波集火攻擊美軍基地的方式來回擊中方的軍事基地，可是正因爲中方的優勢在於腹地廣，美軍的前綫卻被局限在少數狹小的島嶼上，美方的最佳策略當然不會是對稱的。他們應該要先封鎖遠洋，然後逐步壓縮中國的海空軍，進行長期的消耗戰。在這樣的策略下，席亞洲的算術完全不適用。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=128676701_note1>
     <span class="tag"><input type="search" value=人生态度/逻辑 data-md5=128676701_note1 onkeydown="enter(event,$(this))"></span>
@@ -74,7 +80,8 @@
     </div>
     </div>
     </div>
-    <h2>27 条留言</h2>
+    </div>
+    <h2 id="comments">27 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e3bc0f0e05355fbc62dc5351697af7e0>狐禪</span>
@@ -287,6 +294,10 @@ AbzX5</span>
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(27)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

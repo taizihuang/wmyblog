@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】談量子力學（二）</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】談量子力學（二）</h1>
     <p class="DATE">2015-12-19 09:42:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -40,8 +45,10 @@
 <p>要證明導航波理論的自洽性，并不容易，de Broglie自己沒有完成。一直到1952年，David Bohm才把整個理論建構成功，所以導航波理論也叫做Bohmian Mechanics。我不想在這裏寫下一大堆數學，所以請有興趣的物理學者自行去找資料（例如這裏：<a href="http://www.bohmian-mechanics.net/">http://www.bohmian-mechanics.net/</a>）。這套理論是所有量子力學的解釋中，唯一邏輯嚴密完整，而且還明確標定出所有因果關係（Causality）以及現實的特別性。它的另一個好處，是可以確實算出量子力學比古典力學多出的那一項，不但明確地標定出兩者的差異，而且還解釋了雙縫實驗中爲什麽粒子能轉彎。但是爲什麽至今很少人聽説過呢？這有一大兩小三個因素。</p>
 <p>首先是前文提過的歷史原因：高能物理界一直到1980年代才擺脫了量子波崩潰論，但是隨即被超弦席捲，於是多重世界解釋成了新主流。其次，BM的邏輯太清楚嚴謹了，所以很難寫新的論文。但是另外還有一個理由，使很多高能物理學者對導航波理論嗤之以鼻，那就是它很明顯地是非局部（Non-Local）的理論，因此明確地違反了相對論，從而也與量子場論不相容（量子場論是特別爲相對論發展出來的）。但是最近幾年的實驗卻一再證明量子力學的確是非局部的（包括今年八月的這個新實驗，參見<a href="http://www.nytimes.com/2015/10/22/science/quantum-theory-experiment-said-to-prove-spooky-interactions.html?_r=0">http://www.nytimes.com/2015/10/22/science/quantum-theory-experiment-said-to-prove-spooky-interactions.html?_r=0</a>），所以錯的是相對論（或許應該說相對論衹是一個近似而不是絕對正確的）。我在下一篇文章再詳細討論這個非局部性的問題。</p>
 
+    <div id="annotations">
     </div>
-    <h2>19 条留言</h2>
+    </div>
+    <h2 id="comments">19 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=2eb40d018396a23872a96bc2b815c1e1>canada_goose</span>
@@ -178,6 +185,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(19)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

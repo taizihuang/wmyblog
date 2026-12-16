@@ -9,7 +9,6 @@
 <script src="../podcast/APlayer.min.js"></script>
 <script src="../podcast/player.js"></script>
 <script src="jquery-1.11.3.min.js"></script>
-<script src="supabase.js"></script>
 <script src="tag.js"></script>
 <!-- Google tag (gtag.js) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -25,7 +24,7 @@
             text-decoration: none;
             color:#000;
             }
-        h1, #toc, .DATETIME {
+        h1, .DATETIME {
             text-align: center;
             }
         a:hover{
@@ -37,6 +36,161 @@
             width: 80%;
             bottom: 10;
         }
+        .BACK_TOP {
+            bottom: 96px;
+        }
+        .TOC_TOGGLE {
+            position: fixed;
+            left: 16px;
+            bottom: 144px;
+            z-index: 130;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            width: auto;
+            padding: 7px 14px;
+            border: 1px solid #ddd;
+            border-radius: 999px;
+            background: #fff;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.2;
+            white-space: nowrap;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+        }
+        .TOC_TOGGLE::before {
+            content: "\2630";
+            font-size: 14px;
+            line-height: 1;
+        }
+        .TOC_TOGGLE:hover {
+            color: #f40;
+            border-color: #f40;
+        }
+        .TOC_BACKDROP {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 190;
+            background: rgba(0, 0, 0, .35);
+        }
+        .TOC_PANEL {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            bottom: auto;
+            z-index: 200;
+            width: min(90vw, 420px);
+            max-height: min(80vh, 640px);
+            padding: 16px;
+            overflow-y: auto;
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+            box-sizing: border-box;
+            visibility: hidden;
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(.96);
+            transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+        }
+        .TOC_HEADER {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+        }
+        .TOC_CLOSE {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            padding: 0;
+            border: 0;
+            border-radius: 50%;
+            background: #f3f4f6;
+            color: #666;
+            font-size: 18px;
+            line-height: 1;
+            cursor: pointer;
+        }
+        .TOC_CLOSE:hover {
+            color: #f40;
+        }
+        #toc {
+            text-align: left !important;
+            line-height: 1.6;
+            font-size: 13px;
+        }
+        #toc div {
+            margin: 2px 0;
+        }
+        #toc a {
+            display: block;
+            padding: 5px 8px;
+            border-radius: 6px;
+            color: #555;
+            cursor: pointer;
+            word-break: break-word;
+        }
+        #toc a:hover {
+            color: #f40;
+            background: #f7f7f7;
+        }
+        #toc a.active {
+            color: #ed6b2a;
+            background: #fff3eb;
+            box-shadow: inset 3px 0 0 #f2853d;
+        }
+        body.toc-open .TOC_PANEL {
+            visibility: visible;
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        body.toc-open .TOC_BACKDROP {
+            display: block;
+        }
+        @media (max-width: 1239px) {
+            .BACK_TOP {
+                left: 16px;
+                right: auto;
+                bottom: 96px;
+            }
+            body.toc-open {
+                overflow: hidden;
+            }
+        }
+        @media (min-width: 1240px) {
+            .TOC_PANEL {
+                top: 50%;
+                bottom: auto;
+                left: 16px;
+                left: max(16px, calc(50% - 640px));
+                width: 220px;
+                max-height: calc(100vh - 112px);
+                padding: 12px;
+                border: 1px solid #eee;
+                border-radius: 10px;
+                box-shadow: 0 2px 12px rgba(0, 0, 0, .08);
+                visibility: visible;
+                opacity: 1;
+                transform: translateY(-50%);
+            }
+            body.toc-open .TOC_PANEL {
+                opacity: 1;
+                transform: translateY(-50%);
+            }
+            .TOC_TOGGLE,
+            .TOC_CLOSE,
+            .TOC_BACKDROP {
+                display: none !important;
+            }
+        }
         .aplayer-volume-wrap {
             display: none !important;
         }
@@ -46,20 +200,40 @@
             ap.seek(seconds);
         }
         function scrollPage(id) {
-            console.log(id);
-            document.getElementById(id).scrollIntoView(true);
+            if (id === 'toc') {
+                if (window.setTocOpen && !window.matchMedia('(min-width: 1240px)').matches) {
+                    window.setTocOpen(true);
+                }
+                return;
+            }
+            var target = document.getElementById(id);
+            if (target) {
+                target.scrollIntoView(true);
+            }
         }
     </script>
 </head>
 <body>
-<div class="BODY"><div class="BACK"><a href="./transcript.html">返回索引页</a></div>
+<nav aria-label="站点导航" class="SITE_NAV">
+<a href="../index.html">首页</a>
+<a href="./new_comment.html">最新回复</a>
+<a href="./transcript.html">最新访谈</a>
+<a href="../search/">博客搜索</a>
+</nav>
+<button aria-controls="toc-panel" aria-expanded="false" class="TOC_TOGGLE" id="toc-toggle" type="button">目录</button>
+<div aria-hidden="true" class="TOC_BACKDROP" id="toc-backdrop"></div>
+<div aria-label="章节目录" class="TOC_PANEL" id="toc-panel">
+<div class="TOC_HEADER">
+<span>目录</span>
+<button aria-label="关闭目录" class="TOC_CLOSE" id="toc-close" type="button">×</button>
+</div>
+<div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('基建事故：塞尔维亚、泰国、中国红旗桥')">基建事故：塞尔维亚、泰国、中国红旗桥</a></div><div><a onclick="scrollPage('公共事故信息应公开：东航飞机失事')">公共事故信息应公开：东航飞机失事</a></div><div><a onclick="scrollPage('核电站发展简史')">核电站发展简史</a></div><div><a onclick="scrollPage('钍基熔盐堆工程开发不诚实')">钍基熔盐堆工程开发不诚实</a></div><div><a onclick="scrollPage('委内瑞拉军方出卖马杜罗')">委内瑞拉军方出卖马杜罗</a></div><div><a onclick="scrollPage('伊朗和格陵兰的前景')">伊朗和格陵兰的前景</a></div><div><a onclick="scrollPage('Trump对外用兵是为了中期选举')">Trump对外用兵是为了中期选举</a></div><div><a onclick="scrollPage('日本新财政刺激会引发恶性通胀')">日本新财政刺激会引发恶性通胀</a></div><div><a onclick="scrollPage('提问：牢A回国、私募基金监管')">提问：牢A回国、私募基金监管</a></div></div>
+</div>
+<div class="BODY">
 <h1><a href="https://docs.google.com/document/d/1ySG4nCle_IclO8at2ti2YVbZrHpwLOQ6ZefcQW3DJAs/edit">《給這個亂世的備忘錄》</a></h1>
 <p class="DATETIME">2026-01-16</p>
 <div id="selection-popup">搜索博客</div>
 <div id="player"></div>
-<br/>
-<br/>
-<div id="toc"><div><a onclick="scrollPage('开头')">开头</a></div><div><a onclick="scrollPage('基建事故：塞尔维亚、泰国、中国红旗桥')">基建事故：塞尔维亚、泰国、中国红旗桥</a></div><div><a onclick="scrollPage('公共事故信息应公开：东航飞机失事')">公共事故信息应公开：东航飞机失事</a></div><div><a onclick="scrollPage('核电站发展简史')">核电站发展简史</a></div><div><a onclick="scrollPage('钍基熔盐堆工程开发不诚实')">钍基熔盐堆工程开发不诚实</a></div><div><a onclick="scrollPage('委内瑞拉军方出卖马杜罗')">委内瑞拉军方出卖马杜罗</a></div><div><a onclick="scrollPage('伊朗和格陵兰的前景')">伊朗和格陵兰的前景</a></div><div><a onclick="scrollPage('Trump对外用兵是为了中期选举')">Trump对外用兵是为了中期选举</a></div><div><a onclick="scrollPage('日本新财政刺激会引发恶性通胀')">日本新财政刺激会引发恶性通胀</a></div><div><a onclick="scrollPage('提问：牢A回国、私募基金监管')">提问：牢A回国、私募基金监管</a></div></div>
 <div class="POST"><div id="article_show_content"><br/>
 <br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
         <div class="LI">
@@ -362,6 +536,7 @@
 <br/><a onclick="seek(5713)">王孟源 01:35:13</a>
 <br/>拜拜，再见。<br/></div>
 </div>
+<a aria-label="回到顶部" class="BACK_TOP" href="#">顶部</a>
 </div></body>
 <script>
     var ap = new APlayer
@@ -380,6 +555,115 @@
     // ap.init();
     addButton(ap);
     keyevent(ap, document);
+</script>
+<script>
+(function () {
+    var panel = document.getElementById('toc-panel');
+    var toggle = document.getElementById('toc-toggle');
+    var closeBtn = document.getElementById('toc-close');
+    var backdrop = document.getElementById('toc-backdrop');
+    var toc = document.getElementById('toc');
+    if (!panel || !toggle) {
+        return;
+    }
+
+    function setOpen(open) {
+        document.body.classList.toggle('toc-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    window.setTocOpen = setOpen;
+
+    toggle.addEventListener('click', function () {
+        setOpen(!document.body.classList.contains('toc-open'));
+    });
+    if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+            setOpen(false);
+        });
+    }
+    if (backdrop) {
+        backdrop.addEventListener('click', function () {
+            setOpen(false);
+        });
+    }
+    if (toc) {
+        toc.addEventListener('click', function (event) {
+            if (event.target.closest('a')) {
+                setOpen(false);
+            }
+        }, true);
+    }
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+            setOpen(false);
+        }
+    });
+    window.addEventListener('resize', function () {
+        if (window.matchMedia('(min-width: 1240px)').matches) {
+            setOpen(false);
+        }
+    });
+})();
+(function () {
+    var toc = document.getElementById('toc');
+    var content = document.getElementById('article_show_content');
+    if (!toc || !content) {
+        return;
+    }
+    var links = Array.prototype.slice.call(toc.querySelectorAll('a'));
+    var headings = Array.prototype.slice.call(content.querySelectorAll('h2[id]'));
+    var count = Math.min(links.length, headings.length);
+    if (!count) {
+        return;
+    }
+
+    var entries = [];
+    for (var i = 0; i < count; i++) {
+        entries.push({ heading: headings[i], link: links[i] });
+    }
+    var activeIndex = -1;
+    function setActive(index) {
+        if (index === activeIndex) {
+            return;
+        }
+        if (activeIndex >= 0) {
+            entries[activeIndex].link.classList.remove('active');
+            entries[activeIndex].link.removeAttribute('aria-current');
+        }
+        activeIndex = index;
+        entries[index].link.classList.add('active');
+        entries[index].link.setAttribute('aria-current', 'location');
+    }
+    function updateActive() {
+        var probe = Math.max(96, window.innerHeight * 0.2);
+        var index = 0;
+        for (var i = 0; i < entries.length; i++) {
+            if (entries[i].heading.getBoundingClientRect().top <= probe) {
+                index = i;
+            } else {
+                break;
+            }
+        }
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            index = entries.length - 1;
+        }
+        setActive(index);
+    }
+    var ticking = false;
+    function onScroll() {
+        if (ticking) {
+            return;
+        }
+        ticking = true;
+        window.requestAnimationFrame(function () {
+            ticking = false;
+            updateActive();
+        });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', updateActive);
+    updateActive();
+})();
 </script>
 <script src="popup.js"></script>
 </html>

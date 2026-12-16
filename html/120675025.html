@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【應用科研】預力處理簡介</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【應用科研】預力處理簡介</h1>
     <p class="DATE">2018-12-01 02:46:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -50,6 +55,7 @@
 <p>在國外的軍迷圈子裏，有一個傳説，說鋼絲炮雖然抗壓能力強，但是軸向的强度弱（因爲一圈鋼絲和另一圈鋼絲之間，顯然是沒有任何强度可言的），所以用久了之後，炮身會因爲重力而彎曲，射擊精度也不佳。我找不到任何實證（英軍的鋼絲炮，長度倍徑總是稍低於其他同期海軍的鋼套炮，但這不是決定性的證據，可能有其他的考慮因素），所以這有可能是早年Hoop Gun擁護者腦補出來的Urban Myth（現代傳説）；Hoop Gun真正的優勢，應該還是價錢。</p>
 <p>二戰後，航母取代了戰列艦在艦隊中的核心地位，大口徑海軍炮的發展也就因而結束。現代最先進的身管火炮是中口徑炮，例如155毫米榴彈炮和120/125毫米坦克炮。這些口徑不須要用到多層結構，前面提到的身管自緊技術已經足夠了。所謂的身管自緊，是先把炮管適當加熱，然後從管内施加高壓；因爲這個壓力受鋼材層層阻擋，越往外越弱，所以可以控制為只超出内層材料的彈性極限而產生塑性壓縮形變（同時内徑會增加，一般在6%以下）。一旦壓力被解除，結果同樣是内層的原子擠在一起，承受預力，可以抵抗裂紋的產生。最早這個身管自緊技術用的是液壓油來產生高壓，後來進步為改用口徑超出炮管原内徑的固態硬杆强行穿過。共軍似乎是在80年代才從西方（中共的155毫米和105毫米炮技術都來自奧地利，所以最可能是它）引進這項硬杆自緊技術，然後消化吸收改進；俄國因爲沒有引進新軍工技術的機會，在這方面可能已經落後於中方。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=120675025_note1>
     <span class="tag"><input type="search" value=应用技术/军事装备 data-md5=120675025_note1 onkeydown="enter(event,$(this))"></span>
@@ -58,7 +64,8 @@
     </div>
     </div>
     </div>
-    <h2>3 条留言</h2>
+    </div>
+    <h2 id="comments">3 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=938737024a9ff6a8906e4d93e08aa0d7>狐禪</span>
@@ -83,6 +90,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(3)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

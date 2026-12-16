@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -15,8 +14,14 @@
     <link rel="stylesheet" href="./init.css">
     <title>观网留言</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>观网留言</h1>
     <div class="LI">
     <h4>原文网址：<a href="https://user.guancha.cn/user/personal-homepage?uid=220525">https://user.guancha.cn/user/personal-homepage?uid=220525</a></h4>
@@ -44,5 +49,5 @@
     %endfor
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
     </body></html>

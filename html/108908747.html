@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【歷史】裝甲將軍</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【歷史】裝甲將軍</h1>
     <p class="DATE">2015-06-30 14:03:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -38,8 +43,10 @@
 <p>對二戰歷史有興趣的人，一直對德國如果不受希特勒亂指揮干擾，是否能戰勝蘇聯，有很大的爭議。我原本是騎牆的，但是在讀過這本書後，我同意即使是在1941年德國還沒有全體動員，所以必須以5000輛坦克面對20000輛更優良的蘇軍坦克情形下，只要是讓Manstein或者Rundstedt這樣的高明將領來全權做統籌決定，仍然能在2-3年內徹底擊敗蘇軍。希特勒一味強攻，不准做任何除了最佳腳本之外的準備，實在比外行還要糟糕得多。光是1941年因為南斯拉夫政變而浪費了兩個月的晚春，以致到夏天才開打，居然還不准準備冬衣，就已經是匪夷所思的自我割喉。小羅斯福指望靠希特勒成就美國的霸業，實在是一招險棋：希特勒若不是如此腦殘，歐戰多打個三四年都不奇怪；不過既然希特勒已經在1939年開戰了，美國若是袖手旁觀只會更糟糕。</p>
 <p>希特勒只憑他一人就把老歐洲的第一強權德國燒成灰燼，隔了70年才勉強做到一個孱弱的歐盟的盟主。中國現在只要和平發展，再過15年自然無敵於天下，那麼當然就不該急著以己之短對美國之長而學希特勒做軍事鬥爭。反之台灣產業升級停滯，社會混亂，正需要一個有為的政府來力挽狂瀾，可是偏偏卻遇到一連三任不幹正事的總統，把權力完全下放給愚民，而這些愚民在民主制度下當主子，其瞎指揮的離譜程度與希特勒相比有過之而無不及：一味仇中，只想避免有序的文統（有如希特勒一味強攻，只想避免有序的撤退），而不在乎企業和人才被包圍全殲，那麼就如納粹德國一樣，在人力資源消耗殆盡之後，必將面臨山崩式的潰敗。台灣的底子，那能跟德國相比？Raus冒著生命危險都要對希特勒下諫言；我若是置身事外，豈不有愧於心。</p>
 
+    <div id="annotations">
     </div>
-    <h2>53 条留言</h2>
+    </div>
+    <h2 id="comments">53 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e54abc870f6b05eeb12554eb27fb0158>世界对白</span>
@@ -409,6 +416,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(53)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

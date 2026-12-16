@@ -130,7 +130,8 @@ h5 {
 }
 
 .BODY,
-.BACK {
+.BACK,
+.SITE_NAV {
     max-width: 680px;
     margin: auto;
 }
@@ -141,6 +142,50 @@ h5 {
     font-weight: 400;
     font-size: 16px;
     padding-bottom: 128px;
+}
+
+.SITE_NAV {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 18px;
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee;
+    background: #f8f8f8;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.SITE_NAV a {
+    color: #666;
+    text-decoration: none;
+}
+
+.SITE_NAV a:hover {
+    color: #f40;
+}
+
+.BACK_TOP {
+    position: fixed;
+    right: 16px;
+    bottom: 20px;
+    z-index: 90;
+    background: #fff;
+    color: #666;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+}
+
+.BACK_TOP:hover {
+    color: #f40;
+    border-color: #f40;
 }
 
 .BODY p {

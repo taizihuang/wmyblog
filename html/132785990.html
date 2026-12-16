@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【科研】流行病的起源（下）</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【科研】流行病的起源（下）</h1>
     <p class="DATE">2020-04-25 15:29:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -40,6 +45,7 @@
 <p>到了21世紀，基因分析成爲廉價方便又可靠的演化歷史研究工具（亦即Phylogenetic Network Analysis，譜系學網絡分析），於是就有學者用它來驗證梅毒的起源理論。先是在2008年（參見<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2217670/">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2217670/</a>），證實了現代所有的梅毒病例都來自15世紀的同一個祖先，然後在2016年（參見<a href="https://www.ncbi.nlm.nih.gov/pubmed/27918528">https://www.ncbi.nlm.nih.gov/pubmed/27918528</a>）確認了那個祖先源於美洲版的T.pallidum。至此，爭論了20多年的梅毒起源問題，終於塵埃落定：歐洲殖民者帶給印第安人許多致命的病原體，印第安人的確以直報怨了一次。</p>
 <p>同樣的邏輯，也完全適用於新冠病毒：從2019年底爆發傳染力/致死率雙高的疫情，可以推斷在那之前不久，剛剛發生一個重大的突變；任何此前的冠狀病毒版本，不論是人傳人，還是以某種野生動物為中間寄主，都不是和新冠完全相同的疾病。當然，後者可能性更大，因爲跳躍物種才像是會引發這類重大突變的演化壓力。不論如何，對科學真相的探求，不應該受政治上權宜考慮而影響；如果在公關上必須做誤導，也只是針對敵方，知識分子永遠都須要對自己保持100%的誠實。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=132785990_note1>
     <span class="tag"><input type="search" value=基础科研/生物/气候 data-md5=132785990_note1 onkeydown="enter(event,$(this))"></span>
@@ -50,7 +56,8 @@
     </div>
     </div>
     </div>
-    <h2>24 条留言</h2>
+    </div>
+    <h2 id="comments">24 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=aa083aae40a6550e871f43e2a5c1710b>magkey</span>
@@ -221,6 +228,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(24)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

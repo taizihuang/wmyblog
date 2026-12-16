@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【台灣】一件小新聞</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【台灣】一件小新聞</h1>
     <p class="DATE">2015-05-08 21:49:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,6 +40,7 @@
 <p>我來告訴你為什麼政府不補貼她，因為這個政府是個鄉愿，想要討好所有的公民，結果是只對會鬧的愚民負責，而愚民連水電匱乏都不在乎，政府自然無暇去管弱勢群體的苦處。為什麼社會大眾不幫她？因為李登輝搞了小文革後，台灣愚民一天到晚只想著發明小動作往台獨方向挪；不論什麼社會話題，都先往統獨的框框裡塞，胡扯硬拗成了社會主流，對政府打砸吵鬧永遠佔領了頭條新聞，誰還管那些不能溫飽的窮人？為什麼經濟不夠景氣？經濟發展是國與國之間，既合作也競爭的長途賽跑。明明全世界的經濟都必須與大陸合作，台灣尤其如此，可是台灣愚民偏偏就不肯。明明韓國已經做了正確的政策決定，在過去25年慢慢地超趕了台灣，可是台灣愚民偏偏就不在乎，連照抄都不願意。那台灣的經濟不糟糕才怪。</p>
 <p>我在前文《政府的第一要務》裡已經解釋過，人命的價錢是很容易算的；而越窮的人，命越不值錢。所以打砸政府、製造社會動亂，而引起經濟成長的消失，就是殺人。這些愚民或許認為台灣是自由社會，所以他們有愚蠢的自由。沒錯，民眾有愚蠢的自由，也有堅持錯誤的政治理念的權利，但是那只限於不影響別人生命的範圍；為了一己的政治理念而害死人，就是故意謀殺。那些有責任阻止他們，卻束手旁觀的人，像是馬英九，不就是典型的幫兇嗎？如果有天理，那些人都應該依大規模謀殺而起訴；而最理想的判決，就是讓他們嚐嚐他們的被害者所經歷的痛苦。沒錯，我認為那些王八蛋都是謀殺這對母子的兇手，應該個個都被判腰斬。但是現實呢？在連水電供應都不能保障的政府下，人命賤如螻蟻再自然也不過了，這個命案很快就會被台灣社會遺忘，但是我會永遠記得的。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908729_note1>
     <span class="tag"><input type="search" value=中国台湾/政治 data-md5=108908729_note1 onkeydown="enter(event,$(this))"></span>
@@ -43,7 +49,8 @@
     </div>
     </div>
     </div>
-    <h2>114 条留言</h2>
+    </div>
+    <h2 id="comments">114 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=bac959435820c8801323f563875faae2>chenwj</span>
@@ -832,6 +839,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(114)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【二炮】新東風16飛弹</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【二炮】新東風16飛弹</h1>
     <p class="DATE">2014-10-01 18:04:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -39,11 +44,17 @@
 <p style="text-align:center">自從有了如GPS的衛星導航之後，弹道飛弹可以在軌跡終端進行修正，可是美俄的軌跡修正技術是不同的。美國的辦法，例如我在前文《中共再次試射WU-14高超音速飛行器》中提到的AHW，用的是小翼；阻力大，速度低。俄國人的方案則是所謂的變質心技術：利用變更弹頭内質量的分布來產生攻角而改變飛行方向；阻力小，終端速度高。中共原本用過弹翼，最近也獨立開發了變質心技術，所以東風16的弹頭不須要有弹翼。而變質心技術的變軌能力也進一步增加了反導系統對其進行攔截的難度。圖中的設計有两個質量沿環型軌道移動，這是共軍的獨門技術；俄军的設計用的是十字型軌道。</p>
 <p> </p>
 
+    <div id="annotations">
     </div>
-    <h2>0 条留言</h2>
+    </div>
+    <h2 id="comments">0 条留言</h2>
     <div class="REPLY_LI">
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(0)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

@@ -11,26 +11,35 @@ text-decoration: none;
 color:#f40;
 }
 #LATEST {
-font-family: Rajdhani,PingFang SC;
-font-weight: 200;
-font-size: 32px;
-margin: 28px 0 20px;
-}
-#search_btn {
-    font-family: Arial;
-    text-decoration: none;
-    font-size: 13px;
-    color: #FFF;
-    background: #24a2e0b9;
-    padding: 1px 5px;
-    border: 1px solid #24a2e0b9;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Rajdhani,PingFang SC;
+    font-weight: 200;
+    font-size: 32px;
+    margin: 28px 0 20px;
 }
 #rss_btn {
-    font-family: Arial;
-    text-decoration: none;
-    font-size: 13px;
-    color: #FFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
     background: #f2853d;
-    padding: 1px 5px;
-    border: 1px solid #ed6b2a;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .12);
+    transition: background-color .2s ease, transform .2s ease;
+}
+#rss_btn svg {
+    width: 11px;
+    height: 11px;
+    fill: currentColor;
+}
+#rss_btn:hover {
+    background: #ed6b2a;
+    color: #fff;
+    transform: translateY(-1px);
 }

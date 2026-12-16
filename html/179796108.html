@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】北市大演講</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】北市大演講</h1>
     <p class="DATE">2023-08-25 13:20:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,6 +40,7 @@
 <p>2023/09/15 15:30pm 國際金融未來趨勢</p>
 <p>地點原定於天母校區行政大樓，七樓運動科學研究所C744 博士班研究室，因參與聽衆人數較多，改為五樓演講廳C507 ( 台北市士林區忠誠路二段101號)。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=179796108_note1>
     <span class="tag"><input type="search" value=其他 data-md5=179796108_note1 onkeydown="enter(event,$(this))"></span>
@@ -62,7 +68,8 @@
     </div>
     </div>
     </div>
-    <h2>6 条留言</h2>
+    </div>
+    <h2 id="comments">6 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=5e2ba5b6a5bb4e0520d43f5a1e3c33d1>sigmachen</span>
@@ -104,6 +111,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(6)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

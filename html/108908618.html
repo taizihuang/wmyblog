@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【美國】【歷史】美國小官僚的大錯誤</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【美國】【歷史】美國小官僚的大錯誤</h1>
     <p class="DATE">2014-07-28 21:02:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,6 +42,7 @@
 <p style="text-align:center">東京灣事件中，USS Maddox的航線</p>
 <p>1964年八月2日，詹森（Johnson）總統還在考慮是否對北越宣戰，驅逐艦USS Maddox被送到北越领海邊緣搜集情報，闖進北越领海後，遭遇到三艘北越鱼雷艇的攔截，在领海線外主動開火把這些小艇痛揍了一顿，打死了四名北越士兵，Maddox自己毫髮無傷。依美國的傳統邏輯，我們來打你是你的榮幸，你敢還手就是大不敬，可是詹森覺得事件還不够嚴重，於是两天後Maddox和另一艘驅逐艦USS Turner Joy又重回了東京灣，任務是“Show the Flag”，也就是示威。這一次又直接開進了北越领海，不幸的是當天狂風巨浪，在黑夜中北越的小艇根本不敢出海，而Maddox的雷達和聲納受波浪干擾，不斷地出現假信號，於是花了四個小時火力全開，到半夜一點，艦長Herrick才下令停火，清點戰場，那當然是什麼都没有的。Herrick做為一個職業軍官，倒也還誠實，老老實實地報告了前因後果，結論是他不能確定北越是否出動了艦艇。本來美軍來示威，敵人縮頭做烏龜，應該大事化小，小事化無，皆大歡喜，可是第二天NSA（National Security Agency，國家安全局，就是最近鬧出監聽全球電訊醜聞的那個機構）截聽到北越的電報，翻譯員把原文裡面討論八月2日受損情况的越南文翻譯錯了，變成了北越“再次”攻撃。這雖然是個低級的錯誤，因為當時總統急着要情報，所以没有經過審察第一時間就以快報送到白宫，白宫當然回頭要求完整的報告，這時NSA在越南的越南文主管才有時間仔細讀了手裡的資料，馬上發現了錯誤。他要是老實承認，一顿訓斥是免不了的，說不定還要記大過，一輩子的前途就完蛋了，所以乾脆將錯就錯，寫了一篇情文並茂的報告，指證歷歷，說是北越絶對攻撃了Maddox和Turner Joy，當天詹森總統就發表緊急演說，指責北越進行了珍珠港式的“偷襲”；参議員Morse只看到了Herrick的報告，向詹森抗議證據不足，但詹森以有絶對機密的證據為理由，堅不妥協，六天後美國國會就在無法験證NSA報告的前提下，授權詹森總統派兵進駐越南，越戰由此爆發。</p>
 <p>這個離奇的故事是百分之百的史實，甚至Wikipedia都有了記載。不過美國自已到2000年才完全搞清楚其究竟，那個害死了五萬八千名美軍士兵的NSA主管早就光榮退休了。本來這段歷史還有可能幫助美國避免侵略伊拉克的大錯誤，可是正因如此，小布希政府把它壓着不許公開，直到2005年，美國全國都知道被小布希騙了，媒體才敢發表這段故事（第一個發表的是支持民主黨的紐約時報）。其實這故事的另一個教訓是絶對機密代表着絶對的權力，而絶對的權力當然會造成絶對的腐化，可是歐巴馬顯然是不讀歷史的，仍然放任NSA横行天下；物必自腐而後蟲生，美國的衰敗其實是自作孽。</p>
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908618_note1>
     <span class="tag"><input type="search" value=美国/其他军事/历史 data-md5=108908618_note1 onkeydown="enter(event,$(this))"></span>
@@ -46,7 +52,8 @@
     </div>
     </div>
     </div>
-    <h2>1 条留言</h2>
+    </div>
+    <h2 id="comments">1 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=1134ed7eac7af892a71b3dde421d3482>Fanboy</span>
@@ -57,6 +64,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(1)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

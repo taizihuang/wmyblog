@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】猿類的起源</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】猿類的起源</h1>
     <p class="DATE">2015-09-29 06:58:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,6 +40,7 @@
 <p>現代的人猿只生活在非洲和東南亞的熱帶雨林區。多年來對化石的研究結論是人猿最早在2600萬年前出現於東非；2100萬年前非洲板塊與歐亞大陸連通，人猿和其他非洲動物（如大象和羚羊）一起進入西亞和南歐。自1700萬年前起，地球逐步冷化，向冰河期邁進，西亞的冬天開始變乾變冷。在土耳其出土的人猿化石顯示他們首先從樹上移居到地面（人猿主要靠吃水果為生，所以移居地面代表著食物稀少，必須長途跋涉來尋找新來源），到後來有明顯的季節性飢餓現象。巧合的是Uricase失效的基因也是這段時期演化出來的。既然今日存在的所有Great Apes都有同樣的一個突變（化石證據顯示，長臂猿那一支是在南歐經歷了類似的環境壓力，後來發生自己的突變，最後另行東進至東南亞），包括東南亞的紅猩猩在內，那麼就只有一個可能：這個突變發生在西亞，很快地取代了當地的其他人猿物種，然後一支東進，後來成為紅猩猩；另一支則在冰河期到來後返回非洲，並且消滅了所有舊有的人猿，後來演化成為大猩猩、黑猩猩和人類。我們還可以推斷出這個突變在乾冷的新環境下，有極大的生存優勢，這從側面證實了果糖經由尿酸可以刺激哺乳動物的季節性增肥機制的假設。</p>
 <p>總而言之，這個理論是這樣的：果糖是人猿的主要熱量來源，在食物盛產期，體內的尿酸濃度稍微增高，因此演化出一個由尿酸觸發的增肥機制，把多餘的熱量儲存為脂肪。後來人猿面臨乾冷的氣候，必須設法度過長期欠缺食物的冬天，於是就利用並強化既有的機制，演化成容許更高濃度的尿酸，藉此來儲存更多的脂肪。不過我必須提醒讀者，脂肪的儲存和智商以及身高一樣，受到很多個基因通道的影響，這個果糖機制只是其中之一。例如美洲的印第安人為了適應高、冷、乾的環境，就有另一些突變，使他們特別容易肥胖。不過既然科學界已經確定果糖是現代肥胖症普及的原因之一，大家就應該注意減低果糖的攝取量，尤其是汽水裡常用的HFCS（High Fructose Corn Syrup，高果糖玉米糖漿）危害極大，我自己多年來就只喝無糖汽水（Diet Soda）；但是這幾年回台灣，注意到根本就買不到，所有的汽水都是高果糖的。中國人不像美國人那麼愛吃甜，但是肥胖症同樣是富裕之後的一個健康威脅，改喝無糖汽水對公共衛生是會有明顯助益的。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908777_note1>
     <span class="tag"><input type="search" value=基础科研/医学 data-md5=108908777_note1 onkeydown="enter(event,$(this))"></span>
@@ -43,7 +49,8 @@
     </div>
     </div>
     </div>
-    <h2>19 条留言</h2>
+    </div>
+    <h2 id="comments">19 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=8c7f15499c755bc6ec3f939b58719577>Kun</span>
@@ -180,6 +187,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(19)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

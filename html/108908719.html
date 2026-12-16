@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>這個部落格</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>這個部落格</h1>
     <p class="DATE">2015-04-12 20:52:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -34,6 +39,7 @@
 <p>其他有幾篇文章，我自己也挺喜歡的。例如《訪意大利有感（二）》對二次大戰中意大利戰史的描述，是我獨創的全新分析。傳統上主流歷史的記載，很明顯地是美國人為遮掩自己玩陰的而編出來的故事，在70年後終於真相大白，這對軍事歷史來說是個重要的發展，完全可以做為博士論文的題目（我還有其他幾個可以寫學術論文的新主意兒，主要是更正大學教科書裡常見的錯誤章節，但是因為我退休前的專業是銀行的自營交易，保守機密很重要，就一直沒有發表；它們都是統計和金融方面的題目，也不適合在這裡詳述）。此外我對國軍的批評建議和對共軍的分析報導，例如《055級的設計概念》，也應該可以讓國軍的情報分析員（亦即我21歲時幹過的那個職位）拿去轉述，相信比起他們自己搞出來的，會有些額外的參考價值；只希望國軍的高層在應付島內政治和公關之餘，還在乎打仗這種枝微末節。</p>
 <p>不過我真正的目標讀者，是台灣的新聞媒體從業人員。在政治、軍事、經濟、科研等方面，現代的專業知識都有很高的門欄，讓圈內人可以輕易地愚弄外行人。而台灣的新聞業對這些專業知識似乎特別無知，所常引用的名嘴們自己水準也極低，以致台灣社會對公眾事件的討論，往往完全不入流。不過設身處地想想，一個剛從大學新聞系畢業，沒有其他知識學養、還沒有見過世面的年輕人，就是有心寫深入的分析，也不知從何著手。我自己在20幾歲時，也是人云亦云，十分天真的。這個部落格的主旨，是要對台灣的亂局起撥亂反正的作用；而其過程，就在於對真相提供深入的專業分析，希望慢慢的會有有心向上的媒體人也參加我們的討論和學習，最終能為台灣的社會大眾，傳播對事實正確的認知。</p>
 <p>我寫了這個部落格之後，和幾個老朋友重新聯繫上，算是一個意外的收獲。我寫的題目雜，大家也似乎各有所好，未來我還是會繼續高興寫什麼就寫什麼。不過一位在大學執教的朋友邀請我去給幾個演講，題目著重在台灣學子畢業後的職業生涯發展方向；這是一個我還沒有仔細考慮過的問題，在未來幾個月如果有些心得，或許也會在這裡討論一下。</p>
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908719_note1>
     <span class="tag"><input type="search" value=应用技术/AI技术/管理 data-md5=108908719_note1 onkeydown="enter(event,$(this))"></span>
@@ -42,7 +48,8 @@
     </div>
     </div>
     </div>
-    <h2>88 条留言</h2>
+    </div>
+    <h2 id="comments">88 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=c5cfe7e9e20349542da8aa10d77d7ea0>Space</span>
@@ -665,6 +672,10 @@ Taizi Huang</span>
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(88)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

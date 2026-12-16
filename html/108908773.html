@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【海軍】【空軍】忽悠大眾的虛擬武器</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【海軍】【空軍】忽悠大眾的虛擬武器</h1>
     <p class="DATE">2015-09-12 11:09:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,6 +42,7 @@
 <p>其實Plasma只是原子外層的電子被剝離後，所餘的正離子和自由電子的混合物。因為正離子比電子一般重了幾萬倍，所以在與電磁波互相作用時，主要是自由電子的運動來決定它的性質。可是學過大一物理的人應該知道，還有另外一種物質也含有大量的自由電子，因此而決定了它的導熱、導電和光學性質，那就是金屬，所以Plasma與金屬在一般情況下對雷達波的反應是一樣的：都是近乎完全反射。重返大氣層的彈頭或飛船雖然不能直接和地面做無線電通訊（但是可以通過頭頂的通訊衛星轉接），地面雷達卻可以清清楚楚地看到一個很大的反射截面。那麼所謂的Plasma Stealth到底是怎麼回事呢？</p>
 <p>Plasma和金屬裡自由電子的最大不同，在於其密度和溫度可以有很大的變化，在特定的密度和溫度下，其共振頻率有可能落到微波的範圍，那麼在一個雷達波的頻率剛好與之相同的時候，就會被這個Plasma所吸收。但這是純理論的妄想，在非密閉的環境下根本不可能細調密度和溫度使其共振頻率與入射的雷達波完全吻合，所以俄國人連一個原型機也做不出來，Plasma Stealth也就永遠只能是卡通裝備。其實就算有能控制共振頻率到所需要精度的魔術，敵方只要使用兩個頻道（新式的AESA本身就能快速變頻或多頻同時發射）就能擊破這個隱身，而且還會看到比機體本身更大的截面積，那麼這個極重又極耗電的設備就真是搬石頭砸腳了。</p>
 <p>熟悉這個部落格的讀者應該知道我向來以破除迷思為己任，以上是兩個當前軍事論壇裡最常見的迷思：電磁砲在大氣層外，或許會是殲星艦的好配備；Plasma Stealth則絕對是不切實際的。未來20年的海軍艦艇將會是像055級這樣的改裝了先進電子設備的傳統軍艦，而不是DDG-1000那樣的科幻船。空軍的戰機和轟炸機也將繼續主要依靠外形來獲得隱身能力，沒有其他的捷徑。</p>
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908773_note1>
     <span class="tag"><input type="search" value=中国/军事装备 data-md5=108908773_note1 onkeydown="enter(event,$(this))"></span>
@@ -47,7 +53,8 @@ PLA陸軍では既にレーザー兵器の運用が行われているが、艦�
     </div>
     </div>
     </div>
-    <h2>25 条留言</h2>
+    </div>
+    <h2 id="comments">25 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=0753ecfc6376bbf5c36ac1a41ceb2799>Space</span>
@@ -226,6 +233,10 @@ PLA陸軍では既にレーザー兵器の運用が行われているが、艦�
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(25)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

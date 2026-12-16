@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【臺灣】如果我是新任高雄市長</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【臺灣】如果我是新任高雄市長</h1>
     <p class="DATE">2019-01-10 15:32:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -44,8 +49,10 @@
 <p>另一類值得追求的是應用軟件開發這樣需求極大極普遍、又有地域性偏好的產業。臺灣永遠都會需要本土的程序員，而好的程序員甚至不必是學校裏的高材生，只要有興趣、有環境，都可以在幾年内成爲高產出的人才。這裏的重點，是一般高校的教授，並不適合培訓這類人才，必須是在大公司裏有實戰經驗的老程序員或者駭客才能教有用的技能。如果我是韓國瑜，就會以各種優惠吸引他們到高雄創業，同時與一些學校（即專科、高中和高職）合作，開辦基礎訓練班，課程由前述的老程序員或者駭客來建議或編纂。這和螺絲製造一樣，在產業上已經算是短平快的種類，三四年就可以開始見效。</p>
 <p>韓國瑜做高雄市長，天時地利人和兼具，所需的只是他自己的眼光、能力和決心；很不幸的，眼光、能力和決心剛好也是過去30年臺灣政客奇缺的素質。韓國瑜是否是例外，我們應該很快就會知道了。</p>
 
+    <div id="annotations">
     </div>
-    <h2>25 条留言</h2>
+    </div>
+    <h2 id="comments">25 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=ffaf7add9ef89ca97a2e8532dd0b29dc>游客 越雷</span>
@@ -226,6 +233,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(25)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

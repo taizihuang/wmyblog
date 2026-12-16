@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【經濟】談GDP數字的局限性</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【經濟】談GDP數字的局限性</h1>
     <p class="DATE">2015-05-31 01:56:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -38,6 +43,7 @@
 <p>經濟產值依產品的普世性又可以分為兩類：一種是適合跨國貿易的，如汽車、電腦、石油，另一種則是局限在本地的，如房地產、醫療、律師（和上面提到的美國GDP浮腫項目吻合，這不是巧合）。在前項強的國家就會有貿易順差，如德國。理論上它的貨幣會因而增值，所以它的國內產品產值也會跟著上升；但是德國因為很聰明地把自己化為歐元區的一員，所以不但它和周邊市場的匯率是固定的，而且歐元對其他貨幣的匯率也因為有歐豬成員而被平均下去，這樣對德國的貿易更有利，副作用就是德國的GDP看來很不起眼，其實它的經濟是強於這個表面數字的。美國則剛好相反；在過去40年有結構性的貿易逆差，照理美元應該跌下去，使它的本地性產值跟著降低，但是因為美元是國際儲備貨幣，所以它不顧貿易基礎而持續堅挺，結果美國的GDP成長率很好看，從1975年到2005年的成長率居然和此前30年差不多，其實不但對外大部分只有金融收入而不是貿易收入，而且佔了大半的本地性GDP是被嚴重高估的。人民幣目前定價很合理，對美元稍低，對日元和歐元則稍高。人民幣的匯率不能亂波動對實體經濟也很有幫助，不但風險減低，而且靠做匯榨錢的對衝基金就不能來搜刮；缺點是不利於做為國際儲備貨幣。</p>
 <p>最近這兩天傳出消息，美國2015年第一季的GDP成長率被下修到負0.7%，很多中方的媒體和博客因此而開始唱衰美國經濟（例如《漢唐歸來》的小鳥，甚至還說明年之前美國就會崩潰）。其實美國經濟雖然的確在2008年後進入了新常態，長期成長率從3%降到1.5-2%，但是這一季的壞消息主要不是暫時性的波動就是帳面上的假象。前者主要是惡劣天氣，連綿的雪暴使生產力暫時降低。要談後者則必須先解釋一下中美GDP成長率的另一個不同；經濟生產力當然會依時節而變，包括氣候和節日都會影響生產，所以一般政府會試圖把時節的效應過濾掉。中共的做法是把這一季的GDP與一年前同一季度的GDP相比來算年成長率（叫做“同比”），這是比較穩定簡單的算法，但是這個數字是過去四個季的成長，而不是單季的表現。美國人則只用本季和上一季度（即去年第四季）相比（叫做“環比”），然後減掉從第四季到新年第一季的結構性變動，最後再乘以四（這整個過程叫做“Normalization”）。如果做得對的話，一年四季的成長率對過去幾年做平均應該得到四個很接近的數字，但是近年來第一季的數字老是特別低，那麼就很有可能是美國商務部（Department of Commerce）把結構性變動算錯了。商務部自己也注意到了，已經開始複查。在商務部做出結論前，我想假設有帳面上的錯誤是比較合理的。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908741_note1>
     <span class="tag"><input type="search" value=经济/逻辑 data-md5=108908741_note1 onkeydown="enter(event,$(this))"></span>
@@ -55,7 +61,8 @@
     </div>
     </div>
     </div>
-    <h2>30 条留言</h2>
+    </div>
+    <h2 id="comments">30 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e04fedf235aa963d8365ca6ed1a770c5>Kun</span>
@@ -270,6 +277,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(30)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

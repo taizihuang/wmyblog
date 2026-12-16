@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【科研】留給人類的知識遺產</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【科研】留給人類的知識遺產</h1>
     <p class="DATE">2018-04-08 09:09:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,6 +42,7 @@
 <p>到了1983年，大學的研究人員忽然收到邀請，到醫院的加護病房去見一個垂死的老人，Dr. Les Kerr。Kerr博士並不是專業的學術人員，雖然他是園藝系科班出身，他一輩子都只為地方政府負責種防風林。但是他從至少1940年代就開始私下利用工作上的資源，一個人偷偷實驗配種開發新的耐寒品種，尤其是酸櫻桃。他既不求名、也不求利，只是默默地為改善當地人的生計而努力。一直到臨死，才終於召喚了大學人員，把私藏在育林場角落的新種酸櫻桃公諸於世。</p>
 <p>Kerr死後，Saskatchewan大學的教授們發現他的新櫻桃正是大家夢寐以求了幾十年的完美品種，不但能輕鬆活過當地的寒冬，而且風味絕佳、色澤可人，連大小、彈性都是最適合機械化收成的。Kerr的櫻桃現在已經成爲Saskatchewan省最著名的特產、當地農業的主幹。不但未來無數的Saskatchewan世代，會繼續承受他的蔭澤，世界其他寒帶地方，也必然會受惠。大丈夫也，無愧其生。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=111445912_note1>
     <span class="tag"><input type="search" value=博客建设/ data-md5=111445912_note1 onkeydown="enter(event,$(this))"></span>
@@ -47,7 +53,8 @@
     </div>
     </div>
     </div>
-    <h2>17 条留言</h2>
+    </div>
+    <h2 id="comments">17 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=5f68f85b1261efb1958b2d3fa444ba06>雙耳</span>
@@ -165,6 +172,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(17)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

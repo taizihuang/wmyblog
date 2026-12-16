@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】基因工程與分子生物學的新發展（三）</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】基因工程與分子生物學的新發展（三）</h1>
     <p class="DATE">2015-08-28 11:47:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,6 +40,7 @@
 <p>但是用電子顯微鏡來研究單個有機分子，有兩個很大的困難：首先，有機分子裡的原子如碳、氫、氧等等都是很輕的元素，對電子的散射很弱，在只有單個分子的時候很難形成清晰的影像（而且是分子越小就越困難）。其次，有機分子裡的原子鍵往往經不起高強度的電子束轟擊，為了保護分子不被馬上打成碎片，電子顯微鏡必須被限制到很低的功率，這更進一步地減弱了成像的能力。解决方案的第一步是先把有機分子和它的周遭環境急速冷凍到液氮或液氦溫度，如此一來那個分子仍然保持著原本的形狀，但卻已是固態，可以承受較高劑量的電子輻射。這個技術叫做Cryo-Electron Microscopy（冷凍電鏡，簡稱Cryo-EM），而Cryo-EM最大的用途就是如上所說的用來研究單個有機分子的形狀，這時就叫做Single-Particle Cryo-Electron Microscopy（單粒子冷凍電鏡）。</p>
 <p>不過冷凍電鏡一開始的解析度仍然在兩位數的Å（2008年時是12Å），距離能真正為蛋白質分子定形還差得很遠。2008年北京清華大學的施一公教授決定全力投入冷凍電鏡的發展，很快地帶動了整個中國學術界對冷凍電鏡的熱情。經由與英國的軟體研究室的合作，施一公的團隊在去年把解析度提升到4 Å，然後在2015年八月終於發表了解析度達到3.4Å的研究結果，其重要性就在於3.4Å恰恰足以辨認有機分子裡所有的主要結構細節。施一公這篇突破性論文的研究對象是已知是Alzheimer's關鍵的蛋白質，叫做γ-Secretase。這個蛋白質有幾十種突變的變種，有些容易引起Alzheimer's，有些則相反；所以把它們的形狀確定了，對了解Alzheimer's的發生機制和治療方法將有極大的助益。因為這個突破不但有極重要的實際應用，而且也為學術界開啟了一個新的研究紀元，施一公應該可以得到諾貝爾獎；不過目前還有很多工作要做，例如這一篇論文只研究了十個比較次要的γ-Secretase變種，施一公已經宣布關於其他變種的後續論文將會很快發布，我們拭目以待。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908769_note1>
     <span class="tag"><input type="search" value=基础科研/生物 data-md5=108908769_note1 onkeydown="enter(event,$(this))"></span>
@@ -43,7 +49,8 @@
     </div>
     </div>
     </div>
-    <h2>12 条留言</h2>
+    </div>
+    <h2 id="comments">12 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=a3fc3698fdf4ec129d5e9d9d471aea6a>AFM</span>
@@ -131,6 +138,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(12)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

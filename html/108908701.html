@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】天文物理的尖端</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】天文物理的尖端</h1>
     <p class="DATE">2015-02-09 21:05:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -39,6 +44,7 @@
 <p>Planck衛星的新結論限制0.961&lt;n&lt;0.972以及r&lt;0.06，而一般暴脹論模型預測r~0.1。但是有一個模型的預測值（n=0.965，r=0.032）恰處於觀測結果的中心峰值，連它預測的Higgs粒子的質量M&gt;~116GeV都和最新的LHC實験結果125GeV吻合，這就是前面提到的俄國物理學家Starobinsky在1980年提出的R^2模型。它剛巧是最初始的暴脹論模型，也是極少數完全不須假設新粒子的模型之一。在R^2模型裡，暴脹子R就是廣義相對論裡的度量張量（Metric Tensor）十個自由度中的一個，對應著尺度變化（Scaling），所以又叫Scalaron（尺度子？）。我是Occams Razor的信徒，能不用新粒子，只須假設一個二次方R^2的位能，就能解釋所有的實験結果，對我來說是個非常優雅而有吸引力的模型。讀過前文《什麼是科學？》的人或許還記得，不論是Popper還是Lakatos，都會稱許這是真科學。</p>
 <p>天文物理學界也了解到以進一步的實験觀測來證明或證偽R^2模型是當務之急，所以現在大家正瘋搶（Mad Scramble）著改進r的測量精度，在3-5年内應該可以到達r~0.01的水平，那麼R^2模型是否成立就可以基本上確定了。這個模型還有一個特别的預測，就是它的特徵能階（Characteristic Energy Scale）異常地低，只有10^9GeV，而LHC已經達到了13TeV~10^4GeV，所以相差只有五個數量級。或許22世紀的物理學家能有幸對10^9GeV的新物理做精細的實験吧。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908701_note1>
     <span class="tag"><input type="search" value=基础科研/其他理工 data-md5=108908701_note1 onkeydown="enter(event,$(this))"></span>
@@ -61,7 +67,8 @@
     </div>
     </div>
     </div>
-    <h2>5 条留言</h2>
+    </div>
+    <h2 id="comments">5 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=ba788e3306c36e5fbaf3ce80372e6765>非常容易滑倒</span>
@@ -99,6 +106,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(5)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】如何支持這個部落格</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】如何支持這個部落格</h1>
     <p class="DATE">2018-08-23 02:08:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,6 +40,7 @@
 <p>我在看到Agadmator的例子之後，就有這樣的想法，但是一直猶豫不決。今天是我的生日，總算做了決定。既然這個博客並不是社交網站，而是網絡教學，孔夫子説過：“自行束脩以上，吾未嘗無誨焉”，那麽收束脩完全符合中國傳統禮儀；不過這裏我繼續强調“自行”兩字所代表的原則，由讀者自行決定，博客所講授的道理有多少價值。</p>
 <p>這裏是我的PayPal賬戶，供美國讀者使用：<a href="https://www.paypal.me/duduong" style="font-family:calibri , sans-serif;font-size:11.5pt;letter-spacing:0.75pt">https://www.paypal.me/duduong</a> 。請大家量力而爲，支持一個在這個渾濁的世界裏堅持説實話的人。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=114378430_note1>
     <span class="tag"><input type="search" value=其他 data-md5=114378430_note1 onkeydown="enter(event,$(this))"></span>
@@ -51,7 +57,8 @@
     </div>
     </div>
     </div>
-    <h2>64 条留言</h2>
+    </div>
+    <h2 id="comments">64 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=5ce18a594a4a76c2ea4485d8b66e17a2>无奈的小猪</span>
@@ -508,6 +515,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(64)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】前段時間很忙很煩，現在可以重新寫作了</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】前段時間很忙很煩，現在可以重新寫作了</h1>
     <p class="DATE">2016-01-06 13:53:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,8 +42,10 @@
 <p>離婚分財產，一般都必須賣掉房子。我們現在的安排是讓小孩和我在這房子繼續住三年，等他離家上大學再賣。所以我原本要在這裏安享退休生活的計劃自然也就泡湯了。三年後我應該會重入工作圈，再爲五斗米折腰；如果有讀者知道合適的工作，還請告知。我想自己年輕時原本計劃教一輩子的書，現在再重拾教書生涯也沒什麽不好。物理我離開太久，已經沒有能力發論文（事實上，因爲高能理論走上了超弦的歧途，全世界根本也就沒有任何論文值得發表）；大概是金融等方面還可以有些貢獻吧。</p>
 <p> </p>
 
+    <div id="annotations">
     </div>
-    <h2>142 条留言</h2>
+    </div>
+    <h2 id="comments">142 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=05620588aa70c193c811cd276a1db6e9>Max Yin</span>
@@ -908,6 +915,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(142)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

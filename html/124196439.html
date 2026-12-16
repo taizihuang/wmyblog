@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】我計劃搬囘臺灣謀求教職</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】我計劃搬囘臺灣謀求教職</h1>
     <p class="DATE">2019-01-19 08:38:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -34,8 +39,10 @@
 <p>我離開臺灣30多年，離開學術界也有20多年，沒有什麽人脈；如果有讀者能夠牽綫介紹，我將十分感激。我能教的科目不少，但是金融或者國際關係算是最合適的，因爲我在這兩方面有能力發表新的學術論文；其他如政治、經濟或甚至物理等等，如果只是教大學部，應該還可以勝任。</p>
 <p>有相關資訊的讀者，請用電子信函和我聯絡。如果沒有我的地址，請在訪客簿（<a href="guestbook.html" style="font-family:calibri , sans-serif;font-size:12pt">http://blog.udn.com/MengyuanWang/guestbook</a>）上留言，我再私下給你信箱地址。</p>
 
+    <div id="annotations">
     </div>
-    <h2>22 条留言</h2>
+    </div>
+    <h2 id="comments">22 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=46fb05bd482393dcfd0785f3573ead19>blackjack</span>
@@ -193,6 +200,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(22)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

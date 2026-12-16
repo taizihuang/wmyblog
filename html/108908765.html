@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【經濟】世界經濟未來走向</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【經濟】世界經濟未來走向</h1>
     <p class="DATE">2015-08-22 22:54:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,8 +42,10 @@
 <p>在中國產業升級的背景下，低工資國家可以開始承接一些勞力密集的工業，天然資源的降價又對這些財政管理不善、通貨膨脹壓力大的國家來說是天賜福音，再加上美國的復甦緩慢，聯儲會升息也就會謹慎而為，所以資金逃離的規模不會太大。總之他們在今明兩年會是當前經濟大勢的主要受益者，包括越南和印度，都可能會有超越中國的GDP成長率（當然印度有作弊的助力）；但是長期來看，他們的政治結構不容許進行根本的改革，5-10年後仍然會遭遇現在的資源出口國如巴西和俄國所面臨的種種危機。</p>
 <p>日本仍然在半死不活地撐著。安倍把匯率從2012年的1美元換80日元貶到現今的120日元，再加上拼命舉債和印鈔票，經濟上的麻醉劑已經用到接近致命的劑量，可是體制改革的大手術卻連一刀也沒有下。最近部分大企業開始靠外銷獲利，國內生產成本也有所降低（但是這是以人民生活水準的更大幅下降換來的），照理說國際競爭力應該有所恢復；很不幸的是南韓和中國正在高速衝擊日本最後的幾個高科技產業堡壘，光憑節約成本等於是飲鴆止渴（台灣的中小企業老闆同樣有這個短視近利的毛病），不能維持長期的競爭優勢；所以10年後日本將面對一個高度老齡化的社會和空心化的經濟，卻必須負擔相當於400+%GDP的政府債務（400%是一個關鍵性的節點，因為國債的利息將會超過政府稅收的總額）。我不能預言太多崩潰的細節，因為國債搞到如此之高在全世界都史無前例，只能確定日本國內的儲蓄和保險必定會被消滅大半，國家也會從先進行列跌入第三世界，有如蘇聯解體後的俄國一樣；它唯一的正面意義會是為緊跟在後的台灣做示範。短期內，日本最後的迴光返照也無法真正超出1%GDP成長率的水平（指未來兩年的平均，單季度的統計數字先天上就會有很大的噪音）。好笑的是日本政客和台灣一樣也是不務正業，整天胡扯；財政部長居然指責人民幣貶值是佔鄰居便宜。實際上過去三年，美元轉為強勢，世界主要貨幣中只有人民幣相對美元仍是上升的，而日幣恰是貶值幅度最大的。這樣厚顏無恥的顛倒黑白其實是日本文化的傳統，我想李登輝已經為我們做過20多年的示範了。</p>
 
+    <div id="annotations">
     </div>
-    <h2>80 条留言</h2>
+    </div>
+    <h2 id="comments">80 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=5fdae22b9357bcf714015916d8227300>David</span>
@@ -604,6 +611,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(80)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

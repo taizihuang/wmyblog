@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>悼念杨振宁先生</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>悼念杨振宁先生</h1>
     <p class="DATE">2025-10-18 23:08:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -31,6 +36,7 @@
     
 <p>剛剛看到楊先生過世的消息（參見<a href="https://www.guancha.cn/politics/2025_10_18_793769.shtml">《沉痛悼念！杨振宁先生因病逝世，享年103岁》</a>），内心感觸良多。楊先生不但是為量子物理畫龍點睛的全球頂尖學者，而且人品高潔、堅持求真，是當年我入物理這行的學術偶像，就連寫作的簡潔風格也是在試圖模仿他。然而2016年他以94高齡，成爲整個中國物理界唯一挺身而出，道出大對撞機真相的實話者，他的離去自然也代表著該行業内部學術良心的徹底消亡，我們這些繼承了他愛國和求真遺志的人，責任也就更重了。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=183874519_note1>
     <span class="tag"><input type="search" value=人生态度/政治/哲学 data-md5=183874519_note1 onkeydown="enter(event,$(this))"></span>
@@ -40,7 +46,8 @@
     </div>
     </div>
     </div>
-    <h2>11 条留言</h2>
+    </div>
+    <h2 id="comments">11 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=efa82a4a3e73912c47c3292e5507d100>乌鹊南飞</span>
@@ -127,6 +134,10 @@ Fatgirl</span>
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(11)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

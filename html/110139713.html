@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【海軍】談超音速彈丸</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【海軍】談超音速彈丸</h1>
     <p class="DATE">2018-02-05 10:20:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -43,6 +48,7 @@
 <p>如果電磁炮發射APFSDS，那麽40公里外的Mach數損失是0.13*40=5.2，即使初速是Mach 7（請注意，Mach 5以上這個公式其實已經不適用，實際的阻力與速度平方成正比，比速度正比更高得多，所以Mach數損失應該高於5.2，更精確的估算是5.5左右，方法參見下一個段落），終端速度也只在Mach 1.8以下（實際上是Mach 1.5），還不如雄風三型飛彈，但是卻沒有任何高爆藥，所以其破壞力也就只是一個小洞（讀者請想想雄三的純動能損害還不足以擊毀一艘小漁船，何況炮彈比飛彈更小了一百倍左右）。如果這個電磁炮平射高爆彈，那麽17公里外的Mach數損失就已經超過0.3*17=5.1，Mach 7的初速更是完全沒有意義。</p>
 <p>同樣用大一微積分，可以簡單求得在Mach 5以上，因爲阻力是與速度平方成正比，速度對距離會成指數下降，亦即v ∝ e^(-x/D)。考慮APFSDS做爲最低阻力的例子，可以求得D=5/0.13 ≈ 40公里（嘿嘿，你們以爲40公里是我隨口亂説的嗎？）；換句話説，在Mach 5以上，每40公里，速度降低為原本的37%（這是Euler常數e的倒數）。所以如果在40公里外，要求終端速度為Mach 5，那麽初速必須是5 * e ≈ Mach 14。別説這是21世紀身管材料科技不可能達到的高度，就算外星人送給我們新的超級耐磨耐熱材料，能做出Mach 14的電磁炮，空氣阻力所造成的摩擦生熱也達到Mach 5的八倍，足以融化鎢芯彈丸。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=110139713_note1>
     <span class="tag"><input type="search" value=应用技术/军事装备 data-md5=110139713_note1 onkeydown="enter(event,$(this))"></span>
@@ -66,7 +72,8 @@
     </div>
     </div>
     </div>
-    <h2>22 条留言</h2>
+    </div>
+    <h2 id="comments">22 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=488fe2eba4cedf9669eabb8434897574>遐怪</span>
@@ -224,6 +231,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(22)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

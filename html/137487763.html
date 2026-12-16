@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【歷史】【軍事】現代諸葛弩</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【歷史】【軍事】現代諸葛弩</h1>
     <p class="DATE">2020-06-01 06:16:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -49,6 +54,7 @@
 <p>其實我注意到這個滑動弩還容許另一個改進，就是可以把拉距也加倍。請注意，Sprave的設計在上圖C點對應著射手的雙臂向前平舉並排，其實完全可以讓右臂繼續前推，左臂後拉，等達到左手發弓的姿態，再轉向完成拉開主弓的第二衝程。如此一來，整個循環的X軸加長100%，初始動能也因此而再獲倍增。</p>
 <p>總結來說，一個正確設計的二衝程滑動弩，可以容許普通人在射速更高的條件下，達到一般複合弓4倍的威力，亦即大約508J的初始動能，這是長弓的兩倍半，比重型弩還要高40%，甚至高於Glock 17手槍的槍口動能（490J）；百米之内要擊穿任何中古鋼甲，完全沒有疑義。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=137487763_note1>
     <span class="tag"><input type="search" value=中国/军事装备 data-md5=137487763_note1 onkeydown="enter(event,$(this))"></span>
@@ -57,7 +63,8 @@
     </div>
     </div>
     </div>
-    <h2>9 条留言</h2>
+    </div>
+    <h2 id="comments">9 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=10ea3e272f0b6dee983e3adeae28ecc3>狐禪</span>
@@ -124,6 +131,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(9)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

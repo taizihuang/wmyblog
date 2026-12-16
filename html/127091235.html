@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【國際】【政治】21世紀之民粹</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【國際】【政治】21世紀之民粹</h1>
     <p class="DATE">2019-06-04 11:20:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -47,6 +52,7 @@
 <p>Modi剛剛在今年的大選，出乎意料地大獲全勝。我想很多旁觀者都沒有注意到，Vidya Bharati從根本上改變民意和權力結構的作用有多大。印度與土耳其不同，它與中國接壤，體量又大，它走土耳其式的宗教激化路綫，對中國的未來有更明確而直接的威脅和影響（例如與巴基斯坦開戰的可能性大幅增加）。然而我在中國智庫的產出裏，卻從來沒有看到有注意到這一點的，希望這篇文章能夠提醒相關人士。</p>
 <p>至於臺灣，更是現代民粹的先行者，既有靠仇外來牟利的無恥政客，也有真心走極端的狂熱分子。最可笑的是，臺獨連自辦學校都不須要，陳水扁把公立學校系統變成謀私的臺獨養成班，八年的馬英九政權居然什麽都不改。天下之蠢，莫過於此。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=127091235_note1>
     <span class="tag"><input type="search" value=经济/金融/战略 data-md5=127091235_note1 onkeydown="enter(event,$(this))"></span>
@@ -74,7 +80,8 @@
     </div>
     </div>
     </div>
-    <h2>44 条留言</h2>
+    </div>
+    <h2 id="comments">44 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=4278acb231ca0510ed276d0eedbe65d8>ä¸çå¯¹ç½</span>
@@ -387,6 +394,10 @@ LoveClem</span>
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(44)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

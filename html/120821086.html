@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【語言】咬文嚼字</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【語言】咬文嚼字</h1>
     <p class="DATE">2018-12-04 00:04:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -42,6 +47,7 @@
 <p>從英文的文法來看，因爲馬赫不是量，它遵循的不是3 Apples（三個蘋果），而是像Season 3（第三季）或者Platform 9¾（第九又四分之三號月臺，來自Harry Potter小説）這樣的語法結構。換句話説，“馬赫3”其實是“第三級音速比值”的意思。美國人討論龍捲風的時候，說“Category 3”（“第三級”），也是同樣的思路。</p>
 <p>有趣的是，後來《Star Trek》（《星際迷航》）幻想超光速飛行的時候，學著“Mach 3”的語法，發明了“Warp 3”這樣的速度標識，但是“Warp”顯然不是一個比值，所以它是否真是個無量值，很難説。當然，要在科幻作品裏面找邏輯，純屬浪費時間，我們把它當做一件趣談也就夠了。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=120821086_note1>
     <span class="tag"><input type="search" value=文化 data-md5=120821086_note1 onkeydown="enter(event,$(this))"></span>
@@ -58,7 +64,8 @@
     </div>
     </div>
     </div>
-    <h2>10 条留言</h2>
+    </div>
+    <h2 id="comments">10 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=aeb6ffceba68e8946d4e83e61584679e>吶吶溪</span>
@@ -132,6 +139,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(10)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

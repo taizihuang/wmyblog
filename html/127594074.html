@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【台灣】返臺隨筆</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【台灣】返臺隨筆</h1>
     <p class="DATE">2019-06-19 18:31:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -50,6 +55,7 @@
 <p>我認爲前面討論的大陸與台灣噴子的不同，在於台灣人比較不願意發表不確定的意見。用Dunning-Kruger曲綫來解釋，就是台灣的曲綫中段（對應著有部分知識的人）特別低，而大陸的曲綫那段彎的比較淺。結果是台灣的噴子少，但都來自完全無知的左側尖峰；大陸的噴子多，是因爲包括了有若干知識的人。</p>
 <p>所以大陸人普遍覺得台灣網民弱智，至少部分來自選樣偏差：台灣主要是真正弱智的人，才會到網上亂發意見，而大陸肯隨便發言的網民卻包括不少中等能力的人。以下駟對中駟，並不是公平、有代表性的比較。台灣的政治體制和綠衛兵現象，更是强迫有正確見解的人噤聲，只有政治正確的傻話空話才得以在大衆傳媒和網絡橫行。這是制度性地對公衆討論做逆淘汰，大陸並沒有這個問題。如果簡單地由公衆討論的品質而對平均智商作結論，邏輯上是無意義的。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=127594074_note1>
     <span class="tag"><input type="search" value=中国台湾/政治 data-md5=127594074_note1 onkeydown="enter(event,$(this))"></span>
@@ -58,7 +64,8 @@
     </div>
     </div>
     </div>
-    <h2>23 条留言</h2>
+    </div>
+    <h2 id="comments">23 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e03844580519b25df9ecb575a24dce14>OVL</span>
@@ -223,6 +230,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(23)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

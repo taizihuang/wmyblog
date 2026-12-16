@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】錯誤更正啓事</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】錯誤更正啓事</h1>
     <p class="DATE">2025-01-17 17:00:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -31,11 +36,17 @@
     <p>
 今天在<a href="https://www.youtube.com/watch?v=WKIWt1opejM">《龍行天下》</a>節目中，談到巴拿馬運河的部分有錯誤：我在相關網站上得到的$12000估價，其實只是頭期款；巴拿馬運河的過路費全額大致比照蘇伊士運河。考慮到水閘運行的成本，巴拿馬的確比埃及有良心，但仍然有殺價空間；那麽Trump對巴拿馬的威脅明顯類似加拿大，亦即是漫天開價的勒索手段，實際動手依然不是其真實用意。
 </p>
+    <div id="annotations">
     </div>
-    <h2>0 条留言</h2>
+    </div>
+    <h2 id="comments">0 条留言</h2>
     <div class="REPLY_LI">
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(0)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

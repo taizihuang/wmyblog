@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【美國】科學與民主</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【美國】科學與民主</h1>
     <p class="DATE">2015-01-19 22:47:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -42,8 +47,10 @@
 <p>當然，從科學的角度來看，deoxyribonucleic acid（脫氧核糖核酸）是體現基因的化學分子，所有的動植物體内都含有大量的DNA，因此如果真要强加標籤，那麼超級市場裡的東西，除了精煉的糖和鹽之類，基本上都會被含括。而且上列的警告標籤雖然乍聽之下十分聳動，實際上卻完全是廢話，DNA做為食物，當然是和開水一様地安全。</p>
 <p>我舉這個例子，是為了提醒讀者，民主是個缺陷很多很大的制度，即使100%的百姓都是善良有公德的公民，也仍然會受專門知識不足的限制和人類心理偏好的影響。在現實社會裡，自私或有仇恨惡念的選民再加上有心人對媒體報導的操弄，民主制度的缺陷會被放大幾百倍。科學原本是追求事實真相的學術，但是連高能物理在失去新實験結果40年後，互相選舉的論文審查制度一様把整個專業帶進了超弦的死胡同裡。所以我鼓勵有知識有能力的讀者，多做獨立的思考，多讀不同的意見，追求真相只有邏輯和實験是可靠的準繩，多數人、權威、大眾媒體等等都是非常不穩妥的依據。</p>
 
+    <div id="annotations">
     </div>
-    <h2>1 条留言</h2>
+    </div>
+    <h2 id="comments">1 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=1c3f85a231678affbfd7a5eed80c4126>【無★言】家喻戶曉的中國人 — 包青天</span>
@@ -54,6 +61,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(1)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

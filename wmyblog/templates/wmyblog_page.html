@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -17,8 +16,14 @@
     %for art_id, post_title, post_content, post_date, post_md5, post_tag in post_data:
     <title>${post_title}</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>${post_title}</h1>
     <p class="DATE">${post_date}</p>
     <div id="selection-popup">搜索博客</div>
@@ -31,6 +36,7 @@
     <div class="POST">
     ${post_content}
     %endfor
+    <div id="annotations">
     %for art_id, note_title, note_content, note_date, note_md5, note_tag in note_data:
     <div class="LI">
     <div class="USER" id=${note_md5}>
@@ -40,7 +46,8 @@
     </div>
     %endfor
     </div>
-    <h2>${len(comment_data)} 条留言</h2>
+    </div>
+    <h2 id="comments">${len(comment_data)} 条留言</h2>
     <div class="REPLY_LI">
     %for art_id, comment, reply, nickname, comment_date, reply_date, comment_md5, comment_tag, deleted in comment_data:
     <div class="LI">
@@ -62,6 +69,10 @@
     %endfor
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(${len(note_data)})</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(${len(comment_data)})</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

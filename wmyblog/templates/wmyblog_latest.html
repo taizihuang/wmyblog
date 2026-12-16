@@ -14,11 +14,18 @@
     </script>
     <title>最新回复</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
-    <div id="LATEST">最新回复
-        <span><a href="../rss.xml" id="rss_btn">RSS</a></span>
-        <span><a href="../search" id="search_btn">搜索</a></span>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
+    <div id="LATEST"><span>最新回复</span>
+        <a href="../rss.xml" id="rss_btn" aria-label="RSS 订阅" title="RSS 订阅">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M0 64C0 46.3 14.3 32 32 32c229.8 0 416 186.2 416 416c0 17.7-14.3 32-32 32s-32-14.3-32-32C384 253.6 226.4 96 32 96C14.3 96 0 81.7 0 64zM0 416a64 64 0 1 1 128 0A64 64 0 1 1 0 416zM32 160c159.1 0 288 128.9 288 288c0 17.7-14.3 32-32 32s-32-14.3-32-32c0-123.7-100.3-224-224-224c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>
+        </a>
     </div>
     <p class="DATE">${date}</p>
     <div id="selection-popup">搜索博客</div>
@@ -36,6 +43,6 @@
     %endfor
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
     <script src="./popup.js"></script>
     </body></html>

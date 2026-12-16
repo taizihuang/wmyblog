@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【科研】如何辨認謊言</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【科研】如何辨認謊言</h1>
     <p class="DATE">2015-10-25 16:59:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,8 +42,10 @@
 <p>Ormerod的理論是什麽呢？他認爲辨認謊言最佳的手段是忽略表情，而專注在答案的細節上；這是因爲謊話并沒有真正發生過，所以撒謊者必須自我想像，邏輯細節就容易出漏洞。Ormerod的方法就是鼓勵對方臨時多説細節，然後去找自相矛盾的地方。他的課程重點如下：1）用輕鬆聊天的口氣；2）用開放式的問題（Open Questions），鼓勵對方開展他的故事；3）用突然的話題轉變或者甚至要求時間倒敘來增加對方發明故事的腦力負擔；4）提到確切的細節時，要求對方講得更細（例如對方提到在哪裏工作，如果調查者也熟悉那個地方，就可以要求他描述上下班經過的路程和商店）；5）如果抓住謊話，先不要馬上揭穿，應該鼓勵對方繼續胡扯下去；6）觀察對方是否忽然開始遲疑，這是自我發現自己的話裏有邏輯漏洞時的典型反應。</p>
 <p>很諷刺地，媒體上對偵測謊言的描述，本身就是一個爲了戲劇性方便而發明的謊言。但是不明就裏的警察和老師，卻會帶給無辜的嫌犯和學生極大的不公和困擾。其實在辨別真假上，談話的内容要比表情有用多了；那些撲克專家就是不自覺地能夠設身處地，根據對手加注、跟注、蓋牌、過牌的種種決定來猜測他們手裏的牌，并不是靠臉上的表情來判斷的。我自己明白這個道理之後，與兒子的溝通順暢了許多；希望對讀者們也有幫助。</p>
 
+    <div id="annotations">
     </div>
-    <h2>12 条留言</h2>
+    </div>
+    <h2 id="comments">12 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=b2fe8e413b769a1c40edb9b7876462dc>世界对白</span>
@@ -126,6 +133,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(12)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

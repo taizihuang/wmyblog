@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】鳥類的演化</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】鳥類的演化</h1>
     <p class="DATE">2014-12-22 03:22:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,11 +40,17 @@
 <p>BGI對世界基因測序的主要貢獻，就在於解決了以往基因分析又貴又慢的毛病。到今年，分析一個完整的基因組序列（Whole Genome Sequencing）已經降到低於一千美元（人類），時間則短於一個月（任何物種），這就開了對每個有需要的病人都做全基因組序列分析的大門，在未來幾年，對癌症和基因病變的患者，將有決定性的幫助。在基礎學術研究上，這次對鳥類演化的系統性分析是一個很好的範例。BGI把48個有代表性的鳥類物種的全基因組序列做了出來，然後分發給不同領域的專家來做詳細的比較。那八篇Science上的主要論文，依序討論了下列的結果：1）完整而精確的鳥類演化樹；2）鳥類的演化過程；3）鳥類發聲能力的演化；4）鳥類性基因的演化；5）鳥類是如何失去牙歯的；6）鱷魚（鱷魚是現存的動物中，與鳥類血緣最近的表親）的演化；7）腦部的發聲基因在鳥類和人類之間的趨同演化；8）做了這次演化樹大分析的軟體程式的介紹。</p>
 <p>我個人對這次這麼多的新結果中，最感興趣的是第二篇論文。大家應該都知道鳥類是恐龍的後代，在6600萬年前小行星撞地所造成的白堊紀 - 第三紀滅絕事件（Cretaceous–Paleogene extinction event）中，75%的物種被滅絶了，包括所有非鳥類的恐龍。這次的研究發現只有三種鳥類在那個滅絕事件後存活了下來，分别是1）Galloanserae，即鶏、鴨、鹅等雉類的祖先，2）Paleognathae，即鴕鳥這些不會飛的鳥的祖先，3）Neoaves，所有其他的鳥類的祖先。有意思的是在滅絕事件剛結束後，其他大型動物都消失了，所以Neoaves的祖先當了好一段時間的頂級掠食者（Apex Predator）。頂級掠食者的生存壓力和其他的動物不一様，所以可以從基因裡讀出來。</p>
 
+    <div id="annotations">
     </div>
-    <h2>0 条留言</h2>
+    </div>
+    <h2 id="comments">0 条留言</h2>
     <div class="REPLY_LI">
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(0)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】孿生質數假設</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】孿生質數假設</h1>
     <p class="DATE">2015-02-01 04:29:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -39,8 +44,10 @@
 <p>學術界評價學者非常困難，用出版的記錄來決定一個人的成就只是不得已的最不壞的（Least Bad）手段；當然，絶大部分的人必須靠追救護車來出論文，其結果是遺珠的很多。連數學這様純邏輯的學科，最近20年的两個大突破都是由圈（指正規的研究職位）外的無名小卒（即張益唐和Grigori Perelman）所完成的。我很佩服他們的執著，也很慶幸他們有了美好的結局（張益唐直升了正教授，而且成為台灣中研院的院士；Perelman卻拒絶了一切金銭和職業上的回報，辭職躲回母親家，他的結局是否美好是有疑問的）。但是在學術界邊緣工作的幾十萬講師和其他工作人員，必然也有一些是懷才不遇的，大部分卻不會那麼幸運而一舉成名。我只能說，人生本就不是公平的。</p>
 <p> </p>
 
+    <div id="annotations">
     </div>
-    <h2>8 条留言</h2>
+    </div>
+    <h2 id="comments">8 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=639454a25190240833c1cbc72cfbd231>jeffchang</span>
@@ -100,6 +107,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(8)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

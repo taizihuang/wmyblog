@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【空軍】【海軍】根深蒂固的誤解（二）</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【空軍】【海軍】根深蒂固的誤解（二）</h1>
     <p class="DATE">2020-06-14 09:09:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -54,6 +59,7 @@
 <p>但是施洋很明顯地有來自艦載機飛行員的評論，那他的誤解是怎麽來的呢？我猜想是飛行員描述在陸地機場降落時，可以忽略手冊上的最佳進場速度，直接以正區的高速飛向跑道，然後Flare、減速、再慢慢著陸；要在航母上著艦，可就沒有這個選項。以前在博客上提過，我也曾經應空管中心的要求，開著小Cessna以140節的極速進場，比標準的進場速度高出一倍有餘。</p>
 <p>最新一代的戰術飛機，有著先進的電傳飛控，即使在反區深處，也可以簡單地把飛控模式設定為“Constant Descent”，這時操縱桿不直接控制水平尾翼，油門也不直接連接到引擎，而只是對飛控系統指定飛行員想要的下降坡度和速度，由電腦代爲做每秒鐘上百次的微調，使得原本一直被認爲是頂尖難度的航母著艦，一下子變成半自動的過程。連全自動著艦技術，因爲是無人機上艦的前提，也顯然已經被突破；所以下一代的艦載機飛行員，必然會有與以往大不相同的學習經歷。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=138538769_note1>
     <span class="tag"><input type="search" value=基础科研/其他理工 data-md5=138538769_note1 onkeydown="enter(event,$(this))"></span>
@@ -63,7 +69,8 @@
     </div>
     </div>
     </div>
-    <h2>2 条留言</h2>
+    </div>
+    <h2 id="comments">2 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=6daefe272d7611b00d486e25223866b5>乌鹊南飞</span>
@@ -81,6 +88,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(2)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

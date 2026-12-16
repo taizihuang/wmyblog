@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【醫療】當前世界的公共衛生危機</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【醫療】當前世界的公共衛生危機</h1>
     <p class="DATE">2015-09-04 11:13:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -36,6 +41,7 @@
 <p>這個災難性的錯誤政策決定不但浪費了一億多美元，還幫助卡特擊敗福特為新總統，而且一舉扭轉了美國民意對公共衛生的看法，此後的懷疑敵視態度至今仍在禍害全球。首先，一些公知和大師們開始編造疫苗的新危險，尤其是把自閉症硬是與疫苗扯在一起，近年來有明星出面參與了鼓吹活動後，很多家庭主婦相信了這些胡扯，拒絕讓自己的小孩打疫苗，以致一些早已絕跡的幼兒流行病又開始在美國重新氾濫，到現在仍然是雙方各執一詞的爭議。其實事實證據很明顯地不在公知的那一邊，但是造謠容易闢謠難，這個可笑又可悲的蠢事還在繼續下去。</p>
 <p>但是危害更大的是對疫苗製造商的態度轉變。經過這個慘劇（正式名稱是The 1976 Swine Flu Disaster，1976年豬流感慘劇），美國的行政、立法和司法單位轉為對疫苗製造商嚴重敵視；廠商為了避免被告上法庭，疫苗成為志願性的，而且接受疫苗的民眾必須簽免責合同。疫苗原本就是吃力不討好的生意，沒有什麼錢可賺（最賺錢的是每天都得吃的用來控制慢性病的藥，一勞永逸的治療反而不是好生意），一旦它不再受到政府的全力支持，就成了廠商的雞肋，於是開發新疫苗的經費基本上蒸發殆盡。而美國是世界生醫界的領頭羊，美國不再開發新疫苗，最吃虧的其實是熱帶貧窮國家飽受各種傳染性疾病摧殘的人民，所以至今仍有14億人患病（根據世界衛生組織的統計）。與其同時，同樣有副作用也同樣不賺錢的抗生素生意也就同樣被忽視。30多年投資欠缺的結果就是細菌的抗藥性越來越強，而新抗生素的研發管道空空如也。這連在美國的醫院都已成為一個大問題，在開發中國家自然是更糟。</p>
 <p>我以前已經多次討論過自由市場體制的極限，其實在醫療上它的問題尤其嚴重（另一個不適用市場體制的行業是法律訴訟；美國在醫療和訴訟上浪費的GDP舉世無雙，正是因為市場機制完全失效）。這不只是因為市場無法對個別人命做公平合理的定價（我以前討論過的人命估價是統計上的平均值），更因為剛剛解釋過的廠商寧可控制而不是醫好一個疾病的反常動機（Perverse Incentive）。這不但代表著今日迷信絕對自由主義經濟的美國不可能重建一個有效率的醫療體系，也是後進國家的機緣。如果中國能認清局勢，建立一個合理的醫療研發體制，將資源有效地投入到美國人有意忽視的疫苗、抗生素和其他徹底治好疾病的手段，不但是自己生化工業後來居上的好機會，而且將造福無數國內國外的貧苦民眾。在這個方向的第一步，就是要擺脫對美式藥品專利制度的迷信；美國的專利已成為完全只為大廠商謀利的手段，反而抑制了新發明的動力。中國應該模仿印度，嚴格限制藥品的專利權，寬容平價生產仿製藥的廠商，以其他方法獎勵新藥的開發（例如廣建官方的實驗室），否則在美式制度下，大者恆大，中國永遠也無法建立自己的生醫工業，也永遠只會是跨國公司壓榨的對象。</p>
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908771_note1>
     <span class="tag"><input type="search" value=工业/生物/医学 data-md5=108908771_note1 onkeydown="enter(event,$(this))"></span>
@@ -52,7 +58,8 @@
     </div>
     </div>
     </div>
-    <h2>27 条留言</h2>
+    </div>
+    <h2 id="comments">27 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=373093a3aaaab8f284867987ad976164>K.</span>
@@ -247,6 +254,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(27)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

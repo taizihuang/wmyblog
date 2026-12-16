@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【國際】有關瑞典的一些觀察</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【國際】有關瑞典的一些觀察</h1>
     <p class="DATE">2020-04-28 11:13:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -51,6 +56,7 @@
 <p>我一再說，論證必須從事實出發，聽任嚴謹的邏輯把我們帶到自然的結論，然後由這個結論決定立場。你這樣完全忽略事實和邏輯，只一再反復呐喊預設的結論和立場，不是科學的知識分子所當爲。”</p>
 <p><img src="./img/f_25667054_1.jpg"/></p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=132960072_note1>
     <span class="tag"><input type="search" value=其他地区/瑞典/医学 data-md5=132960072_note1 onkeydown="enter(event,$(this))"></span>
@@ -74,7 +80,8 @@
     </div>
     </div>
     </div>
-    <h2>21 条留言</h2>
+    </div>
+    <h2 id="comments">21 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=1ffa1894d30ddd239abf01e41cddf25a>芳草鮮美落英繽紛</span>
@@ -224,6 +231,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(21)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

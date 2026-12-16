@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【美國】言論自由的假相</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【美國】言論自由的假相</h1>
     <p class="DATE">2015-01-18 13:40:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -36,6 +41,7 @@
 <p style="text-align:center">Jim Clancy，美國有線電視新聞台的資深主播。一般美國人連高收入者在内，也常常没有太多儲蓄，一但失去工作，生活馬上落入困境，何况是永遠不可能再找到工作，的確是非常殘酷的懲罰。而且各媒體都加以報導，以求<span style="font-size:15.2px">殺鶏儆猴，和遊街示眾相比，只有程度上的差别，本質上是完全一様的。</span></p>
 <p>和中共這様的“獨裁”國家相比，美國不須面對外來的宣傳顛覆勢力，但對内部言論的控制其實卻更加嚴格，對有異見者的懲罰也更加嚴密。在中國，如果《南方週刊》的主編在微博上說某個帳户的意見是官方的<span style="font-size:15.2px">公關，根本不會有事。大陸的網民甚至有一個很常用的專門名詞，叫做“五毛黨”，它的意思是支持中共官方的意見必然是來自官方雇用的公關，薪水是五毛銭一篇文。Jim Clancy就是把两個微博帳户稱為猶太人的五毛黨而被開除的。如果你覺得被開除没什麼了不起，像Jim Clancy這様辛苦了一輩子，一夕之間一切化為烏有，從此再也不可能找到任何工作，這對比著鼓吹推翻中共憲法和政權而只有領頭者被判刑，還可以得諾貝爾獎，如果願意，美國政府更會急著通過非官方管道給你送銭，保證你家人一輩子吃穿無虞，哪一個嚇阻力大，實在很難說。</span></p>
 <p>不論如何，像Jim Clancy這様的，絶不是特例，而是大家都知道的潜規則。Jim Clancy自己也是一時興起說了真心話以後，知道麻煩大了，馬上把整個微博帳户取消，可是已經來不及了。各媒體對這事也不遮掩，照實發出，反正圈内人總也會有良心發現的時候，必須殺鶏儆猴，提醒他們說實話的嚴重後果。像這様的媒體，根本就是大金主哄騙百姓的工具，怎麼可能有真實的報導。其實連大名鼎鼎的，如Mel Gibson，幾年前喝醉酒駕車，被警察攔下來時，說出以色列是侵略者的話，那個警察也馬上在媒體上宣揚，從此Gibson的演藝生涯就完蛋了。對我來說，最可怕的是一般的美國民眾已經被徹底洗腦，連一個低層的警察都自願充當監視異見的耳目，這已經不只是獨裁（Authoritarian），而是極權（Totalitarian）了，就像文化大革命和“白色恐怖”一様地由街坊鄰居朋友來監視個人的思想言論。這様的國家社會，卻自封為民主自由的燈塔，真是最極致的諷刺反話。</p>
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908692_note1>
     <span class="tag"><input type="search" value=美国/政治/宣传 data-md5=108908692_note1 onkeydown="enter(event,$(this))"></span>
@@ -51,7 +57,8 @@
     </div>
     </div>
     </div>
-    <h2>17 条留言</h2>
+    </div>
+    <h2 id="comments">17 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=985adea00702fbb20812b921180935be>局势反转</span>
@@ -171,6 +178,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(17)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

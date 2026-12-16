@@ -1,37 +1,56 @@
-const tagbase = supabase.createClient('https://cjloskjcogrkvhpkfooz.supabase.co', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNqbG9za2pjb2dya3ZocGtmb296Iiwicm9sZSI6ImFub24iLCJpYXQiOjE2ODYwMjIyNjIsImV4cCI6MjAwMTU5ODI2Mn0.peYwcTSZcDd3SvG5Rh99jlM7uyHkUjq1klvqRt2vF5c')
+const TAG_API_URL = '/api/tag';
 
-function enter(e, el){
-    if (e.keyCode == 13) {
+function enter(e, el) {
+    if (e.key === 'Enter' || e.keyCode === 13) {
         update(el);
     }
 }
 
-function onerror(el, error){
-    var user = $(el.closest('.LI')).find('.USER')[0]
+function showTagFeedback(el, error) {
+    const input = el && el.jquery ? el[0] : el;
+    if (!input) return;
 
-    if (!error) {
-        // $('<div>').appendTo('body').addClass('alert alert-success').html('操作成功').show().delay(1500).fadeOut();
-        $("<div>").prependTo(user).addClass('alert alert-success').html('修改成功').show().delay(1500).fadeOut();
-    }else{
-        // $('<div>').appendTo('body').addClass('alert alert-success').html('操作失败，请重试').show().delay(1500).fadeOut();
-        $("<div>").prependTo(user).addClass('alert alert-success').html('修改失败，请重试').show().delay(1500).fadeOut();
-    }
+    const li = input.closest('.LI');
+    const user = li ? li.querySelector('.USER') : input.parentElement;
+    if (!user) return;
+
+    const alertEl = document.createElement('div');
+    alertEl.className = 'alert alert-success';
+    alertEl.textContent = error ? '修改失败，请确认本地标签服务正在运行' : '修改成功';
+    user.prepend(alertEl);
+
+    setTimeout(() => {
+        alertEl.style.transition = 'opacity 0.3s';
+        alertEl.style.opacity = '0';
+        setTimeout(() => alertEl.remove(), 300);
+    }, 1500);
 }
 
-async function update(el){
-    tag = el.val();
-    md5 = el.data('md5');
-    date_str = new Date().toISOString().slice(0, 19).replace('T', ' ');
+async function update(el) {
+    const input = el && el.jquery ? el[0] : el;
+    if (!input) return;
 
-    if (tag != ''){
-    $.find(`[data-md5='${md5}']`)[0].value = tag;
-    const {count, error} = await tagbase.from('tag').select('*', {count:'exact',head: true }).eq('id',md5);
-    if (count == 0) {
-        const {error} = await tagbase.from('tag').insert({id: md5, tag: tag});
-        onerror(el, error);
-    } else{
-        const { error } = await tagbase.from('tag').update({'tag': tag,'created_at': date_str}).eq('id', md5);
-        onerror(el, error);
-    };
+    const tag = input.value.trim();
+    const md5 = input.dataset.md5 || input.getAttribute('data-md5');
+    if (!tag || !md5) return;
+
+    try {
+        const response = await fetch(TAG_API_URL, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({md5: md5, tag: tag}),
+        });
+        if (!response.ok) {
+            throw new Error('Tag update failed: ' + response.status);
+        }
+        document.querySelectorAll('input[data-md5]').forEach((other) => {
+            if (other.dataset.md5 === md5) {
+                other.value = tag;
+            }
+        });
+        showTagFeedback(input, null);
+    } catch (error) {
+        console.error(error);
+        showTagFeedback(input, error);
     }
 }

@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】幾則博客事務和感言</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】幾則博客事務和感言</h1>
     <p class="DATE">2021-02-22 01:56:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -35,6 +40,7 @@
 <p>去年我寫<a href="150052301.html">《歐系文明的起源》</a>來批評“西方僞史論”，本來就是因爲看不慣這類自欺欺人的謊話。《觀察者網》的編輯是明白事理的（所以我仍然不排斥在《首頁》發表文章），已經盡心盡力想要端正視聽，昨天還發表了<a href="https://www.guancha.cn/yisituoliya/2021_02_20_581666.shtml">《證明西方“偽史”是文化自信嗎？》</a>。但是普羅大衆先天極度愚蠢；在那篇文章下的典型高贊留言是像“就想知道亞里斯多德留下的350萬字著述，需要多少隻羊的皮來書寫”。博客的老讀者應該能一眼看穿這種論述的問題何在：一個理性的辯論，要提出新論點作爲佐證，事先查證事實、檢驗邏輯的責任在於提出的那一方，亦即我一再强調的Russell’s Teapot原則。這是因爲世界上的論點有無限多，正確的真相卻只有一個，因此隨機挑對論點的機率是零，那麽沒有事實和邏輯支撐的論點根本不應該納入討論。在這個案例，亞里斯多德的著作到底有多長、寫了多少年、所需的羊皮紙有幾張、當時希臘的一塊羊皮可以削成幾層卷軸、年產量是多少等等數據的搜尋和分析，責任都在提起這個話題的人，否則既蠢又懶的人也可以不斷找新的半吊子論點，憑空創造出無限的闢謠工作量來淹死理性論述。這正是陰謀論充斥現代社會的主要機制，在乎真相的知識分子不可不察。</p>
 <p>我在幾年前，也曾因爲無暇應對噴子群衆而離開《超級大本營》軍事論壇。可笑的是，《風聞》最近還有讀者留言說，夫子有教無類，代表著儒家尊重群衆的意見；這點我已經解釋過了：“有教無類”指的是社會階級，不是學習能力和人生態度。對既蠢又懶、卻非要起鬨傳謠的人， “朽木不可雕也，糞土之牆不可杇也” 才是合適的評論。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=156668277_note1>
     <span class="tag"><input type="search" value=美国/工业/宣传 data-md5=156668277_note1 onkeydown="enter(event,$(this))"></span>
@@ -62,7 +68,8 @@
     </div>
     </div>
     </div>
-    <h2>48 条留言</h2>
+    </div>
+    <h2 id="comments">48 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=760319a33f249d7eef5ad247f529c79a>ä¸çå¯¹ç½</span>
@@ -417,6 +424,10 @@ LoveClem</span>
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(48)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

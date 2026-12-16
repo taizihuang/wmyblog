@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【台灣】愚民主政下的指鹿為馬</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【台灣】愚民主政下的指鹿為馬</h1>
     <p class="DATE">2015-08-14 19:23:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,8 +42,10 @@
 <p>整個視頻最高潮的海劍羚飛彈近迫防衛系統也一樣是卡通裝備，我們只能希望國軍海軍沒有蠢到會採用的地步。中山科學研究院的海劍羚系列改裝自AIM-9P4，而AIM-9P系列是1970年代美國研發的外銷專用響尾蛇飛彈，也就是自用的AIM-9L/M的降級版；其中AIM-9P4是全世界有全向攻擊能力的紅外線尋標頭中最原始最弱的，連1982年開始服役的AIM-9M上的早期反反制能力都沒有。根據視頻，中山科學研究院更換了前翼和後翼為折疊式的以便裝入彈箱，然後在彈身中段加了一個資料鏈接收機，懂軍事的人看到這裡就應該笑得滿地找牙了。這是因為用在近迫防衛系統的飛彈如美國的RIM-116或共軍的HHQ-10都必須自主工作才能對付飽和攻擊，所以都裝有被動式雷達接收器+全向紅外線尋標器來做雙重制導，海劍羚有資料鏈接收機就代表它自己沒有偵測雷達信號的能力，必須靠母艦提供坐標（可是沱江艦沒有對空雷達，不知要如何提供坐標）；也就是說它還是只有30多年前開發的降級版紅外線尋標頭。近迫防衛系統因為反應時間很短（從目標進入射程到擊中母艦～10秒左右）對飛彈的要求比一般的防空飛彈還要高得多，不但必須雙重制導，而且必須有極高的加速和轉向能力，AIM-9P4連做為普通的空對空飛彈都早已落伍，要做為近迫防衛飛彈自然是完全不夠格的；光是視頻中後翼仍然是1970年代的“ 自旋尾翼”就代表它沒有矢量推力噴嘴，所以又只能是笑話一個。以這樣不夠格的飛彈來擊落3倍音速的Kh-31A，而052C的HHQ-10反倒不能攔截2倍音速的雄風3型，這就是典型的卡通邏輯。</p>
 <p>指鹿為馬後一年，秦軍官兵就已經離心離德，紛紛投降項羽和劉邦。當楚漢軍進逼咸陽時，胡亥才驚慌失措地問趙高，丞相不是說叛軍不足為懼嗎？趙高被他問得煩了，決定派家兵殺了他，另立子嬰為帝。趙高的手下一進宮，胡亥身邊的人就逃得一乾二淨，只有一名太監留下來。當殺手已經迫近，胡亥知道自己不能倖免時，他對那個忠心的太監埋怨道，你們為什麼沒有警告我；那太監說，敢警告皇上的早已被您自己下令殺光了。胡亥固然愚不可及，但是2000多年後，有2000多萬人竟然齊心協力要重蹈覆轍，獎勵謊話而排斥忠言，也真是現代的新奇觀。</p>
 
+    <div id="annotations">
     </div>
-    <h2>95 条留言</h2>
+    </div>
+    <h2 id="comments">95 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=2cc6a6b8553125cff0e73494796127b4>chenwj</span>
@@ -707,6 +714,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(95)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

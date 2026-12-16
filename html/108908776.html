@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【國際】英國二三事</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【國際】英國二三事</h1>
     <p class="DATE">2015-09-23 00:04:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -36,8 +41,10 @@
 <p>英國有豐富的煤礦、石油和頁岩氣，但是基於島國環保的考慮，目前除了風電以外，主要計劃新建核電廠。雖然英國曾是民用核能的先驅之一，不過近年來產業空洞化，工業實力大不如前，已經無力自建核電站，連既有的核電廠都賣給了法國的EDF SA（Électricité de France，法國電力公司）來經營。原本EDF應該在西岸的Hinkley Point新建兩座EPR，總發電量達到3.2GW，但是EPR超支很嚴重，EDF向銀行借不足所需的245億英鎊，所以中方就提議出20億英鎊來資助Hinkley並以低價負責一些土木建設做為交換條件，來獲得東岸的Bradwell核電廠的整個興建合約。當然英國的輿論馬上大力反對，藉口是中國的核電技術必定很不安全，中國的人權紀錄很差，還有中國迫害達賴喇嘛；實際的理由則是看不下別人的好，尤其是黃種的暴發戶。就因為反對聲浪大，所以這次必須在金融方面也給些甜頭才能搞定。對中方來說，華龍一號目前只有幾個第三世界國家因外交和低價而給的訂單，如果打開英國市場，將會使所有的先進國家（除美國和日本有固有的戰略敵視之外）都不再有藉口不予考慮，那麼憑低價公平競標就可以拿下極高的市場額份，意義非同小可。我認為這次Osborne到北京最重要的任務就是要敲定這筆交換生意，不過兩個合同都還沒有簽署，我猜想是要等下個月習近平訪問英國時再高調正式簽約。</p>
 <p>我必須提醒讀者，英國絕非只為了眼前的金融利益而轉向親中，那些利益只是促成戰略大勢下必然結果的導火線。德國在去年一統江湖，成為歐盟的非正式霸主，但是歐洲老態龍鍾，已無可能與中美爭霸。做為世界的第三號人物，其戰略方向不可避免地是與前兩者保持等距離親善，希望他們互鬥兩敗俱傷。英國向來孤懸海外，與歐洲大陸若離若即，可以單邊做自己的外交和經濟決定，卻又能自動帶給西方世界尤其是歐洲很大的跟隨壓力，所以等於是把整個西方世界的政策拿來賣，獲得的價錢卻可以全部留在自己的口袋裡，不須與盟國分享；上次亜投行是如此，這次買中國核電又是如此。中國是這類對西方世界影響力的天然買家，從英國可以得到很大的折扣，可謂買賣雙方皆大歡喜，所以我對中英關係是非常樂觀的。</p>
 
+    <div id="annotations">
     </div>
-    <h2>22 条留言</h2>
+    </div>
+    <h2 id="comments">22 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=4d4bf62418326776d000b6fc8a33fe0c>Space</span>
@@ -194,6 +201,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(22)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

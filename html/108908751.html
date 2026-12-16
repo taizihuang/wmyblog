@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【台灣】如果我是總統候選人</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【台灣】如果我是總統候選人</h1>
     <p class="DATE">2015-07-06 15:33:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -43,8 +48,10 @@
 <p>如果我是總統候選人，媒體問我對民調結果的反應，我會反問：這個民調和台灣的貧民、人才與企業有什麼關係？如果沒有關係，我就不在乎。媒體問我對名嘴批評的想法，我會反問：這個名嘴和台灣的貧民、人才與企業有什麼關係？如果沒有關係，我就不在乎。媒體問我對黨籍立委脫黨的反應，我會反問：他們脫黨和台灣的貧民、人才與企業有什麼關係？如果沒有關係，我就不在乎。</p>
 <p>如果我是總統候選人，我開口只會討論台灣的貧民、人才與企業的前途，因為只有這些事是對人民有真正意義的。讓我的對手和媒體釋放煙幕、試圖困惑選民，但是我會專注在真正的政治議題上。如果我因此而落選，至少有些選民會因為我的政見而醒悟，台灣的政壇也會向正道走了一步，那麼我對台灣人民也有了交代，這是我唯一在乎的一點，因為我不是為了掌權或撈錢而當候選人的。</p>
 
+    <div id="annotations">
     </div>
-    <h2>98 条留言</h2>
+    </div>
+    <h2 id="comments">98 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=d9bb5b7d2e2b9aed1d10a5816f67fcf8>chenwj</span>
@@ -734,6 +741,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(98)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【工業】談未來的能源技術</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【工業】談未來的能源技術</h1>
     <p class="DATE">2018-11-13 13:20:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -51,6 +56,7 @@
 <p>目前有兩個技術很有希望，我尤其喜歡全釩氧化還原液流電池（Vanadium redox battery）。它滿足所有前述的五項要求，而且在物理和工程上都是很簡單而無重要障礙的。目前所需要的，是為商用做最後一些實用化細節的微調和優化，如果有足夠的政策支持，幾乎可以確定在2025年前能搞定。可惜在中國我只知道一個小團隊在做，預算也只有核聚變的零頭（絕對小於1/10，可能小於1/100）。這種資源的錯誤配置，才是我會在這個話題上反復大聲疾呼的動力。畢竟科幻小説可以是好的娛樂，甚至可以是藝術，但絕不適合做爲能源政策或治國方針。</p>
 <p>另一個技術用的是氫氣。電力供過於求的時候，電解水來產生氫，供不應求的時候，再用燃料電池（Fuel Cell）來發電。我以前解釋過，氫氣化學活性非常高，很容易爆炸，所以它的安全性是有問題的，但是因爲這裏只須要儲存氫氣而不須要運送，還是有可能剋服這個安全問題。效率上還可以，尤其是如果和高溫氣冷堆結合，後者可以先把水加熱到900°C（目前的中國技術）或者甚至1100°C（如果改用氦氣直接推動渦輪），那麽電解所需的電力更少，效率會更高，可以高於100%（並不違反熱力學定律，因爲高溫氣冷堆提供了額外的能量）。我對它的保留態度，主要源自於技術上的相對不成熟，氫氣儲存、結合高溫氣冷堆的電解和高效燃料電池都會比全釩氧化還原液流電池更複雜、更花時間、更危險。但是這些仍然是工程上可以解決的問題，所以氫儲能做爲一個技術備份，準備在2035年左右商用普及化，還是很值得投資的一個選項。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=119839154_note1>
     <span class="tag"><input type="search" value=基础科研/工业/能源/核聚变 data-md5=119839154_note1 onkeydown="enter(event,$(this))"></span>
@@ -67,7 +73,8 @@
     </div>
     </div>
     </div>
-    <h2>8 条留言</h2>
+    </div>
+    <h2 id="comments">8 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=06b5247778fe535be590cd92056f9898>南山臥蟲</span>
@@ -127,6 +134,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(8)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

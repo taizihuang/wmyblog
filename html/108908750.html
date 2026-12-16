@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【陸軍】共軍的超級大炮</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【陸軍】共軍的超級大炮</h1>
     <p class="DATE">2015-07-06 10:14:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -37,6 +42,7 @@
 <p>這是一個很有意思的謎題，我仔細想了幾天，才得到一個面面俱到的答案。請注意，127廠是北方機械公司，屬於中國兵器工業第一機械集團，而PLZ-05和PLZ-52的製造商是北方工業公司（Norinco，中國最大的裝甲車輛和火炮製造商），那要比北方機械大多了。所以這門炮的確是一門舊式的線膛炮，但是應該是北方機械公司內部的實驗品，和北方工業公司的PLZ-05和PLZ-52一點關係都沒有。因為是實驗品而不是原理樣炮，所以可以什麼都嘗試，包括共軍自動裝彈機還不能處理的一體式彈藥。雖然它主要是為自走炮設計的，但是有人在實驗期間突發奇想，做了一個簡單的APFSDS來試試看（其實一體式彈藥的最大優點就在於可以容納長徑比高達50的APFSDS，可是反正線膛和炮口制退器已經保證它不適合做專業的坦克炮，就只是試著玩兒），於是這門火炮就成了“多功能”的。這門火炮的製造年份也可以估計得出來。PzH-2000是1996年定型的，所以中北大學的設計團隊應該是在1996年之後才山寨了它的砲口制退器。Norinco是自1990年代後期開始應共軍的要求而研發PLZ-05，所以127廠有可能也是為了投標同一時期的裝備需求而和中北大學合作的。總之這門火炮大約已經是15年舊了。共軍最後顯然對這型新口徑（現役火炮是122毫米口徑的）、新彈藥的自走炮一點興趣都沒有，所以127廠實驗做完後，擺了幾年，幹脆把它送還給中北大學做紀念。</p>
 <p>以上是我的猜測，讀者認為還合理嗎？</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908750_note1>
     <span class="tag"><input type="search" value=中国/军事装备 data-md5=108908750_note1 onkeydown="enter(event,$(this))"></span>
@@ -46,7 +52,8 @@
     </div>
     </div>
     </div>
-    <h2>15 条留言</h2>
+    </div>
+    <h2 id="comments">15 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e44ab6aa2a1d6d8cc56ae1d0b4625a68>萤火</span>
@@ -155,6 +162,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(15)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

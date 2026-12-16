@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【海軍】常潛式海洋攻搜作戰平臺</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【海軍】常潛式海洋攻搜作戰平臺</h1>
     <p class="DATE">2017-05-29 05:00:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -42,6 +47,7 @@
 <p>那麽它的半潛式設計有什麽好處呢？這主要是因爲現代的預警機，可以在400-600公里之外發現5000噸級的中型艦艇，因此獨立進行偵察和作戰的水面艦艇很容易被航母戰鬥群或岸基敵軍發現並擊毀，這是現代艦隊不再有舊式巡洋艦的原因，也是我一再强調國軍自建驅逐艦是自找死路的理論基礎。要在現代戰場的複雜電磁環境裏獨立執行任務，只有高速是不夠的，必須有很强的隱身能力，亦即減低雷達截面積至少兩個數量級；因爲探測距離與截面的四次方根成正比，預警機的探測距離將被壓縮到150-200公里。美軍遵循這個思路的發展結果是DDG-1000 Zumwalt級隱身艦，但是因爲設計期間太過低估共軍的技術潛力，專注於炮擊岸上目標，完全犧牲了對艦、反潛、防空和反導性能，以至未服役就已過時。</p>
 <p>常潛攻搜艦的妙處，就在於它的隱身性能更勝Zumwalt，卻不必在外形上做太大的妥協，在武器容量、價錢和航速上，都有極大的優勢。再加上它的高速和（高速時）極淺的吃水使它對魚雷完全免疫，對反艦飛彈也因極小的雷達截面，而大幅加强了本身電子反制系統的作用，賦予它很强的戰場存活能力，因此完全可以獨立遂行偵察、打擊、防空、反潛和掩護己方潛艇等等任務（不過可能依照對不同任務的側重，會有不同的配置和型號，這應該也是爲什麽它叫做一個”平臺“的原因）。據稱共軍的第一批次訂單為三艘，但也有傳説競標仍在進行中。考慮到它的革命性新設計，我想共軍如果采用這個設計，就必須像航母系列一樣，花一段時間在各種實驗上，以學習最佳的戰術運用，并且研究設計本身的進一步優化。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908815_note1>
     <span class="tag"><input type="search" value=中国/军事装备 data-md5=108908815_note1 onkeydown="enter(event,$(this))"></span>
@@ -57,7 +63,8 @@
     </div>
     </div>
     </div>
-    <h2>55 条留言</h2>
+    </div>
+    <h2 id="comments">55 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=9a8019c44726fb18ec844b7698ada306>crztrader</span>
@@ -445,6 +452,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(2)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(55)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

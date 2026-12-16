@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【文化】表親與Cousins</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【文化】表親與Cousins</h1>
     <p class="DATE">2017-07-13 14:36:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -40,8 +45,10 @@
 <p>古代中國社會的近親通婚規則，主要反應了父系宗族社會結構，對基因重複的估算并不準確，所以現代改用親等。一等親是平均而言，有1/2基因重複的親屬，例如親子或者兄弟。二等親則是平均而言，有1/4基因重複的親屬，例如祖孫或者叔侄。三等親是1/8，四等親是1/16，等等。所以First Cousins是三等親，First Cousins Once Removed是四等親，Second Cousins則是五等親。</p>
 <p>前面說“平均而言”，是因爲兄弟姐妹雖然出自同一對父母的基因庫，卻都只得到一半，彼此之間是否重複，隨機差異很大，從同卵雙生的100%重合，到理論上完全不同，都有可能。但是平均來説，重複率是50%。親子之間，則必然是50%重合。如果是Half Siblings（同父異母或同母異父），那麽重複率是1/4。總之，血親的基因重複率，平均來説，永遠都是1/2的整數冪次。隨著基因技術的進步，這種簡單的估計可以被精準的基因解碼來取代；這或許對社會結構裏表親和Cousins的觀念會有長遠的影響。</p>
 
+    <div id="annotations">
     </div>
-    <h2>6 条留言</h2>
+    </div>
+    <h2 id="comments">6 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=426dd8870a895c08992f8d6cf1d72257>李大叔</span>
@@ -87,6 +94,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(6)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

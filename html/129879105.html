@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【宣佈】讀者須知</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【宣佈】讀者須知</h1>
     <p class="DATE">2019-10-06 05:50:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -42,6 +47,7 @@
 </li><li>爲了避免剛到博客就胡亂發言的人浪費大家的時間，UDN賬號必須有六個月以上的歷史才能留言，否則一律刪除。</li><li>因台灣當局的言論管制，本人不便繼續討論與武統相關的議題，有興趣的讀者請自行復習如<a href="128020354.html">《再談統一》</a>等既有博文。至於台灣政爭的細節，愚昧無比，也不配在此討論。</li><li>讀者留言若是我覺得有任何理由不適合保留，就會徑行刪除；刪除後堅持重發者，會被禁言或刪號。</li></ol>
 <p>嚴重或反復違反規則的人，即使不被拉黑，以後一出現也會直接刪除，我不會再浪費時間讀你的留言内容來做上述的幾項考慮。總之，能讓我來回答你的問題，是一個特權，請好自珍惜。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=129879105_note1>
     <span class="tag"><input type="search" value=逻辑/博客建设 data-md5=129879105_note1 onkeydown="enter(event,$(this))"></span>
@@ -78,7 +84,8 @@
     </div>
     </div>
     </div>
-    <h2>36 条留言</h2>
+    </div>
+    <h2 id="comments">36 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=6c8ee9ad3ed3835f7983064770665f1e>筍子</span>
@@ -369,6 +376,10 @@ joanna2025</span>
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(4)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(36)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

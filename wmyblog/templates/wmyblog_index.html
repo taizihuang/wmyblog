@@ -1,0 +1,282 @@
+    <!DOCTYPE html><html><head>
+    <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
+    <link rel="stylesheet" href="./html/init.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-1F5ZFPC2V2');
+    </script>
+    <style>
+    .LI li{
+    list-style-type: disc;
+    }
+    .LI li{
+    margin-bottom:8px;
+    }
+    a {
+    text-decoration: none;
+    }
+    .LI .title{
+    color:#000;
+    }
+    .LI .title:hover{
+    color:#f40;
+    }
+    .LI .TIME{
+    font-size:12px;
+    color:#999;
+    float:right;
+    }
+    #home-title,
+    #home-title a{
+    font-weight:bold;
+    color:rgb(58, 153, 227);
+    }
+    .FILTER_BAR{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin:8px 0 16px;
+    }
+    .FILTER_SEARCH{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    }
+    #title-search{
+    flex:1;
+    width:auto;
+    min-width:0;
+    padding:7px 12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:#fff;
+    color:#000;
+    font-size:14px;
+    box-sizing:border-box;
+    }
+    #title-search:focus{
+    outline:none;
+    border-color:#f40;
+    }
+    .FILTER_COUNT{
+    flex-shrink:0;
+    font-size:13px;
+    color:#999;
+    white-space:nowrap;
+    }
+    .SELECTED_TAGS{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    }
+    .SELECTED_TAGS[hidden]{
+    display:none;
+    }
+    .SELECTED_TAG{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    width:auto;
+    border:1px solid rgb(58, 153, 227);
+    border-radius:999px;
+    background:rgb(58, 153, 227);
+    color:#fff;
+    padding:2px 10px;
+    font-size:12px;
+    line-height:1.6;
+    font-weight:400;
+    cursor:pointer;
+    }
+    .SELECTED_TAG:hover{
+    opacity:.9;
+    }
+    .SELECTED_TAG_REMOVE{
+    font-size:12px;
+    line-height:1;
+    }
+    .ARTICLE_ROW{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    }
+    .ARTICLE_MAIN{
+    flex:1;
+    min-width:0;
+    }
+    .ARTICLE_ROW .TIME{
+    float:none;
+    flex-shrink:0;
+    }
+    .ARTICLE_TAGS{
+    display:inline-flex;
+    flex-wrap:wrap;
+    gap:5px;
+    margin-left:8px;
+    vertical-align:middle;
+    }
+    .ARTICLE_TAG{
+    width:auto;
+    border:1px solid #ddd;
+    border-radius:999px;
+    background:#fff;
+    color:#666;
+    padding:1px 7px;
+    font-size:11px;
+    line-height:1.5;
+    font-weight:400;
+    cursor:pointer;
+    }
+    .ARTICLE_TAG:hover{
+    border-color:rgb(58, 153, 227);
+    color:rgb(58, 153, 227);
+    }
+    @media (max-width: 600px) {
+    .ARTICLE_ROW{
+    display:block;
+    }
+    .ARTICLE_ROW .TIME{
+    display:block;
+    margin-top:2px;
+    font-size:11px;
+    line-height:1.4;
+    text-align:right;
+    }
+    }
+    </style>
+    <title>王孟源的博客镜像</title>
+    </head>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="./index.html">首页</a>
+    <a href="./html/new_comment.html">最新回复</a>
+    <a href="./html/transcript.html">最新访谈</a>
+    <a href="./search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
+    <h1 id="home-title"><a href="https://blog.udn.com/MengyuanWang/article">王孟源的博客镜像</a></h1>
+    <div class="FILTER_BAR">
+    <div class="FILTER_SEARCH">
+    <input type="search" id="title-search" placeholder="金融 / 戰略 / 2023" aria-label="按标题或日期搜索">
+    <span id="article-count" class="FILTER_COUNT" aria-live="polite">共 ${len(art_li)} 篇</span>
+    </div>
+    <div class="SELECTED_TAGS" id="selected-tags" aria-live="polite" hidden></div>
+    </div>
+    <ul class="LI" id="article-list">
+    <li data-hide-on-tag-filter="1"><a class="title" href="./html/guestbook.html">访客簿</a></li>
+    <li data-hide-on-tag-filter="1"><a class="title" href="./html/guancha.html">观网留言</a></li>
+    <li data-hide-on-tag-filter="1"><a class="title" href="https://book.wmyblog.site">《文集》与《访谈》v0.4.0</a><div class="TIME">2026-12-16</div></li>
+    %for url, name, time in art_li:
+    <li data-article="1" data-tags="${article_tags_json.get(url, '[]') | h}" data-title="${name | h}" data-title-trad="${article_title_forms[url][0] | h}" data-title-simp="${article_title_forms[url][1] | h}" data-date="${time | h}">
+    <div class="ARTICLE_ROW">
+    <div class="ARTICLE_MAIN"><a class="title" href="./html/${url}.html">${name}</a><span class="ARTICLE_TAGS">
+    %for tag in article_tags.get(url, []):
+    <button type="button" class="ARTICLE_TAG" data-tag="${tag | h}" aria-pressed="false">${tag | h}</button>
+    %endfor
+    </span></div>
+    <div class="TIME">${time}</div>
+    </div>
+    </li>
+    %endfor
+    </ul>
+    </div>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    <script>
+    (function () {
+        const titleSearch = document.getElementById('title-search');
+        const selectedTagsEl = document.getElementById('selected-tags');
+        if (!titleSearch || !selectedTagsEl) return;
+
+        const items = Array.from(document.querySelectorAll('#article-list li[data-article="1"]'));
+        const pinnedItems = Array.from(document.querySelectorAll('#article-list li[data-hide-on-tag-filter="1"]'));
+        const tagButtons = Array.from(document.querySelectorAll('.ARTICLE_TAG'));
+        const countEl = document.getElementById('article-count');
+        const selected = new Set();
+        const total = items.length;
+
+        const entries = items.map((item) => {
+            let tags = [];
+            try {
+                tags = JSON.parse(item.dataset.tags || '[]');
+            } catch (error) {
+                tags = [];
+            }
+            const haystack = [
+                item.dataset.title || '',
+                item.dataset.titleTrad || '',
+                item.dataset.titleSimp || '',
+                item.dataset.date || '',
+            ].join(' ').toLowerCase();
+            return { item, tags, haystack };
+        });
+
+        function applyFilter() {
+            const activeTags = Array.from(selected);
+            const keywords = titleSearch.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+            let visible = 0;
+            for (const entry of entries) {
+                const tagMatches = activeTags.every((tag) => entry.tags.includes(tag));
+                const titleMatches = keywords.every((keyword) => entry.haystack.includes(keyword));
+                const matches = tagMatches && titleMatches;
+                entry.item.style.display = matches ? '' : 'none';
+                if (matches) visible += 1;
+            }
+            const filtering = activeTags.length > 0 || keywords.length > 0;
+            countEl.textContent = filtering
+                ? '匹配 ' + visible + ' / ' + total + ' 篇'
+                : '共 ' + total + ' 篇';
+            pinnedItems.forEach((item) => {
+                item.style.display = filtering ? 'none' : '';
+            });
+        }
+
+        function renderSelectedTags() {
+            selectedTagsEl.textContent = '';
+            selectedTagsEl.hidden = selected.size === 0;
+            selected.forEach((tag) => {
+                const chip = document.createElement('button');
+                chip.type = 'button';
+                chip.className = 'SELECTED_TAG';
+                chip.dataset.tag = tag;
+                chip.setAttribute('aria-label', '移除标签 ' + tag);
+                chip.textContent = tag;
+                const remove = document.createElement('span');
+                remove.className = 'SELECTED_TAG_REMOVE';
+                remove.textContent = 'x';
+                chip.appendChild(remove);
+                chip.addEventListener('click', () => toggleTag(tag));
+                selectedTagsEl.appendChild(chip);
+            });
+        }
+
+        function updateTagButtons() {
+            tagButtons.forEach((button) => {
+                const active = selected.has(button.dataset.tag);
+                button.classList.toggle('active', active);
+                button.setAttribute('aria-pressed', String(active));
+            });
+        }
+
+        function toggleTag(tag) {
+            if (selected.has(tag)) {
+                selected.delete(tag);
+            } else {
+                selected.add(tag);
+            }
+            renderSelectedTags();
+            updateTagButtons();
+            applyFilter();
+        }
+
+        titleSearch.addEventListener('input', applyFilter);
+        tagButtons.forEach((button) => {
+            button.addEventListener('click', () => toggleTag(button.dataset.tag));
+        });
+        renderSelectedTags();
+        updateTagButtons();
+    })();
+    </script>
+    </body></html>

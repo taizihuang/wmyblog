@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【科研】統計與謊言</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【科研】統計與謊言</h1>
     <p class="DATE">2020-01-10 13:39:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -47,6 +52,7 @@
 <p><img src="./img/f_25403232_1.jpg"/></p>
 <p>事實上，在以上的分析中，除了把總就業人口改爲藍領工人的數目之外，我還必須做出好幾個額外的決定，包括用誰的數據、選擇哪個起始年份、終點年份、用工人還是工時、用藍領還是製造業、用總事故死亡數（BLS表格中的“Total Deaths”）還是净死亡數（“Preventable Deaths”）等等。每個不同的選擇都會給出不太一樣的答案；我盡力誠實、稱職地挑出最合理的選項，但是如果換成其他人就不能保證他願意或能夠做到這一點。換句話說，在統計分析的過程本身，就充滿了做主觀扭曲的誘惑，所以正確的結論其實是很罕見的。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=131522023_note1>
     <span class="tag"><input type="search" value=美国/宣传/政治 data-md5=131522023_note1 onkeydown="enter(event,$(this))"></span>
@@ -91,7 +97,8 @@
     </div>
     </div>
     </div>
-    <h2>11 条留言</h2>
+    </div>
+    <h2 id="comments">11 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=0d2bdc8ebcbf3b5058e6c23283aeadf4>芳草鮮美落英繽紛</span>
@@ -174,6 +181,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(6)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(11)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

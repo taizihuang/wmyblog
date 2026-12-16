@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【台灣】四場演講</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【台灣】四場演講</h1>
     <p class="DATE">2015-06-26 04:28:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -40,6 +45,7 @@
 <p>7. 這波中國股市上漲，是因為美國聯儲會停止了量化寬鬆，國際資金回流美國，而中共又剛好打壓了房地產，所以有大筆游資在尋求投資對象。如果中共不做處理，則會有資金流失的危險，所以有限地允許股市上升而吸收游資。當然不能讓它成為泡沫，也不能讓它跌得太慘，因此雖然會有短期的大幅震盪，長期來看應該是會維持在最近的價位。</p>
 <p>在我的第二場演講結束後，一位來自東森製作團隊的聽眾上前邀請我去和《57金錢爆》主持人楊世光先生見面。剛好郭教授有行政會議，必須更改第三場演講的時程，空出了那個時段，我就去了。楊先生的態度十分專業，我和他相談甚歡，所以也就同意在第四場演講後、回台南老家前，出席一場錄影（參見<a href="https://www.youtube.com/watch?v=WQUz8agqhSk">https://www.youtube.com/watch?v=WQUz8agqhSk</a>和<a href="https://www.youtube.com/watch?v=pHnxTTg0khc">https://www.youtube.com/watch?v=pHnxTTg0khc</a>）。楊先生說他也是這個部落格的讀者；我想他明知我人住美國，又即將回台南，卻還要急急忙忙地冒險讓一個菜鳥只上一次節目，可能是特意為我做宣傳，在此也對他致謝。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908745_note1>
     <span class="tag"><input type="search" value=中国/法国/工业 data-md5=108908745_note1 onkeydown="enter(event,$(this))"></span>
@@ -49,7 +55,8 @@
     </div>
     </div>
     </div>
-    <h2>60 条留言</h2>
+    </div>
+    <h2 id="comments">60 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=91d7a0473cb99195bac038133b9ca3b8>Bobhu</span>
@@ -470,6 +477,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(1)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(60)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

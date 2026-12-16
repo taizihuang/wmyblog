@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【台灣】【美國】Non Sequitur</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【台灣】【美國】Non Sequitur</h1>
     <p class="DATE">2015-03-09 07:43:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -34,8 +39,10 @@
 <p>既然這篇文章的題目是“Non Sequitur”，今天寫的各個段落也在邏輯上相互獨立，没有因果關係。這两天美國政界的大新聞是Hillary Clinton在國務卿的任期上，完全不用國務院的電子信箱，而是另外請人在自家裝了電子郵件服務器（Email Server）。這是違規的，不過仔細研究一下就會發現一件好玩的事：原本美國官員必須用官方電子系統的規定是因為怕私人電子郵件保密不够週全，而Hillary卻是怕國務院的電子信箱會洩漏出去而才自己另搞的。從這事我們可以看出，一方面美國政壇（尤其是共和黨）為了抹黑對手無所不用其極，所以Clinton這様樹大招風的人物必須力圖自保；另一方面，法律和規定只是為小人物（Little People）而訂的，像Hillary這様有權有勢的人，根本不把它們當回事。結果上週國會的共和黨人威脅著要Subpoena（傳喚）Hillary的私家電子信箱内容，Hillary馬上回應說没問題，當然她手下的人已經連夜把有毛病的電子郵件都先删光了。反正Clinton家在民主黨内勢力已經大到没人敢出來和Hillary搶2016年的總統提名，她的服務器有誰敢真的扣下來仔細研究？</p>
 <p>雖然早在幾年前大家就知道Hillary必然是民主黨的2016年總統候選人，共和黨的卻到現在還完全没譜。在眾多有意角逐提名的政客中，有好幾個來自佛羅里達州（Florida），包括小小布希（Jeb Bush）和參議員Marco Rubio。剛好這两位為了争取黨内的選票，都在最近幾年公開宣稱不相信全球暖化是人為的（參見<a href="http://www.washingtonpost.com/news/morning-mix/wp/2015/03/09/florida-state-most-affected-by-climate-change-reportedly-bans-term-climate-change/?tid=hp_mm&amp;hpid=z3">http://www.washingtonpost.com/news/morning-mix/wp/2015/03/09/florida-state-most-affected-by-climate-change-reportedly-bans-term-climate-change/?tid=hp_mm&amp;hpid=z3</a>）。今天的新消息是現任的佛州共和黨州長Rick Scott下令禁止該州的環保部（Florida Department of Environmental Protection）使用“Climate Change”（“氣候變化”）和“Global Warming”（“全球暖化”）两個詞彙。我在前文《漫談食品安全》裡已經提過小布希當年對瘋牛病的處置是禁止檢測；十幾年下來，共和黨不但没有長進，反而變本加利。這様一手遮天，指鹿為馬，對國家整體來說，當然是没有好處的。</p>
 
+    <div id="annotations">
     </div>
-    <h2>4 条留言</h2>
+    </div>
+    <h2 id="comments">4 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e60b7b59c889346dedc60e33a500003c>yulan</span>
@@ -67,6 +74,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(4)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

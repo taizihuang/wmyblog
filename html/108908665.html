@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【迴響】與大陸網友的問答節錄（一）</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【迴響】與大陸網友的問答節錄（一）</h1>
     <p class="DATE">2014-11-02 18:20:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -71,8 +76,10 @@
 <p>【問】我覺得樓主對美國的金融考察挺到位的。另外樓主有沒有覺得美國政治制度方面的自律性在在911以後下降得特別厲害？其實美國歷史上本不乏據有魄力和真知灼見的有識之士，但總覺得修正和制約的平衡閥門被打破了。民主黨只關心一些雞毛蒜皮的小事，共和黨本該有的穩重矜持卻被一幫極端政客趁勢搗亂。一個帝國下旋的墜落特徵已經大到無法忽視的程度。雖然本人在美國祇上過四年小學，但也是經歷過戈爾和布什的大選。多年後再看時代雜誌上對奧巴馬和羅姆尼的對決分析，感覺完全成了選秀活動。</p>
 <p>《答》你說的，很多人都有同感。不過我覺得美國政治的腐敗，其根基始於尼克森任內。不但對外開始不負責任的掠奪，對內則開放大資本公開合法地收買議員的管道（他任內修了法，建立了所謂的Lobby Industry遊說業）。這兩個改變都使得金主的實力無限膨脹。既得利益者當然不願意改革，所以改革或自律就越來越難了。</p>
 
+    <div id="annotations">
     </div>
-    <h2>3 条留言</h2>
+    </div>
+    <h2 id="comments">3 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=5778d94969bad6054922f4238a442c65>Aph</span>
@@ -97,6 +104,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(3)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

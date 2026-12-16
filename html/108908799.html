@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】談量子力學（三）</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】談量子力學（三）</h1>
     <p class="DATE">2015-12-21 14:30:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -38,6 +43,7 @@
 <p>讓我澄清一下，前面那句話并不代表物理系可以不要教相對論了。實際上相對論已經被無數的實驗直接或間接地證實了，未來幾百年人類會遭遇相對論失靈情形的可能性微乎其微。在我們的實驗範圍中，量子力學和相對論都將會繼續表現得如同是絕對正確的理論，但是邏輯上這兩者是不相容的，衹不過這個不相容性必須到所謂的Planck Scale（約爲10^19GeV，比LHC的能階高10^15倍，亦即千萬億倍）才會明顯化。量子力學的非局部性被證實，代表著在那個極高的能階上，新的Quantum Gravity（量子重力）理論必須也是非局部的，所以它會主要藉重於量子力學，相對論可能必須做較多的修正。</p>
 <p>有興趣的物理人應該先從學習BM開始，然後用BM和量子去相干論來理解最近的這些Bell實驗。在這個過程中，你或許會有疑問:用量子去相干論來看Bell實驗，兩個糾纏的粒子和測量儀器都同屬一個大量子波，那麽不管怎麽測量都衹是這個大量子波遵循波動方程式的自然演化，爲什麽會和Lorentz Transformation有衝突呢？答案在於量子力學的量子波是立足於Configuration Space，而不是Physical Space。只有在單個粒子的情形下，Configuration Space和Physical Space是同樣的。當有兩個粒子的時候，前者是兩個後者的Tensor Product（張量乘積），這個張量乘積衹有在固定坐標系才有自洽的定義。量子場論的物理場沒有Configuration Space，直接建立在Physical Space上，所以可以與相對論相容，但是也就遺失了非局部性。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=108908799_note1>
     <span class="tag"><input type="search" value=基础科研/量子技术 data-md5=108908799_note1 onkeydown="enter(event,$(this))"></span>
@@ -82,7 +88,8 @@
     </div>
     </div>
     </div>
-    <h2>29 条留言</h2>
+    </div>
+    <h2 id="comments">29 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=e4ab8e74d82c916f791cbe282caa0b2b>狐禅</span>
@@ -291,6 +298,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(5)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(29)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

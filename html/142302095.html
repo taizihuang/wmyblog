@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【邏輯】一個重要的統計悖論</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【邏輯】一個重要的統計悖論</h1>
     <p class="DATE">2020-07-09 11:49:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -130,6 +135,7 @@
 <p>美國爲了彌補蓄奴和種族歧視的歷史包袱，廣汎采納了Affirmative Action（平權措施），也是利用辛普森悖論來為錯誤政策正名。學生的成績，其主要變數是天分和努力，忽略這些因素不計，直接針對種族這個次要變數來做文章，自然就導致更嚴重的歧視，只不過受害者換成了亞裔。</p>
 <p>正因爲要做統計性的結論必須小心避免許多類似辛普森悖論的陷阱，醫學界堅持大規模隨機雙盲對照實驗其實是最基本的要求；這裏事先獨立決定的隨機取樣，就是爲了避免造成各種選擇性偏差，包括辛普森悖論在内。中醫教的信徒遇到盲腸炎或外傷時，並不優先去看中醫，只有在現代科學的能力極限外，才敢大肆吹噓沒有統計意義的軼事，這不但是不知避免選擇性偏差，而且是故意製造選擇性偏差，那麽顛倒是非自然難免，事實上顛倒是非正是他們的目的。</p>
 
+    <div id="annotations">
     <div class="LI">
     <div class="USER" id=142302095_note1>
     <span class="tag"><input type="search" value=中国/医学/管理 data-md5=142302095_note1 onkeydown="enter(event,$(this))"></span>
@@ -155,7 +161,8 @@
     </div>
     </div>
     </div>
-    <h2>43 条留言</h2>
+    </div>
+    <h2 id="comments">43 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=8dcbd01a5f3a474b3201ec7cc91d1d6e>芳草鮮美落英繽紛</span>
@@ -465,6 +472,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(3)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(43)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>

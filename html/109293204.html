@@ -2,7 +2,6 @@
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
-    <script src="supabase.js"></script>
     <script src="tag.js"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
@@ -16,8 +15,14 @@
     <link href="popup.css" rel="stylesheet" type="text/css">
     <title>【基礎科研】評悟空衛星</title>
     </head>
-    <body><div class="BODY">
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <body>
+    <nav class="SITE_NAV" aria-label="站点导航">
+    <a href="../index.html">首页</a>
+    <a href="./new_comment.html">最新回复</a>
+    <a href="./transcript.html">最新访谈</a>
+    <a href="../search/">博客搜索</a>
+    </nav>
+    <div class="BODY">
     <h1>【基礎科研】評悟空衛星</h1>
     <p class="DATE">2017-12-04 08:37:00</p>
     <div id="selection-popup">搜索博客</div>
@@ -49,8 +54,10 @@
 <p class="MsoNormal">但是在衛星設計上的失誤，這些實驗學家自己就難辭其咎了。首先他們對美國太過崇拜，以爲用衛星來測量正子/電子流是正道，只須要在能階上稍高一點，就可以在旁邊撿剩飯。其實在高能階上，統計樣本有嚴重的數量不足問題，丁肇中的AMS-02對此就有針對性的認識，不但强調衛星壽命要長，而且堅持要能夠分辨正子和電子，如此一來就可以專注在信噪比高得多的正子流上，基本避免了統計噪音的問題。</p>
 <p class="MsoNormal">至於事後拿明顯的統計噪音當作研究結果來宣傳，應該是不得已的。畢竟花了國家不少錢，如果不假裝慶祝一下，大家臉上都不好看。我在三年前有機會和John Hopkins University生物系的一位老教授聊天，那時生醫界的Replication Crisis正在風頭上，我就問他爲什麽77%-89%（這是無法複製的論文比率的估計範圍）的研究人員會願意發表不能複製的結果。他説很多研究是藥品公司資助而且指定題目的，做出來發現藥品無效，但是論文還是非要發表不可，要不然無法對資助方交代，那麽自然只好把明顯的統計噪音當做結果報告出來，反正行内人都心知肚明，一看圖表就知道是怎麽回事。這次悟空團隊也是同樣的心態。</p>
 
+    <div id="annotations">
     </div>
-    <h2>22 条留言</h2>
+    </div>
+    <h2 id="comments">22 条留言</h2>
     <div class="REPLY_LI">
     <div class="LI">
     <div class="USER"><span class="NAME" id=de6fde5c32f0c2539c38a5ff2d277855>ä¸çå¯¹ç½</span>
@@ -203,6 +210,10 @@
     </div>
     </div>
     </div>
-    <div class="BACK"><a href="../index.html">返回索引页</a></div>
+    <nav class="ARTICLE_NAV" aria-label="文章导航">
+    <a class="ARTICLE_NAV_BTN" href="#annotations">后注(0)</a>
+    <a class="ARTICLE_NAV_BTN" href="#comments">留言(22)</a>
+    <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    </nav>
     <script src="popup.js"></script>
     </body></html>
