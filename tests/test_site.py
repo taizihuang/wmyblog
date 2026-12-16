@@ -4,11 +4,13 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import quote
 
 import pandas as pd
 from bs4 import BeautifulSoup
 
 from wmyblog.config import Paths
+from wmyblog.extractors import comment2md
 from wmyblog.site import SiteBuilder
 from wmyblog.storage import write_json, write_pickle
 
@@ -55,7 +57,13 @@ class ArticleNavigationTests(unittest.TestCase):
             self.paths.comment_file,
         )
         write_pickle(
-            pd.DataFrame([{"md5": "1_article", "tag": "中国/军事装备"}]),
+            pd.DataFrame(
+                [
+                    {"md5": "1_article", "tag": "中国/军事装备"},
+                    {"md5": "1_note1", "tag": "基础科研/量子技术"},
+                    {"md5": comment2md("Comment"), "tag": "政治/美国"},
+                ]
+            ),
             self.paths.tag_file,
         )
         write_pickle(pd.DataFrame(), self.paths.guest_file)
@@ -84,6 +92,37 @@ class ArticleNavigationTests(unittest.TestCase):
         )
         self.assertLess(page.index("后注(1)"), page.index("留言(1)"))
         self.assertLess(page.index("留言(1)"), page.index(">顶部</a>"))
+
+    def test_article_tags_are_search_pills(self) -> None:
+        SiteBuilder(self.paths).render_article_pages()
+        page = BeautifulSoup(
+            (self.paths.html_dir / "1.html").read_text(encoding="utf-8"),
+            "lxml",
+        )
+        tags = page.select(".tag.with-pills")
+        self.assertEqual(len(tags), 3)
+        expected = {
+            "1_article": "中国/军事装备",
+            "1_note1": "基础科研/量子技术",
+            comment2md("Comment"): "政治/美国",
+        }
+        for container in tags:
+            md5 = container["data-md5"]
+            self.assertEqual(container["data-tag"], expected[md5])
+            pills = container.select(".tag-pill")
+            self.assertEqual(
+                [pill.get_text() for pill in pills],
+                expected[md5].split("/"),
+            )
+            for pill in pills:
+                self.assertEqual(
+                    pill["href"],
+                    "../search/?include=" + quote(pill.get_text(), safe=""),
+                )
+            tag_input = container.select_one("input.tag-edit-input")
+            self.assertIsNotNone(tag_input)
+            self.assertEqual(tag_input["value"], expected[md5])
+            self.assertEqual(tag_input["data-md5"], md5)
 
     def test_index_uses_tags_from_search_data(self) -> None:
         builder = SiteBuilder(self.paths)
@@ -116,6 +155,21 @@ class ArticleNavigationTests(unittest.TestCase):
         self.assertEqual(article["data-title-simp"], "测试标题")
         self.assertEqual(article.select_one(".title").get_text(), "測試標題")
         self.assertEqual(article["data-date"], "2020-01-01")
+        article_main = article.select_one(".ARTICLE_MAIN")
+        self.assertIsNotNone(article_main)
+        self.assertEqual(
+            [child.get("class") for child in article_main.find_all(recursive=False)],
+            [["ARTICLE_TITLE_ROW"]],
+        )
+        title_row = article.select_one(".ARTICLE_TITLE_ROW")
+        self.assertIsNotNone(title_row)
+        self.assertEqual(
+            [child.get("class") for child in title_row.find_all(recursive=False)],
+            [["TIME"], ["title"], ["ARTICLE_TAGS"]],
+        )
+        date_box = title_row.select_one(".TIME")
+        self.assertIsNotNone(date_box)
+        self.assertEqual(date_box.get_text(), "2020-01-01")
         self.assertIsNotNone(home.find(id="title-search"))
         self.assertEqual(home.find(id="article-count").get_text(), "共 1 篇")
         for href in (

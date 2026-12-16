@@ -1,4 +1,6 @@
-<!DOCTYPE html><html><head>    
+<%!
+from wmyblog.tags import render_tag_control
+%><%def name="render_tags(tag_str, md5)">${render_tag_control(tag_str, md5)}</%def><!DOCTYPE html><html><head>    
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport><meta charset=utf-8>
     <script src="jquery-1.11.3.min.js"></script>
     <link href="fSelect.css" rel="stylesheet" type="text/css">
@@ -29,7 +31,7 @@
     <div id="selection-popup">搜索博客</div>
     <div class="LI">
     <div class="USER"><span class="NAME" id=${post_md5}></span>
-    <span class="tag"><input type="search" value=${post_tag} data-md5=${post_md5} onkeydown="enter(event,$(this))"></span>
+    ${self.render_tags(post_tag, post_md5)}
     <div></div>
     <h4>原文网址：<a href="https://blog.udn.com/MengyuanWang/${art_id}">https://blog.udn.com/MengyuanWang/${art_id}</a></h4>
     <br><br>
@@ -40,7 +42,7 @@
     %for art_id, note_title, note_content, note_date, note_md5, note_tag in note_data:
     <div class="LI">
     <div class="USER" id=${note_md5}>
-    <span class="tag"><input type="search" value=${note_tag} data-md5=${note_md5} onkeydown="enter(event,$(this))"></span>
+    ${self.render_tags(note_tag, note_md5)}
     ${note_content}
     </div>
     </div>
@@ -53,7 +55,7 @@
     <div class="LI">
     <div class="USER"><span class="NAME" id=${comment_md5}>${nickname.split("| ")[-1]}</span>
     <div class="TIME">${comment_date}</div></div>
-    <span class="tag"><input type="search" value=${comment_tag} data-md5=${comment_md5} onkeydown="enter(event,$(this))"></span>
+    ${self.render_tags(comment_tag, comment_md5)}
     %if deleted:
     <input type="checkbox" class="exp" id="${comment_md5}_1">
     <div class="text1"><label class="btn" for="${comment_md5}_1"></label>

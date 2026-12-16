@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html as _html
 import json
 import logging
 import re
@@ -17,6 +18,7 @@ from .config import (
 )
 from .http import Downloader
 from .storage import read_json, read_pickle, write_json, write_text
+from .tags import render_tag_control
 
 LOGGER = logging.getLogger(__name__)
 
@@ -188,8 +190,8 @@ class TranscriptRenderer:
             )
             replacements[tag_token] = f"""
         <div class="LI">
-        <div class="USER" id={heading_id}
-        <span class="tag"><input type="search" value={heading_tag} data-md5={heading_id} onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="{_html.escape(heading_id, quote=True)}">
+        {render_tag_control(heading_tag, heading_id)}
         </div></div>
         """
 

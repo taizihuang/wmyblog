@@ -4,8 +4,10 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import quote
 
 import pandas as pd
+from bs4 import BeautifulSoup
 
 from wmyblog.config import Paths
 from wmyblog.podcast import render_podcast
@@ -72,7 +74,15 @@ class TranscriptRenderTests(unittest.TestCase):
             self.paths.transcript_file,
         )
         write_pickle(
-            pd.DataFrame(columns=["md5", "tag"]), self.paths.tag_file
+            pd.DataFrame(
+                [
+                    {
+                        "md5": "200101[test]_Intro",
+                        "tag": "基础科研/量子技术",
+                    }
+                ]
+            ),
+            self.paths.tag_file,
         )
 
     def tearDown(self) -> None:
@@ -88,6 +98,26 @@ class TranscriptRenderTests(unittest.TestCase):
         self.assertIn('<h2 id="Intro" onclick="scrollPage(\'toc\')">Intro</h2>', page)
         self.assertIn('<a onclick="scrollPage(\'Intro\')">Intro</a>', page)
         self.assertTrue((self.paths.html_dir / "transcript.html").exists())
+
+        soup = BeautifulSoup(page, "lxml")
+        tags = soup.select(".tag.with-pills")
+        self.assertEqual(len(tags), 1)
+        container = tags[0]
+        self.assertEqual(container["data-md5"], "200101[test]_Intro")
+        self.assertEqual(container["data-tag"], "基础科研/量子技术")
+        pills = container.select(".tag-pill")
+        self.assertEqual(
+            [pill.get_text() for pill in pills], ["基础科研", "量子技术"]
+        )
+        for pill in pills:
+            self.assertEqual(
+                pill["href"],
+                "../search/?include=" + quote(pill.get_text(), safe=""),
+            )
+        tag_input = container.select_one("input.tag-edit-input")
+        self.assertIsNotNone(tag_input)
+        self.assertEqual(tag_input["value"], "基础科研/量子技术")
+        self.assertEqual(tag_input["data-md5"], "200101[test]_Intro")
 
         data = json.loads(
             (self.paths.search_dir / "transcript.json").read_text(encoding="utf-8")

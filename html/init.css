@@ -278,3 +278,61 @@ h2 {
     /* margin-left: 150px;
     margin-right: 150px; */
 }
+.TRANSCRIPT_PAGE .LI > .USER{
+    text-align:center;
+}
+.tag.with-pills{
+    display:inline-flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:4px 6px;
+    margin-bottom:8px;
+    font-size:12px;
+}
+.tag-pills{
+    display:inline-flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:4px 6px;
+}
+.tag-pill{
+    display:inline-block;
+    max-width:100%;
+    padding:1px 8px;
+    border-radius:999px;
+    background:#eef2f6;
+    color:#2c3e4c;
+    font-size:12px;
+    line-height:1.6;
+    text-decoration:none;
+    overflow-wrap:anywhere;
+}
+a.tag-pill:hover{
+    background:rgb(58,153,227);
+    color:#fff;
+}
+.tag-pill-empty{
+    opacity:.65;
+}
+.tag.with-pills .tag-edit-input{
+    display:none;
+}
+html.edit-mode .tag.with-pills .tag-pills{
+    display:none;
+}
+html.edit-mode .tag.with-pills .tag-edit-input{
+    display:inline-block;
+}
+.tag-edit-input{
+    width:auto;
+    max-width:100%;
+    min-width:180px;
+    margin:0;
+    padding:2px 6px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    background:#f9f9f9;
+    color:#000;
+    font-size:12px;
+    box-sizing:border-box;
+}

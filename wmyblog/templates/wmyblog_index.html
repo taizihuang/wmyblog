@@ -26,9 +26,20 @@
     color:#f40;
     }
     .LI .TIME{
+    float:right;
+    width:96px;
+    box-sizing:border-box;
+    padding:2px 8px;
+    border:1px solid transparent;
+    border-radius:8px;
+    background:transparent;
     font-size:12px;
     color:#999;
-    float:right;
+    line-height:1.5;
+    text-align:center;
+    }
+    #article-list li[data-article="1"]{
+    list-style-type:none;
     }
     #home-title,
     #home-title a{
@@ -107,22 +118,45 @@
     flex:1;
     min-width:0;
     }
-    .ARTICLE_ROW .TIME{
-    float:none;
-    flex-shrink:0;
+    .ARTICLE_TITLE_ROW{
+    position:relative;
+    display:block;
+    }
+    .ARTICLE_TITLE_ROW .title{
+    display:inline;
+    }
+    .ARTICLE_TITLE_ROW .title::before{
+    content:"•";
+    position:absolute;
+    left:-16px;
+    top:0;
+    color:#000;
+    font-size:16px;
+    line-height:1.4;
+    }
+    .ARTICLE_TITLE_ROW .TIME{
+    float:right;
+    width:96px;
+    margin:0 0 4px 12px;
     }
     .ARTICLE_TAGS{
     display:inline-flex;
     flex-wrap:wrap;
-    gap:5px;
-    margin-left:8px;
+    align-items:center;
     vertical-align:middle;
+    gap:5px;
+    max-width:100%;
+    margin:0 0 4px 8px;
+    padding:0;
+    border:0;
+    background:transparent;
+    box-sizing:border-box;
     }
     .ARTICLE_TAG{
     width:auto;
     border:1px solid #ddd;
     border-radius:999px;
-    background:#fff;
+    background:transparent;
     color:#666;
     padding:1px 7px;
     font-size:11px;
@@ -137,13 +171,6 @@
     @media (max-width: 600px) {
     .ARTICLE_ROW{
     display:block;
-    }
-    .ARTICLE_ROW .TIME{
-    display:block;
-    margin-top:2px;
-    font-size:11px;
-    line-height:1.4;
-    text-align:right;
     }
     }
     </style>
@@ -172,12 +199,19 @@
     %for url, name, time in art_li:
     <li data-article="1" data-tags="${article_tags_json.get(url, '[]') | h}" data-title="${name | h}" data-title-trad="${article_title_forms[url][0] | h}" data-title-simp="${article_title_forms[url][1] | h}" data-date="${time | h}">
     <div class="ARTICLE_ROW">
-    <div class="ARTICLE_MAIN"><a class="title" href="./html/${url}.html">${name}</a><span class="ARTICLE_TAGS">
-    %for tag in article_tags.get(url, []):
+    <div class="ARTICLE_MAIN">
+    <div class="ARTICLE_TITLE_ROW">
+    <div class="TIME">${time}</div>
+    <a class="title" href="./html/${url}.html">${name}</a>
+    %if article_tags.get(url):
+    <div class="ARTICLE_TAGS">
+    %for tag in article_tags[url]:
     <button type="button" class="ARTICLE_TAG" data-tag="${tag | h}" aria-pressed="false">${tag | h}</button>
     %endfor
-    </span></div>
-    <div class="TIME">${time}</div>
+    </div>
+    %endif
+    </div>
+    </div>
     </div>
     </li>
     %endfor

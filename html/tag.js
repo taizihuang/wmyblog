@@ -1,5 +1,14 @@
 const TAG_API_URL = '/api/tag';
 
+function isEditMode() {
+    const value = new URLSearchParams(window.location.search).get('edit');
+    return value !== null && value.toLowerCase() === 'true';
+}
+
+if (document.documentElement && isEditMode()) {
+    document.documentElement.classList.add('edit-mode');
+}
+
 function enter(e, el) {
     if (e.key === 'Enter' || e.keyCode === 13) {
         update(el);

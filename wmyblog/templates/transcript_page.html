@@ -41,7 +41,8 @@
         }
         .TOC_TOGGLE {
             position: fixed;
-            left: 16px;
+            left: auto;
+            right: 16px;
             bottom: 144px;
             z-index: 130;
             display: inline-flex;
@@ -157,8 +158,8 @@
         }
         @media (max-width: 1239px) {
             .BACK_TOP {
-                left: 16px;
-                right: auto;
+                left: auto;
+                right: 16px;
                 bottom: 96px;
             }
             body.toc-open {
@@ -213,7 +214,7 @@
         }
     </script>
 </head>
-<body>
+<body class="TRANSCRIPT_PAGE">
     <nav class="SITE_NAV" aria-label="站点导航">
     <a href="../index.html">首页</a>
     <a href="./new_comment.html">最新回复</a>

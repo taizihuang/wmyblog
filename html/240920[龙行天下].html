@@ -41,7 +41,8 @@
         }
         .TOC_TOGGLE {
             position: fixed;
-            left: 16px;
+            left: auto;
+            right: 16px;
             bottom: 144px;
             z-index: 130;
             display: inline-flex;
@@ -157,8 +158,8 @@
         }
         @media (max-width: 1239px) {
             .BACK_TOP {
-                left: 16px;
-                right: auto;
+                left: auto;
+                right: 16px;
                 bottom: 96px;
             }
             body.toc-open {
@@ -213,7 +214,7 @@
         }
     </script>
 </head>
-<body>
+<body class="TRANSCRIPT_PAGE">
 <nav aria-label="站点导航" class="SITE_NAV">
 <a href="../index.html">首页</a>
 <a href="./new_comment.html">最新回复</a>
@@ -237,8 +238,8 @@
 <div class="POST"><div id="article_show_content"><br/>
 <br/><br/><h2><h2 id="开头" onclick="scrollPage('toc')">开头</h2></h2>
         <div class="LI">
-        <div class="USER" id=240920[龙行天下]_开头
-        <span class="tag"><input type="search" value=其他/ data-md5=240920[龙行天下]_开头 onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="240920[龙行天下]_开头">
+        <span class="tag with-pills" data-md5="240920[龙行天下]_开头" data-tag="其他/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96">其他</a></span><input type="search" class="tag-edit-input" value="其他/" data-md5="240920[龙行天下]_开头" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(16)">唐湘龙 00:16</a>
@@ -247,8 +248,8 @@
 <br/><a onclick="seek(36)">唐湘龙 00:36</a> <br/>今天和孟源，我们要谈的几个主题，我们要走得快一点，因为每个都很重要。我们先从一个公共医疗的议题开始；然后之后我们会回头来关注一下目前在中东的真主党所受到的重创，这个国家级的恐怖主义的攻击行动所产生的影响，连带的包括了俄国、北约之间的新平衡关系；再来我们再谈到西方的社会体系的崩坏，做总体来讲，我们现在谈的问题跟整个西方体系的崩坏是有核心关联的；最后我们再来谈一下军训、教育、电网等等的问题。<br/>
 <br/><h2><h2 id="戒糖与医疗" onclick="scrollPage('toc')">戒糖与医疗</h2></h2>
         <div class="LI">
-        <div class="USER" id=240920[龙行天下]_戒糖与医疗
-        <span class="tag"><input type="search" value=医学/ data-md5=240920[龙行天下]_戒糖与医疗 onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="240920[龙行天下]_戒糖与医疗">
+        <span class="tag with-pills" data-md5="240920[龙行天下]_戒糖与医疗" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="240920[龙行天下]_戒糖与医疗" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(77)">唐湘龙 01:17</a>
@@ -309,8 +310,8 @@
 <br/>（编注：参见<a href="131394982.html#131394982_note8" style="color:blue">博客后注</a>）<br/>
 <br/><h2><h2 id="俄乌战场核危机" onclick="scrollPage('toc')">俄乌战场核危机</h2></h2>
         <div class="LI">
-        <div class="USER" id=240920[龙行天下]_俄乌战场核危机
-        <span class="tag"><input type="search" value=俄罗斯/乌克兰/其他军事 data-md5=240920[龙行天下]_俄乌战场核危机 onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="240920[龙行天下]_俄乌战场核危机">
+        <span class="tag with-pills" data-md5="240920[龙行天下]_俄乌战场核危机" data-tag="俄罗斯/乌克兰/其他军事"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E4%BF%84%E7%BD%97%E6%96%AF">俄罗斯</a><a class="tag-pill" href="../search/?include=%E4%B9%8C%E5%85%8B%E5%85%B0">乌克兰</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%86%9B%E4%BA%8B">其他军事</a></span><input type="search" class="tag-edit-input" value="俄罗斯/乌克兰/其他军事" data-md5="240920[龙行天下]_俄乌战场核危机" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(1510)">唐湘龙 25:10</a>
@@ -332,8 +333,8 @@
 <br/><a onclick="seek(2216)">王孟源 36:56</a> <br/>对，他这个其实就是发泄自己的不满，对吧？而且也跟美国说，你看我连用我自己这种土制的无人机都能够达到俄国的战略目标，你如果把正规的导弹给我，那我不是能够把俄国打得一塌糊涂，对不对？但是我认为 Putin 已经出手了，应该已经是把美国暂时吓住了，在大选之前应该是没有什么太大危险。至少我希望美国人、美国的决策者智商在线，要不然的话我们红海会有很多那个美国军舰燃烧的景象，对不对？因为俄国的反舰导弹要比 Houthi 自己搞出来那些要强，对不对？<br/>
 <br/><h2><h2 id="BB机爆炸" onclick="scrollPage('toc')">BB机爆炸</h2></h2>
         <div class="LI">
-        <div class="USER" id=240920[龙行天下]_BB机爆炸
-        <span class="tag"><input type="search" value=其他地区/以色列/军事战术 data-md5=240920[龙行天下]_BB机爆炸 onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="240920[龙行天下]_BB机爆炸">
+        <span class="tag with-pills" data-md5="240920[龙行天下]_BB机爆炸" data-tag="其他地区/以色列/军事战术"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E4%BB%A5%E8%89%B2%E5%88%97">以色列</a><a class="tag-pill" href="../search/?include=%E5%86%9B%E4%BA%8B%E6%88%98%E6%9C%AF">军事战术</a></span><input type="search" class="tag-edit-input" value="其他地区/以色列/军事战术" data-md5="240920[龙行天下]_BB机爆炸" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(2273)">王孟源 37:53</a>
@@ -360,8 +361,8 @@
 <br/><a onclick="seek(3489)">王孟源 58:09</a> <br/>可能性要大一万倍，因为它的那个风险要小一万倍，而且那个代价要小一百倍，对不对？你派探员把爆炸物送到 Gold Apollo，还要让 Gold Apollo 金阿波罗的管理层跟工人全都愿意配合，而且不问问题，这个是太困难了。<br/>
 <br/><h2><h2 id="西方工业退步" onclick="scrollPage('toc')">西方工业退步</h2></h2>
         <div class="LI">
-        <div class="USER" id=240920[龙行天下]_西方工业退步
-        <span class="tag"><input type="search" value=德国/其他地区/澳大利亚/工业/管理 data-md5=240920[龙行天下]_西方工业退步 onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="240920[龙行天下]_西方工业退步">
+        <span class="tag with-pills" data-md5="240920[龙行天下]_西方工业退步" data-tag="德国/其他地区/澳大利亚/工业/管理"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%BE%B7%E5%9B%BD">德国</a><a class="tag-pill" href="../search/?include=%E5%85%B6%E4%BB%96%E5%9C%B0%E5%8C%BA">其他地区</a><a class="tag-pill" href="../search/?include=%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A">澳大利亚</a><a class="tag-pill" href="../search/?include=%E5%B7%A5%E4%B8%9A">工业</a><a class="tag-pill" href="../search/?include=%E7%AE%A1%E7%90%86">管理</a></span><input type="search" class="tag-edit-input" value="德国/其他地区/澳大利亚/工业/管理" data-md5="240920[龙行天下]_西方工业退步" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(3513)">唐湘龙 58:33</a> <br/>好，我们再从澳洲来看西方的崩坏，你为什么会觉得在澳洲会让你看到，就是说西方社会体系的崩坏？<br/>
@@ -395,8 +396,8 @@
 <br/><a onclick="seek(4578)">王孟源 01:16:18</a> <br/>不是，不是。因为他们真的就是... 欧美社会，尤其是盎萨系社会，真正的主人是... 他们的民主这个民指的不是官方的，而是非官方的人做主。非官方的人谁做主？当然是谁有钱谁做主了，对不对？他们的民主指的就是资本家做主，民有民治民享，要这样看，才是真的真意。<br/>
 <br/><h2><h2 id="提问：果糖和蔗糖" onclick="scrollPage('toc')">提问：果糖和蔗糖</h2></h2>
         <div class="LI">
-        <div class="USER" id=240920[龙行天下]_提问：果糖和蔗糖
-        <span class="tag"><input type="search" value=医学/ data-md5=240920[龙行天下]_提问：果糖和蔗糖 onkeydown="enter(event,$(this))"></span>
+        <div class="USER" id="240920[龙行天下]_提问：果糖和蔗糖">
+        <span class="tag with-pills" data-md5="240920[龙行天下]_提问：果糖和蔗糖" data-tag="医学/"><span class="tag-pills"><a class="tag-pill" href="../search/?include=%E5%8C%BB%E5%AD%A6">医学</a></span><input type="search" class="tag-edit-input" value="医学/" data-md5="240920[龙行天下]_提问：果糖和蔗糖" onkeydown="enter(event,$(this))"></span>
         </div></div>
         <br/>
 <br/><a onclick="seek(4605)">唐湘龙 01:16:45</a> <br/>因为时间关系，今天跟孟源只能聊到这地方。那孟源刚刚谈的不管是谈公共医疗的问题，那个其实是一个这个非常好的话题，而且是一个非常值得关注的问题...<br/>

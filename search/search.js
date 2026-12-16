@@ -70,23 +70,24 @@ function formatLabel() {
         }
     }
     for (var key in tag_dict) {
-        var tag_label = $('label#'+key+'-label');
-        tag_label.text(key);
-        tag_label[0].style["margin-top"] = "3px";
-        tag_label[0].style["margin-right"] = "10px";
-        tag_label[0].style["text-align"] = "center";
+        var tag_label = document.getElementById(key + '-label');
+        if (tag_label === null) continue;
+        tag_label.textContent = key;
+        tag_label.style["margin-top"] = "3px";
+        tag_label.style["margin-right"] = "10px";
+        tag_label.style["text-align"] = "center";
         switch (tag_dict[key]) {
             case -1:
-                tag_label[0].style.backgroundColor = color_bg_out;
-                tag_label[0].style.color = color_txt_out;
+                tag_label.style.backgroundColor = color_bg_out;
+                tag_label.style.color = color_txt_out;
                 break;
             case 0:
-                tag_label[0].style.backgroundColor = color_bg_off;
-                tag_label[0].style.color = color_txt_off;
+                tag_label.style.backgroundColor = color_bg_off;
+                tag_label.style.color = color_txt_off;
                 break;
             case 1:
-                tag_label[0].style.backgroundColor = color_bg_in;
-                tag_label[0].style.color = color_txt_in;
+                tag_label.style.backgroundColor = color_bg_in;
+                tag_label.style.color = color_txt_in;
                 break;
         }
     }
@@ -108,9 +109,10 @@ function formatInfo() {
 function formatCount() {
     for (var key in count_dict) {
         var value = count_dict[key]
-        var tag_label = $('label#'+key+'-label');
+        var tag_label = document.getElementById(key + '-label');
+        if (tag_label === null) continue;
         if (value > 0){
-            tag_label.text(key+"["+String(value)+"]");
+            tag_label.textContent = key+"["+String(value)+"]";
         }
     }
 }

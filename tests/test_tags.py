@@ -8,7 +8,7 @@ import pandas as pd
 
 from wmyblog.config import Paths
 from wmyblog.storage import read_pickle, write_pickle
-from wmyblog.tags import update_tag
+from wmyblog.tags import load_tags, migrate_tags, update_tag
 
 
 class UpdateTagTests(unittest.TestCase):
@@ -57,6 +57,33 @@ class UpdateTagTests(unittest.TestCase):
         updated = update_tag(self.paths, "c", "new-c")
         self.assertEqual(list(updated["md5"]), ["c"])
         self.assertEqual(list(updated["tag"]), ["new-c"])
+        self.assertTrue(pd.notna(updated.loc[0, "created_date"]))
+
+    def test_legacy_rows_share_one_created_date(self) -> None:
+        tags = load_tags(self.paths)
+        self.assertIn("created_date", tags.columns)
+        self.assertTrue(pd.notna(tags["created_date"]).all())
+        self.assertEqual(tags["created_date"].nunique(), 1)
+
+    def test_new_rows_get_a_new_created_date(self) -> None:
+        updated = update_tag(self.paths, "c", "new-c")
+        old_dates = updated.loc[updated["md5"] != "c", "created_date"]
+        new_date = updated.loc[updated["md5"] == "c", "created_date"].iloc[0]
+        self.assertEqual(old_dates.nunique(), 1)
+        self.assertGreater(new_date, old_dates.iloc[0])
+
+    def test_updating_a_tag_refreshes_created_date(self) -> None:
+        updated = update_tag(self.paths, "a", "new-a")
+        changed = updated.loc[updated["md5"] == "a", "created_date"]
+        untouched = updated.loc[updated["md5"] == "b", "created_date"].iloc[0]
+        self.assertEqual(changed.nunique(), 1)
+        self.assertGreater(changed.iloc[0], untouched)
+
+    def test_migration_persists_created_date(self) -> None:
+        migrate_tags(self.paths)
+        stored = read_pickle(self.paths.tag_file)
+        self.assertIn("created_date", stored.columns)
+        self.assertEqual(stored["created_date"].nunique(), 1)
 
 
 if __name__ == "__main__":

@@ -58,6 +58,8 @@ class LocalServerTests(unittest.TestCase):
 
         stored = read_pickle(self.paths.tag_file)
         self.assertEqual(list(stored["tag"]), ["new-a"])
+        self.assertIn("created_date", stored.columns)
+        self.assertTrue(pd.notna(stored["created_date"]).all())
 
     def test_static_site_is_served_but_repo_data_is_not(self) -> None:
         with urllib.request.urlopen(f"{self.base}/html/index.html") as response:
