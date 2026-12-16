@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 from wmyblog.config import Paths
 from wmyblog.extractors import comment2md
 from wmyblog.site import SiteBuilder
-from wmyblog.storage import write_json, write_pickle
+from wmyblog.storage import read_pickle, write_json, write_pickle
 
 
 class ArticleNavigationTests(unittest.TestCase):
@@ -149,6 +149,34 @@ class ArticleNavigationTests(unittest.TestCase):
             ["#", "#"],
         )
         self.assertIsNotNone(page.select_one('script[src="anchor.js"]'))
+
+    def test_floor_prefix_removed_from_comments(self) -> None:
+        comments = read_pickle(self.paths.comment_file)
+        reply_date = pd.Timestamp("2020-01-03 05:00")
+        comments.loc[0, "nickname"] = "13樓.\r\nreader"
+        comments.loc[0, "reply"] = "Reply"
+        comments.loc[0, "first_reply_date"] = reply_date
+        comments.loc[0, "latest_reply_date"] = reply_date
+        write_pickle(comments, self.paths.comment_file)
+
+        SiteBuilder(self.paths).render_article_pages()
+        latest = BeautifulSoup(
+            (self.paths.html_dir / "new_comment.html").read_text(
+                encoding="utf-8"
+            ),
+            "lxml",
+        )
+        article = BeautifulSoup(
+            (self.paths.html_dir / "1.html").read_text(encoding="utf-8"),
+            "lxml",
+        )
+
+        self.assertNotIn("樓.", latest.get_text())
+        self.assertIn("測試標題 | reader", latest.get_text())
+        self.assertEqual(
+            article.select_one(".REPLY_LI .USER .NAME").get_text(),
+            "reader",
+        )
 
     def test_page_headers_and_lists_use_shared_layout(self) -> None:
         builder = SiteBuilder(self.paths)

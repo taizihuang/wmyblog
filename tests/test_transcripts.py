@@ -149,6 +149,11 @@ class TranscriptRenderTests(unittest.TestCase):
         )
         self.assertEqual(len(data["transcript"]), 2)
         self.assertEqual(data["transcript"][1]["title"], "Intro")
+        self.assertEqual(data["transcript"][0]["anchor"], "Intro")
+        self.assertEqual(data["transcript"][1]["anchor"], "Intro")
+        self.assertEqual(
+            data["transcript"][1]["md5"], "200101[test]_Intro"
+        )
 
     def test_podcast_feed(self) -> None:
         render_podcast(self.paths)

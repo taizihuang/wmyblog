@@ -30,6 +30,16 @@ _BLOCK_HTML = re.compile(
     r"<(?:p|div|h[1-6]|ul|ol|li|blockquote|pre|table|figure|section|article)\b",
     re.IGNORECASE,
 )
+_FLOOR_PREFIX = re.compile(r"^\s*\d+[樓楼][.。．]\s*")
+
+
+def strip_floor_prefix(nickname: str) -> str:
+    """Remove the UDN floor prefix from a displayed nickname."""
+
+    match = _FLOOR_PREFIX.match(nickname)
+    if match is None:
+        return nickname
+    return nickname[match.end() :].strip() or nickname
 
 
 def _is_block_html(text: str) -> bool:
@@ -220,6 +230,7 @@ class CommentFormatter:
             comment = _strip_redundant_paragraph_breaks(comment)
 
             nickname = str(row.nickname).replace("\u3000", " ")
+            nickname = strip_floor_prefix(nickname)
             nickname = f"{self.title_for(row.id)} | {nickname}"
             comment_date = row.comment_date.strftime("%Y-%m-%d %H:%M")
 

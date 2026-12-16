@@ -9,6 +9,7 @@ from wmyblog.comments import (
     CommentFormatter,
     extract_annotation_date,
     merge_comment_tag,
+    strip_floor_prefix,
     update_comment_records,
 )
 from wmyblog.extractors import comment2md
@@ -49,6 +50,22 @@ def comment_row(
         "latest_reply_date": first_reply,
         "deleted": deleted,
     }
+
+
+class NicknameTests(unittest.TestCase):
+    def test_strips_udn_floor_prefix(self) -> None:
+        self.assertEqual(
+            strip_floor_prefix("13樓. 百年未有之大變局"),
+            "百年未有之大變局",
+        )
+        self.assertEqual(
+            strip_floor_prefix("158樓.\r\npedagogicM"),
+            "pedagogicM",
+        )
+        self.assertEqual(
+            strip_floor_prefix("百年未有之大變局"),
+            "百年未有之大變局",
+        )
 
 
 class MergeCommentTagTests(unittest.TestCase):
@@ -154,6 +171,29 @@ class CommentFormatterTests(unittest.TestCase):
         self.assertEqual(record.tag, "tag/x/y")
         self.assertIn("2021-01-04 05:06 修改", record.reply)
         self.assertTrue(record.deleted)
+
+    def test_comment_nickname_strips_floor_prefix(self) -> None:
+        frame = pd.DataFrame(
+            [
+                {
+                    "id": "1",
+                    "comment": "comment",
+                    "reply": "",
+                    "nickname": "13樓.\r\n百年未有之大變局",
+                    "comment_date": pd.Timestamp("2021-01-02 03:04"),
+                    "first_reply_date": pd.NaT,
+                    "latest_reply_date": pd.NaT,
+                    "md5": "m1",
+                    "tag": "empty/",
+                    "deleted": False,
+                }
+            ]
+        )
+        record = self.formatter.format_comments(frame)[0]
+        self.assertEqual(
+            record.nickname,
+            "Fallback title | 百年未有之大變局",
+        )
 
     def test_block_html_newlines_do_not_create_extra_breaks(self) -> None:
         frame = pd.DataFrame(

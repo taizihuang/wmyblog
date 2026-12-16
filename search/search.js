@@ -20,15 +20,17 @@ var tag_dict = {};
 var count_dict = {};
 var start_date = $("#startDate").val();
 var end_date = $("#endDate").val();
-var is_online;
+var is_online = true;
 var cdn_url = "https://cdn.jsdmirror.com/gh/taizihuang/wmyblog@main/search"; 
-var search_dir = cdn_url; 
-var color_bg_off = '#E7ECEF';
-var color_txt_off = '#2C3E4C';
-var color_bg_in = 'rgb(58,153,227)';
-var color_txt_in = '#FAF8F5';
-var color_bg_out = '#a72b4a';
-var color_txt_out = '#FAF8F5';
+var search_dir = cdn_url;
+var search_request_id = 0;
+var tag_group_titles = {
+    "region": "地区",
+    "stem": "理工",
+    "social": "社科",
+    "military": "军事",
+    "special": "专题",
+};
 
 
 function updateDate() {
@@ -36,60 +38,100 @@ function updateDate() {
     end_date = $("#endDate").val();
 }
 
+function escapeHtml(value) {
+    return String(value === null || value === undefined ? "" : value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
+function applyChipState(label, state) {
+    if (!label) return;
+    label.classList.remove("is-active", "is-excluded");
+    if (state > 0) {
+        label.classList.add("is-active");
+    } else if (state < 0) {
+        label.classList.add("is-excluded");
+    }
+}
+
+function formatTagControl(tag, md5) {
+    var rawTag = tag === null || tag === undefined ? "" : String(tag);
+    var rawMd5 = md5 === null || md5 === undefined ? "" : String(md5);
+    var parts = rawTag.split("/")
+        .map(function (part) { return part.trim(); })
+        .filter(function (part) { return part !== "" && part !== "empty"; });
+    var pills;
+    if (parts.length) {
+        pills = parts.map(function (part) {
+            return '<a class="tag-pill" href="../search/?include=' +
+                encodeURIComponent(part) + '">' + escapeHtml(part) + '</a>';
+        }).join("");
+    } else {
+        pills = '<span class="tag-pill tag-pill-empty">未分类</span>';
+    }
+    return '<span class="tag with-pills" data-md5="' + escapeHtml(rawMd5) +
+        '" data-tag="' + escapeHtml(rawTag) + '">' +
+        '<span class="tag-pills">' + pills + '</span>' +
+        '<input type="search" class="tag-edit-input" value="' +
+        escapeHtml(rawTag) + '" data-md5="' + escapeHtml(rawMd5) +
+        '" onkeydown="enter(event,$(this))"></span>';
+}
+
+function resultAnchor(item, type) {
+    if (type === "访谈章节") {
+        // Chapter results are anchored by their title, which is the rendered
+        // h2 id. The transcript-level record keeps its own chapter anchor.
+        if (item.anchor && item.anchor !== item.title) {
+            return item.anchor;
+        }
+        return item.title || item.anchor || item.md5 || "";
+    }
+    if (Object.prototype.hasOwnProperty.call(item, "anchor")) {
+        return item.anchor || "";
+    }
+    return item.md5 || "";
+}
+
 function buildTag() {
-    var cat_str = "";
+    var groups = document.getElementById("search-tag-groups");
+    if (!groups) return;
+
+    var groups_str = "";
     for (var key in tag_cat_dict) {
-        cat_str += `<div class="${key}">`;
+        groups_str += '<div class="SEARCH_FILTER_ROW">';
+        groups_str += '<span class="SEARCH_FILTER_TITLE">' +
+            escapeHtml(tag_group_titles[key] || key) + '</span>';
+        groups_str += '<div class="SEARCH_CHIPS ' + escapeHtml(key) + '">';
         for (var idx in tag_cat_dict[key]) {
             var tag = tag_cat_dict[key][idx];
-            cat_str += `<label for="${tag}" id="${tag}-label" style="">${tag}</label>`;
-            cat_str += `<input type="checkbox" id="${tag}" onclick="switchTag(this.id)">`;
+            groups_str += '<label for="' + escapeHtml(tag) +
+                '" id="' + escapeHtml(tag) +
+                '-label" class="SEARCH_CHIP">' + escapeHtml(tag) + '</label>';
+            groups_str += '<input type="checkbox" id="' + escapeHtml(tag) +
+                '" onclick="switchTag(this.id)">';
             tag_dict[tag] = 0;
         }
-        cat_str += "</div>";
+        groups_str += "</div></div>";
     }
-    $(".category").after(cat_str);
+    groups.innerHTML = groups_str;
     formatLabel();
 }
 
 function formatLabel() {
     for (var key in cat_dict) {
-        var cat_label = $('label#'+key+'-label');
-        cat_label.text(key);
-        cat_label[0].style["margin-bottom"] = "10px";
-        cat_label[0].style["text-align"] = "center";
-        switch (cat_dict[key]) {
-            case 0:
-                cat_label[0].style.backgroundColor = color_bg_off;
-                cat_label[0].style.color = color_txt_off;
-                break;
-            case 1:
-                cat_label[0].style.backgroundColor = color_bg_in;
-                cat_label[0].style.color = color_txt_in;
-                break;
-        }
+        var cat_label = document.getElementById(key + '-label');
+        if (cat_label === null) continue;
+        cat_label.textContent = key;
+        applyChipState(cat_label, cat_dict[key]);
     }
     for (var key in tag_dict) {
         var tag_label = document.getElementById(key + '-label');
         if (tag_label === null) continue;
         tag_label.textContent = key;
-        tag_label.style["margin-top"] = "3px";
-        tag_label.style["margin-right"] = "10px";
-        tag_label.style["text-align"] = "center";
-        switch (tag_dict[key]) {
-            case -1:
-                tag_label.style.backgroundColor = color_bg_out;
-                tag_label.style.color = color_txt_out;
-                break;
-            case 0:
-                tag_label.style.backgroundColor = color_bg_off;
-                tag_label.style.color = color_txt_off;
-                break;
-            case 1:
-                tag_label.style.backgroundColor = color_bg_in;
-                tag_label.style.color = color_txt_in;
-                break;
-        }
+        applyChipState(tag_label, tag_dict[key]);
     }
 }
 
@@ -144,26 +186,49 @@ function enter_search(e) {
     }
 };
 
+function scrollToResults() {
+    var results = document.getElementById("search-result");
+    if (!results || typeof results.scrollIntoView !== "function") return;
+    results.scrollIntoView({behavior: "smooth", block: "start"});
+}
+
 function search() {
+    var request_id = ++search_request_id;
     count_dict = {};
 
     formatInfo();
 
+    var requests = [];
     if (cat_dict["正文"] > 0) {
-        searchArticle();
+        requests.push(searchArticle());
     }
     if (cat_dict["后注"] > 0) {
-        searchAnnotation();
+        requests.push(searchAnnotation());
     }
     if (cat_dict["访谈"] > 0) {
-        searchTranscript();
+        requests.push(searchTranscript());
     }
     if (cat_dict["问答"] > 0 | cat_dict["仅回复"] > 0) {
-        searchComment();
+        requests.push(searchComment());
     }
 
     buildURL();
     formatLabel();
+    // Show the loading state immediately, then align again once results render.
+    scrollToResults();
+
+    if (requests.length === 0) {
+        return;
+    }
+    var pending = requests.length;
+    requests.forEach(function (request) {
+        request.always(function () {
+            pending -= 1;
+            if (pending === 0 && request_id === search_request_id) {
+                scrollToResults();
+            }
+        });
+    });
 }
 
 function tagCount(el) {
@@ -284,6 +349,13 @@ function formatKeyword(item, i, keywords, type) {
     var tag = item.tag;
     var md5 = item.md5;
     var content = item.content.trim().replace(/<[^>]+>/g, "").toLowerCase();
+    var anchor = resultAnchor(item, type);
+    var result_url = `../html/${escapeHtml(id)}.html`;
+    if (anchor) {
+        result_url += `#${escapeHtml(anchor)}`;
+    }
+    var anchor_label = type === "后注" ? "复制后注链接" :
+        (type === "访谈章节" ? "复制章节链接" : "复制正文链接");
 
     var content_str = "";
     var match_content = "";
@@ -329,13 +401,19 @@ function formatKeyword(item, i, keywords, type) {
         });
     }
 
-    content_str += "<ul class='article-result-item'><div class='LI'><div class='USER'>"
-    content_str += `${type} ${i+1}. <a href='../html/${id}.html#${md5}' target='_blank' class='search-result-title'>`
-    content_str += `${title}</a>`;
-    content_str += `<div class='TIME'>${date}</div></div>`;
-    content_str += `<span class='tag'><input type='search' value=${tag} data-md5=${md5} onkeydown='enter(event,$(this))'></span></div>`;
-    content_str += `<p class="search-result">${match_content}...</p></ul>`;
-    tag.split('/').forEach(tagCount);
+    content_str += `<li class="SEARCH_RESULT">`;
+    content_str += `<div class="TIME">${escapeHtml(date)}</div>`;
+    content_str += `<a class="ANCHOR" href="${result_url}" aria-label="${anchor_label}" title="${anchor_label}">#</a>`;
+    content_str += `<a href="${result_url}" target="_blank" class="title search-result-title">`;
+    content_str += `${escapeHtml(title)}</a>`;
+    content_str += `<div class="SEARCH_RESULT_META">`;
+    content_str += `<span class="SEARCH_RESULT_KIND">${escapeHtml(type)} ${i+1}</span>`;
+    content_str += `${formatTagControl(tag, md5)}</div>`;
+    if (match_content) {
+        content_str += `<p class="search-result">${match_content}...</p>`;
+    }
+    content_str += `</li>`;
+    String(tag || "").split('/').forEach(tagCount);
     return content_str
 }
 
@@ -357,7 +435,7 @@ function searchContent(type_dict) {
         }
     }
 
-    $.ajax({
+    return $.ajax({
         url: search_dir + `/${type_dict["type"]}.json`,
         method: 'GET',
         dataType: 'json',
@@ -398,7 +476,7 @@ function searchArticle() {
         "type": "article",
         "type_str": "正文"
     };
-    searchContent(type_dict);
+    return searchContent(type_dict);
 }
 
 function searchAnnotation() {
@@ -408,7 +486,7 @@ function searchAnnotation() {
         "type": "annotation",
         "type_str": "后注"
     };
-    searchContent(type_dict);
+    return searchContent(type_dict);
 }
 
 function searchTranscript() {
@@ -418,7 +496,7 @@ function searchTranscript() {
         "type": "transcript",
         "type_str": "访谈章节"
     };
-    searchContent(type_dict);
+    return searchContent(type_dict);
 }
 
 function filterKeywordComment(item, tag_list, keywords) {
@@ -477,6 +555,7 @@ function formatKeywordComment(item, i, keywords) {
     var reply = item.reply;
     var date = item.date;
     var tag = item.tag;
+    var result_url = `../html/${escapeHtml(id)}.html#${escapeHtml(md5)}`;
     var reply_str = "";
 
     var new_keywords = [];
@@ -497,13 +576,17 @@ function formatKeywordComment(item, i, keywords) {
     comment = comment.replace('\n','<br><br>');
     reply = reply.replace("\n", '<br><br>');
     reply_str += "<div class='LI'><div class='USER'>";
+    reply_str += `<a class="ANCHOR" href="${result_url}" aria-label="复制留言链接" title="复制留言链接">#</a>`;
     reply_str += `<span class='NAME'>问答 ${i+1}. `;
-    reply_str += `<a href='../html/${id}.html#${md5}' target='_blank'>${nickname}</a></span>`;
-    reply_str += `<div class='TIME'>${date}</div></div>`;
-    reply_str += `<span class='tag'><input type='search' value=${tag} data-md5=${md5} onkeydown='enter(event,$(this))'></span>`;
+    reply_str += `<a href="${result_url}" target='_blank'>${escapeHtml(nickname)}</a></span>`;
+    reply_str += `<div class='TIME'>${escapeHtml(date)}</div></div>`;
+    reply_str += formatTagControl(tag, md5);
     reply_str += `<div class='SAY'>${comment}</div>`;
-    reply_str += `<div class='REPLY'>${reply}</div></div>`;
-    tag.split('/').forEach(tagCount);
+    if (reply.length) {
+        reply_str += `<div class='REPLY'>${reply}</div>`;
+    }
+    reply_str += `</div>`;
+    String(tag || "").split('/').forEach(tagCount);
     return reply_str
 }
 
@@ -525,7 +608,7 @@ function searchComment() {
         }
     }
 
-    $.ajax({
+    return $.ajax({
         url: search_dir + "/comment.json",
         method: 'GET',
         dataType: 'json',
@@ -549,7 +632,6 @@ function searchComment() {
             var reply_str_list = commentData.map((item, idx) => formatKeywordComment(item, idx, keywords));
             var comment_count = reply_str_list.length; 
             var reply_str = reply_str_list.join("");
-            reply_str += "</div></div>";
 
             $comment.html(reply_str);
             $comment_count.html(`<a href="#reply_li">搜索到 ${comment_count} 条问答</a>`);

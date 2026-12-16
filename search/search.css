@@ -1,0 +1,359 @@
+/* Search-page styles; the shared page layout lives in ../html/init.css. */
+
+.SEARCH_PANEL {
+    margin: 0 0 16px;
+}
+
+.SEARCH_BAR {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.SEARCH_PAGE #search-input {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    height: 42px;
+    margin: 0;
+    padding: 0 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    color: #000;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.SEARCH_PAGE #search-input::placeholder {
+    color: #aaa;
+}
+
+.SEARCH_PAGE #search-input:focus {
+    outline: none;
+    border-color: #3a99e3;
+    box-shadow: 0 0 0 3px rgba(58, 153, 227, .12);
+}
+
+.SEARCH_PAGE .SEARCH_BAR button {
+    flex: 0 0 auto;
+    width: auto;
+    height: 42px;
+    margin: 0;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 8px;
+    background: rgb(58, 153, 227);
+    color: #fff;
+    font-size: 14px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color .15s ease;
+}
+
+.SEARCH_PAGE .SEARCH_BAR button:hover {
+    background: #2b82c9;
+}
+
+.SEARCH_PAGE .SEARCH_BAR button:active {
+    transform: scale(.97);
+}
+
+.SEARCH_PAGE #source {
+    flex: 0 0 auto;
+    width: auto;
+    height: 42px;
+    margin: 0;
+    padding: 0 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    color: #555;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.SEARCH_PAGE #source:hover,
+.SEARCH_PAGE #source:focus {
+    border-color: #9cc9ec;
+    outline: none;
+}
+
+.SEARCH_PAGE .date-range {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.SEARCH_PAGE .date-range input[type="date"] {
+    width: auto;
+    height: 32px;
+    margin: 0;
+    padding: 0 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    color: #666;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.SEARCH_PAGE .date-range input[type="date"]:focus {
+    outline: none;
+    border-color: #3a99e3;
+}
+
+.SEARCH_FILTERS {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.SEARCH_TAG_GROUPS {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.SEARCH_FILTER_ROW {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.SEARCH_FILTER_TITLE {
+    flex: 0 0 32px;
+    padding-top: 2px;
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: nowrap;
+}
+
+.SEARCH_CHIPS {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-width: 0;
+}
+
+.SEARCH_PAGE .SEARCH_CHIPS input[type="checkbox"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.SEARCH_PAGE .SEARCH_CHIP {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    margin: 0;
+    padding: 1px 9px;
+    border: 0;
+    border-radius: 999px;
+    background: #eef2f6;
+    color: #2c3e4c;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.8;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color .15s ease, color .15s ease;
+}
+
+.SEARCH_PAGE .SEARCH_CHIP:hover {
+    background: #dce9f7;
+    color: #2c6e9e;
+}
+
+.SEARCH_PAGE .SEARCH_CHIP.is-active {
+    background: rgb(58, 153, 227);
+    color: #fff;
+}
+
+.SEARCH_PAGE .SEARCH_CHIP.is-active:hover {
+    background: #2b82c9;
+    color: #fff;
+}
+
+.SEARCH_PAGE .SEARCH_CHIP.is-excluded {
+    background: #a73b4a;
+    color: #fff;
+}
+
+.SEARCH_PAGE .SEARCH_CHIP.is-excluded:hover {
+    background: #8f2f3d;
+    color: #fff;
+}
+
+.SEARCH_HELP {
+    margin: 0 0 20px;
+    padding: 10px 14px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #f9f9f9;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.SEARCH_HELP summary {
+    color: #555;
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+}
+
+.SEARCH_HELP summary::-webkit-details-marker {
+    display: none;
+}
+
+.SEARCH_HELP summary::before {
+    content: "＋ ";
+    color: #3a99e3;
+}
+
+.SEARCH_HELP[open] summary::before {
+    content: "－ ";
+}
+
+.SEARCH_HELP p {
+    margin: 8px 0 0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.SEARCH_RESULT_COUNTS {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    min-height: 24px;
+    margin-bottom: 8px;
+}
+
+.SEARCH_RESULT_COUNTS > div:empty {
+    display: none;
+}
+
+.SEARCH_RESULT_COUNTS a {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f2f8fd;
+    color: #2c6e9e;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.SEARCH_RESULT_COUNTS a:hover {
+    background: #3a99e3;
+    color: #fff;
+}
+
+.SEARCH_PAGE #load {
+    color: #999;
+    font-size: 12px;
+}
+
+.SEARCH_RESULTS {
+    margin-top: 4px;
+}
+
+.SEARCH_PAGE .ARCHIVE_LIST {
+    margin-top: 4px;
+}
+
+.SEARCH_PAGE .ARCHIVE_LIST:empty {
+    display: none;
+}
+
+.SEARCH_PAGE #search-result,
+.SEARCH_PAGE #post_li,
+.SEARCH_PAGE #annotation_li,
+.SEARCH_PAGE #transcript_li,
+.SEARCH_PAGE #reply_li {
+    scroll-margin-top: 72px;
+}
+
+.SEARCH_RESULT_META {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0 8px;
+}
+
+.SEARCH_RESULT_META .tag.with-pills {
+    margin-bottom: 0;
+}
+
+.SEARCH_RESULT_KIND {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: nowrap;
+}
+
+.SEARCH_PAGE .search-result-title {
+    font-weight: bold;
+}
+
+.SEARCH_PAGE .search-result {
+    margin: 0;
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    word-break: break-word;
+}
+
+.SEARCH_PAGE .search-keyword {
+    padding: 0 2px;
+    border-radius: 3px;
+    background: #eaf4fd;
+    color: #2c6e9e;
+    font-weight: 400;
+}
+
+.SEARCH_PAGE .REPLY_LI {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #eee;
+}
+
+.SEARCH_PAGE .REPLY_LI:empty {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .SEARCH_PAGE .SEARCH_BAR {
+        flex-wrap: wrap;
+    }
+
+    .SEARCH_PAGE #search-input {
+        flex-basis: 100%;
+    }
+
+    .SEARCH_PAGE .SEARCH_BAR button {
+        flex: 1 1 auto;
+    }
+
+    .SEARCH_PAGE .SEARCH_FILTER_ROW {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .SEARCH_PAGE .SEARCH_FILTER_TITLE {
+        flex-basis: auto;
+        padding-top: 0;
+    }
+}

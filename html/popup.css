@@ -32,3 +32,105 @@ display: none;
     /*border-style: solid;*/
     /*border-color: #333 transparent transparent transparent;*/
 }
+
+
+/* Article/transcript content images: keep them within the content column. */
+.POST img {
+    width: auto !important;
+    height: auto !important;
+    max-width: 100% !important;
+    max-height: 70vh !important;
+    max-height: min(70vh, 640px) !important;
+    cursor: zoom-in;
+}
+
+.IMAGE_POPUP {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(0, 0, 0, .88);
+}
+
+.IMAGE_POPUP.open {
+    display: block;
+}
+
+body.IMAGE_POPUP_OPEN {
+    overflow: hidden;
+}
+
+.IMAGE_POPUP_TOOLBAR {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 56px;
+    padding: 0 56px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, .35);
+    user-select: none;
+}
+
+.IMAGE_POPUP_BTN {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .12);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.IMAGE_POPUP_BTN:hover {
+    background: rgba(255, 255, 255, .25);
+}
+
+.IMAGE_POPUP_BTN[data-image-action="zoom-reset"] {
+    width: auto;
+    padding: 0 14px;
+    font-size: 14px;
+}
+
+.IMAGE_POPUP_CLOSE {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+}
+
+.IMAGE_POPUP_STAGE {
+    position: absolute;
+    top: 56px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow: auto;
+    padding: 16px;
+    box-sizing: border-box;
+    text-align: center;
+    -webkit-overflow-scrolling: touch;
+}
+
+.IMAGE_POPUP_IMAGE {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .4);
+}

@@ -85,3 +85,125 @@ popup.addEventListener('click', function () {
     popup.style.display = 'none';
     window.getSelection().removeAllRanges();
 });
+
+(function () {
+    var viewer = null;
+    var viewerImage = null;
+    var viewerStage = null;
+    var sourceImage = null;
+    var previousFocus = null;
+    var fitWidth = 1;
+    var fitHeight = 1;
+    var zoom = 1;
+    var ZOOM_STEP = 1.25;
+
+    function applyZoom() {
+        viewerImage.style.width = Math.max(1, Math.round(fitWidth * zoom)) + 'px';
+        viewerImage.style.height = Math.max(1, Math.round(fitHeight * zoom)) + 'px';
+    }
+
+    function fitImage() {
+        if (!sourceImage || !viewerImage || !viewerStage) return;
+        var naturalWidth = sourceImage.naturalWidth || viewerImage.naturalWidth || 1;
+        var naturalHeight = sourceImage.naturalHeight || viewerImage.naturalHeight || 1;
+        var availableWidth = Math.max(viewerStage.clientWidth - 32, 1);
+        var availableHeight = Math.max(viewerStage.clientHeight - 32, 1);
+        var scale = Math.min(
+            availableWidth / naturalWidth,
+            availableHeight / naturalHeight,
+            1
+        );
+        fitWidth = Math.max(1, naturalWidth * scale);
+        fitHeight = Math.max(1, naturalHeight * scale);
+        zoom = 1;
+        viewerStage.scrollTop = 0;
+        viewerStage.scrollLeft = 0;
+        applyZoom();
+    }
+
+    function changeZoom(factor) {
+        if (!viewer || !viewer.classList.contains('open')) return;
+        zoom = Math.min(4, Math.max(.25, zoom * factor));
+        applyZoom();
+    }
+
+    function closeViewer() {
+        if (!viewer) return;
+        viewer.classList.remove('open');
+        document.body.classList.remove('IMAGE_POPUP_OPEN');
+        viewerImage.removeAttribute('src');
+        sourceImage = null;
+        if (previousFocus && typeof previousFocus.focus === 'function') {
+            previousFocus.focus();
+        }
+        previousFocus = null;
+    }
+
+    function handleViewerClick(event) {
+        var button = event.target.closest('button[data-image-action]');
+        if (button) {
+            var action = button.getAttribute('data-image-action');
+            if (action === 'zoom-in') {
+                changeZoom(ZOOM_STEP);
+            } else if (action === 'zoom-out') {
+                changeZoom(1 / ZOOM_STEP);
+            } else if (action === 'zoom-reset') {
+                fitImage();
+            } else if (action === 'close') {
+                closeViewer();
+            }
+            return;
+        }
+        if (event.target === viewer || event.target === viewerStage) {
+            closeViewer();
+        }
+    }
+
+    function openViewer(image) {
+        if (!viewer) {
+            viewer = document.createElement('div');
+            viewer.id = 'image-popup';
+            viewer.className = 'IMAGE_POPUP';
+            viewer.setAttribute('role', 'dialog');
+            viewer.setAttribute('aria-modal', 'true');
+            viewer.setAttribute('aria-label', '图片查看器');
+            viewer.innerHTML =
+                '<div class="IMAGE_POPUP_TOOLBAR" role="group" aria-label="图片缩放">' +
+                    '<button type="button" class="IMAGE_POPUP_BTN" data-image-action="zoom-out" aria-label="缩小">−</button>' +
+                    '<button type="button" class="IMAGE_POPUP_BTN" data-image-action="zoom-reset" aria-label="适应窗口">适应</button>' +
+                    '<button type="button" class="IMAGE_POPUP_BTN" data-image-action="zoom-in" aria-label="放大">+</button>' +
+                    '<button type="button" class="IMAGE_POPUP_BTN IMAGE_POPUP_CLOSE" data-image-action="close" aria-label="关闭图片查看器">×</button>' +
+                '</div>' +
+                '<div class="IMAGE_POPUP_STAGE"><img class="IMAGE_POPUP_IMAGE" alt=""></div>';
+            document.body.appendChild(viewer);
+            viewerImage = viewer.querySelector('.IMAGE_POPUP_IMAGE');
+            viewerStage = viewer.querySelector('.IMAGE_POPUP_STAGE');
+            viewer.addEventListener('click', handleViewerClick);
+        }
+
+        sourceImage = image;
+        previousFocus = document.activeElement;
+        viewerImage.src = image.currentSrc || image.src;
+        viewerImage.alt = image.alt || '';
+        viewer.classList.add('open');
+        document.body.classList.add('IMAGE_POPUP_OPEN');
+        fitImage();
+
+        var closeButton = viewer.querySelector('[data-image-action="close"]');
+        if (closeButton) closeButton.focus();
+    }
+
+    document.addEventListener('click', function (event) {
+        if (!(event.target instanceof HTMLImageElement)) return;
+        if (!event.target.closest('.POST')) return;
+        if (viewer && viewer.contains(event.target)) return;
+        event.preventDefault();
+        openViewer(event.target);
+    });
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && viewer && viewer.classList.contains('open')) {
+            closeViewer();
+        }
+    });
+})();

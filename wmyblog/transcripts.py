@@ -242,9 +242,14 @@ class TranscriptRenderer:
             title = info["name"]
             content = extract_script(doc)
             art_date = f"20{key[:2]}-{key[2:4]}-{key[4:6]}"
-            for chapter in content.split("<h2>"):
+            chapters = content.split("<h2>")
+            anchor = "article_show_content"
+            if len(chapters) > 1 and "</h2>" in chapters[1]:
+                anchor = chapters[1].split("</h2>", 1)[0]
+            for chapter in chapters:
                 if "</h2>" in chapter:
                     title, content = chapter.split("</h2>", 1)
+                    anchor = title
                 else:
                     content = chapter
                 script_uuid = f"{key}_{title}".replace(" ", "")
@@ -260,6 +265,7 @@ class TranscriptRenderer:
                         "date": art_date,
                         "content": content,
                         "md5": script_uuid,
+                        "anchor": anchor,
                         "tag": script_tag,
                     }
                 )

@@ -1,95 +1,95 @@
-<html lang="zh-cn">
-
+<!DOCTYPE html>
+<html>
 <head>
-    <link rel="stylesheet" href="init.css">
-    <script src='jquery.min.js'></script>
+    <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport">
+    <meta charset="utf-8">
+    <title>博客搜索</title>
+    <link rel="stylesheet" href="../html/init.css">
+    <link rel="stylesheet" href="search.css">
+    <link rel="stylesheet" href="../html/popup.css">
+    <script src="jquery.min.js"></script>
+    <script src="../html/tag.js"></script>
+    <script src="search.js"></script>
     <script type="module">
         import './full.js';
     </script>
-    <script src='search.js'></script>
-    <script  src="../html/tag.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-1F5ZFPC2V2"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-1F5ZFPC2V2');
-    </script> -->
-    <link rel="stylesheet" href="../html/fSelect.css">
-    <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name=viewport>
-    <meta charset=utf-8>
-    <title>博客搜索</title>
 </head>
 
-<body>
+<body class="SEARCH_PAGE">
     <nav class="SITE_NAV" aria-label="站点导航">
         <a href="../index.html">首页</a>
         <a href="../html/new_comment.html">最新回复</a>
         <a href="../html/transcript.html">最新访谈</a>
-        <a href="./index.html">博客搜索</a>
+        <a href="./index.html" aria-current="page">博客搜索</a>
     </nav>
-    <div class=BODY>
-        <h1>博客搜索</h1>
-        </p>
-        <div class="category">
-            <label for="正文" id="正文-label"></label>
-            <input type="checkbox" id="正文" onclick="switchCat(this.id)">
-            <label for="后注" id="后注-label"></label>
-            <input type="checkbox" id="后注" onclick="switchCat(this.id)">
-            <label for="访谈" id="访谈-label"></label>
-            <input type="checkbox" id="访谈" onclick="switchCat(this.id)">
-            <label for="问答" id="问答-label"></label>
-            <input type="checkbox" id="问答" onclick="switchCat(this.id)">
-            <label for="仅回复" id="仅回复-label"></label>
-            <input type="checkbox" id="仅回复" onclick="switchCat(this.id)">
-        </div>
-        <div class="search" id="search">
-
-            <div class="input">
-                <input type="text" onkeydown="enter_search(event)" id="search-input">
-                <button type="button" onclick="search()">搜索</button>
-                <!-- <label onclick="searchURL()" id="offline-label" style="background-color: rgb(61, 151, 186);">国内源</label> -->
-                <select id="source" onchange="searchURL()">
-                <option value="cdn" selected>国内源</option>
-                <option value="source">github源</option>
-</select>
+    <div class="BODY">
+        <header class="PAGE_HEADER">
+            <h1 class="PAGE_TITLE">博客搜索</h1>
+            <p class="PAGE_NOTE">搜索文章正文、后注、访谈章节、留言与读者昵称；支持标签、日期、正则表达式和繁简转换。</p>
+        </header>
+        <div id="selection-popup">搜索博客</div>
+        <section class="SEARCH_PANEL" aria-label="搜索条件">
+            <div id="search">
+                <div class="SEARCH_BAR">
+                    <input type="search" id="search-input" placeholder="输入关键词或正则表达式" aria-label="搜索关键词" onkeydown="enter_search(event)">
+                    <button type="button" id="search-button" onclick="search()">搜索</button>
+                    <select id="source" aria-label="搜索数据源" onchange="searchURL()">
+                        <option value="cdn" selected>国内源</option>
+                        <option value="source">github源</option>
+                    </select>
+                </div>
+                <div class="date-range">
+                    <span>日期范围：</span>
+                    <input type="date" id="startDate" value="2014-07-21" min="2014-07-21" onchange="updateDate();">
+                    <span>至</span>
+                    <input type="date" id="endDate" value="2027-01-01" min="2014-07-21" onchange="updateDate();">
+                </div>
+                <div class="SEARCH_FILTERS">
+                    <div class="SEARCH_FILTER_ROW">
+                        <span class="SEARCH_FILTER_TITLE">范围</span>
+                        <div class="SEARCH_CHIPS category">
+                            <label for="正文" id="正文-label" class="SEARCH_CHIP">正文</label>
+                            <input type="checkbox" id="正文" onclick="switchCat(this.id)">
+                            <label for="后注" id="后注-label" class="SEARCH_CHIP">后注</label>
+                            <input type="checkbox" id="后注" onclick="switchCat(this.id)">
+                            <label for="访谈" id="访谈-label" class="SEARCH_CHIP">访谈</label>
+                            <input type="checkbox" id="访谈" onclick="switchCat(this.id)">
+                            <label for="问答" id="问答-label" class="SEARCH_CHIP">问答</label>
+                            <input type="checkbox" id="问答" onclick="switchCat(this.id)">
+                            <label for="仅回复" id="仅回复-label" class="SEARCH_CHIP">仅回复</label>
+                            <input type="checkbox" id="仅回复" onclick="switchCat(this.id)">
+                        </div>
+                    </div>
+                    <div id="search-tag-groups" class="SEARCH_TAG_GROUPS"></div>
+                </div>
             </div>
-            <div class="date-range">
-                <span>日期范围：</span>
-                <input type="date" id="startDate" value="2014-07-21" min="2014-07-21" onchange="updateDate();">
-                <span>至</span>
-                <input type="date" id="endDate" value="2027-01-01" min="2014-07-21" onchange="updateDate();">
-            </div>
-
-            <div id="search-result">
+        </section>
+        <details class="SEARCH_HELP">
+            <summary>使用须知</summary>
+            <p>1. 标签状态：灰色为未选中，蓝色为包含，红色为排除；标签可在“包含”与“排除”之间切换。</p>
+            <p>2. 可搜索项目：文章（正文和后注）和访谈的标题、正文；评论、回复和读者昵称；</p>
+            <p>3. 支持正则表达式搜索，比如利用关键词 <b>[^a-z]AI[^a-z]</b> 来搜索所有有关AI的条目；</p>
+            <p>4. 引入<a href="https://github.com/nk2028/opencc-js">OpenCC-js库</a>，支持繁体/简体自由搜索；</p>
+            <p>5. 离线搜索，需要在本地托管<a href="https://github.com/taizihuang/wmyblog/archive/refs/heads/main.zip">网页</a>，然后选择“Github源”选项;</p>
+            <p>6. 国内访问推荐“国内源”，借助cdn加载速度快，但数据时效略有迟滞；国外访问推荐“Github源”，始终加载最新搜索数据。</p>
+        </details>
+        <div id="search-result">
+            <div class="SEARCH_RESULT_COUNTS" aria-live="polite">
                 <div class="post_count"></div>
                 <div class="annotation_count"></div>
                 <div class="transcript_count"></div>
                 <div class="comment_count"></div>
-                <br><br>
-                <div class="POST_LI" id="post_li">
-                    <p>使用须知：</p>
-                    <p>1. 标签颜色：
-                        <label id="未选中-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: #E7ECEF; color: #2C3E4C">未选中</label>
-                        <label id="选中-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: rgb(58,153,227);">选中</label>
-                        <label id="排除-label" style="margin-top: 3px; margin-right: 10px; text-align: center; background-color: #a73b4a;">排除</label>
-                    </p>
-                    <p>2. 可搜索项目：文章（正文和后注）和访谈的标题、正文；评论、回复和读者昵称；</p>
-                    <p>3. 支持正则表达式搜索，比如利用关键词 <b>[^a-z]AI[^a-z]</b> 来搜索所有有关AI的条目；</p>
-                    <p>4. 引入<a href="https://github.com/nk2028/opencc-js">OpenCC-js库</a>，支持繁体/简体自由搜索；</p>
-                    <p>5. 离线搜索，需要在本地托管<a href="https://github.com/taizihuang/wmyblog/archive/refs/heads/main.zip">网页</a>，然后选择“Github源”选项;</p>
-                    <p>6. 国内访问推荐“国内源”，借助cdn加载速度快，但数据时效略有迟滞；国外访问推荐“Github源”，始终加载最新搜索数据。</p>
-                </div>
-                <div class="ANNOTATION_LI" id="annotation_li"></div>
-                <div class="TRANSCRIPT_LI" id="transcript_li"></div>
+            </div>
+            <div class="SEARCH_RESULTS">
+                <ul class="POST_LI ARCHIVE_LIST" id="post_li"></ul>
+                <ul class="ANNOTATION_LI ARCHIVE_LIST" id="annotation_li"></ul>
+                <ul class="TRANSCRIPT_LI ARCHIVE_LIST" id="transcript_li"></ul>
                 <div class="REPLY_LI" id="reply_li"></div>
             </div>
         </div>
     </div>
     <a class="BACK_TOP" href="#" aria-label="回到顶部">顶部</a>
+    <script src="../html/anchor.js"></script>
+    <script src="../html/popup.js"></script>
 </body>
-
-
-
 </html>

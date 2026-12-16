@@ -20,13 +20,14 @@ function showTagFeedback(el, error) {
     if (!input) return;
 
     const li = input.closest('.LI');
-    const user = li ? li.querySelector('.USER') : input.parentElement;
-    if (!user) return;
+    const user = li ? li.querySelector('.USER') : null;
+    const target = user || li || input.closest('.SEARCH_RESULT') || input.parentElement;
+    if (!target) return;
 
     const alertEl = document.createElement('div');
     alertEl.className = 'alert alert-success';
     alertEl.textContent = error ? '修改失败，请确认本地标签服务正在运行' : '修改成功';
-    user.prepend(alertEl);
+    target.prepend(alertEl);
 
     setTimeout(() => {
         alertEl.style.transition = 'opacity 0.3s';
