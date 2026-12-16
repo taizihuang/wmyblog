@@ -1,44 +1,41 @@
-# This is a basic workflow to help you get started with Actions
+name: Deploy GitHub Pages
 
-name: daily update
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
 
-# on:
-# #  # Triggers the workflow on push or pull request events but only for the main branch
-#  push:
-#    branches: [ main ]
-#  schedule:
-#    - cron: '0 */12 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
-  build:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    #runs-on: self-hosted
     steps:
-      - uses: actions/checkout@v2
-      
-      - name: set up python
-        uses: actions/setup-python@v2
-        with:
-          python-version: '3.12.2'
-      
-      - uses: actions/cache@v3
-        with:
-          path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
-          restore-keys: ${{ runner.os }}-pip-
-          
-      - name: install dependencies
-        run: pip install --upgrade -r requirements.txt
-        
-      - name: run script
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Prepare static site
         run: |
-          git pull
-          python main.py
-        
-      - name: git push
-        run: |
-          git add .
-          git config --global user.name "Taizi Huang"
-          git config --global user.email "htzllt@gmail.com"
-          git commit -m "GitHub Actions Auto Builder at $(date +'%Y-%m-%d %H:%M:%S')" --allow-empty
-          git push
+          mkdir -p _site
+          cp -a index.html rss.xml CNAME html search podcast _site/
+          touch _site/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

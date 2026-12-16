@@ -8,6 +8,12 @@
 
 模板来自：https://wmyblog.github.io
 
+## 网站托管
+
+`.github/workflows/main.yml` 使用 GitHub Actions 部署仓库中已生成的静态网站。推送到 `main` 后会自动发布；也可以在 Actions 页面手动运行 `Deploy GitHub Pages`。该工作流只托管静态页面，不会下载数据或向仓库提交更改。
+
+首次使用时，在仓库 **Settings → Pages → Build and deployment** 中将 **Source** 设为 **GitHub Actions**。
+
 ## 环境
 
 需要 Python 3.10 或更高版本。
