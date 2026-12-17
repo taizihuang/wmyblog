@@ -178,6 +178,50 @@ class ArticleNavigationTests(unittest.TestCase):
             "reader",
         )
 
+    def test_guestbook_sorted_by_date_descending(self) -> None:
+        entries = [
+            ("2020-01-02 08:00", "Older"),
+            ("2020-01-04 12:30", "Newest"),
+            ("2020-01-03 09:15", "Middle"),
+        ]
+        write_pickle(
+            pd.DataFrame(
+                [
+                    {
+                        "md5": f"guest-{index}",
+                        "comment_date": pd.Timestamp(date),
+                        "id": "guestbook",
+                        "comment": text,
+                        "reply": "",
+                        "nickname": f"reader-{index}",
+                        "first_reply_date": pd.NaT,
+                        "latest_reply_date": pd.NaT,
+                        "deleted": False,
+                        "tag": "",
+                    }
+                    for index, (date, text) in enumerate(entries, start=1)
+                ]
+            ),
+            self.paths.guest_file,
+        )
+        write_json(self.paths.title_file, {"guestbook": "訪客簿"})
+
+        SiteBuilder(self.paths).render_guestbook_page()
+        page = BeautifulSoup(
+            (self.paths.html_dir / "guestbook.html").read_text(
+                encoding="utf-8"
+            ),
+            "lxml",
+        )
+
+        self.assertEqual(
+            [
+                time.get_text()
+                for time in page.select(".REPLY_LI > .LI > .USER > .TIME")
+            ],
+            ["2020-01-04 12:30", "2020-01-03 09:15", "2020-01-02 08:00"],
+        )
+
     def test_page_headers_and_lists_use_shared_layout(self) -> None:
         builder = SiteBuilder(self.paths)
         builder.render_article_pages()

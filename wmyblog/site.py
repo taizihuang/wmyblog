@@ -273,7 +273,11 @@ class SiteBuilder:
         )
 
     def render_guestbook_page(self) -> None:
-        comments = self.formatter.format_comments(self.guests)
+        comments = self.formatter.format_comments(
+            self.guests.sort_values(
+                "comment_date", ascending=False, kind="stable"
+            )
+        )
         write_text(
             self.paths.html_dir / "guestbook.html",
             self.guestbook_template.render(comment_data=comments),
