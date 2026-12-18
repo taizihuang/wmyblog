@@ -852,4 +852,14 @@
 			<podcast:transcript url="https://wmyblog.site/html/261120[龙行天下].html" type="text/html" />
 			<enclosure length="80000000" type="audio/mpeg" url="https://media.xyzcdn.net/ltTr5iPLsasLs9t25pIipFznEQNR.mp3" />
 		</item>	
+		<item>
+			<title>《中外對比歷史求真》</title>
+			<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+			<guid isPermaLink="false"><![CDATA[261218[龙行天下]]]></guid>
+			<link><![CDATA[https://wmyblog.site/html/261218[龙行天下].html]]></link>
+			<description><![CDATA[《中外對比歷史求真》]]></description>
+			<podcast:chapters url="https://wmyblog.site/podcast/chapters/261218[龙行天下].json" type="application/json+chapters" />
+			<podcast:transcript url="https://wmyblog.site/html/261218[龙行天下].html" type="text/html" />
+			<enclosure length="80000000" type="audio/mpeg" url="https://media.xyzcdn.net/lr4F3LavvDowQzN0BK2tIZ0oAzog.mp3" />
+		</item>	
         </channel></rss>
